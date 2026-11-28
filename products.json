@@ -11210,7 +11210,7 @@
   "id": "mat-kitchen-rubber-2pc",
   "cat": "mats",
   "name": "🧡 Printed kitchen mat set, 2pc, heavy rubber grip",
-  "detail": "Set of 2 printed kitchen floor mats: a 40 x 120cm runner for the sink and cooker plus a 40 x 60cm mat. 4mm thick with a heavy rubber non-slip underside, wipe clean, does not curl. 18 prints: A Geometric grey, B Cooking gold, C Welcome gold, D Blue marble Greek key, E Starfish beach, F Yellow & grey art, G Gold marble Greek key, H Emerald & gold, I Home white marble, J Home black & gold, K Black & gold marble, L Palm beach, M Kitchen knife, N Kitchen carpet gold wave, O Cooking grey & black, P Kitchen, seasoned with love, Q Cutlery gold & silver, R Home black marble. Any 2 kitchen mat sets KES 2,590",
+  "detail": "Set of 2 printed kitchen floor mats: a 40 x 120cm runner for the sink and cooker plus a 40 x 60cm mat. 4mm thick with a heavy rubber non-slip underside, wipe clean, does not curl. 23 prints: A Geometric grey, B Cooking gold, C Welcome gold, D Blue marble Greek key, E Starfish beach, F Yellow & grey art, G Gold marble Greek key, H Emerald & gold, I Home white marble, J Home black & gold, K Black & gold marble, L Palm beach, M Kitchen knife, N Kitchen carpet gold wave, O Cooking grey & black, P Kitchen, seasoned with love, Q Cutlery gold & silver, R Home black marble, S Cooking is love, beige, T Blue & white diamonds, U Home blue & gold marble, V Kitchen Cuisine Love, wooden spoons, W Cooking gold pans, navy. Any 2 kitchen mat sets KES 2,590",
   "price": 1390,
   "unit": "2pc set",
   "added": "2026-11-24",
@@ -11271,6 +11271,21 @@
      ],
      [
       "R Home black marble"
+     ],
+     [
+      "S Cooking is love, beige"
+     ],
+     [
+      "T Blue & white diamonds"
+     ],
+     [
+      "U Home blue & gold marble"
+     ],
+     [
+      "V Kitchen Cuisine Love, wooden spoons"
+     ],
+     [
+      "W Cooking gold pans, navy"
      ]
     ]
    }
@@ -11293,7 +11308,12 @@
    "O Cooking grey & black": "mat-kitchen-rubber-2pc-15",
    "P Kitchen, seasoned with love": "mat-kitchen-rubber-2pc-16",
    "Q Cutlery gold & silver": "mat-kitchen-rubber-2pc-17",
-   "R Home black marble": "mat-kitchen-rubber-2pc-18"
+   "R Home black marble": "mat-kitchen-rubber-2pc-18",
+   "S Cooking is love, beige": "mat-kitchen-rubber-2pc-19",
+   "T Blue & white diamonds": "mat-kitchen-rubber-2pc-20",
+   "U Home blue & gold marble": "mat-kitchen-rubber-2pc-21",
+   "V Kitchen Cuisine Love, wooden spoons": "mat-kitchen-rubber-2pc-22",
+   "W Cooking gold pans, navy": "mat-kitchen-rubber-2pc-23"
   },
   "sub": "Door, floor & kitchen mats"
  },
@@ -11398,7 +11418,7 @@
   "id": "carpet-light-3d",
   "cat": "mats",
   "name": "🛋️ Light 3D carpet, 180 x 270cm",
-  "detail": "Lightweight 3D-printed carpet, 180 x 270cm (about 6 x 9 ft), easy to lift, wash and move. Modern prints for the sitting room or bedroom. 7 designs in stock: No. 3 Beige & black blocks, No. 4 Red & cream retro, No. 6 Taupe with gold frame, No. 7 Black marble, gold stripes, No. 8 Grey with ornate border, No. 11 Black & grey frame, No. 16 Grey striped border. Any 2 light carpets KES 5,490",
+  "detail": "Lightweight 3D-printed carpet, 180 x 270cm (about 6 x 9 ft), easy to lift, wash and move. Modern prints for the sitting room or bedroom. 6 designs in stock: No. 3 Beige & black blocks, No. 4 Red & cream retro, No. 6 Taupe with gold frame, No. 8 Grey with ornate border, No. 11 Black & grey frame, No. 12 Beige, navy border & lines. Any 2 light carpets KES 5,490",
   "price": 2990,
   "unit": "1 carpet",
   "added": "2026-11-24",
@@ -11416,16 +11436,13 @@
       "No. 6 Taupe with gold frame"
      ],
      [
-      "No. 7 Black marble, gold stripes"
-     ],
-     [
       "No. 8 Grey with ornate border"
      ],
      [
       "No. 11 Black & grey frame"
      ],
      [
-      "No. 16 Grey striped border"
+      "No. 12 Beige, navy border & lines"
      ]
     ]
    }
@@ -11434,10 +11451,9 @@
    "No. 3 Beige & black blocks": "carpet-light-3d-1",
    "No. 4 Red & cream retro": "carpet-light-3d-2",
    "No. 6 Taupe with gold frame": "carpet-light-3d-3",
-   "No. 7 Black marble, gold stripes": "carpet-light-3d-4",
    "No. 8 Grey with ornate border": "carpet-light-3d-5",
    "No. 11 Black & grey frame": "carpet-light-3d-6",
-   "No. 16 Grey striped border": "carpet-light-3d-7"
+   "No. 12 Beige, navy border & lines": "carpet-light-3d-8"
   },
   "sub": "Carpets & rugs"
  },
@@ -15534,5 +15550,208 @@
   },
   "nosale": true,
   "sub": "Pressure cooker spare parts"
+ },
+ {
+  "id": "carpet-hd-6x9",
+  "cat": "mats",
+  "name": "🛋️ HD print carpet, 6 x 9 ft (180 x 270cm)",
+  "detail": "New-print HD carpet, 6 x 9 feet (about 180 x 270cm), soft velvet-touch top with sharp, rich modern prints. Fills a big sitting room or bedroom. 12 designs in stock: F1 Blue & gold stripe steps, F2 Rust & grey, navy lines, F3 Navy & gold distressed, F4 Beige arches, gold lines, F6 Sage & blush shapes, F8 Taupe & grey blocks, F9 Grey & tan arches, F10 Grey criss-cross lines, E1 Rust half-moons & stripes, E3 Rust & cream line arches, E5 Gold tree rings, E6 Navy & rust blocks. Any 2 HD carpets KES 6,690",
+  "price": 3490,
+  "unit": "1 carpet",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "F1 Blue & gold stripe steps"
+     ],
+     [
+      "F2 Rust & grey, navy lines"
+     ],
+     [
+      "F3 Navy & gold distressed"
+     ],
+     [
+      "F4 Beige arches, gold lines"
+     ],
+     [
+      "F6 Sage & blush shapes"
+     ],
+     [
+      "F8 Taupe & grey blocks"
+     ],
+     [
+      "F9 Grey & tan arches"
+     ],
+     [
+      "F10 Grey criss-cross lines"
+     ],
+     [
+      "E1 Rust half-moons & stripes"
+     ],
+     [
+      "E3 Rust & cream line arches"
+     ],
+     [
+      "E5 Gold tree rings"
+     ],
+     [
+      "E6 Navy & rust blocks"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-28",
+  "vi": {
+   "F1 Blue & gold stripe steps": "carpet-hd-6x9-1",
+   "F2 Rust & grey, navy lines": "carpet-hd-6x9-2",
+   "F3 Navy & gold distressed": "carpet-hd-6x9-3",
+   "F4 Beige arches, gold lines": "carpet-hd-6x9-4",
+   "F6 Sage & blush shapes": "carpet-hd-6x9-5",
+   "F8 Taupe & grey blocks": "carpet-hd-6x9-6",
+   "F9 Grey & tan arches": "carpet-hd-6x9-7",
+   "F10 Grey criss-cross lines": "carpet-hd-6x9-8",
+   "E1 Rust half-moons & stripes": "carpet-hd-6x9-9",
+   "E3 Rust & cream line arches": "carpet-hd-6x9-10",
+   "E5 Gold tree rings": "carpet-hd-6x9-11",
+   "E6 Navy & rust blocks": "carpet-hd-6x9-12"
+  },
+  "sub": "Carpets & rugs"
+ },
+ {
+  "id": "carpet-american-5x8",
+  "cat": "mats",
+  "name": "🛋️ American carpet with rubber underside, 5 x 8 ft",
+  "detail": "Thick, soft American carpet with an embossed Greek-key pattern and a rubber non-slip underside, 5 x 8 feet (about 150 x 240cm). Better quality than HD and 3D carpets, stays flat and does not slide. Cream, beige or grey. Any 2 American carpets KES 9,490",
+  "price": 4990,
+  "unit": "1 carpet",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Cream"
+     ],
+     [
+      "Beige"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-28",
+  "vi": {
+   "Grey": "carpet-american-5x8-1",
+   "Beige": "carpet-american-5x8-2",
+   "Cream": "carpet-american-5x8-3"
+  },
+  "sub": "Carpets & rugs"
+ },
+ {
+  "id": "mat-door-plush",
+  "cat": "mats",
+  "name": "🚪 Soft plush door mat with rubber bottom, 46 x 76cm",
+  "detail": "Large soft microfibre door mat with a rubber non-slip bottom, 46 x 76cm. Absorbent, for the door, bathroom, kitchen or bedside. Red, blue, sage green or navy. Any 2 plush door mats KES 2,190",
+  "price": 1190,
+  "unit": "1 mat",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Sage green"
+     ],
+     [
+      "Navy"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-28",
+  "vi": {
+   "Red": "mat-door-plush-1",
+   "Blue": "mat-door-plush-2",
+   "Sage green": "mat-door-plush-3",
+   "Navy": "mat-door-plush-4"
+  },
+  "sub": "Door, floor & kitchen mats"
+ },
+ {
+  "id": "mat-bath-pebble",
+  "cat": "bathroom",
+  "name": "🦶 Antislip shower mat with foot massage, 80 x 40cm",
+  "detail": "Antislip bathroom / shower mat, 80 x 40cm, with suction cups underneath, drain holes and raised foot-massage dots. Stops slips in the shower or bathtub. Grey, beige, chocolate brown, white or black. Any 2 shower mats KES 1,590",
+  "price": 890,
+  "unit": "1 mat",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Beige"
+     ],
+     [
+      "Chocolate brown"
+     ],
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-28",
+  "vi": {
+   "Grey": "mat-bath-pebble-1",
+   "Beige": "mat-bath-pebble-2",
+   "Chocolate brown": "mat-bath-pebble-3",
+   "White": "mat-bath-pebble-4",
+   "Black": "mat-bath-pebble-5"
+  },
+  "sub": "Bathroom accessories"
+ },
+ {
+  "id": "bedsheet-sherpa-jacquard",
+  "cat": "bedding",
+  "name": "🛏️ Jacquard sherpa fleece fitted bedsheet + 2 pillowcases, 6x7",
+  "detail": "Warm, thick jacquard sherpa fleece bedsheet with an embossed diamond pattern, fitted all round (elastic) to hold the mattress, plus 2 matching pillowcases. Size 6 x 7. Cosy for cold nights. Cream, camel brown or beige. Any 2 sherpa bedsheet sets KES 6,690",
+  "price": 3490,
+  "unit": "3pc set",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Cream"
+     ],
+     [
+      "Camel brown"
+     ],
+     [
+      "Beige"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-28",
+  "vi": {
+   "Cream": "bedsheet-sherpa-jacquard-1",
+   "Camel brown": "bedsheet-sherpa-jacquard-2",
+   "Beige": "bedsheet-sherpa-jacquard-3"
+  },
+  "sub": "Bedsheets"
  }
 ]
