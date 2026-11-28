@@ -15857,5 +15857,76 @@
   },
   "added": "2026-11-28",
   "sub": "Dry irons"
+ },
+ {
+  "id": "carpet-heavy-7x10",
+  "cat": "mats",
+  "name": "🛋️ Heavy 3D carpet, big 7 x 10 ft (210 x 300cm)",
+  "detail": "Big heavy 3D carpet, 7 x 10 feet (about 210 x 300cm), thick plush and soft underfoot with a fringe edge. Covers a large sitting room under the sofas and coffee table. 13 designs: 1 Navy & cream tribal medallion, 2 Gold ginkgo leaves, black & tan, 3 Teal, orange & brown abstract leaf, 4 Black & grey blocks, 5 Lilac & grey triangles, 6 Grey & white blocks, black stripes, 7 Grey & gold geometric marble, 8 Teal with gold tree & birds, 9 Cream & brown frame, gold flecks, 10 Red & grey blocks, 11 Orange & grey blocks, 12 Blue & grey blocks, 13 Marble with Greek key border. Any 2 big carpets KES 12,490",
+  "price": 6490,
+  "unit": "1 carpet",
+  "added": "2026-11-28",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "1 Navy & cream tribal medallion"
+     ],
+     [
+      "2 Gold ginkgo leaves, black & tan"
+     ],
+     [
+      "3 Teal, orange & brown abstract leaf"
+     ],
+     [
+      "4 Black & grey blocks"
+     ],
+     [
+      "5 Lilac & grey triangles"
+     ],
+     [
+      "6 Grey & white blocks, black stripes"
+     ],
+     [
+      "7 Grey & gold geometric marble"
+     ],
+     [
+      "8 Teal with gold tree & birds"
+     ],
+     [
+      "9 Cream & brown frame, gold flecks"
+     ],
+     [
+      "10 Red & grey blocks"
+     ],
+     [
+      "11 Orange & grey blocks"
+     ],
+     [
+      "12 Blue & grey blocks"
+     ],
+     [
+      "13 Marble with Greek key border"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "1 Navy & cream tribal medallion": "carpet-heavy-7x10-1",
+   "2 Gold ginkgo leaves, black & tan": "carpet-heavy-7x10-2",
+   "3 Teal, orange & brown abstract leaf": "carpet-heavy-7x10-3",
+   "4 Black & grey blocks": "carpet-heavy-7x10-4",
+   "5 Lilac & grey triangles": "carpet-heavy-7x10-5",
+   "6 Grey & white blocks, black stripes": "carpet-heavy-7x10-6",
+   "7 Grey & gold geometric marble": "carpet-heavy-7x10-7",
+   "8 Teal with gold tree & birds": "carpet-heavy-7x10-8",
+   "9 Cream & brown frame, gold flecks": "carpet-heavy-7x10-9",
+   "10 Red & grey blocks": "carpet-heavy-7x10-10",
+   "11 Orange & grey blocks": "carpet-heavy-7x10-11",
+   "12 Blue & grey blocks": "carpet-heavy-7x10-12",
+   "13 Marble with Greek key border": "carpet-heavy-7x10-13"
+  },
+  "sub": "Carpets & rugs"
  }
 ]
