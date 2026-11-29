@@ -16236,5 +16236,237 @@
    "Beige": "mattress-protector-4"
   },
   "sub": "Mattresses & protectors"
+ },
+ {
+  "id": "net-round",
+  "cat": "bedding",
+  "name": "🦟 Round hanging mosquito net, 4x6 & 5x6",
+  "detail": "Round dome mosquito net that hangs from one hook in the ceiling, with a lace frill top. Fine mesh keeps mosquitoes out while letting air through, and it looks pretty over the bed. Fits 4x6 and 5x6 beds. White, pink, purple or cream. Any 2 round nets KES 2,390",
+  "price": 1290,
+  "unit": "1 net",
+  "opts": [
+   {
+    "n": "Bed size",
+    "v": [
+     [
+      "4x6"
+     ],
+     [
+      "5x6"
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "Cream"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-29",
+  "vi": {
+   "White": "net-round-1",
+   "Pink": "net-round-2",
+   "Purple": "net-round-3",
+   "Cream": "net-round-4"
+  },
+  "sub": "Mosquito nets"
+ },
+ {
+  "id": "net-4stand",
+  "cat": "bedding",
+  "name": "🦟 Four stand mosquito net with frame, 4x6, 5x6 & 6x6",
+  "detail": "Four-post mosquito net with its own metal stand frame, so no ceiling hook or nails are needed. Lace trim top and tie-back curtains on each corner. Fits 4x6, 5x6 and 6x6 beds. White, pink, purple or cream",
+  "price": 2190,
+  "unit": "1 net with stand",
+  "opts": [
+   {
+    "n": "Bed size",
+    "v": [
+     [
+      "4x6"
+     ],
+     [
+      "5x6"
+     ],
+     [
+      "6x6"
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "Cream"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-29",
+  "vi": {
+   "Pink": "net-4stand-1",
+   "Cream": "net-4stand-2",
+   "Purple": "net-4stand-3",
+   "White": "net-4stand-4"
+  },
+  "sub": "Mosquito nets"
+ },
+ {
+  "id": "net-rail",
+  "cat": "bedding",
+  "name": "🦟 Two stand rail mosquito net with sliding rails, 4x6, 5x6 & 6x6",
+  "detail": "Luxury U-shaped rail mosquito net on two stands with sliding curtains, so you open and close it like curtains. Embroidered lace pelmet, stands at the head of the bed with no ceiling hooks. Fits 4x6, 5x6 and 6x6 beds. White, pink, purple or cream",
+  "price": 4990,
+  "unit": "1 net with stand",
+  "opts": [
+   {
+    "n": "Bed size",
+    "v": [
+     [
+      "4x6"
+     ],
+     [
+      "5x6"
+     ],
+     [
+      "6x6"
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "Cream"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-29",
+  "vi": {
+   "Purple": "net-rail-1",
+   "Cream": "net-rail-2",
+   "Pink": "net-rail-3",
+   "White": "net-rail-4"
+  },
+  "sub": "Mosquito nets"
+ },
+ {
+  "id": "pillow-bed-pair",
+  "cat": "bedding",
+  "name": "🛏️ Fibre bed pillows, pair",
+  "detail": "Pair of soft, springy fibre-filled bed pillows with a white printed cover (dots or kisses print, as available). Pairs with any of our pillowcases and duvet sets",
+  "price": 1190,
+  "unit": "2 pillows",
+  "added": "2026-11-29",
+  "sub": "Pillows"
+ },
+ {
+  "id": "pillow-throw-insert",
+  "cat": "bedding",
+  "name": "🛋️ Fibre-filled throw pillow insert, 45 x 45cm",
+  "detail": "Plain white fibre-filled cushion insert, 45 x 45cm, soft and full. Fits standard 45cm cushion covers, including our Christmas cushion covers. Any 4 throw pillow inserts KES 1,590",
+  "price": 490,
+  "unit": "1 pc",
+  "added": "2026-11-29",
+  "sub": "Pillows"
+ },
+ {
+  "id": "lunchbox-glass-bag",
+  "cat": "storage",
+  "name": "🍱 Glass lunch box set: 3 airtight glass bowls + insulated lunch bag",
+  "detail": "3 airtight borosilicate glass food containers with locking clip lids, 1040ml, 680ml and 410ml (2.1L in all), plus a navy insulated \"Delicious\" lunch bag with handles and front pocket. Great for school, work, outings and travel. Lid colours: green, pink or blue. Any 2 sets KES 3,790",
+  "price": 1990,
+  "unit": "1 set",
+  "opts": [
+   {
+    "n": "Lid colour",
+    "v": [
+     [
+      "Green lids"
+     ],
+     [
+      "Pink lids"
+     ],
+     [
+      "Blue lids"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-29",
+  "vi": {
+   "Green lids": "lunchbox-glass-bag-1",
+   "Pink lids": "lunchbox-glass-bag-2",
+   "Blue lids": "lunchbox-glass-bag-3"
+  },
+  "vids": [
+   "lunchbox-glass-bag-1"
+  ],
+  "sub": "Lunch boxes"
+ },
+ {
+  "id": "cover-washing-machine",
+  "cat": "home",
+  "name": "🧺 Washing machine cover, waterproof, front or top load",
+  "detail": "Waterproof, sun-proof silver-coated cover that keeps dust, water and sun off your washing machine, size 80 x 60 x 45cm, fits standard machines up to 12kg. Front-load covers have a zip flap so you can open the door without removing the cover. Front load: silver or black. Top load: silver",
+  "price": 1290,
+  "unit": "1 cover",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Front load, silver"
+     ],
+     [
+      "Front load, black"
+     ],
+     [
+      "Top load, silver"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-29",
+  "vi": {
+   "Front load, silver": "cover-washing-machine-1",
+   "Front load, black": "cover-washing-machine-2",
+   "Top load, silver": "cover-washing-machine-3"
+  },
+  "vids": [
+   "cover-washing-machine-1"
+  ],
+  "sub": "Cleaning supplies"
  }
 ]
