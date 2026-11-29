@@ -16572,5 +16572,100 @@
   },
   "added": "2026-11-30",
   "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "bath-caddy-corner5",
+  "cat": "bathroom",
+  "name": "🧴 5pc corner shower caddy set, black, no drilling",
+  "detail": "Rust-proof black bathroom organiser set of 5: 2 corner shelves (33.5 x 24 x 4.6cm) with 2 hooks each, a toothbrush and toothpaste holder (12.5 x 8.5 x 5.3cm) and 2 soap dishes with razor hooks (14.5 x 9 x 4cm). Strong adhesive, no drilling. For smooth flat walls: tiles, smooth marble, wood panels, metal or glass",
+  "price": 2190,
+  "unit": "5pc set",
+  "added": "2026-11-30",
+  "sub": "Shower caddies & organisers"
+ },
+ {
+  "id": "caddy-shower-hanging",
+  "cat": "bathroom",
+  "name": "🚿 3-tier hanging shower caddy, chrome",
+  "detail": "Chrome wire shower caddy that hangs on the shower pipe: 2 deep baskets for shampoo and bottles, a soap dish and 2 hooks for sponges or towels. No drilling or glue needed",
+  "price": 1990,
+  "unit": "1 pc",
+  "added": "2026-11-30",
+  "sub": "Bathroom accessories"
+ },
+ {
+  "id": "dish-rack-sunda-1761",
+  "cat": "kitchen",
+  "name": "🍽️ Sundabest 2-layer stainless dish rack (1761)",
+  "detail": "Classic Sundabest S-shaped 2-layer chrome dish rack: plate rack on top, bowl and cup tier below with a white drip tray, cup hooks and a side cutlery basket. Code 1761",
+  "price": 1690,
+  "unit": "1 rack",
+  "added": "2026-11-30",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "dish-rack-2tier-gold",
+  "cat": "kitchen",
+  "name": "🍽️ 2-layer gold & black dish rack, advanced",
+  "detail": "Black frame dish rack with gold-finish shelves: plate rack on top, bowl and cup tier below, black drip tray, side utensil holder, ladle hook and a pot-lid / chopping board holder",
+  "price": 2490,
+  "unit": "1 rack",
+  "added": "2026-11-30",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "dish-rack-3tier-goldblack",
+  "cat": "kitchen",
+  "name": "🍽️ 3-layer gold & black heavy dish rack",
+  "detail": "Heavy black frame with 3 gold-finish wire layers, each with its own white drip tray: plate rack on top, 2 bowl and cup layers below. Tall and slim to save counter space",
+  "price": 3690,
+  "unit": "1 rack",
+  "added": "2026-11-30",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "dish-rack-3tier-green",
+  "cat": "kitchen",
+  "name": "🍽️ 3-layer green & gold heavy dish rack, new model",
+  "detail": "Heavy green frame with gold shelves: plate rack on top, a middle shelf for glasses and spice jars, and a bowl rack below, each with a drip tray. Side utensil holder, knife and spoon hooks and a chopping board holder",
+  "price": 3690,
+  "unit": "1 rack",
+  "added": "2026-11-30",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "dish-rack-alu-3",
+  "cat": "kitchen",
+  "name": "🍽️ 3-tier aluminium dish rack with drainer board",
+  "detail": "Rust-proof aluminium 3-tier dish drying rack for the kitchen counter: plate slots on top, 2 slotted trays for cups and bowls, a drainer board, cup holder and cutlery caddy. Black, brown & cream, gold & grey, or silver & beige",
+  "price": 4990,
+  "unit": "1 rack",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Brown & cream"
+     ],
+     [
+      "Gold & grey"
+     ],
+     [
+      "Silver & beige"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "dish-rack-alu-3-1",
+   "Brown & cream": "dish-rack-alu-3-2",
+   "Gold & grey": "dish-rack-alu-3-3",
+   "Silver & beige": "dish-rack-alu-3-4"
+  },
+  "added": "2026-11-30",
+  "sub": "Dish racks & kitchen racks"
  }
 ]
