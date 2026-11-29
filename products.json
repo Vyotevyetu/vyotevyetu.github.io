@@ -16468,5 +16468,109 @@
    "cover-washing-machine-1"
   ],
   "sub": "Cleaning supplies"
+ },
+ {
+  "id": "hold-tissue-bamboo",
+  "cat": "kitchen",
+  "name": "🎋 Bamboo wooden kitchen towel holder",
+  "detail": "Natural bamboo stand for kitchen paper towel or tissue rolls. 28.2cm tall pole with a 16.2cm round base and a short side peg that stops the roll unwinding. Light, stable and looks good on any counter. Any 2 bamboo holders KES 990",
+  "price": 590,
+  "unit": "1 pc",
+  "added": "2026-11-30",
+  "sub": "Kitchen towels & holders"
+ },
+ {
+  "id": "bath-caddy-rect5",
+  "cat": "bathroom",
+  "name": "🧴 5-in-1 rectangular shower caddy set, black, no drilling",
+  "detail": "Black metal bathroom organiser set of 5: 2 big shelves (31 x 12 x 8cm and 33 x 13 x 8cm), a toothbrush and toothpaste holder (10 x 7 x 14cm) and 2 soap dishes. Sticks on tiles with strong clear adhesive hooks, no drilling. Watch the video to see how it goes up",
+  "price": 2190,
+  "unit": "5pc set",
+  "vids": [
+   "bath-caddy-rect5-1"
+  ],
+  "added": "2026-11-30",
+  "sub": "Shower caddies & organisers"
+ },
+ {
+  "id": "door-seal",
+  "cat": "home",
+  "name": "🚪 Door bottom seal strip, about 96cm",
+  "detail": "Double-sided foam draught stopper that slides under the door and moves with it. Blocks cold air, dust, noise, cockroaches and insects, and keeps warmth in. About 96cm long; cut it shorter with scissors to fit your door. Washable. Black, grey or brown. Any 2 door seals KES 990",
+  "price": 590,
+  "unit": "1 pc",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Brown"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Grey": "door-seal-1",
+   "Black": "door-seal-2",
+   "Brown": "door-seal-3"
+  },
+  "vids": [
+   "door-seal-1"
+  ],
+  "added": "2026-11-30",
+  "sub": "Cleaning supplies"
+ },
+ {
+  "id": "dish-rack-2tier-carbon",
+  "cat": "kitchen",
+  "name": "🍽️ 2-tier carbon steel dish rack with drip trays, black",
+  "detail": "Heavy-gauge black carbon steel 2-tier dish rack, about 42 x 41cm (16.5 x 16 in). Plate slots on top, bowl and cup tier below, each with a white drip tray. Side utensil holder, hooks for ladles and a chopping board holder. Rust resistant, easy to assemble",
+  "price": 2490,
+  "unit": "1 rack",
+  "added": "2026-11-30",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "dish-rack-wooden-3",
+  "cat": "kitchen",
+  "name": "🏠 3-layer wooden house dish rack",
+  "detail": "Cute house-shaped wood-look side panels with 3 chrome wire layers: a plate rack on top and 2 shelves for bowls, cups and pots. Comes with a white clip-on cutlery and spoon holder. Stands on the counter",
+  "price": 2890,
+  "unit": "1 rack",
+  "added": "2026-11-30",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "dish-rack-alu-2",
+  "cat": "kitchen",
+  "name": "🍽️ 2-layer aluminium dish rack with auto drainage",
+  "detail": "Rust-proof aluminium 2-layer dish rack with a slotted plate tier, a bowl tray below and a drip tray that drains water away by itself. Side glass and cup holder and a cutlery caddy. Grey & silver or black",
+  "price": 4490,
+  "unit": "1 rack",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey & silver"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Grey & silver": "dish-rack-alu-2-1",
+   "Black": "dish-rack-alu-2-2"
+  },
+  "added": "2026-11-30",
+  "sub": "Dish racks & kitchen racks"
  }
 ]
