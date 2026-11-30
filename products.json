@@ -15457,13 +15457,18 @@
      [
       "Prestige metallic safety plug",
       550
+     ],
+     [
+      "Saral safety valve",
+      550
      ]
     ]
    }
   ],
   "vi": {
    "Safety valve": "spare-plug-prestige-2",
-   "Prestige metallic safety plug": "spare-plug-prestige-1"
+   "Prestige metallic safety plug": "spare-plug-prestige-1",
+   "Saral safety valve": "spare-plug-prestige-3"
   },
   "nosale": true,
   "sub": "Pressure cooker spare parts"
@@ -15484,6 +15489,10 @@
       1190
      ],
      [
+      "Saral body + lid handle set",
+      1190
+     ],
+     [
       "Side helper handle",
       550
      ]
@@ -15493,7 +15502,8 @@
   "added": "2026-11-28",
   "vi": {
    "Double handle (body + lid pair)": "spare-handle-3",
-   "Side helper handle": "spare-handle-1"
+   "Side helper handle": "spare-handle-1",
+   "Saral body + lid handle set": "spare-handle-6"
   },
   "nosale": true,
   "sub": "Pressure cooker spare parts"
@@ -15502,7 +15512,7 @@
   "id": "spare-gasket",
   "cat": "pressure",
   "name": "⭕ Pressure cooker lid gaskets (rubber rings), 17–34cm",
-  "detail": "Replacement lid gasket (rubber ring) for manual pressure cookers. A worn, cracked or loose gasket leaks steam and the cooker will not whistle. Black rubber in all sizes 17–34cm, or food-grade silicone: blue (17, 19, 21, 23, 25cm), green (24, 26cm) and clear (19.5, 22, 24, 27cm). Also the original Prestige 34cm gasket for Prestige Popular 16L and 20L cookers. Size guide: about 18cm fits 2–3L cookers, 22cm fits 5–6L and 26cm fits 8L and up. Measure your old gasket or lid and send the size on WhatsApp. Original Saral clear silicone gaskets for Saral pressure cookers: 5L, 7.5L, 10L and 12L.",
+  "detail": "Replacement lid gasket (rubber ring) for manual pressure cookers. A worn, cracked or loose gasket leaks steam and the cooker will not whistle. Black rubber in all sizes 17–34cm, or food-grade silicone: blue (17, 19, 21, 23, 25cm), green (24, 26cm) and clear (19.5, 22, 24, 27cm). Also the original Prestige 34cm gasket for Prestige Popular 16L and 20L cookers. Size guide: about 18cm fits 2–3L cookers, 22cm fits 5–6L and 26cm fits 8L and up. Measure your old gasket or lid and send the size on WhatsApp. Original Saral clear silicone gaskets for Saral pressure cookers: 3L, 5L, 7.5L, 10L and 12L.",
   "price": 850,
   "unit": "1 gasket",
   "opts": [
@@ -15538,6 +15548,10 @@
       1050
      ],
      [
+      "Saral silicone 3L",
+      950
+     ],
+     [
       "Saral silicone 5L",
       950
      ],
@@ -15568,7 +15582,8 @@
    "Saral silicone 5L": "spare-gasket-8",
    "Saral silicone 7.5L": "spare-gasket-8",
    "Saral silicone 10L": "spare-gasket-9",
-   "Saral silicone 12L": "spare-gasket-10"
+   "Saral silicone 12L": "spare-gasket-10",
+   "Saral silicone 3L": "spare-gasket-11"
   },
   "nosale": true,
   "sub": "Pressure cooker spare parts"
