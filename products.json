@@ -16764,5 +16764,118 @@
    "Red & gold ornate ball": "walking-stick-exec-6"
   },
   "sub": "Gifts for him"
+ },
+ {
+  "id": "blanket-masai-fleece",
+  "cat": "bedding",
+  "name": "🧣 Maasai shuka fleece blanket, 150 x 200cm",
+  "detail": "Warm Maasai shuka check blanket backed with soft fleece, 150 x 200cm. For the bed, sofa, picnics, travel and cold evenings, and a proudly Kenyan gift. Red & black, yellow & green, blue check or black & white. Any 2 Maasai fleece blankets KES 5,790",
+  "price": 2990,
+  "unit": "1 blanket",
+  "added": "2026-11-30",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red & black"
+     ],
+     [
+      "Yellow & green"
+     ],
+     [
+      "Blue check"
+     ],
+     [
+      "Black & white"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Red & black": "blanket-masai-fleece-1",
+   "Yellow & green": "blanket-masai-fleece-2",
+   "Blue check": "blanket-masai-fleece-3",
+   "Black & white": "blanket-masai-fleece-4"
+  },
+  "sub": "Blankets"
+ },
+ {
+  "id": "mat-bedside-fluffy",
+  "cat": "mats",
+  "name": "🛏️ Fluffy faux fur bedside mat, wavy, 60 x 180cm",
+  "detail": "Soft long-pile faux sheepskin bedside mat in a wavy shape, 60 x 180cm, with a non-slip suede-like backing. Warm underfoot beside the bed or sofa. Pink, cream, brown, navy, purple or white. Any 2 bedside mats KES 4,390 (mix with bubble mats)",
+  "price": 2290,
+  "unit": "1 mat",
+  "added": "2026-11-30",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Cream"
+     ],
+     [
+      "Brown"
+     ],
+     [
+      "Navy"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Pink": "mat-bedside-fluffy-1",
+   "Cream": "mat-bedside-fluffy-2",
+   "Brown": "mat-bedside-fluffy-3",
+   "Navy": "mat-bedside-fluffy-4",
+   "Purple": "mat-bedside-fluffy-5",
+   "White": "mat-bedside-fluffy-6"
+  },
+  "sub": "Door, floor & kitchen mats"
+ },
+ {
+  "id": "mat-bedside-bubble",
+  "cat": "mats",
+  "name": "🛏️ Bubble textured faux rabbit fur bedside mat, 60 x 180cm",
+  "detail": "Plush bubble-textured bedside mat with a soft faux rabbit fur finish and non-skid grip, 60 x 180cm. White, black, beige or grey. Any 2 bedside mats KES 4,390 (mix with fluffy mats)",
+  "price": 2290,
+  "unit": "1 mat",
+  "added": "2026-11-30",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Beige"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White": "mat-bedside-bubble-1",
+   "Black": "mat-bedside-bubble-2",
+   "Beige": "mat-bedside-bubble-3",
+   "Grey": "mat-bedside-bubble-4"
+  },
+  "sub": "Door, floor & kitchen mats"
  }
 ]
