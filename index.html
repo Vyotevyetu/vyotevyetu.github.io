@@ -1015,9 +1015,16 @@ function picksHtml(p) { const g = media(p); if (g.length < 2) return ""; const s
   return `<div class="shpk"><div class="shph">Photos & videos to send: ${sel.length} of ${g.length}<span><button type="button" id="spall" class="${all ? "on" : ""}">All</button><button type="button" id="spone" class="${one ? "on" : ""}">${isVid(cur) ? "This video" : "This photo"}</button></span></div><div class="shpics">${g.map((u, i) => `<button type="button" data-sp="${u}" class="${sel.includes(u) ? "on" : ""}${isVid(u) ? " isv" : ""}" aria-label="${isVid(u) ? "Video" : "Photo"} ${i + 1}"><img src="${thumbOf(u)}" alt=""></button>`).join("")}</div></div>`; }
 function shareImg(p) { const sel = VSEL[p.id] || [], hit = p.vi ? sel.map(c => p.vi[c]).filter(Boolean).pop() : null; return hit ? "img/v/" + hit + ".jpg" : "img/" + p.id + ".jpg"; }
 async function copyTxt(t) { try { await navigator.clipboard.writeText(t); return true; } catch (e) { const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e2) {} a.remove(); return ok; } }
+const BLOBS = {}, BLOBOK = {};
+const preload = u => BLOBS[u] || (BLOBS[u] = fetch(u).then(r => r.blob()).then(b => (BLOBOK[u] = b)).catch(() => { delete BLOBS[u]; }));
+function prepShare(p) { const us = shPics(p); us.forEach(preload); const b = $("shgo"); if (!b || us.every(u => BLOBOK[u])) return;
+  const lbl = b.textContent; b.textContent = us.some(isVid) ? "Preparing video…" : "Preparing photo…"; b.style.opacity = ".6";
+  Promise.all(us.map(u => BLOBS[u])).then(() => { const c = $("shgo"); if (c === b) { b.textContent = lbl; b.style.opacity = ""; } }); }
 async function shareFile(p, text) {
   if (!navigator.share) return false;
-  try { const files = await Promise.all(shPics(p).map(async (u, i) => { const b = await (await fetch(u)).blob(); return new File([b], p.id + (i ? "-" + (i + 1) : "") + extOf(u), { type: b.type || (isVid(u) ? "video/mp4" : "image/jpeg") }); }));
+  const us = shPics(p); us.forEach(preload);
+  if (us.some(u => !BLOBOK[u])) { toast(us.some(isVid) ? "Video still loading, tap again in a moment" : "Photo still loading, tap again"); return true; }
+  try { const files = us.map((u, i) => { const b = BLOBOK[u]; return new File([b], p.id + (i ? "-" + (i + 1) : "") + extOf(u), { type: isVid(u) ? "video/mp4" : (b.type || "image/jpeg") }); });
     if (navigator.canShare && navigator.canShare({ files })) { await navigator.share({ files, text }); return true; }
     if (files.length > 1 && navigator.canShare && navigator.canShare({ files: [files[0]] })) { await navigator.share({ files: [files[0]], text }); return true; } } catch (e) { if (e && e.name === "AbortError") return true; }
   try { await navigator.share({ text }); return true; } catch (e) { return e && e.name === "AbortError"; }
@@ -1035,6 +1042,7 @@ function renderShare() {
   ${PLAT === "wa" || PLAT === "x" ? "" : picksHtml(p)}<textarea id="shtxt" aria-label="Caption">${esc(caption(p, PLAT === "st" ? "wa" : PLAT, PLAT === "st"))}</textarea>
   <div class="shrow"><button type="button" class="shgo" id="shgo"${PLAT === "ch" || PLAT === "st" ? ' style="background:#1fa855"' : ""}>${PL[PLAT][1].replace("photo", shPics(p).some(isVid) ? (shPics(p).every(isVid) ? "video" : "photos & video") : "photo")}</button><button type="button" class="shcp" id="shcp">Copy caption</button></div><p class="shnote">${PL[PLAT][2]} You can edit the caption first.</p>${PLAT === "ch" ? `<button type="button" id="shch" style="width:100%;margin-top:10px;padding:11px;border-radius:12px;border:1px dashed #0f3d2e;background:#fff;color:#0f3d2e;font:700 .85rem var(--body);cursor:pointer">Channel not in the list? Save photo, copy caption &amp; open channel</button>` : ""}`);
 }
+const _renderShare = renderShare; renderShare = function () { _renderShare(); if (PLAT !== "wa" && PLAT !== "x") prepShare(byId[vid]); };
 $("vshb").addEventListener("click", async e => {
   const pb = e.target.closest("[data-pl]"); if (pb) { PLAT = pb.dataset.pl; renderShare(); return; }
   const p = byId[vid], t = $("shtxt") ? $("shtxt").value : "", link = SITE + "p/" + p.id + ".html";
@@ -1048,7 +1056,7 @@ $("vshb").addEventListener("click", async e => {
   gc("share/" + PLAT + "/" + vid, "Shared " + PLAT + ": " + p.name);
   if (PLAT === "wa") { open("https://wa.me/?text=" + encodeURIComponent(t), "_blank", "noopener"); return; }
   if (PLAT === "x") { open("https://x.com/intent/post?text=" + encodeURIComponent(t), "_blank", "noopener"); return; }
-  await copyTxt(t);
+  copyTxt(t);
   if (PLAT === "fb") { toast("Caption copied. Pick Facebook, then paste"); if (!(await shareFile(p, t))) { dlPics(p); toast("Photo saved, caption copied. Opening Facebook"); setTimeout(() => open("https://www.facebook.com/", "_blank", "noopener"), 900); } return; }
   toast(PLAT === "ch" || PLAT === "st" ? "Choose WhatsApp, then your channel or My status" : "Caption copied, paste it after picking the app");
   if (!(await shareFile(p, t))) { dlPics(p); toast(shPics(p).some(isVid) ? "Saved to your phone and caption copied" : "Photo saved and caption copied"); }
