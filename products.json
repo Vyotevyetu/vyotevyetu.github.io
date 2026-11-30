@@ -7869,7 +7869,7 @@
   "name": "🛏️ Plain fleece blanket, 6x6",
   "price": 1390,
   "unit": "1 pc",
-  "detail": "Soft, light and warm plain flannel fleece blanket. Size 6 x 6. 13 colours: white, black, greys, browns, yellow, maroon, pink and four blues. Great for beds, sofas, schools and gifts. Any 2 plain fleece blankets KES 2,590",
+  "detail": "Soft, light and warm plain flannel fleece blanket. Size 6 x 6. 14 colours: white, black, greys, browns, yellow, maroon, pink, teal and four blues. Great for beds, sofas, schools and gifts. Any 2 plain fleece blankets KES 2,590",
   "opts": [
    {
     "n": "Colour",
@@ -7912,6 +7912,9 @@
      ],
      [
       "Navy blue"
+     ],
+     [
+      "Teal"
      ]
     ]
    }
@@ -7929,7 +7932,8 @@
    "Sky blue": "blanket-fleece-plain-10",
    "Aqua blue": "blanket-fleece-plain-11",
    "Royal blue": "blanket-fleece-plain-12",
-   "Navy blue": "blanket-fleece-plain-13"
+   "Navy blue": "blanket-fleece-plain-13",
+   "Teal": "blanket-fleece-plain-14"
   },
   "added": "2026-11-26",
   "sub": "Blankets"
@@ -16877,5 +16881,56 @@
    "Grey": "mat-bedside-bubble-4"
   },
   "sub": "Door, floor & kitchen mats"
+ },
+ {
+  "id": "blanket-fleece-ribbed",
+  "cat": "bedding",
+  "name": "🛏️ Ribbed velvet fleece blanket, plain, 6x6",
+  "detail": "Heavy, good-quality ribbed velvet fleece blanket in plain colours. Thick, soft and warm, for the bed or the sofa. Size 6 x 6. White, yellow, coral pink, royal blue, maroon, navy, grey or beige. Any 2 ribbed velvet blankets KES 2,990",
+  "price": 1590,
+  "unit": "1 pc",
+  "added": "2026-11-30",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Coral pink"
+     ],
+     [
+      "Royal blue"
+     ],
+     [
+      "Maroon"
+     ],
+     [
+      "Navy"
+     ],
+     [
+      "Grey"
+     ],
+     [
+      "Beige"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White": "blanket-fleece-ribbed-1",
+   "Yellow": "blanket-fleece-ribbed-2",
+   "Coral pink": "blanket-fleece-ribbed-3",
+   "Royal blue": "blanket-fleece-ribbed-4",
+   "Maroon": "blanket-fleece-ribbed-5",
+   "Navy": "blanket-fleece-ribbed-6",
+   "Grey": "blanket-fleece-ribbed-7",
+   "Beige": "blanket-fleece-ribbed-8"
+  },
+  "sub": "Blankets"
  }
 ]
