@@ -15502,7 +15502,7 @@
   "id": "spare-gasket",
   "cat": "pressure",
   "name": "⭕ Pressure cooker lid gaskets (rubber rings), 17–34cm",
-  "detail": "Replacement lid gasket (rubber ring) for manual pressure cookers. A worn, cracked or loose gasket leaks steam and the cooker will not whistle. Black rubber in all sizes 17–34cm, or food-grade silicone: blue (17, 19, 21, 23, 25cm), green (24, 26cm) and clear (19.5, 22, 24, 27cm). Also the original Prestige 34cm gasket for Prestige Popular 16L and 20L cookers. Size guide: about 18cm fits 2–3L cookers, 22cm fits 5–6L and 26cm fits 8L and up. Measure your old gasket or lid and send the size on WhatsApp.",
+  "detail": "Replacement lid gasket (rubber ring) for manual pressure cookers. A worn, cracked or loose gasket leaks steam and the cooker will not whistle. Black rubber in all sizes 17–34cm, or food-grade silicone: blue (17, 19, 21, 23, 25cm), green (24, 26cm) and clear (19.5, 22, 24, 27cm). Also the original Prestige 34cm gasket for Prestige Popular 16L and 20L cookers. Size guide: about 18cm fits 2–3L cookers, 22cm fits 5–6L and 26cm fits 8L and up. Measure your old gasket or lid and send the size on WhatsApp. Original Saral clear silicone gaskets for Saral pressure cookers: 5L, 7.5L, 10L and 12L.",
   "price": 850,
   "unit": "1 gasket",
   "opts": [
@@ -15536,6 +15536,22 @@
      [
       "Prestige 34cm (Popular 16L & 20L)",
       1050
+     ],
+     [
+      "Saral silicone 5L",
+      950
+     ],
+     [
+      "Saral silicone 7.5L",
+      950
+     ],
+     [
+      "Saral silicone 10L",
+      950
+     ],
+     [
+      "Saral silicone 12L",
+      950
      ]
     ]
    }
@@ -15548,7 +15564,11 @@
    "Clear silicone": "spare-gasket-4",
    "Prestige 34cm (Popular 16L & 20L)": "spare-gasket-5",
    "Black rubber 24–29cm": "spare-gasket-1",
-   "Black rubber 30–34cm": "spare-gasket-1"
+   "Black rubber 30–34cm": "spare-gasket-1",
+   "Saral silicone 5L": "spare-gasket-8",
+   "Saral silicone 7.5L": "spare-gasket-8",
+   "Saral silicone 10L": "spare-gasket-9",
+   "Saral silicone 12L": "spare-gasket-10"
   },
   "nosale": true,
   "sub": "Pressure cooker spare parts"
@@ -16637,7 +16657,7 @@
   "id": "dish-rack-alu-3",
   "cat": "kitchen",
   "name": "🍽️ 3-tier aluminium dish rack with drainer board",
-  "detail": "Rust-proof aluminium 3-tier dish drying rack for the kitchen counter: plate slots on top, 2 slotted trays for cups and bowls, a drainer board, cup holder and cutlery caddy. Black, brown & cream, gold & grey, or silver & beige",
+  "detail": "Rust-proof aluminium 3-tier dish drying rack for the kitchen counter: plate slots on top, 2 slotted trays for cups and bowls, a drainer board, cup holder and cutlery caddy. Black, brown & cream, gold & grey, silver & beige, or silver & black",
   "price": 4990,
   "unit": "1 rack",
   "opts": [
@@ -16655,6 +16675,9 @@
      ],
      [
       "Silver & beige"
+     ],
+     [
+      "Silver & black"
      ]
     ]
    }
@@ -16663,8 +16686,19 @@
    "Black": "dish-rack-alu-3-1",
    "Brown & cream": "dish-rack-alu-3-2",
    "Gold & grey": "dish-rack-alu-3-3",
-   "Silver & beige": "dish-rack-alu-3-4"
+   "Silver & beige": "dish-rack-alu-3-4",
+   "Silver & black": "dish-rack-alu-3-5"
   },
+  "added": "2026-11-30",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "dish-rack-alu-2tier-cream",
+  "cat": "kitchen",
+  "name": "🍽️ 2-tier aluminium dish rack with drainer board, cream & silver",
+  "detail": "Rust-proof aluminium 2-tier dish drying rack in cream and silver: slanted plate rack on top, slotted bowl and cup tray below with a drainer board, cup hooks and a double cutlery holder. Compact for smaller counters",
+  "price": 4290,
+  "unit": "1 rack",
   "added": "2026-11-30",
   "sub": "Dish racks & kitchen racks"
  }
