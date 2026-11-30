@@ -16932,5 +16932,113 @@
    "Beige": "blanket-fleece-ribbed-8"
   },
   "sub": "Blankets"
+ },
+ {
+  "id": "shuka-kr-4x6",
+  "cat": "bedding",
+  "name": "🧣 KR Maasai shuka, original from India, 4 x 6 ft",
+  "detail": "Original KR Maasai shuka, woven in India, 4 x 6 feet (about 120 x 180cm). Bright, tough cotton-blend cloth for a throw, picnic blanket, sofa cover, wrap, cultural events, graduations and gifts. 11 designs: Blue, red & yellow lines, Blue, red & black plaid, Blue & yellow plaid, Red & yellow plaid, Red with blue & green lines, Orange & blue, Green & yellow plaid, Green & black check, Red & black check, Black, red & white check, Red, green & black tartan. Any 2 shukas KES 1,790, any 3 KES 2,590",
+  "price": 990,
+  "unit": "1 shuka",
+  "added": "2026-11-30",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Blue, red & yellow lines"
+     ],
+     [
+      "Blue, red & black plaid"
+     ],
+     [
+      "Blue & yellow plaid"
+     ],
+     [
+      "Red & yellow plaid"
+     ],
+     [
+      "Red with blue & green lines"
+     ],
+     [
+      "Orange & blue"
+     ],
+     [
+      "Green & yellow plaid"
+     ],
+     [
+      "Green & black check"
+     ],
+     [
+      "Red & black check"
+     ],
+     [
+      "Black, red & white check"
+     ],
+     [
+      "Red, green & black tartan"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Blue, red & yellow lines": "shuka-kr-4x6-1",
+   "Blue, red & black plaid": "shuka-kr-4x6-2",
+   "Blue & yellow plaid": "shuka-kr-4x6-3",
+   "Red & yellow plaid": "shuka-kr-4x6-4",
+   "Red with blue & green lines": "shuka-kr-4x6-5",
+   "Orange & blue": "shuka-kr-4x6-6",
+   "Green & yellow plaid": "shuka-kr-4x6-7",
+   "Green & black check": "shuka-kr-4x6-8",
+   "Red & black check": "shuka-kr-4x6-9",
+   "Black, red & white check": "shuka-kr-4x6-10",
+   "Red, green & black tartan": "shuka-kr-4x6-11"
+  },
+  "sub": "Bedsheets"
+ },
+ {
+  "id": "runner-boho-tassel",
+  "cat": "decor",
+  "name": "🍽️ Boho woven table runner with tassels, 30 x 180cm",
+  "detail": "Handwoven boho table runner in a cotton and linen blend, with a diamond pattern down the middle, side stripes and tassels on both ends. 30 x 180cm, fits a 4 to 6 seater dining table. Yellow, maroon, black or grey",
+  "price": 1790,
+  "unit": "1 runner",
+  "added": "2026-11-30",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Yellow"
+     ],
+     [
+      "Maroon"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Yellow": "runner-boho-tassel-1",
+   "Maroon": "runner-boho-tassel-2",
+   "Black": "runner-boho-tassel-3",
+   "Grey": "runner-boho-tassel-4"
+  },
+  "sub": "Table runners, banners & party"
+ },
+ {
+  "id": "gas-hose-2m",
+  "cat": "cookers",
+  "name": "🔥 Reliant Pro LPG gas hose pipe, 2 metres",
+  "detail": "Heavy-duty flexible orange LPG gas hose, 2 metres (about 6.5 ft). Connects your gas cylinder regulator to a cooker or camping stove. Fits 6kg, 13kg and 15kg cylinder setups. Low-pressure LPG only, BS 3212 compliant. Replace an old cracked hose to keep your kitchen safe",
+  "price": 590,
+  "unit": "2 metres",
+  "added": "2026-11-30",
+  "sub": "Gas pipes & accessories"
  }
 ]
