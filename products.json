@@ -15412,6 +15412,10 @@
      [
       "Prestige SS 23mm weight (SKU 60704)",
       850
+     ],
+     [
+      "Saral whistle",
+      850
      ]
     ]
    }
@@ -15422,7 +15426,8 @@
    "Two-handle, small": "spare-weight-2handle-2",
    "Two-handle, large": "spare-weight-2handle-3",
    "Prestige boxed whistle": "spare-weight-2handle-4",
-   "Prestige SS 23mm weight (SKU 60704)": "spare-weight-2handle-5"
+   "Prestige SS 23mm weight (SKU 60704)": "spare-weight-2handle-5",
+   "Saral whistle": "spare-weight-2handle-6"
   },
   "nosale": true,
   "sub": "Pressure cooker spare parts"
@@ -16716,5 +16721,48 @@
   "unit": "1 rack",
   "added": "2026-11-30",
   "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "walking-stick-exec",
+  "cat": "home",
+  "name": "🎩 Executive men's walking stick with hidden blade",
+  "detail": "Black executive walking stick with an ornate metal handle, a classy gift for dads, elders and grandfathers. The handle unscrews to reveal a concealed steel blade inside the shaft. Sold to adults (18+) only. Designs: Gold revolver handle, Gold & red crystal ball, Silver crystal knob, Teal & silver ball, Gold crystal ball, Red & gold ornate ball.",
+  "price": 4990,
+  "unit": "1 stick",
+  "added": "2026-11-30",
+  "opts": [
+   {
+    "n": "Handle",
+    "v": [
+     [
+      "Gold revolver handle"
+     ],
+     [
+      "Gold & red crystal ball"
+     ],
+     [
+      "Silver crystal knob"
+     ],
+     [
+      "Teal & silver ball"
+     ],
+     [
+      "Gold crystal ball"
+     ],
+     [
+      "Red & gold ornate ball"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Gold revolver handle": "walking-stick-exec-1",
+   "Gold & red crystal ball": "walking-stick-exec-2",
+   "Silver crystal knob": "walking-stick-exec-3",
+   "Teal & silver ball": "walking-stick-exec-4",
+   "Gold crystal ball": "walking-stick-exec-5",
+   "Red & gold ornate ball": "walking-stick-exec-6"
+  },
+  "sub": "Storage & organisers"
  }
 ]
