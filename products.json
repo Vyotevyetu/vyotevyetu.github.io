@@ -13687,7 +13687,7 @@
     ]
    }
   ],
-  "sub": "White & embossed mugs"
+  "sub": "Steel & enamel mugs"
  },
  {
   "id": "cooker-nunix-wld560go",
@@ -17147,5 +17147,151 @@
   "unit": "12pc set",
   "added": "2026-12-02",
   "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "kalu-1215",
+  "cat": "cookware",
+  "name": "🍲 Deluxe aluminium sufuria set, 4pcs (12/15)",
+  "detail": "Strong polished aluminium sufurias that nest together, the 4 small sizes (12/15): about 1.2L, 1.7L, 2L and 3L. Even heat, light and long-lasting, for tea, uji, rice and everyday cooking. Add 4 lids for KES 800. Pick \"+ lids\" in the size button",
+  "price": 2590,
+  "unit": "4pc set",
+  "added": "2026-12-02",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "Sizes 1-4 (12/15)",
+      2590
+     ],
+     [
+      "Sizes 1-4 (12/15) + lids",
+      3390
+     ]
+    ]
+   }
+  ],
+  "sub": "Aluminium sufuria sets"
+ },
+ {
+  "id": "lum-granity-6",
+  "cat": "glass",
+  "name": "🥛 Luminarc Granity tumblers 310ml, 6pcs",
+  "detail": "Genuine Luminarc tempered glass tumblers, 310ml (31cl), faceted base, stackable. Tough for daily use, dishwasher safe. Any 2 Luminarc glass sets KES 3,190",
+  "price": 1690,
+  "unit": "6pc set",
+  "added": "2026-12-02",
+  "sub": "Drinking glasses"
+ },
+ {
+  "id": "lum-islande-6",
+  "cat": "glass",
+  "name": "🥂 Luminarc Islande tall glasses 330ml, 6pcs",
+  "detail": "Genuine Luminarc tall highball glasses, 330ml, heavy clear base. Juice, water and soda. Boxed, dishwasher safe (12832). Any 2 Luminarc glass sets KES 3,190",
+  "price": 1690,
+  "unit": "6pc set",
+  "added": "2026-12-02",
+  "sub": "Drinking glasses"
+ },
+ {
+  "id": "pill-box-7day",
+  "cat": "home",
+  "name": "💊 7-day pill box with key chain, pink",
+  "detail": "Slim pill box with 7 snap-shut compartments marked MON to SUN. Clear, so you see what's left. Fits in a bag or pocket. Any 2 pill boxes KES 990",
+  "price": 590,
+  "unit": "1 pc",
+  "added": "2026-12-02",
+  "sub": "Pill organisers"
+ },
+ {
+  "id": "chapati-stone-24",
+  "cat": "cookware",
+  "name": "🫓 Hotchef stone marble chapati pan 24cm",
+  "detail": "Flat 24cm chapati pan with speckled stone marble non-stick coating and a matching soft-touch handle with hanging hole. Chapati, pancakes, eggs and toast with little oil. Blue or maroon. Any 2 stone chapati pans KES 2,790",
+  "price": 1490,
+  "unit": "1 pc",
+  "added": "2026-12-02",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Maroon"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Blue": "chapati-stone-24-1",
+   "Maroon": "chapati-stone-24-2"
+  },
+  "sub": "Chapati pans, frying pans & sizzlers"
+ },
+ {
+  "id": "mug-a003-8",
+  "cat": "mugs",
+  "name": "☕ Small glossy black mugs, white inside (A003)",
+  "detail": "Glossy black ceramic mugs with a white inside, small size, round handle. Any 2 sets (12 mugs) KES 1,990",
+  "price": 990,
+  "unit": "6pc set",
+  "added": "2026-12-02",
+  "sub": "Black mugs"
+ },
+ {
+  "id": "urn-steel-tap",
+  "cat": "flasks",
+  "name": "🫖 Stainless steel tea urn with tap, 10L or 15L",
+  "detail": "Pure stainless steel tea urn with a tight lid, carry handles on the lid and sides, and a steel tap. For tea, uji and water at churches, schools, offices, funerals and events. 10L KES 7,490, 15L KES 8,490",
+  "price": 7490,
+  "unit": "1 pc",
+  "added": "2026-12-02",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "10L",
+      7490
+     ],
+     [
+      "15L",
+      8490
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "10L": "urn-steel-tap-1",
+   "15L": "urn-steel-tap-2"
+  },
+  "sub": "Tea urns"
+ },
+ {
+  "id": "mug-steel-9cm",
+  "cat": "mugs",
+  "name": "🥤 Stainless steel cups 9cm",
+  "detail": "Anti-rust stainless steel cups with handle, 9cm. Strong and unbreakable, easy to clean. For home, schools, hotels, camping and events. 6 cups KES 890, 12 cups KES 1,490",
+  "price": 890,
+  "unit": "6 cups",
+  "added": "2026-12-02",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 cups",
+      890
+     ],
+     [
+      "12 cups",
+      1490
+     ]
+    ]
+   }
+  ],
+  "sub": "Steel & enamel mugs"
  }
 ]
