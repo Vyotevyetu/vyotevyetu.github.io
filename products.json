@@ -17656,5 +17656,168 @@
   "unit": "6pc set",
   "added": "2026-12-02",
   "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-p2221",
+  "cat": "plates",
+  "name": "💙 Coloured melamine deep plates P2221",
+  "detail": "Bright plain deep plates for rice, stew and soup. Blue or purple. Unbreakable melamine. Set of 6. Any 2 small melamine sets KES 1,290",
+  "price": 690,
+  "unit": "6pc set",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Purple"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "Blue": "mel-p2221-1",
+   "Purple": "mel-p2221-2"
+  },
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-p2238",
+  "cat": "plates",
+  "name": "🍃 Melamine plates P2238, cream with gold-stem flower",
+  "detail": "Cream round plates with a grey flower on a gold stem. Unbreakable melamine. Set of 6",
+  "price": 890,
+  "unit": "6pc set",
+  "added": "2026-12-02",
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "bowl-kaulo-b001",
+  "cat": "plates",
+  "name": "🥣 Kaulo white ceramic flower bowls (B001)",
+  "detail": "Round white ceramic bowls with a red blossom (B001-BR) or pink lily (B001-YZH) print. Uji, soup, rice and dessert. 6 bowls KES 790, 12 bowls KES 1,390",
+  "price": 790,
+  "unit": "6 bowls",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Red blossom (B001-BR), 6 bowls",
+      790
+     ],
+     [
+      "Pink lily (B001-YZH), 6 bowls",
+      790
+     ],
+     [
+      "Red blossom (B001-BR), 12 bowls",
+      1390
+     ],
+     [
+      "Pink lily (B001-YZH), 12 bowls",
+      1390
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "Red blossom (B001-BR), 6 bowls": "bowl-kaulo-b001-1",
+   "Pink lily (B001-YZH), 6 bowls": "bowl-kaulo-b001-2",
+   "Red blossom (B001-BR), 12 bowls": "bowl-kaulo-b001-1",
+   "Pink lily (B001-YZH), 12 bowls": "bowl-kaulo-b001-2"
+  },
+  "sub": "Bowls"
+ },
+ {
+  "id": "arm-sleeves",
+  "cat": "kitchen",
+  "name": "🧤 Waterproof dish-washing arm sleeves, 1 pair",
+  "detail": "Waterproof sleeves with elastic ends that keep your arms and clothes dry and clean while washing dishes, laundry and cleaning. Cute bear print. Black, red or brown. Any 3 pairs KES 890",
+  "price": 390,
+  "unit": "1 pair",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Red"
+     ],
+     [
+      "Brown"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "arm-sleeves-g1"
+  ],
+  "vids": [
+   "arm-sleeves-1"
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "Black": "arm-sleeves-1",
+   "Red": "arm-sleeves-2",
+   "Brown": "arm-sleeves-3"
+  },
+  "sub": "Kitchen towels & holders"
+ },
+ {
+  "id": "teapot-5in1",
+  "cat": "glass",
+  "name": "🫖 5-in-1 glass tea pot set: 1L infuser pot + 4 cups",
+  "detail": "Heat-resistant borosilicate glass tea pot, 1L, with a removable stainless steel tea strainer, plus 4 glass cups (160ml) in black holders. Tea leaves, herbal tea, coffee and juice. Boxed, a great gift",
+  "price": 1290,
+  "unit": "5pc set",
+  "vids": [
+   "teapot-5in1-1"
+  ],
+  "added": "2026-12-02",
+  "sub": "Glass tea pots"
+ },
+ {
+  "id": "pot-coaster-cross",
+  "cat": "kitchen",
+  "name": "🪵 Wooden cross pot stand (trivet)",
+  "detail": "Bamboo cross stand that protects your table and counter from hot sufurias, pans and pressure cookers. Slots together, flat to store. Any 3 pot stands KES 690",
+  "price": 290,
+  "unit": "1 pc",
+  "added": "2026-12-02",
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "net-baby-popup",
+  "cat": "bedding",
+  "name": "👶 Pop-up baby mosquito net, 133 x 60 x 60cm",
+  "detail": "Foldable baby mosquito net tent with a frilled base. Opens in seconds, folds flat for travel. Fits babies 0 to 24 months on a bed, mattress or floor. Blue or pink",
+  "price": 1190,
+  "unit": "1 pc",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "Blue": "net-baby-popup-1",
+   "Pink": "net-baby-popup-2"
+  },
+  "sub": "Mosquito nets"
  }
 ]
