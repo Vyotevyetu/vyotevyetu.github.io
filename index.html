@@ -210,6 +210,18 @@ footer p{margin:0}
 .vrow .add,.vrow .step{background:var(--gold);color:var(--gold-ink)}
 .vrow .step button{color:var(--gold-ink)}
 .vhint{font-size:.74rem;opacity:.5;text-align:center;margin-top:8px}
+.viewer{overflow-y:auto;overscroll-behavior:contain}
+.viewer .vtop{position:sticky;top:0;z-index:5;background:#000}
+.viewer .vstage{flex:none}
+.vrel{padding:6px 14px 28px;background:#000}
+.vrel h4{margin:6px 2px 10px;font:700 1rem/1.3 var(--body)}
+.vrel .rg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.vrel .rc{background:#161616;border:0;border-radius:12px;overflow:hidden;color:#fff;text-align:left;padding:0;cursor:pointer;font:inherit}
+.vrel .rc img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#222}
+.vrel .rc b{display:block;font:600 .8rem/1.3 var(--body);padding:7px 8px 2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vrel .rc span{display:block;padding:0 8px 9px;font-size:.8rem;color:#f5b82e;font-weight:700}
+.vrel .rc s{color:#999;font-weight:400;font-size:.72rem}
+.vmore{display:block;margin:4px auto 0;font-size:.74rem;opacity:.6;text-align:center}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .trust::-webkit-scrollbar{display:none}
 @media (max-width:560px){.hero{padding:22px 18px 18px}.hero p{font-size:.92rem}.trust{margin:14px -18px 0;padding:0 18px!important}}
@@ -386,7 +398,7 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
   <div id="fsv" hidden><img id="fsimg" alt=""><div class="fsbar"><button type="button" id="fsdl">⬇ Download</button><button type="button" id="fsx" aria-label="Close full screen">✕</button></div></div><div class="vstage" id="vstage"><img id="vimg" alt="" style="transition:opacity .2s"><video id="vvid" playsinline controls loop preload="none" hidden style="position:absolute;inset:0;margin:auto;width:100%;height:100%;max-height:100%;object-fit:contain;background:#000"></video><button type="button" id="vall" class="vall" hidden>◀ Main photo</button></div>
   <button class="vnav prev" id="vprev" type="button" aria-label="Previous product">‹</button>
   <button class="vnav next" id="vnext" type="button" aria-label="Next product">›</button>
-  <div class="vbot"><div class="vthumbs" id="vthumbs" hidden></div><h3 id="vname"></h3><p id="vdetail"></p><button type="button" id="vinfo" class="vinfo">📋 Full details, sizes &amp; prices <b>›</b></button><div class="vopts" id="vopts"></div><div class="vacts"><a id="vask" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>Ask about this</a><button type="button" id="vshare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button></div><div class="vrow"><div class="price" id="vprice"></div><div id="vbuy"></div></div><div class="vhint">Swipe for next · double-tap or pinch to zoom</div></div>
+  <div class="vbot"><div class="vthumbs" id="vthumbs" hidden></div><h3 id="vname"></h3><p id="vdetail"></p><button type="button" id="vinfo" class="vinfo">📋 Full details, sizes &amp; prices <b>›</b></button><div class="vopts" id="vopts"></div><div class="vacts"><a id="vask" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>Ask about this</a><button type="button" id="vshare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button></div><div class="vrow"><div class="price" id="vprice"></div><div id="vbuy"></div></div><div class="vhint">Swipe for next · double-tap or pinch to zoom</div><div class="vmore" id="vmore">▼ Scroll down for related items</div></div><section class="vrel" id="vrel"></section>
   <div class="vsheet" id="vsheet" hidden><div class="vsh" role="dialog" aria-modal="true" aria-labelledby="vsht"><div class="vshd"><b id="vsht"></b><button type="button" id="vshx" aria-label="Close">✕</button></div><div class="vshb" id="vshb"></div></div></div>
 </div>
 
@@ -898,6 +910,19 @@ function markThumb(src) { $("vthumbs").querySelectorAll("button").forEach(b => b
 function renderThumbs() { stopVid(); const p0 = byId[vid], vs = p0.vids || [], g = gallery(p0), b = $("vthumbs"); if (g.length + vs.length < 2) { b.innerHTML = ""; b.hidden = true; return; } b.hidden = false; b.innerHTML = g.map((u, i) => `<button type="button" data-g="${u}" aria-label="Photo ${i + 1} of ${g.length}"><img src="${u}" loading="lazy" alt=""></button>`).join("") + vs.map((v, i) => `<button type="button" class="vv" data-vv="vid/${v}.mp4" aria-label="Video ${i + 1}"><img src="vid/${v}.jpg" loading="lazy" alt=""></button>`).join(""); b.scrollLeft = 0; markThumb("img/" + vid + ".jpg"); }
 $("vthumbs").addEventListener("click", e => { const vb = e.target.closest("[data-vv]"); if (vb) { e.stopPropagation(); const v = $("vvid"); vstage.classList.remove("zoom"); vimg.style.display = "none"; v.hidden = false; v.src = vb.dataset.vv; v.play().catch(() => {}); $("vthumbs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === vb)); $("vall").hidden = false; return; } const b = e.target.closest("[data-g]"); if (!b) return; e.stopPropagation(); setVImg(b.dataset.g, byId[vid].name + " – photo"); b.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); });
 function varPic(k) { const [id, o] = String(k).split(SEP); const p = byId[id]; if (!p || !p.vi || !o) return null; const hit = o.split("|").map(c => p.vi[c]).filter(Boolean); return hit.length ? "v/" + hit[hit.length - 1] : null; }
+function relOf(p) { const pool = PRODUCTS.filter(x => x.id !== p.id && !x.soldout), out = [], add = x => { if (out.length < 12 && !out.includes(x)) out.push(x); };
+  pool.filter(x => x.cat === p.cat && x.sub && x.sub === p.sub).forEach(add);
+  pool.filter(x => x.cat === p.cat).forEach(add);
+  if (out.length < 6) pool.filter(x => dealsOf(x).length).forEach(add);
+  return out; }
+function renderRel(p) { const r = relOf(p), box = $("vrel"); $("vmore").hidden = !r.length;
+  box.innerHTML = r.length ? `<h4>You may also like</h4><div class="rg">${r.map(x => `<button type="button" class="rc" data-rel="${x.id}"><img src="${TH(x.id)}" alt="" loading="lazy"><b>${esc(x.name)}</b><span>${hasFrom(x) ? "From " : ""}${fmt(x.price)}${x.was ? ` <s>${fmt(x.was)}</s>` : ""}</span></button>`).join("")}</div>` : ""; }
+function fitStage() { const h = viewer.clientHeight - document.querySelector(".viewer .vtop").offsetHeight - document.querySelector(".viewer .vbot").offsetHeight; vstage.style.height = Math.max(220, h) + "px"; }
+$("vrel").addEventListener("click", e => { const b = e.target.closest("[data-rel]"); if (!b) return; const id = b.dataset.rel; gc("related/" + id, "Related tapped: " + byId[id].name);
+  if (!vlist.includes(id)) { const i = vlist.indexOf(vid); vlist = vlist.slice(0, i + 1).concat([id], vlist.slice(i + 1)); } showV(id); });
+$("vmore").addEventListener("click", () => viewer.scrollTo({ top: $("vrel").offsetTop - 60, behavior: "smooth" }));
+window.addEventListener("resize", () => { if (vopen) fitStage(); });
+try { new ResizeObserver(() => { if (vopen) fitStage(); }).observe(document.querySelector(".viewer .vbot")); } catch (e) {}
 function showV(id) {
   vid = id; const p = byId[id]; gc("view/" + id, "Viewed: " + p.name); const i = vlist.indexOf(id);
   vstage.classList.remove("zoom"); $("vzoom").textContent = "Zoom";
@@ -906,6 +931,7 @@ function showV(id) {
   renderThumbs(); renderVOpts(); renderVBuy(); renderVCat();
   $("vcount").textContent = vlist.length > 1 ? `${i + 1} / ${vlist.length}` : "";
   $("vprev").hidden = $("vnext").hidden = vlist.length < 2;
+  renderRel(p); viewer.scrollTop = 0; requestAnimationFrame(fitStage);
 }
 function openV(id) {
   const ids = visible().map(p => p.id); vlist = ids.includes(id) ? ids : [id];
