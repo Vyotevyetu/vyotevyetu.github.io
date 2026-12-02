@@ -5018,10 +5018,27 @@
   "id": "mel-p2210",
   "cat": "plates",
   "name": "🍂 Melamine plates P2210, 9 inch",
-  "detail": "Gold sunburst rim, deep plate. Unbreakable.",
+  "detail": "Deep 9 inch plates with a sunburst rim in gold or blue. Unbreakable. Unbreakable melamine. Set of 6. Any 2 small melamine sets KES 1,290",
   "price": 790,
   "unit": "6pc set",
   "added": "2026-11-19",
+  "opts": [
+   {
+    "n": "Rim",
+    "v": [
+     [
+      "Gold rim"
+     ],
+     [
+      "Blue rim"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Gold rim": "mel-p2210-1",
+   "Blue rim": "mel-p2210-2"
+  },
   "sub": "Melamine plates"
  },
  {
@@ -5360,7 +5377,7 @@
   "name": "💙 Square melamine plates P2209, 10 inch",
   "price": 890,
   "unit": "6pc set",
-  "detail": "Rounded-square deep plates. Blue flower deco KES 990, or plain white or cream KES 890. Unbreakable melamine. Set of 6. Stand not included. Any 2 big melamine sets KES 1,990",
+  "detail": "Rounded-square deep plates. Blue or purple flower deco KES 990, or plain white or cream KES 890. Unbreakable melamine. Set of 6. Stand not included. Any 2 big melamine sets KES 1,990",
   "opts": [
    {
     "n": "Design",
@@ -5376,6 +5393,10 @@
      [
       "Blue flower deco",
       990
+     ],
+     [
+      "Purple flower deco",
+      990
      ]
     ]
    }
@@ -5385,7 +5406,8 @@
   "vi": {
    "Blue flower deco": "mel-p2209-1",
    "Cream plain": "mel-p2209-2",
-   "White plain": "mel-p2209-3"
+   "White plain": "mel-p2209-3",
+   "Purple flower deco": "mel-p2209-4"
   },
   "sub": "Melamine plates"
  },
@@ -5524,7 +5546,7 @@
   "name": "🌷 Flower melamine plates P2204, 10 inch",
   "price": 890,
   "unit": "6pc set",
-  "detail": "Deep round plates with a woven-texture rim and a pink and cream flower bouquet. White or cream. Unbreakable melamine. Set of 6. Any 2 small melamine sets KES 1,290",
+  "detail": "Deep round plates with a woven-texture rim and a pink and cream flower bouquet. White or cream, or white with a pearl flower. Unbreakable melamine. Set of 6. Any 2 small melamine sets KES 1,290",
   "opts": [
    {
     "n": "Colour",
@@ -5534,6 +5556,9 @@
      ],
      [
       "Cream flower deco"
+     ],
+     [
+      "White pearl flower deco"
      ]
     ]
    }
@@ -5541,7 +5566,8 @@
   "added": "2026-11-25",
   "vi": {
    "White flower deco": "mel-p2204-1",
-   "Cream flower deco": "mel-p2204-2"
+   "Cream flower deco": "mel-p2204-2",
+   "White pearl flower deco": "mel-p2204-3"
   },
   "sub": "Melamine plates"
  },
@@ -17400,5 +17426,235 @@
   "unit": "1 pc",
   "added": "2026-12-02",
   "sub": "Wardrobes"
+ },
+ {
+  "id": "bowl-mel-w2207",
+  "cat": "plates",
+  "name": "🥣 Ribbed melamine bowls W2207, 5.5 inch",
+  "detail": "Deep round bowls with a ribbed outside: uji, soup, cereal, fruit and rice. Plain white or white with a colourful dash print. Unbreakable melamine. Set of 6. Any 2 small melamine sets KES 1,290",
+  "price": 790,
+  "unit": "6 bowls",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Plain white"
+     ],
+     [
+      "Deco print"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "Plain white": "bowl-mel-w2207-1",
+   "Deco print": "bowl-mel-w2207-2"
+  },
+  "sub": "Bowls"
+ },
+ {
+  "id": "bowl-mel-w2202",
+  "cat": "plates",
+  "name": "🥣 Swirl melamine bowls W2202, 6.5 inch",
+  "detail": "Wide swirl-edge bowls for soup, stew, githeri and salad. White or cream, plain or with a pink flower centre. Unbreakable melamine. Set of 6. Any 2 small melamine sets KES 1,290",
+  "price": 590,
+  "unit": "6 bowls",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White deco"
+     ],
+     [
+      "Cream deco"
+     ],
+     [
+      "White plain"
+     ],
+     [
+      "Cream plain"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "White deco": "bowl-mel-w2202-1",
+   "Cream deco": "bowl-mel-w2202-2",
+   "White plain": "bowl-mel-w2202-3",
+   "Cream plain": "bowl-mel-w2202-4"
+  },
+  "sub": "Bowls"
+ },
+ {
+  "id": "bowl-mel-dp1002",
+  "cat": "plates",
+  "name": "🥣 Sunburst melamine bowls DP-1002",
+  "detail": "Wide bowls with a brown sunburst rim and white centre. Soup, stew and rice. Unbreakable melamine. Set of 6. Any 2 small melamine sets KES 1,290",
+  "price": 790,
+  "unit": "6 bowls",
+  "added": "2026-12-02",
+  "sub": "Bowls"
+ },
+ {
+  "id": "mel-p2231",
+  "cat": "plates",
+  "name": "🌼 Wavy-edge melamine plates P2231, 10 inch",
+  "detail": "Deep plates with a scalloped edge: white with a yellow flower, or cream with a pink jewel flower.",
+  "price": 890,
+  "unit": "6pc set",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "White, yellow flower"
+     ],
+     [
+      "Cream, pink flower"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "White, yellow flower": "mel-p2231-1",
+   "Cream, pink flower": "mel-p2231-2"
+  },
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-dp1009",
+  "cat": "plates",
+  "name": "🌹 Rose melamine plates DP-1009",
+  "detail": "White round deep plates with a purple rose or red rose print.",
+  "price": 890,
+  "unit": "6pc set",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Purple rose"
+     ],
+     [
+      "Red rose"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "Purple rose": "mel-dp1009-1",
+   "Red rose": "mel-dp1009-2"
+  },
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-dp1018",
+  "cat": "plates",
+  "name": "🌺 Fluted-rim melamine dinner plates DP-1018",
+  "detail": "Big flat dinner plates with a fluted rim: cream with red flowers, or white with pink wild flowers. Unbreakable melamine. Set of 6. Any 2 big melamine sets KES 1,990",
+  "price": 1190,
+  "unit": "6pc set",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Cream, red flower"
+     ],
+     [
+      "White, pink flower"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "Cream, red flower": "mel-dp1018-1",
+   "White, pink flower": "mel-dp1018-2"
+  },
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-p2228",
+  "cat": "plates",
+  "name": "🌻 Melamine soup plates P2228, 8 inch",
+  "detail": "White deep soup plates with a swirl rim and yellow rose centre. Unbreakable melamine. Set of 6. Any 2 small melamine sets KES 1,290",
+  "price": 590,
+  "unit": "6pc set",
+  "added": "2026-12-02",
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-p2201",
+  "cat": "plates",
+  "name": "🖤 Marble wave melamine plates P2201",
+  "detail": "Wavy square plates in glossy marble prints: pink marble or black & gold marble. A party and serving favourite.",
+  "price": 990,
+  "unit": "6pc set",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Pink marble"
+     ],
+     [
+      "Black & gold marble"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "Pink marble": "mel-p2201-1",
+   "Black & gold marble": "mel-p2201-2"
+  },
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-p2229",
+  "cat": "plates",
+  "name": "🌸 Petal melamine plates P2229, 9 inch",
+  "detail": "Cream deep plates with a petal edge and red wild-flower print. Unbreakable melamine. Set of 6. Any 2 small melamine sets KES 1,290",
+  "price": 690,
+  "unit": "6pc set",
+  "added": "2026-12-02",
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-dpp1905",
+  "cat": "plates",
+  "name": "🍱 3-section melamine plates DPP-1905",
+  "detail": "Plain white rounded-square plates with 3 sections: rice, stew and greens apart. Kids, schools and hotels. Unbreakable melamine. Set of 6",
+  "price": 890,
+  "unit": "6pc set",
+  "added": "2026-12-02",
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-dp1007",
+  "cat": "plates",
+  "name": "✨ Silver sunburst melamine dinner plates DP-1007",
+  "detail": "Big white dinner plates with a grey sunburst rim and sweep print. Unbreakable melamine. Set of 6. Any 2 big melamine sets KES 1,990",
+  "price": 1190,
+  "unit": "6pc set",
+  "added": "2026-12-02",
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-dp1017",
+  "cat": "plates",
+  "name": "⬜ Square white melamine plates DP-1017",
+  "detail": "Plain white square plates with a wide flat rim, hotel style. Unbreakable melamine. Set of 6. Any 2 big melamine sets KES 1,990",
+  "price": 1190,
+  "unit": "6pc set",
+  "added": "2026-12-02",
+  "sub": "Melamine plates"
  }
 ]
