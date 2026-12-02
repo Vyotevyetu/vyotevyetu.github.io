@@ -17293,5 +17293,112 @@
    }
   ],
   "sub": "Steel & enamel mugs"
+ },
+ {
+  "id": "chafing-baking-ga3",
+  "cat": "hotpots",
+  "name": "🍽️ 3pc rectangular baking & serving dishes with gold warmer stands",
+  "detail": "3 ceramic baking dishes (15\", 13.5\" and 12\") with glass lids, each on a gold wire stand with tea-light warmers. Bake in the oven, then serve warm on the table. For parties, buffets, Christmas and gifts. A White & gold (GA-1070), B Black & gold (GA-1072)",
+  "price": 6990,
+  "unit": "3pc set",
+  "added": "2026-12-02",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White & gold (GA-1070)"
+     ],
+     [
+      "Black & gold (GA-1072)"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White & gold (GA-1070)": "chafing-baking-ga3-1",
+   "Black & gold (GA-1072)": "chafing-baking-ga3-2"
+  },
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "eb-4042-12",
+  "cat": "cookware",
+  "name": "✨ Edenberg 12pc stainless cookware set (EB-4042)",
+  "detail": "Stainless steel pots and a saucepan with glass lids, plus a deep non-stick pan with glass lid. Striped mirror finish, induction base: works on gas, electric and induction. Boxed",
+  "price": 9490,
+  "unit": "12pc set",
+  "added": "2026-12-02",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "eb-4001m-12",
+  "cat": "cookware",
+  "name": "✨ Edenberg 12pc stainless cookware set (EB-4001M)",
+  "detail": "4 stainless steel pots and a saucepan with glass lids and steam vents, plus a non-stick pan. Brushed finish, induction base: works on gas, electric and induction. Boxed",
+  "price": 9490,
+  "unit": "12pc set",
+  "added": "2026-12-02",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "eb-3999-12",
+  "cat": "cookware",
+  "name": "✨ Edenberg 12pc stainless cookware set (EB-3999)",
+  "detail": "6 stainless steel pots with glass lids, mirror finish with polished stripes. Induction base: works on gas, electric and induction. Boxed",
+  "price": 9490,
+  "unit": "12pc set",
+  "added": "2026-12-02",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "gk-1810-10",
+  "cat": "cookware",
+  "name": "✨ Grand King 10pc stainless cookware set (GK-1810)",
+  "detail": "Grand King Professional: 5 stainless steel pots with glass lids, 1.7L up to 5.8L. 5-layer heavy bottom, rose-gold handles and knobs. Works on gas, electric and induction. Boxed",
+  "price": 6990,
+  "unit": "10pc set",
+  "added": "2026-12-02",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "cookset-kettle-a1888",
+  "cat": "cookware",
+  "name": "🫖 12pc stainless cookware set with kettle (1428-1 A1888)",
+  "detail": "Stainless steel pots, a saucepan and a long-handle pan with lids, plus a whistling kettle. Brushed finish, works on gas, electric and induction. A complete kitchen gift",
+  "price": 8490,
+  "unit": "12pc set",
+  "added": "2026-12-02",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "sound-ailyons-3615k",
+  "cat": "furniture",
+  "name": "🔊 Ailyons 3.1 home theatre subwoofer (ELP3615K)",
+  "detail": "Big subwoofer with colourful light-up woofer, centre speaker and 2 tall satellite speakers. Built-in powerful amplifier, LED display, remote control. For TV, music and parties",
+  "price": 4690,
+  "unit": "1 set",
+  "added": "2026-12-02",
+  "sub": "Home theatre & speakers"
+ },
+ {
+  "id": "sound-ailyons-3611k",
+  "cat": "furniture",
+  "name": "🔊 Ailyons 3.1 home theatre subwoofer (ELP3611K)",
+  "detail": "Subwoofer with blue LED rings, centre speaker and 2 satellite speakers. Built-in powerful amplifier, LED display, remote control. For TV, music and parties",
+  "price": 4690,
+  "unit": "1 set",
+  "added": "2026-12-02",
+  "sub": "Home theatre & speakers"
+ },
+ {
+  "id": "wardrobe-srl-hw01",
+  "cat": "furniture",
+  "name": "👗 Smart Raha Life portable fabric wardrobe 130cm (HW01)",
+  "detail": "Big 3-in-1 fabric wardrobe, 130 x 45 x 175cm: 2 hanging sections and 6 shelves, zip cover keeps out dust. Steel frame, easy to assemble with no tools. Ask for the colour you want",
+  "price": 2490,
+  "unit": "1 pc",
+  "added": "2026-12-02",
+  "sub": "Wardrobes"
  }
 ]
