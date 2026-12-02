@@ -17819,5 +17819,110 @@
    "Pink": "net-baby-popup-2"
   },
   "sub": "Mosquito nets"
+ },
+ {
+  "id": "silver-rag-10",
+  "cat": "home",
+  "name": "✨ Silver wire dish cloths, 10pcs (20 x 20cm)",
+  "detail": "Double-sided steel-wire mesh cleaning rags that scrub burnt sufurias, pans, stoves, sinks and glass without scratching. Rinse clean, quick dry, no smell, no rust. 10 cloths per pack, each 20 x 20cm. Any 2 packs KES 690",
+  "price": 390,
+  "unit": "10pc pack",
+  "vids": [
+   "silver-rag-1"
+  ],
+  "added": "2026-12-02",
+  "imgs": [
+   "silver-rag-10-g1"
+  ],
+  "sub": "Cleaning supplies"
+ },
+ {
+  "id": "humidifier-bulb",
+  "cat": "home",
+  "name": "💡 Bulb humidifier & colour night light",
+  "detail": "Bulb-shaped USB mist humidifier with palm tree and coloured crystal decor and a colour-changing light. 158mm tall, 88mm wide. Fill with water, add the sponge stick, plug in. Moistens dry air in bedrooms, offices and cars. Great gift. Any 2 humidifiers KES 1,790",
+  "price": 990,
+  "unit": "1 pc",
+  "vids": [
+   "humidifier-bulb-1"
+  ],
+  "added": "2026-12-02",
+  "imgs": [
+   "humidifier-bulb-g1",
+   "humidifier-bulb-g2"
+  ],
+  "sub": "Bulbs & lighting"
+ },
+ {
+  "id": "flipflop-fold",
+  "cat": "bathroom",
+  "name": "🩴 Foldable travel flip flops, 1 pair",
+  "detail": "Soft slip-proof bathroom slippers that fold flat: unhook the strap and they pack into a bag or suitcase. Bathroom, hotel, travel, gym and visitors. Sizes 36-37, 38-39, 40-41 and 42-43. Colours: grey, white or light blue (say your colour when ordering). Any 2 pairs KES 890",
+  "price": 490,
+  "unit": "1 pair",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "36-37"
+     ],
+     [
+      "38-39"
+     ],
+     [
+      "40-41"
+     ],
+     [
+      "42-43"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "flipflop-fold-1"
+  ],
+  "added": "2026-12-02",
+  "imgs": [
+   "flipflop-fold-g1",
+   "flipflop-fold-g2",
+   "flipflop-fold-g3"
+  ],
+  "sub": "Bathroom accessories"
+ },
+ {
+  "id": "placemat-pvc-6",
+  "cat": "mats",
+  "name": "🍽️ PVC woven placemats, 6pcs (30 x 45cm)",
+  "detail": "Wipe-clean woven PVC table mats, 30 x 45cm, heat and stain resistant, non-slip. Easy to roll and store. Pick a design. Any 2 placemat sets KES 1,790",
+  "price": 990,
+  "unit": "6pc set",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Cutlery print, brown"
+     ],
+     [
+      "Geometric, pink & brown"
+     ],
+     [
+      "Bordered, copper"
+     ],
+     [
+      "Blue stripe, beige"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-02",
+  "vi": {
+   "Cutlery print, brown": "placemat-pvc-6-1",
+   "Geometric, pink & brown": "placemat-pvc-6-2",
+   "Bordered, copper": "placemat-pvc-6-3",
+   "Blue stripe, beige": "placemat-pvc-6-4"
+  },
+  "sub": "Table mats & placemats"
  }
 ]
