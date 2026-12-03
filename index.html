@@ -174,6 +174,8 @@ button{font-family:inherit}
 label{display:block;font:700 .88rem var(--body);margin:14px 0 6px}
 textarea{width:100%;min-height:64px;font:inherit;font-size:.95rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px;resize:vertical;outline:none}
 textarea:focus{border-color:var(--green-2)}
+.cdet{margin:10px 0 6px;display:grid;gap:8px}.cdet>b{font-size:.95rem}.cdet>span,.cdet>small{font-size:.78rem;color:var(--muted)}.cdet>span{margin-top:-6px}.cdg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cdet input{width:100%;min-height:46px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 12px;outline:none;box-sizing:border-box}.cdet input:focus{border-color:var(--green-2)}.cdet textarea{min-height:56px}
+
 .send{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;background:var(--wa);color:#fff;font:800 1rem var(--body);padding:15px;border-radius:16px;margin-top:14px;box-shadow:0 10px 24px -10px rgba(20,120,60,.6)}
 .send svg{width:22px;height:22px}
 .small{font-size:.8rem;color:var(--soft);margin:10px 0 0;text-align:center}
@@ -386,8 +388,12 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
     <div id="lines"></div>
     <div class="deals" id="deals"></div>
     <div class="total"><span>Total (delivery extra)</span><span id="total">KES 0</span></div>
-    <label for="where">Your name, town and country</label>
-    <textarea id="where" placeholder="e.g. Jane, Juja, Kenya (near the stage)"></textarea>
+    <div class="cdet"><b>Your delivery details</b><span>Saved on this phone for next time</span>
+    <div class="cdg"><input id="c_name" placeholder="Your name" autocomplete="name"><input id="c_phone" placeholder="Phone, e.g. 0712 345 678" inputmode="tel" autocomplete="tel"></div>
+    <input id="c_area" placeholder="Estate / area, e.g. Umoja 2, near Inner Core" autocomplete="address-line1">
+    <input id="c_town" placeholder="Town & country (default Nairobi, Kenya)" autocomplete="address-level2">
+    <textarea id="where" placeholder="Delivery notes (optional): gate colour, best time to call…"></textarea>
+    <small>Your details are used only to deliver your order.</small></div>
     <a class="send" id="send" href="https://wa.me/254114308114" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.5-.3z"/></svg>Send order on WhatsApp</a>
     <p class="small">Opens WhatsApp with your order and product photos typed in.</p>
   </div>
@@ -833,8 +839,12 @@ function message() {
   const lines = Object.entries(cart).map(([k, q]) => { const it = item(k), u = photoURL(varPic(k) || it.id); return `- ${q} x ${it.name} (${it.unit}) @ ${fmt(it.price)} = ${fmt(q * it.price)}` + (u ? `\n  Photo: ${u}` : ""); });
   const where = $("where").value.trim();
   const T = totals(); const dl = T.d.used.map(u => `- Deal: ${u.label}${u.times > 1 ? " x" + u.times : ""} = -${fmt(u.save)}`);
-  return `Hi Vyetu Vyote, I would like to order:\n${lines.join("\n")}` + (dl.length ? `\n\nBundle deals:\n${dl.join("\n")}\nSubtotal: ${fmt(T.t)}` : "") + `\n\nTotal: ${fmt(T.net)} plus delivery (at my cost)` + (where ? `\nName and location: ${where}` : "");
+  return `Hi Vyetu Vyote, I would like to order:\n${lines.join("\n")}` + (dl.length ? `\n\nBundle deals:\n${dl.join("\n")}\nSubtotal: ${fmt(T.t)}` : "") + `\n\nTotal: ${fmt(T.net)} plus delivery (at my cost)` + custBlock(where);
 }
+function custVal(id) { const e = $(id); return e ? e.value.trim() : ""; }
+function custBlock(notes) { const n = custVal("c_name"), p = custVal("c_phone"), a = custVal("c_area"), t = custVal("c_town") || "Nairobi, Kenya";
+  const b = []; if (n) b.push("Name: " + n); if (p) b.push("Phone: " + p); if (a) b.push("Delivery to: " + a + ", " + t); else if (custVal("c_town")) b.push("Delivery to: " + t); if (notes) b.push("Notes: " + notes);
+  return b.length ? "\n\nMy details:\n" + b.join("\n") : ""; }
 function setSend() { $("send").href = `https://wa.me/${PHONE}?text=` + encodeURIComponent(message()); }
 function renderCart() {
   const { n, t, disc, net, d } = totals();
@@ -869,8 +879,8 @@ $("cartbtn").addEventListener("click", openPanel);
 $("close").addEventListener("click", closePanel);
 panel.addEventListener("click", e => { if (e.target === panel) closePanel(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !vopen) closePanel(); });
-try { $("where").value = localStorage.getItem("vv-where") || ""; } catch (e) {}
-$("where").addEventListener("input", () => { setSend(); try { localStorage.setItem("vv-where", $("where").value); } catch (e) {} });
+["where", "c_name", "c_phone", "c_area", "c_town"].forEach(id => { const e = $(id); if (!e) return; try { e.value = localStorage.getItem("vv-" + id.replace("c_", "c-")) || ""; } catch (x) {}
+  e.addEventListener("input", () => { setSend(); try { localStorage.setItem("vv-" + id.replace("c_", "c-"), e.value); } catch (x) {} }); });
 
 /* photo viewer */
 const viewer = $("viewer"), vimg = $("vimg"), vstage = $("vstage");
