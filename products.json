@@ -18428,5 +18428,62 @@
    "baubles-9-premium-g1"
   ],
   "sub": "Bows, stockings & ornaments"
+ },
+ {
+  "id": "baubles-velvet-12",
+  "cat": "decor",
+  "name": "🍷 Red velvet Christmas baubles, box of 12",
+  "detail": "Rich burgundy velvet baubles with gold glitter snowflake, branch, stripe and sequin designs. Shatterproof, gold string included, ready to hang. 6cm box KES 1,190, big 8cm box KES 2,190",
+  "price": 1190,
+  "unit": "12pc box",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "6cm",
+      1190
+     ],
+     [
+      "8cm",
+      2190
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "baubles-velvet-12-1"
+  ],
+  "added": "2026-12-03",
+  "vi": {
+   "6cm": "baubles-velvet-12-1",
+   "8cm": "baubles-velvet-12-2"
+  },
+  "imgs": [
+   "baubles-velvet-12-g1",
+   "baubles-velvet-12-g2",
+   "baubles-velvet-12-g3",
+   "baubles-velvet-12-g4"
+  ],
+  "sub": "Bows, stockings & ornaments"
+ },
+ {
+  "id": "tape-sink-seam",
+  "cat": "kitchen",
+  "name": "✨ Sink & counter seam sealing tape, 8mm x 6m",
+  "detail": "Waterproof self-adhesive gap tape that seals the joint around sinks, counters, basins, bathtubs and tiles so water and dirt can't get in. Cut to length with scissors, comes with an adhesion promoter wipe. 8mm wide, 6m per roll. Glitter or plain. Any 3 rolls KES 890",
+  "price": 390,
+  "unit": "1 roll",
+  "vids": [
+   "tape-sink-seam-1"
+  ],
+  "added": "2026-12-03",
+  "imgs": [
+   "tape-sink-seam-g1",
+   "tape-sink-seam-g2",
+   "tape-sink-seam-g3",
+   "tape-sink-seam-g4"
+  ],
+  "sub": "Dish soap pumps & caddies"
  }
 ]
