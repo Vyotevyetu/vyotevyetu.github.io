@@ -18220,5 +18220,100 @@
    "sink-soap-pump-g3"
   ],
   "sub": "Dish soap pumps & caddies"
+ },
+ {
+  "id": "runner-santa-lace",
+  "cat": "decor",
+  "name": "🎅 Embroidered Santa table runner with gold lace, 40 x 210cm",
+  "detail": "Red satin Christmas table runner with embroidered Santa and holly, wide gold lace edges and tassels. 40 x 210cm, fits a 6 to 8 seater dining table, sideboard or TV stand. Any 2 runners KES 1,790",
+  "price": 990,
+  "unit": "1 pc",
+  "vids": [
+   "runner-santa-lace-1"
+  ],
+  "added": "2026-12-03",
+  "imgs": [
+   "runner-santa-lace-g1"
+  ],
+  "sub": "Table runners, banners & party"
+ },
+ {
+  "id": "centre-snowman-basket",
+  "cat": "decor",
+  "name": "⛄ Snowman Christmas basket centrepiece",
+  "detail": "Ready-decorated plush snowman with red hat and scarf in a woven basket of frosted branches, red and white berries and pinecones, finished with a striped bow and gold bell. Just place it on the table or by the entrance. Reusable every year, a lovely gift",
+  "price": 2990,
+  "unit": "1 pc",
+  "added": "2026-12-03",
+  "imgs": [
+   "centre-snowman-basket-g1",
+   "centre-snowman-basket-g2"
+  ],
+  "sub": "Centrepieces & gift baskets"
+ },
+ {
+  "id": "tree-mini-decor",
+  "cat": "decor",
+  "name": "🎄 Decorated mini tabletop Christmas tree",
+  "detail": "Frosted mini tree, ready-decorated with a gold star topper, bows, berries and pinecones, in a fluffy-trimmed pot. Red (striped bow, holly and red berries) or gold (organza bows, gold baubles and poinsettia). For the table, desk, shelf or as a gift. Reusable every year",
+  "price": 1690,
+  "unit": "1 pc",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red"
+     ],
+     [
+      "Gold"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-03",
+  "vi": {
+   "Red": "tree-mini-decor-1",
+   "Gold": "tree-mini-decor-2"
+  },
+  "imgs": [
+   "tree-mini-decor-g1",
+   "tree-mini-decor-g2"
+  ],
+  "sub": "Christmas trees"
+ },
+ {
+  "id": "wreath-deco-50",
+  "cat": "decor",
+  "name": "🎀 Big decorated Christmas door wreath, 50cm",
+  "detail": "Full, fluffy frosted wreath, ready to hang on the front door, wall or above the fireplace. A Polar bear & poinsettia: red flowers, striped bows, candy baubles and berries. B Snowman & red velvet bow: snowman, cotton flowers, pinecones and berries. Reusable every year",
+  "price": 3690,
+  "unit": "1 pc",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Polar bear & poinsettia"
+     ],
+     [
+      "Snowman & red velvet bow"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-03",
+  "vi": {
+   "Polar bear & poinsettia": "wreath-deco-50-1",
+   "Snowman & red velvet bow": "wreath-deco-50-2"
+  },
+  "imgs": [
+   "wreath-deco-50-g1",
+   "wreath-deco-50-g2",
+   "wreath-deco-50-g3",
+   "wreath-deco-50-g4",
+   "wreath-deco-50-g5"
+  ],
+  "sub": "Garlands, wreaths & lights"
  }
 ]
