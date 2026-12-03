@@ -18315,5 +18315,118 @@
    "wreath-deco-50-g5"
   ],
   "sub": "Garlands, wreaths & lights"
+ },
+ {
+  "id": "ornament-set-100",
+  "cat": "decor",
+  "name": "🎄 100pc Christmas ornament set + star topper",
+  "detail": "100 shatterproof baubles in different sizes, shiny, matte and glitter finishes, plus a matching star tree topper. One box dresses a big, full tree. Gold or red. Boxed with a handle",
+  "price": 2690,
+  "unit": "100pc box",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Gold"
+     ],
+     [
+      "Red"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-03",
+  "vi": {
+   "Gold": "ornament-set-100-1",
+   "Red": "ornament-set-100-2"
+  },
+  "imgs": [
+   "ornament-set-100-g1",
+   "ornament-set-100-g2"
+  ],
+  "sub": "Bows, stockings & ornaments"
+ },
+ {
+  "id": "baubles-16-lux",
+  "cat": "decor",
+  "name": "✨ Luxury Christmas baubles 8cm, box of 16",
+  "detail": "16 big 8cm shatterproof baubles: faceted, matte, glitter swirl and embossed designs. Ready to hang. A Red & gold, B Red & silver, C Red with gold swirls",
+  "price": 2490,
+  "unit": "16pc box",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red & gold"
+     ],
+     [
+      "Red & silver"
+     ],
+     [
+      "Red with gold swirls"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-03",
+  "vi": {
+   "Red & gold": "baubles-16-lux-1",
+   "Red & silver": "baubles-16-lux-2",
+   "Red with gold swirls": "baubles-16-lux-3"
+  },
+  "imgs": [
+   "baubles-16-lux-g1"
+  ],
+  "sub": "Bows, stockings & ornaments"
+ },
+ {
+  "id": "ornament-set-39-red",
+  "cat": "decor",
+  "name": "🍭 39pc red Christmas ornament set",
+  "detail": "The full red tree in one box: shiny, matte, glitter, faceted and swirl baubles plus candy, lollipop and icicle ornaments. 39 pieces, shatterproof, ready to hang",
+  "price": 2290,
+  "unit": "39pc box",
+  "added": "2026-12-03",
+  "imgs": [
+   "ornament-set-39-red-g1"
+  ],
+  "sub": "Bows, stockings & ornaments"
+ },
+ {
+  "id": "baubles-9-premium",
+  "cat": "decor",
+  "name": "❤️ Premium Christmas baubles 8cm, box of 9",
+  "detail": "9 big 8cm shatterproof baubles: ribbed shiny, glitter band and clear glitter swirl designs. Ready to hang. Red or gold",
+  "price": 1490,
+  "unit": "9pc box",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red"
+     ],
+     [
+      "Gold"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "baubles-9-premium-1",
+   "baubles-9-premium-2",
+   "baubles-9-premium-3"
+  ],
+  "added": "2026-12-03",
+  "vi": {
+   "Red": "baubles-9-premium-1",
+   "Gold": "baubles-9-premium-2"
+  },
+  "imgs": [
+   "baubles-9-premium-g1"
+  ],
+  "sub": "Bows, stockings & ornaments"
  }
 ]
