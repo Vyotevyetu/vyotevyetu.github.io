@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gatundu North — ward by ward (test clip)</title>
+<link rel="stylesheet" href="node_modules/maplibre-gl/dist/maplibre-gl.css">
+<style>
+  @font-face { font-family: Anton; src: url(node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2); }
+  @font-face { font-family: Inter; font-weight: 500; src: url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2); }
+  @font-face { font-family: Inter; font-weight: 700; src: url(node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2); }
+  @font-face { font-family: Inter; font-weight: 800; src: url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2); }
+  @font-face { font-family: Inter; font-weight: 900; src: url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2); }
+
+  :root { --amber: #FFB627; --ink: #0B0F14; }
+  html, body { margin: 0; background: #000; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; font-family: Inter, sans-serif; color: #fff; }
+  #map { position: absolute; inset: 0; }
+  .maplibregl-ctrl-attrib, .maplibregl-ctrl-logo { display: none !important; }
+
+  /* legibility gradients */
+  #shade { position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, rgba(5,8,12,.78) 0%, rgba(5,8,12,.25) 26%, rgba(5,8,12,0) 40%,
+                                rgba(5,8,12,0) 66%, rgba(5,8,12,.55) 82%, rgba(5,8,12,.85) 100%); }
+
+  #top { position: absolute; left: 0; right: 0; top: 170px; text-align: center; }
+  #kicker { display: inline-block; font: 900 34px/1 Inter; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--ink); background: var(--amber); padding: 12px 22px 10px; border-radius: 6px; transform: rotate(-1.5deg); }
+  #headline { font: 400 168px/1.02 Anton; letter-spacing: .01em; text-transform: uppercase; margin-top: 18px;
+    text-shadow: 0 6px 0 rgba(0,0,0,.35), 0 0 40px rgba(0,0,0,.55); white-space: nowrap; }
+  #headline .acc { color: var(--amber); }
+  #sub { font: 800 38px/1.25 Inter; letter-spacing: .04em; text-transform: uppercase; margin: 8px 80px 0;
+    text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+
+  #caption { position: absolute; left: 60px; right: 60px; bottom: 300px; text-align: center;
+    font: 400 92px/1.05 Anton; text-transform: uppercase; letter-spacing: .01em;
+    -webkit-text-stroke: 3px rgba(0,0,0,.85); paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,.7); }
+  #caption .acc { color: var(--amber); }
+
+  #source { position: absolute; left: 48px; right: 48px; bottom: 210px; text-align: center;
+    font: 700 24px/1.3 Inter; color: rgba(255,255,255,.78); letter-spacing: .02em; text-shadow: 0 1px 6px #000; }
+  #attrib { position: absolute; left: 24px; bottom: 18px; font: 500 18px/1 Inter; color: rgba(255,255,255,.6); }
+  #tag { position: absolute; right: 24px; bottom: 16px; font: 800 20px/1 Inter; color: rgba(255,255,255,.75); letter-spacing: .1em; }
+
+  #labels { position: absolute; inset: 0; pointer-events: none; }
+  .lbl { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; text-align: center; }
+  .lbl .name { font: 400 44px/1 Anton; text-transform: uppercase; letter-spacing: .02em;
+    -webkit-text-stroke: 2px rgba(0,0,0,.8); paint-order: stroke fill; text-shadow: 0 3px 12px rgba(0,0,0,.8); }
+  .lbl.big .name { font-size: 70px; }
+  .pin { position: absolute; transform: translate(-14px, -50%); white-space: nowrap; display: flex; align-items: center; gap: 10px; }
+  .pin .dot { width: 22px; height: 22px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 0 0 3px rgba(0,0,0,.5); flex: none; }
+  .pin .txt { font: 900 26px/1 Inter; text-transform: uppercase; letter-spacing: .03em; background: #fff; color: var(--ink);
+    padding: 8px 12px 7px; border-radius: 4px; box-shadow: 0 4px 14px rgba(0,0,0,.45); }
+  .pin .txt small { display: block; font: 700 18px/1.1 Inter; color: #46505c; margin-top: 3px; letter-spacing: .02em; }
+
+  #photo { position: absolute; left: 140px; top: 900px; width: 800px; background: #fff; padding: 12px 12px 0;
+    border-radius: 6px; box-shadow: 0 24px 60px rgba(0,0,0,.6); transform-origin: 50% 100%; }
+  #photo img { display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 2px; }
+  #photo .cred { font: 700 17px/1 Inter; color: #46505c; padding: 10px 4px 11px; text-transform: uppercase; letter-spacing: .03em; }
+  #photo .ttl { position: absolute; left: -14px; top: -22px; font: 900 30px/1 Inter; text-transform: uppercase;
+    background: var(--amber); color: var(--ink); padding: 10px 16px 8px; border-radius: 4px; transform: rotate(-2deg); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="map"></div>
+  <div id="shade"></div>
+  <div id="labels"></div>
+  <div id="photo"><div class="ttl"></div><img alt=""><div class="cred"></div></div>
+  <div id="top"><div id="kicker"></div><div id="headline"></div><div id="sub"></div></div>
+  <div id="caption"></div>
+  <div id="source"></div>
+  <div id="attrib">Imagery © Esri, Maxar, Earthstar Geographics · Boundaries © OpenStreetMap contributors</div>
+  <div id="tag">TEST CLIP</div>
+</div>
+
+<script src="node_modules/maplibre-gl/dist/maplibre-gl.js"></script>
+<script>
+const DURATION = 37;
+const PAD = { top: 520, bottom: 470, left: 90, right: 90 };
+// Gatundu North runs NW→SE; rotating the map by this bearing stands the strip upright in a 9:16 frame.
+const B = -62;
+
+// ---------- helpers ----------
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, k) => a + (b - a) * k;
+const ease = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const easeOut = k => 1 - Math.pow(1 - k, 3);
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+// 0..1 "presence" of something visible between a and b, with fade in/out
+const vis = (t, a, b, f = .3) => Math.min(seg(t, a, a + f), 1 - seg(t, b - f, b));
+const fmt = n => Math.round(n).toLocaleString('en-US');
+const $ = id => document.getElementById(id);
+
+let S, map, CAM = {};
+const wardBy = n => S.wards.find(w => w.name === n);
+
+// ---------- timeline ----------
+// Each beat: [start, end, {kicker, headline(t), sub, caption, source}]
+const BEATS = [
+  [0.2, 4.5,  { kicker: 'Kiambu County', head: () => 'Gatundu <span class=acc>North</span>', sub: 'Ward by ward',
+                cap: 'This is <span class=acc>Gatundu North</span>' }],
+  [4.6, 6.9,  { kicker: '2019 census', head: t => fmt(109870 * easeOut(seg(t, 4.7, 6.2))), sub: 'people on 286 km²',
+                cap: '<span class=acc>109,870</span> people', src: 'Population & area: KNBS 2019 Census' }],
+  [6.9, 9.2,  { kicker: 'Density', head: t => '≈' + fmt(384 * easeOut(seg(t, 7.0, 8.0))) + '<span class=acc>/km²</span>',
+                sub: '1 dot ≈ 250 people', cap: 'Spread over <span class=acc>4 wards</span>',
+                src: 'Dots placed at random inside each ward · ward pop. ≈ Gatundu North NG-CDF' }],
+  [9.2, 12.2, { ward: 'Githobokoni', kicker: 'Githobokoni', head: () => '169 <span class=acc>km²</span>',
+                sub: '≈133 people per km² · borders Kieni Forest', cap: 'The <span class=acc>giant</span> ward',
+                src: 'Ward area: OpenStreetMap boundaries · ward pop. ≈ Gatundu North NG-CDF' }],
+  [12.2, 15.2,{ ward: 'Gituamba', kicker: 'Gituamba', head: () => '59 <span class=acc>km²</span>',
+                sub: '≈428 people per km² · Mataara Tea Factory', cap: '<span class=acc>Tea</span> country' }],
+  [15.2, 18.2,{ ward: 'Chania', kicker: 'Chania', head: () => '32 <span class=acc>km²</span>',
+                sub: '≈846 people per km² · Kamwangi, sub-county HQ', cap: 'Home of <span class=acc>Kamwangi</span>' }],
+  [18.2, 21.2,{ ward: "Mang'u", kicker: "Mang'u", head: () => '27 <span class=acc>km²</span>',
+                sub: '≈990 people per km² · smallest & densest', cap: 'Smallest — and most <span class=acc>crowded</span>' }],
+  [21.2, 24.2,{ kicker: 'What grows here', head: () => '<span class=acc>Tea</span>', sub: 'Gachege & Mataara factories (KTDA)',
+                cap: 'Green <span class=acc>gold</span> on the hills', src: 'Factory locations: OpenStreetMap' }],
+  [24.2, 27.2,{ kicker: 'What grows here', head: () => 'Coffee <span class=acc>·</span> Dairy', sub: '+ avocados, vegetables & arrowroots',
+                cap: 'Farms on <span class=acc>every</span> ridge', src: 'Crops: Kiambu reporting (K24, The Star, The Standard)' }],
+  [27.2, 30.0,{ kicker: 'History', head: () => '<span class=acc>One</span> seat', sub: 'Gatundu Constituency · Jomo Kenyatta, MP 1963–78',
+                cap: 'Once it was all <span class=acc>Gatundu</span>', src: 'History: Wikipedia, Gatundu North Constituency' }],
+  [30.0, 33.2,{ kicker: 'History', head: () => '<span class=acc>1997</span>', sub: 'Split into Gatundu North & Gatundu South',
+                cap: 'Then came the <span class=acc>split</span>' }],
+  [33.2, 37.0,{ kicker: 'Gatundu North', head: () => '4 <span class=acc>wards</span>', sub: 'Chania · Githobokoni · Gituamba · Mang\'u',
+                cap: 'Which ward is <span class=acc>yours?</span>', src: 'Sources: KNBS 2019 Census · OpenStreetMap · Gatundu North NG-CDF · Wikipedia' }],
+];
+
+// Camera keyframes: [time, cameraName]. Between two different names the camera eases.
+const CAMS = [
+  [0, 'kiambu'], [1.0, 'kiambu'], [3.6, 'gn'], [9.2, 'gn'],
+  [10.3, 'Githobokoni'], [12.2, 'Githobokoni'], [13.3, 'Gituamba'], [15.2, 'Gituamba'],
+  [16.3, 'Chania'], [18.2, 'Chania'], [19.3, "Mang'u"], [21.2, "Mang'u"],
+  [22.4, 'tea'], [24.2, 'tea'], [25.4, 'gn'], [27.2, 'gn'],
+  [28.6, 'both'], [33.2, 'both'], [34.6, 'gnEnd'], [37, 'gnEnd'],
+];
+
+function camAt(t) {
+  let i = 0;
+  while (i < CAMS.length - 1 && CAMS[i + 1][0] <= t) i++;
+  const [t0, n0] = CAMS[i], [t1, n1] = CAMS[Math.min(i + 1, CAMS.length - 1)];
+  const a = CAM[n0], b = CAM[n1];
+  const k = t1 > t0 ? ease(seg(t, t0, t1)) : 0;
+  // gentle continuous drift so holds never look frozen
+  const drift = t * 0.35;
+  // zoom out a little mid-flight for a "hop" feel
+  const hop = n0 !== n1 ? Math.sin(Math.PI * k) * 0.35 : 0;
+  return {
+    center: [lerp(a.center.lng, b.center.lng, k), lerp(a.center.lat, b.center.lat, k)],
+    zoom: lerp(a.zoom, b.zoom, k) - hop + Math.sin(t * .4) * 0.03,
+    bearing: lerp(a.bearing, b.bearing, k) + drift * 0.6 - 6,
+    pitch: lerp(a.pitch, b.pitch, k),
+  };
+}
+
+// Fit the camera to a set of [lng,lat] points as seen at a given bearing (tighter than a rotated bbox).
+function fitPts(pts, pitch = 40, bearing = 0, extraZoom = 0) {
+  const r = bearing * Math.PI / 180, cos = Math.cos(r), sin = Math.sin(r);
+  const m = pts.map(p => maplibregl.MercatorCoordinate.fromLngLat(p));
+  const rot = m.map(c => [c.x * cos + c.y * sin, -c.x * sin + c.y * cos]);   // screen-aligned axes
+  const xs = rot.map(p => p[0]), ys = rot.map(p => p[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const W = 1080 - PAD.left - PAD.right, H = 1920 - PAD.top - PAD.bottom;
+  const scale = Math.min(W / (x1 - x0), H / (y1 - y0));              // px per mercator unit
+  const zoom = Math.log2(scale / 512);
+  // centre of the box in screen axes, shifted for the asymmetric padding, rotated back
+  const cx = (x0 + x1) / 2 + ((PAD.right - PAD.left) / 2) / scale;
+  const cy = (y0 + y1) / 2 + ((PAD.bottom - PAD.top) / 2) / scale;
+  const mc = new maplibregl.MercatorCoordinate(cx * cos - cy * sin, cx * sin + cy * cos);
+  return { center: mc.toLngLat(), zoom: zoom + extraZoom, bearing, pitch };
+}
+function fitCam(bbox, pitch, bearing, extraZoom) {
+  return fitPts([[bbox[0], bbox[1]], [bbox[2], bbox[3]], [bbox[0], bbox[3]], [bbox[2], bbox[1]]], pitch, bearing, extraZoom);
+}
+
+// ---------- overlay elements ----------
+function setText(el, html) { if (el._html !== html) { el.innerHTML = html; el._html = html; } }
+function pop(el, p, dy = 30) {
+  el.style.opacity = p;
+  el.style.transform = (el._baseTransform || '') + ` translateY(${(1 - easeOut(p)) * dy}px) scale(${0.94 + 0.06 * easeOut(p)})`;
+}
+
+const labelEls = {};
+function label(key, html, cls) {
+  if (!labelEls[key]) {
+    const d = document.createElement('div'); d.className = cls; d.innerHTML = html;
+    $('labels').appendChild(d); labelEls[key] = d;
+  }
+  return labelEls[key];
+}
+function place(el, lnglat, opacity, scale = 1) {
+  const p = map.project(lnglat);
+  el.style.left = p.x + 'px'; el.style.top = p.y + 'px'; el.style.opacity = opacity;
+  el.style.scale = scale;
+}
+
+// ---------- the frame function ----------
+function applyFrame(t) {
+  map.jumpTo(camAt(t));
+
+  // Kiambu outline (intro)
+  map.setPaintProperty('kiambu-line', 'line-opacity', 0.85 * (1 - seg(t, 2.6, 3.6)));
+
+  // Gatundu North outline draws on
+  const draw = seg(t, 0.8, 3.6);
+  map.setPaintProperty('gn-line', 'line-gradient', draw <= 0.001
+      ? ['step', ['line-progress'], 'rgba(255,255,255,0)', 0.5, 'rgba(255,255,255,0)']
+      : ['step', ['line-progress'], '#ffffff', Math.min(draw, 0.9999), 'rgba(255,255,255,0)']);
+  map.setPaintProperty('gn-glow', 'line-opacity', 0.55 * seg(t, 0.8, 1.6));
+  map.setPaintProperty('gn-fill', 'fill-opacity', 0.22 * vis(t, 3.0, 7.0, .6));
+
+  // Wards: fade in, then highlight one at a time
+  const beat = BEATS.find(b => t >= b[0] && t < b[1]);
+  const focus = beat && beat[2].ward;
+  const wardsOn = seg(t, 6.9, 7.6);
+  for (const w of S.wards) {
+    let o = 0.30 * wardsOn;
+    if (focus) o = focus === w.name ? 0.55 : 0.08;
+    if (t >= 21.2 && t < 27.2) o = 0.12;         // agriculture: let the imagery show
+    if (t >= 27.2 && t < 33.2) o = 0;            // history uses its own fills
+    if (t >= 33.2) o = 0.38 * seg(t, 33.3, 34.2);
+    map.setFeatureState({ source: 'wards', id: w.name }, { o, line: (t >= 27.2 && t < 33.2) ? 0 : wardsOn });
+  }
+
+  // density dots
+  map.setPaintProperty('dots', 'circle-opacity', vis(t, 7.0, 21.2, .5) * 0.95);
+  map.setPaintProperty('dots', 'circle-stroke-opacity', vis(t, 7.0, 21.2, .5) * 0.6);
+  map.setPaintProperty('dots', 'circle-radius', 2 + 5 * easeOut(seg(t, 7.0, 7.9)));
+
+  // history: one seat, then split
+  const hist = vis(t, 27.4, 33.2, .5);
+  const split = seg(t, 30.0, 30.8);
+  map.setPaintProperty('gs-fill', 'fill-opacity', 0.45 * hist);
+  map.setPaintProperty('gs-fill', 'fill-color', split > 0 ? '#FF6B6B' : '#FFB627');
+  map.setPaintProperty('gs-line', 'line-opacity', hist * (0.4 + 0.6 * split));
+  map.setPaintProperty('gn-hist', 'fill-opacity', 0.45 * hist);
+  map.setPaintProperty('gn-hist', 'fill-color', split > 0 ? '#2EC4B6' : '#FFB627');
+  map.setPaintProperty('split-line', 'line-opacity', hist * split);
+  map.setPaintProperty('split-line', 'line-width', 4 + 8 * (1 - split) * split * 4);
+
+  // ---- top text ----
+  const b = beat || BEATS[BEATS.length - 1];
+  const p = beat ? vis(t, b[0], b[1], .25) : 0;
+  setText($('kicker'), b[2].kicker); setText($('headline'), b[2].head(t)); setText($('sub'), b[2].sub);
+  $('kicker')._baseTransform = 'rotate(-1.5deg)';
+  pop($('kicker'), p, 20); pop($('headline'), p, 40); pop($('sub'), p, 20);
+  setText($('caption'), b[2].cap); pop($('caption'), p, 30);
+  // sources persist until the next beat that sets one
+  let src = ''; for (const bb of BEATS) if (bb[0] <= t && bb[2].src !== undefined) src = bb[2].src;
+  setText($('source'), src); $('source').style.opacity = src ? 1 : 0;
+
+  // ---- photo cards ----
+  const ph = $('photo');
+  const tea = vis(t, 21.6, 24.2, .35), cof = vis(t, 24.6, 27.2, .35);
+  if (tea > 0 || cof > 0) {
+    const which = tea > 0 ? 'tea' : 'coffee';
+    const c = S.credits[which + '.jpg'];
+    if (ph._which !== which) {
+      ph.querySelector('img').src = 'assets/' + which + '.jpg';
+      ph.querySelector('.cred').textContent = `Photo: ${c.author} · ${c.license} · Wikimedia Commons`;
+      ph.querySelector('.ttl').textContent = which === 'tea' ? 'Tea, Kiambu' : 'Coffee cherries, Kiambu';
+      ph._which = which;
+    }
+    const v = Math.max(tea, cof);
+    ph.style.opacity = v;
+    ph.style.transform = `translateY(${(1 - easeOut(v)) * 120}px) rotate(${which === 'tea' ? -2 : 2}deg) scale(${0.9 + 0.1 * easeOut(v)})`;
+  } else ph.style.opacity = 0;
+
+  // ---- map labels ----
+  for (const w of S.wards) {
+    const el = label('w-' + w.name, `<div class=name style="color:${w.color}">${w.name}</div>`, 'lbl');
+    let o = 0, big = false;
+    if (t >= 7.2 && t < 9.2) o = seg(t, 7.3, 7.8) * (1 - seg(t, 9.0, 9.2));
+    if (focus) { o = focus === w.name ? vis(t, beat[0] + .3, beat[1]) : 0; big = true; }
+    if (t >= 33.6) o = seg(t, 33.8, 34.4) * (1 - seg(t, 36.8, 37));
+    if (big) el.classList.add('big'); else el.classList.remove('big');
+    place(el, w.label, o);
+  }
+  // pins
+  const pins = {
+    'Kieni Forest': [9.6, 12.2], 'Mataara Tea Factory': [12.6, 15.2], 'Kamwangi': [15.6, 18.2],
+    'Gachege Tea Factory': [21.6, 24.2],
+  };
+  for (const pl of S.places) {
+    const col = pl.kind === 'tea' ? '#7CD957' : pl.kind === 'forest' ? '#2EC4B6' : '#FF6B6B';
+    const el = label('p-' + pl.name, `<div class=dot style="background:${col}"></div><div class=txt>${pl.name}${pl.note ? `<small>${pl.note}</small>` : ''}</div>`, 'pin');
+    let o = 0;
+    if (pins[pl.name]) o = vis(t, pins[pl.name][0], pins[pl.name][1]);
+    if (pl.kind === 'tea' && t >= 21.6 && t < 24.2) o = vis(t, 21.6, 24.2);
+    place(el, pl.lnglat, o);
+  }
+  // history labels
+  place(label('h-gn', '<div class=name>Gatundu North</div>', 'lbl big'), S.gn.label, vis(t, 30.4, 33.2));
+  place(label('h-gs', '<div class=name>Gatundu South</div>', 'lbl big'), S.gs.label, vis(t, 30.4, 33.2));
+  place(label('h-g', '<div class=name>Gatundu</div>', 'lbl big'),
+        [(S.gn.label[0] + S.gs.label[0]) / 2, (S.gn.label[1] + S.gs.label[1]) / 2], vis(t, 27.6, 30.0));
+  place(label('k', '<div class=name style="font-size:54px">Kiambu County</div>', 'lbl'), [36.80, -1.06], 1 - seg(t, 1.6, 2.6));
+}
+
+window.renderFrame = async (t) => {
+  applyFrame(t);
+  map.triggerRepaint();
+  await new Promise(r => map.once('idle', r));
+  // labels depend on the final camera; re-place once more after idle
+  applyFrame(t);
+  await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+};
+
+// ---------- setup ----------
+(async () => {
+  S = await (await fetch('data/scene.json')).json();
+  S.credits = await (await fetch('assets/credits.json')).json();
+  await document.fonts.load('400 100px Anton'); await document.fonts.load('900 30px Inter');
+  await document.fonts.load('800 30px Inter'); await document.fonts.load('700 20px Inter');
+
+  map = new maplibregl.Map({
+    container: 'map', interactive: false, attributionControl: false, preserveDrawingBuffer: true,
+    fadeDuration: 0, maxPitch: 70,
+    style: {
+      version: 8,
+      sources: {
+        esri: { type: 'raster', tileSize: 256, maxzoom: 17,
+          tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'] },
+      },
+      layers: [{ id: 'esri', type: 'raster', source: 'esri',
+        paint: { 'raster-brightness-max': 0.82, 'raster-saturation': -0.15, 'raster-contrast': 0.08, 'raster-fade-duration': 0 } }],
+    },
+    center: [36.85, -0.95], zoom: 9,
+  });
+  await new Promise(r => map.on('load', r));
+
+  const G = S.geo;
+  map.addSource('kiambu', { type: 'geojson', data: G.kiambu });
+  map.addSource('gn', { type: 'geojson', data: G.gn });
+  map.addSource('gnLine', { type: 'geojson', data: G.gnLine, lineMetrics: true });
+  map.addSource('gs', { type: 'geojson', data: G.gs });
+  map.addSource('wards', { type: 'geojson', data: G.wards, promoteId: 'name' });
+  map.addSource('dots', { type: 'geojson', data: G.dots });
+
+  map.addLayer({ id: 'kiambu-line', type: 'line', source: 'kiambu',
+    paint: { 'line-color': '#fff', 'line-width': 3, 'line-dasharray': [2, 2], 'line-opacity': 0 } });
+  map.addLayer({ id: 'gn-fill', type: 'fill', source: 'gn', paint: { 'fill-color': '#FFB627', 'fill-opacity': 0 } });
+  map.addLayer({ id: 'gn-hist', type: 'fill', source: 'gn', paint: { 'fill-color': '#FFB627', 'fill-opacity': 0 } });
+  map.addLayer({ id: 'gs-fill', type: 'fill', source: 'gs', paint: { 'fill-color': '#FFB627', 'fill-opacity': 0 } });
+  map.addLayer({ id: 'gs-line', type: 'line', source: 'gs', paint: { 'line-color': '#fff', 'line-width': 4, 'line-opacity': 0 } });
+  map.addLayer({ id: 'ward-fill', type: 'fill', source: 'wards',
+    paint: { 'fill-color': ['get', 'color'], 'fill-opacity': ['coalesce', ['feature-state', 'o'], 0] } });
+  map.addLayer({ id: 'ward-line', type: 'line', source: 'wards',
+    paint: { 'line-color': '#fff', 'line-width': 2.5, 'line-opacity': ['*', 0.8, ['coalesce', ['feature-state', 'line'], 0]] } });
+  map.addLayer({ id: 'dots', type: 'circle', source: 'dots',
+    paint: { 'circle-color': '#FFF3C4', 'circle-radius': 4, 'circle-opacity': 0,
+             'circle-stroke-color': '#000', 'circle-stroke-width': 1, 'circle-stroke-opacity': 0 } });
+  map.addLayer({ id: 'gn-glow', type: 'line', source: 'gnLine',
+    paint: { 'line-color': '#FFB627', 'line-width': 16, 'line-blur': 10, 'line-opacity': 0 } });
+  map.addLayer({ id: 'gn-line', type: 'line', source: 'gnLine',
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: { 'line-width': 6, 'line-gradient': ['step', ['line-progress'], 'rgba(255,255,255,0)', 0.5, 'rgba(255,255,255,0)'] } });
+  // the shared boundary between North and South, highlighted at the split
+  map.addLayer({ id: 'split-line', type: 'line', source: 'gs',
+    paint: { 'line-color': '#FFB627', 'line-width': 8, 'line-opacity': 0 } });
+
+  // camera presets
+  CAM.kiambu = fitCam(S.kiambu.bbox, 0, 0, 0.2);
+  const gnPts = G.gnLine.geometry.coordinates, gsPts = G.gs.geometry.coordinates[0];
+  CAM.gn = fitPts(gnPts, 30, B, 0);
+  CAM.gnEnd = fitPts(gnPts, 35, B, -0.05);
+  for (const f of G.wards.features) CAM[f.properties.name] = fitPts(f.geometry.coordinates[0], 50, B, -0.05);
+  const tea = S.places.filter(p => p.kind === 'tea').map(p => p.lnglat);
+  CAM.tea = fitPts(tea.flatMap(([x, y]) => [[x - .04, y - .04], [x + .04, y + .04]]), 50, B);
+  CAM.both = fitPts([...gnPts, ...gsPts], 30, B, -0.1);
+
+  window.DURATION = DURATION;
+  window.ready = true;
+  const q = new URLSearchParams(location.search);
+  if (q.has('t')) await window.renderFrame(+q.get('t'));
+})();
+</script>
+</body>
+</html>
