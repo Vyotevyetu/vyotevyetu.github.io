@@ -624,7 +624,7 @@ function renderBud() {
   const base = visible(true);
   $("bud").innerHTML = "<b>💰 Budget</b>" + BUD.map(([k, t]) => { const n = base.filter(p => inBud(p, k)).length; return n || k === bud ? `<button class="sub" type="button" data-bud="${k}" aria-pressed="${k === bud}">${t}${k ? `<small>${n}</small>` : ""}</button>` : ""; }).join("");
 }
-function catLink() { if (query.trim()) return SITE; let u = SITE + "#c=" + cat; if (sub) u += "&s=" + slug(sub); if (bud) u += "&b=" + bud; return u; }
+function catLink() { if (query.trim()) return SITE; return SITE + "s/" + cat + (sub ? "--" + slug(sub) : "") + ".html" + (bud ? "?b=" + bud : ""); }
 function catTitle() { return cat === "all" ? "All products" : cat === "new" ? "New arrivals" : cat === "deals" ? "🔥 Deals" : (sub || CATNAME[cat] || "Shop"); }
 $("csh").addEventListener("click", async () => {
   const L = visible(), lo = L.filter(p => !p.soldout).reduce((m, p) => Math.min(m, p.price), 1e9), url = catLink();
