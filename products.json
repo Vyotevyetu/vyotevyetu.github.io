@@ -17817,6 +17817,40 @@
   "sub": "Melamine plates"
  },
  {
+  "id": "mel-saucer-16",
+  "cat": "plates",
+  "name": "🍵 White melamine saucers 16cm, 6pcs",
+  "price": 590,
+  "unit": "6pc set",
+  "detail": "Plain white unbreakable melamine saucers for tea cups and mugs, small cakes and snacks. Light, glossy and easy to wash. A: Diya DP1027 16cm KES 590. B: Plain wide saucers WO2429 KES 690. C: Kip 6.5 inch (401536) premium thick melamine KES 1,390. Set of 6",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Diya DP1027 16cm",
+      590
+     ],
+     [
+      "Plain wide WO2429",
+      690
+     ],
+     [
+      "Kip 401536 6.5 inch",
+      1390
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "vi": {
+   "Diya DP1027 16cm": "mel-saucer-16-1",
+   "Plain wide WO2429": "mel-saucer-16-2",
+   "Kip 401536 6.5 inch": "mel-saucer-16-3"
+  },
+  "sub": "Melamine plates"
+ },
+ {
   "id": "bowl-kaulo-b001",
   "cat": "plates",
   "name": "🥣 Kaulo white ceramic flower bowls (B001)",
@@ -17908,6 +17942,55 @@
   ],
   "added": "2026-12-04",
   "sub": "Stainless steel plates"
+ },
+ {
+  "id": "saucer-ceramic-6",
+  "cat": "plates",
+  "name": "☕ White ceramic, opal glass & porcelain saucers, 6pcs",
+  "price": 990,
+  "unit": "6pc set",
+  "detail": "Plain white saucers to complete your tea and coffee cups. A: Signature white ceramic saucers for 14cl cups, dishwasher safe, KES 990. B: Plain white ceramic saucers KES 1,190. C: Luminarc opal glass saucers, light and chip resistant, KES 1,990. D: Bonna premium porcelain coffee saucers 16cm, made in Turkey, KES 2,990. Set of 6",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Signature white 14cl",
+      990
+     ],
+     [
+      "Plain white ceramic",
+      1190
+     ],
+     [
+      "Luminarc opal glass",
+      1990
+     ],
+     [
+      "Bonna porcelain 16cm (Turkey)",
+      2990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "vi": {
+   "Signature white 14cl": "saucer-ceramic-6-1",
+   "Plain white ceramic": "saucer-ceramic-6-2",
+   "Luminarc opal glass": "saucer-ceramic-6-3",
+   "Bonna porcelain 16cm (Turkey)": "saucer-ceramic-6-4"
+  },
+  "sub": "Ceramic & opal plates"
+ },
+ {
+  "id": "side-plate-rim-white",
+  "cat": "plates",
+  "name": "🍽️ Plain white ceramic side plates with rim, 6pcs",
+  "price": 1190,
+  "unit": "6pc set",
+  "detail": "Classic hotel-style white ceramic side plates with a wide flat rim. For bread, cake, snacks, fruit and starters. Glossy and easy to clean. Set of 6",
+  "added": "2026-12-04",
+  "sub": "Ceramic & opal plates"
  },
  {
   "id": "arm-sleeves",
