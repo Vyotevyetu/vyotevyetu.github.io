@@ -100,6 +100,16 @@
   "sub": "Big catering sufurias"
  },
  {
+  "id": "kalu-90",
+  "cat": "cookware",
+  "name": "🍲 Kaluworks Lion Brand sufuria 90L with lid",
+  "price": 14990,
+  "unit": "1 pc",
+  "detail": "Lion Brand heavy aluminium sufuria by Kaluworks, made in Kenya. 90 litres, with strong side handles and lid. Even heating for bulk cooking: schools, hotels, churches, caterers, weddings and funerals",
+  "added": "2026-12-04",
+  "sub": "Big catering sufurias"
+ },
+ {
   "id": "premium-5",
   "cat": "cookware",
   "name": "⭐ Premium heavy-duty sufurias, 5pcs with lids",
@@ -11272,6 +11282,49 @@
   "sub": "Kitchen & butcher knives"
  },
  {
+  "id": "knife-schinken",
+  "cat": "cutlery",
+  "name": "🔪 Schinken Messer wooden handle steel knives, 6 to 9 inch",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Classic butcher and kitchen knife with a sharp steel blade and a riveted wooden handle for a firm grip. For meat, vegetables and everyday chopping, home or commercial kitchens. 6 inch KES 390, 7 inch KES 390, 8 inch KES 450, 9 inch KES 490, or all 4 for KES 1,390. Any 2 Schinken knives KES 750",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "6 inch",
+      390
+     ],
+     [
+      "7 inch",
+      390
+     ],
+     [
+      "8 inch",
+      450
+     ],
+     [
+      "9 inch",
+      490
+     ],
+     [
+      "Set of 4 (6, 7, 8, 9 inch)",
+      1390
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "vi": {
+   "9 inch": "knife-schinken-9",
+   "8 inch": "knife-schinken-8",
+   "7 inch": "knife-schinken-7",
+   "6 inch": "knife-schinken-6"
+  },
+  "sub": "Kitchen & butcher knives"
+ },
+ {
   "id": "mat-kitchen-rubber-2pc",
   "cat": "mats",
   "name": "🧡 Printed kitchen mat set, 2pc, heavy rubber grip",
@@ -13515,6 +13568,75 @@
   "price": 690,
   "unit": "4pc set",
   "added": "2026-11-26",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-skimmer-3054",
+  "cat": "cutlery",
+  "name": "🍟 Stainless steel skimmer (3054), 11.5 or 15cm",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Perforated stainless steel skimmer for lifting chips, mandazi and fried chicken out of hot oil and skimming foam off soups. Long handle keeps hands away from the oil. 11.5cm bowl KES 390, 15cm bowl KES 490. Any 3 cooking spoons, skimmers or food covers KES 1,050",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "11.5cm",
+      390
+     ],
+     [
+      "15cm",
+      490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-wood-spoon",
+  "cat": "cutlery",
+  "name": "🥄 Wooden cooking spoons, 30, 33 or 38cm",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Smooth natural wood spoons with a shallow wide scoop for stirring and serving. Safe on non-stick pots. 30cm (6cm scoop) KES 290, 33cm (6.5cm scoop) KES 350, 38cm (7cm scoop) KES 390. Any 3 cooking spoons, skimmers or food covers KES 1,050",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "30cm",
+      290
+     ],
+     [
+      "33cm",
+      350
+     ],
+     [
+      "38cm",
+      390
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "vi": {
+   "30cm": "ladle-wood-spoon-30",
+   "33cm": "ladle-wood-spoon-33",
+   "38cm": "ladle-wood-spoon-38"
+  },
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-bamboo-91",
+  "cat": "cutlery",
+  "name": "🎋 Bamboo cooking stick (mwiko), 91cm",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Long 91cm natural bamboo mwiko for stirring ugali, porridge, githeri and stews in big sufurias. Strong, light, heat resistant and safe on all pots. For homes, schools, hotels and catering",
+  "added": "2026-12-04",
   "sub": "Serving spoons & ladles"
  },
  {
@@ -17734,6 +17856,60 @@
   "sub": "Bowls"
  },
  {
+  "id": "plate-steel-china",
+  "cat": "plates",
+  "name": "🍽️ Freedom stainless steel china plates, 18.5 to 23cm",
+  "price": 1990,
+  "unit": "6pc set",
+  "detail": "Freedom shiny stainless steel flat plates with a rolled rim. Unbreakable, rust-free, easy to wash. For homes, schools, hotels and restaurants. No. 8 (18.5cm) KES 1,990, No. 9 (21cm) KES 2,490, No. 10 (23cm) KES 2,690. Set of 6",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "No. 8 · 18.5cm",
+      1990
+     ],
+     [
+      "No. 9 · 21cm",
+      2490
+     ],
+     [
+      "No. 10 · 23cm",
+      2690
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "sub": "Stainless steel plates"
+ },
+ {
+  "id": "plate-steel-begi",
+  "cat": "plates",
+  "name": "🍽️ Freedom stainless steel begi plates, 26 and 29cm",
+  "price": 2790,
+  "unit": "6pc set",
+  "detail": "Freedom big stainless steel plates with a deep raised rim that holds ugali, rice and stew without spilling. Unbreakable and rust-free. For homes, schools, hotels and functions. No. 11 (26cm) KES 2,790, No. 12 (29cm) KES 3,190. Set of 6",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "No. 11 · 26cm",
+      2790
+     ],
+     [
+      "No. 12 · 29cm",
+      3190
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "sub": "Stainless steel plates"
+ },
+ {
   "id": "arm-sleeves",
   "cat": "kitchen",
   "name": "🧤 Waterproof dish-washing arm sleeves, 1 pair",
@@ -17852,6 +18028,36 @@
    "humidifier-bulb-g2"
   ],
   "sub": "Bulbs & lighting"
+ },
+ {
+  "id": "bin-star-twin20",
+  "cat": "home",
+  "name": "🗑️ Star twin pedal dustbin No. 20, 2 in 1",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Two-compartment pedal bin for wet and dry waste. Foot pedal opens the lid hands-free, and the two inner buckets lift out for emptying. Strong plastic, easy to wipe clean. Kitchen, home, office and schools. Green & red or green & blue",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green & red"
+     ],
+     [
+      "Green & blue"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "bin-star-twin20"
+  ],
+  "added": "2026-12-04",
+  "vi": {
+   "Green & red": "bin-star-twin20-1",
+   "Green & blue": "bin-star-twin20-2"
+  },
+  "sub": "Dustbins"
  },
  {
   "id": "flipflop-fold",
@@ -18485,5 +18691,15 @@
    "tape-sink-seam-g4"
   ],
   "sub": "Dish soap pumps & caddies"
+ },
+ {
+  "id": "foodcover-umbrella",
+  "cat": "kitchen",
+  "name": "☂️ Umbrella net food cover (No101)",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Fold-up blue mesh food cover with a lace edge. Opens like an umbrella over plates and bowls to keep off flies, dust and insects while air flows through. Folds flat to store. Home, picnics and parties. Any 3 cooking spoons, skimmers or food covers KES 1,050",
+  "added": "2026-12-04",
+  "sub": "Kitchen tools & gadgets"
  }
 ]
