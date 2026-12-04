@@ -12067,7 +12067,8 @@
   "unit": "1 pc",
   "detail": "Two-level white gloss TV stand with black cabinet doors, gold handles and feet, and warm LED strip lighting under the top. Open middle shelf for a decoder or woofer. Ask for dimensions. Delivery charged by distance",
   "imgs": [
-   "tv-stand-istanbul-g1"
+   "tv-stand-istanbul-g1",
+   "tv-stand-istanbul-g2"
   ],
   "added": "2026-11-26",
   "sub": "TV stands"
@@ -18312,6 +18313,16 @@
   "sub": "Shoe racks"
  },
  {
+  "id": "shoe-rack-wood-exec",
+  "cat": "storage",
+  "name": "👟 Executive wooden shoe rack, 2 columns",
+  "price": 5490,
+  "unit": "1 pc",
+  "detail": "Imported white wooden shoe rack with two columns of shelves for about 14 pairs, including taller spaces for boots. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Shoe racks"
+ },
+ {
   "id": "baby-feeding-silicone",
   "cat": "kitchen",
   "name": "👶 6pc silicone baby feeding set",
@@ -18435,6 +18446,157 @@
    "camp-table-fold-g1"
   ],
   "sub": "Outdoor & camping"
+ },
+ {
+  "id": "tv-stand-american-45",
+  "cat": "furniture",
+  "name": "📺 American flats executive TV stand 4.5ft",
+  "price": 6490,
+  "unit": "1 pc",
+  "detail": "4.5 foot white laminated TV stand with black textured doors, black and gold handles and wooden tapered legs. Two closed cabinets and a two-tier open middle shelf for a decoder or soundbar. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-mexico",
+  "cat": "furniture",
+  "name": "📺 Mexico modern TV stand, 4 colours",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Budget open-shelf TV stand with a long top and staggered lower shelves for a soundbar, decoder, books and woofer. Gold feet. Brown, white, black or grey. Ask for dimensions. Delivery charged by distance",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Brown"
+     ],
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "vi": {
+   "Brown": "tv-stand-mexico-1",
+   "White": "tv-stand-mexico-2",
+   "Black": "tv-stand-mexico-3"
+  },
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-led-shelves",
+  "cat": "furniture",
+  "name": "📺 Executive TV stand with LED shelves & cabinet",
+  "price": 5990,
+  "unit": "1 pc",
+  "detail": "Imported black TV stand with four open shelves lit by warm LED strips, plus a white single-door cabinet with a gold knob. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-trolley",
+  "cat": "furniture",
+  "name": "📺 Mobile trolley TV stand on wheels (Model 1300)",
+  "price": 6490,
+  "unit": "1 pc",
+  "detail": "Black steel TV trolley with a VESA wall-mount bracket, a middle shelf for a decoder or laptop and a base shelf, on lockable wheels. Move the TV between rooms, offices, classrooms and churches. For 32 to 75 inch TVs (confirm your TV size when ordering). Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "TV stands"
+ },
+ {
+  "id": "coffee-julz",
+  "cat": "furniture",
+  "name": "☕ Julz executive coffee table, marble-look top",
+  "price": 5990,
+  "unit": "1 pc",
+  "detail": "Solid block coffee table in warm oak laminate with a glossy white marble-look top and an open shelf underneath for décor and books. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-marble-grey",
+  "cat": "furniture",
+  "name": "☕ Grey marble-top coffee table with black steel legs",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Imported two-tier coffee table with a grey marble-look top and lower shelf on black metal frames. Light and easy to move. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-marble-white",
+  "cat": "furniture",
+  "name": "☕ White marble-top coffee table, black twist legs",
+  "price": 7490,
+  "unit": "1 pc",
+  "detail": "Modern imported coffee table with a glossy white marble-look top on a black steel crossed base. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-mdf-oval",
+  "cat": "furniture",
+  "name": "☕ Oak MDF coffee table with rounded ends",
+  "price": 5990,
+  "unit": "1 pc",
+  "detail": "Imported executive coffee table with a light oak MDF top, rounded ends and a sturdy pedestal frame. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "wardrobe-exec-white",
+  "cat": "furniture",
+  "name": "👔 White executive wooden wardrobe with hanging rail & 2 drawers",
+  "price": 11990,
+  "unit": "1 pc",
+  "detail": "Imported single-door white wooden wardrobe with a top shelf, a hanging rail for coats and shirts and two pull-out drawers. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Wardrobes"
+ },
+ {
+  "id": "desk-bookshelf",
+  "cat": "furniture",
+  "name": "💻 Executive study desk with bookshelf, 2 colours",
+  "price": 16990,
+  "unit": "1 pc",
+  "detail": "Study and office desk with a two-tier bookshelf hutch on a steel frame and a lower shelf. White, or black frame with walnut top. Chair not included. Ask for dimensions. Delivery charged by distance",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black & walnut"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "vi": {
+   "White": "desk-bookshelf-1",
+   "Black & walnut": "desk-bookshelf-2"
+  },
+  "sub": "Desks & dressing tables"
+ },
+ {
+  "id": "dresser-mirror-light",
+  "cat": "furniture",
+  "name": "💄 Executive dressing table with lit round mirror",
+  "price": 10990,
+  "unit": "1 pc",
+  "detail": "Walnut and white dressing table with a round mirror and warm backlight, a cosmetics shelf, 2 small drawers, 2 top drawers and a side cabinet on tapered wooden legs. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Desks & dressing tables"
  },
  {
   "id": "toothpaste-gm",
