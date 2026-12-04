@@ -13278,6 +13278,16 @@
   "sub": "Blenders & grinders"
  },
  {
+  "id": "blender-sc1589",
+  "cat": "blenders",
+  "name": "🥤 Silver Crest SC-1589 commercial 2-in-1 blender",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Heavy commercial-style blender with a tall jug, a second dry grinding jug and a tamper stick. 15-speed dial with low/high speed switches. For smoothies, juices, soups, nuts and spices. Box says 4500W",
+  "added": "2026-12-04",
+  "sub": "Blenders & grinders"
+ },
+ {
   "id": "tumbler-kids-860",
   "cat": "flasks",
   "name": "🧸 Twinkle kids vacuum flask with handle, 860ml",
@@ -15110,6 +15120,16 @@
   "price": 1990,
   "unit": "1 pc",
   "added": "2026-11-28",
+  "sub": "Toasters & sandwich makers"
+ },
+ {
+  "id": "breakfast-sc206",
+  "cat": "kettles",
+  "name": "🍳 Silver Crest SC-206 3-in-1 breakfast maker",
+  "price": 4990,
+  "unit": "1 pc",
+  "detail": "Mini oven (bake, toast and grill), non-stick hot plate with glass lid for eggs and sausages, and a coffee maker with glass jug, all in one. Temperature and timer dials. Box says 12L oven, 2800W. Perfect for home and office",
+  "added": "2026-12-04",
   "sub": "Toasters & sandwich makers"
  },
  {
@@ -17204,6 +17224,16 @@
   "sub": "Gas pipes & accessories"
  },
  {
+  "id": "cooker-starworth-4g1e",
+  "cat": "cookers",
+  "name": "🔥 Starworth 60 x 90 4 gas + 1 electric stainless cooker, electric oven",
+  "price": 39990,
+  "unit": "1 pc",
+  "detail": "Starworth 90cm-wide standing cooker in stainless steel: 4 gas burners plus 1 electric hotplate, and a large electric oven with racks. For big families, homes and small restaurants. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Gas cookers"
+ },
+ {
   "id": "zip-freezer-bags",
   "cat": "storage",
   "name": "🧊 Elite Zipper reusable freezer bags",
@@ -17529,6 +17559,84 @@
   "unit": "12pc set",
   "added": "2026-12-02",
   "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "kalu-xh",
+  "cat": "cookware",
+  "name": "🍲 Kaluworks Lion Deluxe extra heavy sufuria, sizes 24 to 30 (15–30L)",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Kaluworks Lion Brand Deluxe extra heavy aluminium sufuria, made in Kenya. Heats evenly, strong and long lasting. For homes, catering, events, schools and restaurants. Size 24 (15L) KES 2,490, 25 (17L) KES 2,590, 26 (19L) KES 2,790, 27 (21L) KES 2,890, 28 (24L) KES 2,990, 29 (26L) KES 3,190, 30 (30L) KES 3,290",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "Size 24 · 15L",
+      2490
+     ],
+     [
+      "Size 25 · 17L",
+      2590
+     ],
+     [
+      "Size 26 · 19L",
+      2790
+     ],
+     [
+      "Size 27 · 21L",
+      2890
+     ],
+     [
+      "Size 28 · 24L",
+      2990
+     ],
+     [
+      "Size 29 · 26L",
+      3190
+     ],
+     [
+      "Size 30 · 30L",
+      3290
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "sub": "Big catering sufurias"
+ },
+ {
+  "id": "karai-iron",
+  "cat": "cookware",
+  "name": "🥘 Black iron karai with loop handles, 42 to 56cm",
+  "price": 2690,
+  "unit": "1 pc",
+  "detail": "Heavy-duty traditional black iron karai (wok) with double loop handles. Holds heat for deep frying chips, mandazi and fish, stir-frying and big-batch cooking at home, in restaurants or for catering. No. 16 (42cm) KES 2,690, No. 18 (46cm) KES 3,290, No. 20 (51cm) KES 3,890, No. 22 (56cm) KES 4,490",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "No. 16 · 42cm",
+      2690
+     ],
+     [
+      "No. 18 · 46cm",
+      3290
+     ],
+     [
+      "No. 20 · 51cm",
+      3890
+     ],
+     [
+      "No. 22 · 56cm",
+      4490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "sub": "Chapati pans, frying pans & sizzlers"
  },
  {
   "id": "sound-ailyons-3615k",
@@ -19020,6 +19128,9 @@
    "White, gold legs": "bedside-cabinet-1",
    "Walnut & white": "bedside-cabinet-2"
   },
+  "imgs": [
+   "bedside-cabinet-g1"
+  ],
   "sub": "Bedside cabinets"
  },
  {
@@ -19075,11 +19186,40 @@
  {
   "id": "tv-stand-fireplace",
   "cat": "furniture",
-  "name": "🔥 Executive TV stand with built-in electric fireplace",
-  "price": 16490,
+  "name": "🔥 Executive TV stands with built-in electric fireplace, 4 styles",
+  "price": 15990,
   "unit": "1 pc",
-  "detail": "White fluted TV stand with a working electric fireplace (flame effect) in the middle, 4 drawers, gold knobs, marble-look top and gold legs. Ask for dimensions. Delivery charged by distance",
+  "detail": "TV stands with a working electric fireplace (flame effect) in the middle, drawers and cabinets. Styles: fluted white with gold legs, white with black lines and a built-in lit décor tower, warm wood finish with slatted doors, or white 2-tier with black marble top and gold corners. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Style",
+    "v": [
+     [
+      "Fluted white, gold legs",
+      16490
+     ],
+     [
+      "White & black lines with décor tower",
+      16990
+     ],
+     [
+      "Wood finish, slatted doors",
+      15990
+     ],
+     [
+      "White 2-tier, black marble top",
+      16490
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Fluted white, gold legs": "tv-stand-fireplace-1",
+   "White & black lines with décor tower": "tv-stand-fireplace-2",
+   "Wood finish, slatted doors": "tv-stand-fireplace-3",
+   "White 2-tier, black marble top": "tv-stand-fireplace-4"
+  },
   "sub": "TV stands"
  },
  {
@@ -19551,5 +19691,42 @@
   "detail": "Fold-up blue mesh food cover with a lace edge. Opens like an umbrella over plates and bowls to keep off flies, dust and insects while air flows through. Folds flat to store. Home, picnics and parties. Any 3 cooking spoons, skimmers or food covers KES 1,050",
   "added": "2026-12-04",
   "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "board-bamboo",
+  "cat": "kitchen",
+  "name": "🪵 Bamboo chopping board with steel handle, 20 to 28cm",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Solid-core natural bamboo chopping board with a steel carry handle for hanging. Strong, kind to knives and easy to wash. 20cm KES 490, 22cm KES 550, 24cm KES 590, 26cm KES 690, 28cm KES 790",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "20cm",
+      490
+     ],
+     [
+      "22cm",
+      550
+     ],
+     [
+      "24cm",
+      590
+     ],
+     [
+      "26cm",
+      690
+     ],
+     [
+      "28cm",
+      790
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-04",
+  "sub": "Chopping boards"
  }
 ]
