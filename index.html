@@ -102,6 +102,7 @@ button{font-family:inherit}
 .tools .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .count{font:700 1.05rem var(--display)}
 .count small{font:500 .85rem var(--body);color:var(--soft);margin-left:6px}
+.srt{display:flex;gap:8px;align-items:center;flex:none}.csh{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}.csh svg{flex:none}@media(max-width:480px){.csh{width:44px;padding:0;justify-content:center;font-size:0;gap:0}}
 .sort{appearance:none;border:1px solid var(--line);background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238a978f' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--ink);font:600 .85rem var(--body);height:38px;padding:0 32px 0 14px;border-radius:999px;cursor:pointer}
 
 
@@ -356,11 +357,12 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
 
   <div class="tools"><div class="row">
     <div><div class="count" id="count"></div><div class="season" id="season"></div></div>
+    <div class="srt"><button class="csh" id="csh" type="button" aria-label="Share this section"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button>
     <select class="sort" id="sort" aria-label="Sort products">
       <option value="rec">Recommended</option>
       <option value="lo">Price: low to high</option>
       <option value="hi">Price: high to low</option>
-    </select>
+    </select></div>
   </div><nav class="subs" id="subs" aria-label="Sections"></nav></div>
 
   <section class="grid" id="grid" aria-live="polite"></section>
@@ -622,6 +624,15 @@ function renderBud() {
   const base = visible(true);
   $("bud").innerHTML = "<b>💰 Budget</b>" + BUD.map(([k, t]) => { const n = base.filter(p => inBud(p, k)).length; return n || k === bud ? `<button class="sub" type="button" data-bud="${k}" aria-pressed="${k === bud}">${t}${k ? `<small>${n}</small>` : ""}</button>` : ""; }).join("");
 }
+function catLink() { if (query.trim()) return SITE; let u = SITE + "#c=" + cat; if (sub) u += "&s=" + slug(sub); if (bud) u += "&b=" + bud; return u; }
+function catTitle() { return cat === "all" ? "All products" : cat === "new" ? "New arrivals" : cat === "deals" ? "🔥 Deals" : (sub || CATNAME[cat] || "Shop"); }
+$("csh").addEventListener("click", async () => {
+  const L = visible(), lo = L.filter(p => !p.soldout).reduce((m, p) => Math.min(m, p.price), 1e9), url = catLink();
+  const text = `🛍️ ${catTitle()}${bud ? " · " + BUD.find(x => x[0] === bud)[1] : ""} at Vyetu Vyote: ${L.length} item${L.length === 1 ? "" : "s"}${lo < 1e9 ? " from KES " + lo.toLocaleString("en-US") : ""}\n🚚 Delivery in Nairobi & worldwide (at customer's cost)\n📲 WhatsApp 0114 308 114\n👉 ${url}`;
+  gc("share/section/" + cat + (sub ? "/" + slug(sub) : ""), "Share section: " + catTitle());
+  if (navigator.share) { try { await navigator.share({ text }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
+  try { await navigator.clipboard.writeText(text); toast("Link copied: paste it in WhatsApp"); } catch (e) { prompt("Copy this link", url); }
+});
 function renderGrid(scroll) {
   renderSubs(); renderBud();
   const list = visible();
