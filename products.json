@@ -16087,6 +16087,16 @@
   "sub": "Dry irons"
  },
  {
+  "id": "iron-board-wood",
+  "cat": "irons",
+  "name": "👔 Wooden ironing board with iron rest tray",
+  "price": 3490,
+  "unit": "1 pc",
+  "detail": "Foldable natural wood X-frame ironing board with a padded white cover and a heat-safe metal iron rest tray. Sturdy and stable. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Ironing boards"
+ },
+ {
   "id": "carpet-heavy-7x10",
   "cat": "mats",
   "name": "🛋️ Heavy 3D carpet, big 7 x 10 ft (210 x 300cm)",
@@ -18755,8 +18765,27 @@
   "name": "📺 Executive box TV stand with black marble top",
   "price": 11490,
   "unit": "1 pc",
-  "detail": "Long white fluted-front TV stand with a glossy black and gold-vein marble-look top, drawers, cabinets and open shelves, black handles and gold-tipped legs. Ask for dimensions. Delivery charged by distance",
+  "detail": "Long white fluted-front TV stand with a glossy marble-look top (black with gold veins, or grey-white), drawers, cabinets and open shelves, black handles and gold-tipped legs. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Top",
+    "v": [
+     [
+      "Black marble top",
+      11490
+     ],
+     [
+      "Grey-white marble top",
+      11990
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black marble top": "tv-stand-box-marble-1",
+   "Grey-white marble top": "tv-stand-box-marble-2"
+  },
   "sub": "TV stands"
  },
  {
@@ -18788,6 +18817,192 @@
   "detail": "Assembled executive wardrobe with three doors (mirror in the middle), hanging space and shelves, and five drawers on turned legs. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
   "sub": "Wardrobes"
+ },
+ {
+  "id": "tv-stand-flower",
+  "cat": "furniture",
+  "name": "📺 TV stand with side flower & décor shelf",
+  "price": 14490,
+  "unit": "1 pc",
+  "detail": "TV stand with drawers, cabinets and an open middle, plus a matching tall side shelf for flowers, décor and lights. Buy the full set, or the TV stand or flower shelf alone. White & black, or white quilted with gold trim. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Choice",
+    "v": [
+     [
+      "Full set (TV stand + flower shelf)",
+      14490
+     ],
+     [
+      "TV stand only",
+      10490
+     ],
+     [
+      "Flower shelf only",
+      5490
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White & black"
+     ],
+     [
+      "White & gold"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White & black": "tv-stand-flower-1",
+   "White & gold": "tv-stand-flower-2",
+   "Flower shelf only": "tv-stand-flower-3"
+  },
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-led-decor",
+  "cat": "furniture",
+  "name": "📺 LED TV stand with built-in décor tower",
+  "price": 11990,
+  "unit": "1 pc",
+  "detail": "White gloss TV stand with black geometric lines, marble-look top, warm LED lighting and a built-in lit tower of shelves for flowers and décor. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-6ft-marble",
+  "cat": "furniture",
+  "name": "📺 6ft oval TV stand with marble sheet top",
+  "price": 12490,
+  "unit": "1 pc",
+  "detail": "Six-foot rounded-end TV stand with a glossy marble sheet top, gold trim, fluted doors and drawers with gold ring handles, on gold legs. Black with gold-vein marble, or white. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "tv-stand-6ft-marble-1",
+   "White": "tv-stand-6ft-marble-2"
+  },
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-marble-light",
+  "cat": "furniture",
+  "name": "📺 Executive TV stand with marble coating & gold stripes",
+  "price": 8990,
+  "unit": "1 pc",
+  "detail": "Two-level TV stand with a marble-look raised top, bold gold stripes, quilted drawers with gold handles and lighting. Black or white. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "tv-stand-marble-light-1",
+   "White": "tv-stand-marble-light-2"
+  },
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-box-wood",
+  "cat": "furniture",
+  "name": "📺 Box TV stand, wood top with white grooved doors",
+  "price": 10490,
+  "unit": "1 pc",
+  "detail": "Long box TV stand with a warm wood-grain top and sides, white grooved doors and drawers with black and gold handles, on black legs. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "TV stands"
+ },
+ {
+  "id": "bedside-cabinet",
+  "cat": "furniture",
+  "name": "🛏️ Bedside drawer cabinet, 2 drawers",
+  "price": 4990,
+  "unit": "1 pc",
+  "detail": "Two-drawer bedside cabinet. White with grooved fronts and gold legs, or walnut with white drawers. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White, gold legs"
+     ],
+     [
+      "Walnut & white"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White, gold legs": "bedside-cabinet-1",
+   "Walnut & white": "bedside-cabinet-2"
+  },
+  "sub": "Bedside cabinets"
+ },
+ {
+  "id": "desk-l-shaped",
+  "cat": "furniture",
+  "name": "💻 1.2m L-shaped office & study desk with 3 drawers",
+  "price": 8490,
+  "unit": "1 pc",
+  "detail": "Corner L-shaped desk with a cable hole and a 3-drawer pedestal. Available in different colours. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Desks, chairs & dressing tables"
+ },
+ {
+  "id": "coffee-glass-blue",
+  "cat": "furniture",
+  "name": "☕ Coffee table with blue & gold marble glass top",
+  "price": 9990,
+  "unit": "1 pc",
+  "detail": "Statement white coffee table with a blue and gold marble-look glass top, gold trim and a gold drawer on a floating base. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "kfurn-organiser-table",
+  "cat": "furniture",
+  "name": "🍳 Kitchen organiser table with gas cylinder hole",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Wooden kitchen stand with a cut-out for a 6kg gas cylinder beside the cooker, and open shelves for sufurias, plates and storage jars. Cooker and items not included. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Kitchen furniture"
+ },
+ {
+  "id": "kfurn-cabinet-led",
+  "cat": "furniture",
+  "name": "🍽️ White kitchen display cabinet with LED light",
+  "price": 12490,
+  "unit": "1 pc",
+  "detail": "Tall white display cabinet with glass doors and coloured LED lighting on top and a quilted lower cupboard with gold handles. For plates, glasses and décor. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Kitchen furniture"
  },
  {
   "id": "toothpaste-gm",
