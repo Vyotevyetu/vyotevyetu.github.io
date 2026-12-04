@@ -18353,6 +18353,44 @@
   "sub": "Shoe racks"
  },
  {
+  "id": "shoe-rack-exec-9",
+  "cat": "storage",
+  "name": "👟 Executive tall wooden shoe racks",
+  "price": 11490,
+  "unit": "1 pc",
+  "detail": "Tall wooden shoe racks. A: X-frame sides with 6 open shelves and 2 bottom drawers, white or black (also works as a bookshelf). B: White 2-column rack with 8 rows and boot spaces. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Style",
+    "v": [
+     [
+      "X-frame with drawers"
+     ],
+     [
+      "2-column open rack"
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black (X-frame only)"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "X-frame with drawers": "shoe-rack-exec-9-1",
+   "2-column open rack": "shoe-rack-exec-9-2"
+  },
+  "sub": "Shoe racks"
+ },
+ {
   "id": "baby-feeding-silicone",
   "cat": "kitchen",
   "name": "👶 6pc silicone baby feeding set",
@@ -18762,14 +18800,14 @@
  {
   "id": "tv-stand-box-marble",
   "cat": "furniture",
-  "name": "📺 Executive box TV stand with black marble top",
+  "name": "📺 Executive box TV stand with marble top, 6 styles",
   "price": 11490,
   "unit": "1 pc",
-  "detail": "Long white fluted-front TV stand with a glossy marble-look top (black with gold veins, or grey-white), drawers, cabinets and open shelves, black handles and gold-tipped legs. Ask for dimensions. Delivery charged by distance",
+  "detail": "Long executive box TV stand with a glossy marble-look top, drawers, cabinets and an open middle shelf on gold or black legs. Styles: black marble top, grey-white marble top, quilted white with black marble, quilted white with white-gold marble, fluted white with rounded marble top, or all-white grooved. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
   "opts": [
    {
-    "n": "Top",
+    "n": "Style",
     "v": [
      [
       "Black marble top",
@@ -18777,14 +18815,34 @@
      ],
      [
       "Grey-white marble top",
-      11990
+      11490
+     ],
+     [
+      "Quilted white, black marble top",
+      11490
+     ],
+     [
+      "Quilted white, white-gold marble top",
+      11490
+     ],
+     [
+      "Fluted white, rounded marble top",
+      11490
+     ],
+     [
+      "All-white grooved",
+      11490
      ]
     ]
    }
   ],
   "vi": {
    "Black marble top": "tv-stand-box-marble-1",
-   "Grey-white marble top": "tv-stand-box-marble-2"
+   "Grey-white marble top": "tv-stand-box-marble-2",
+   "Quilted white, black marble top": "tv-stand-box-marble-3",
+   "Quilted white, white-gold marble top": "tv-stand-box-marble-4",
+   "Fluted white, rounded marble top": "tv-stand-box-marble-5",
+   "All-white grooved": "tv-stand-box-marble-6"
   },
   "sub": "TV stands"
  },
@@ -19003,6 +19061,147 @@
   "detail": "Tall white display cabinet with glass doors and coloured LED lighting on top and a quilted lower cupboard with gold handles. For plates, glasses and décor. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
   "sub": "Kitchen furniture"
+ },
+ {
+  "id": "coffee-square-white",
+  "cat": "furniture",
+  "name": "☕ White square executive coffee table, gold bands",
+  "price": 9990,
+  "unit": "1 pc",
+  "detail": "Modern white gloss square coffee table with a floating top and gold accent bands. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "tv-stand-fireplace",
+  "cat": "furniture",
+  "name": "🔥 Executive TV stand with built-in electric fireplace",
+  "price": 16490,
+  "unit": "1 pc",
+  "detail": "White fluted TV stand with a working electric fireplace (flame effect) in the middle, 4 drawers, gold knobs, marble-look top and gold legs. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "TV stands"
+ },
+ {
+  "id": "coffee-marble-gold",
+  "cat": "furniture",
+  "name": "☕ Executive coffee table with gold-vein marble top",
+  "price": 9990,
+  "unit": "1 pc",
+  "detail": "Glossy coffee table with a white and gold marble-look top, gold trim, drawers and open shelves on gold feet. White with black drawers, white wavy frame, or black wavy frame. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Style",
+    "v": [
+     [
+      "White with black drawers"
+     ],
+     [
+      "White wavy frame"
+     ],
+     [
+      "Black wavy frame"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White with black drawers": "coffee-marble-gold-1",
+   "White wavy frame": "coffee-marble-gold-2",
+   "Black wavy frame": "coffee-marble-gold-3"
+  },
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "desk-office-drawers",
+  "cat": "furniture",
+  "name": "💼 Office desk with 3 lockable drawers, 0.9 to 1.5m",
+  "price": 5490,
+  "unit": "1 pc",
+  "detail": "Straight office and study desk with a 3-drawer pedestal (top drawer lockable) and cable hole. White, grey or brown. 0.9m KES 5,490, 1.0m KES 5,990, 1.2m KES 6,490, 1.4m KES 7,990, 1.5m KES 8,490. Delivery charged by distance",
+  "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "0.9m",
+      5490
+     ],
+     [
+      "1.0m",
+      5990
+     ],
+     [
+      "1.2m",
+      6490
+     ],
+     [
+      "1.4m",
+      7990
+     ],
+     [
+      "1.5m",
+      8490
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Grey"
+     ],
+     [
+      "Brown"
+     ]
+    ]
+   }
+  ],
+  "sub": "Desks, chairs & dressing tables"
+ },
+ {
+  "id": "coffee-stools",
+  "cat": "furniture",
+  "name": "☕ Marble-top coffee table with 2 matching stools",
+  "price": 15990,
+  "unit": "1 pc",
+  "detail": "Grey coffee table with a glass/marble-look top, drawer and lower shelf, with two matching pedestal stools on gold feet. Buy the set, the table alone or extra stools. Other designs and colours available. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "opts": [
+   {
+    "n": "Choice",
+    "v": [
+     [
+      "Table + 2 stools",
+      15990
+     ],
+     [
+      "Coffee table only",
+      9990
+     ],
+     [
+      "1 stool",
+      3990
+     ]
+    ]
+   }
+  ],
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "decor-flower-shelf",
+  "cat": "furniture",
+  "name": "🪴 White wooden flower & décor shelf, 5 tiers",
+  "price": 4490,
+  "unit": "1 pc",
+  "detail": "Tall white wooden plant and décor stand with 5 shelves for potted flowers, ornaments and photos. Fits a corner or beside the TV. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "sub": "Flower & décor shelves"
  },
  {
   "id": "toothpaste-gm",
