@@ -12060,6 +12060,25 @@
   "sub": "Car sunshades & covers"
  },
  {
+  "id": "glasses-audio-s01",
+  "cat": "umbrellas",
+  "name": "🕶️ Bluetooth audio sunglasses with mic (S-01)",
+  "price": 1790,
+  "unit": "1 pc",
+  "vids": [
+   "glasses-audio-s01"
+  ],
+  "imgs": [
+   "glasses-audio-s01-g1",
+   "glasses-audio-s01-g2",
+   "glasses-audio-s01-g3",
+   "glasses-audio-s01-g4"
+  ],
+  "detail": "Smart sunglasses with built-in open-ear speakers and a mic. Play music and take calls hands-free over Bluetooth 5.3, with touch controls on the arm. UV-protective dark lenses, flexible arms, USB charging (about 2 hours, plays about 2.4 hours). Comes with box, cable, cloth and pouch. Frame style may vary",
+  "added": "2026-12-05",
+  "sub": "Smart gadgets"
+ },
+ {
   "id": "tv-stand-istanbul",
   "cat": "furniture",
   "name": "📺 Istanbul modern TV stand with LED lights",
@@ -18510,6 +18529,49 @@
   "sub": "Table mats & placemats"
  },
  {
+  "id": "carpet-classy-5x8",
+  "cat": "mats",
+  "name": "🛋️ Classy light carpet, 5 x 8 ft (6 designs)",
+  "price": 2990,
+  "unit": "1 pc",
+  "detail": "Light, soft printed carpet, 5 x 8 feet (about 150 x 240cm). Easy to clean and quick to dry, and keeps feet warm. For the sitting room, bedroom or office. 6 designs: Blue & grey triangles, gold lines, Grey two-tone, gold line, Brown marble, Greek key, Grey with gold leaf lines, Grey with black & gold swirl, Beige with gold lines",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Blue & grey triangles, gold lines"
+     ],
+     [
+      "Grey two-tone, gold line"
+     ],
+     [
+      "Brown marble, Greek key"
+     ],
+     [
+      "Grey with gold leaf lines"
+     ],
+     [
+      "Grey with black & gold swirl"
+     ],
+     [
+      "Beige with gold lines"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Blue & grey triangles, gold lines": "carpet-classy-5x8-1",
+   "Grey two-tone, gold line": "carpet-classy-5x8-2",
+   "Brown marble, Greek key": "carpet-classy-5x8-3",
+   "Grey with gold leaf lines": "carpet-classy-5x8-4",
+   "Grey with black & gold swirl": "carpet-classy-5x8-5",
+   "Beige with gold lines": "carpet-classy-5x8-6"
+  },
+  "added": "2026-12-05",
+  "sub": "Carpets & rugs"
+ },
+ {
   "id": "soap-rack-rotary",
   "cat": "bathroom",
   "name": "🧼 Rotary 2-layer soap box with towel hanger",
@@ -19802,6 +19864,20 @@
    "baubles-velvet-12-g4"
   ],
   "sub": "Bows, stockings & ornaments"
+ },
+ {
+  "id": "hourglass-60",
+  "cat": "decor",
+  "name": "⏳ 1-hour hourglass sand timer, dark wood frame",
+  "price": 3290,
+  "unit": "1 pc",
+  "imgs": [
+   "hourglass-60-g1",
+   "hourglass-60-g2"
+  ],
+  "detail": "Premium décor hourglass in a dark wood-look frame, 22.5 x 11 x 11cm. Takes about one hour for the sand to run through, then flip it. For the office desk, study, shelf or as a gift",
+  "added": "2026-12-05",
+  "sub": "Gifts & desk décor"
  },
  {
   "id": "tape-sink-seam",
