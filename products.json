@@ -296,7 +296,7 @@
      ],
      [
       "30 · 26L",
-      6890
+      7290
      ],
      [
       "Full set 24 to 30 · 7pcs (14L to 26L)",
@@ -335,7 +335,7 @@
   "cat": "cookware",
   "name": "🖤 TC 14pc non-stick cookware set",
   "detail": "5 non-stick casseroles 20 to 30cm with glass lids, 26cm frying pan, 2 cooking spoons and a sponge. Boxed",
-  "price": 6790,
+  "price": 7290,
   "unit": "14pc set",
   "added": "2026-11-20",
   "sub": "Non-stick & granite sets"
@@ -1951,7 +1951,7 @@
   "cat": "pressure",
   "name": "⚡ Ramtons RM/582 6L Instant Cook",
   "detail": "6 litres, 12 cooking settings, 1-year Ramtons warranty.",
-  "price": 8990,
+  "price": 9490,
   "unit": "1 pc",
   "added": "2026-11-18",
   "sub": "Electric pressure cookers"
@@ -3143,7 +3143,7 @@
   "cat": "dispensers",
   "name": "❄️ Sonar A7C hot, cold & normal",
   "detail": "Standing, 3 taps, white, electric cooling, storage cabinet.",
-  "price": 4290,
+  "price": 4590,
   "unit": "1 pc",
   "added": "2026-11-18",
   "sub": "Standing & table top dispensers"
@@ -3153,7 +3153,7 @@
   "cat": "dispensers",
   "name": "❄️ Sonar B7C hot, cold & normal",
   "detail": "Standing, 3 taps, black and gold, electric cooling, storage cabinet.",
-  "price": 4290,
+  "price": 4590,
   "unit": "1 pc",
   "added": "2026-11-18",
   "sub": "Standing & table top dispensers"
@@ -10647,7 +10647,7 @@
   "cat": "cutlery",
   "name": "🥄 Plain stainless serving spoons",
   "detail": "Short stainless steel serving spoons with a hanging hole. A heavy-gauge mirror finish, or B light satin finish in its own bag. For rice, githeri, stews and hotels. Any 4 plain serving spoons KES 690",
-  "price": 290,
+  "price": 190,
   "unit": "1 pc",
   "added": "2026-11-23",
   "opts": [
@@ -11834,7 +11834,7 @@
    "Blue": "sweeper-carpet-1",
    "Pink": "sweeper-carpet-2"
   },
-  "sub": "Cleaning"
+  "sub": "Cleaning supplies"
  },
  {
   "id": "bottle-sport",
@@ -16406,7 +16406,7 @@
     "v": [
      [
       "3x6 ft, 6 inch",
-      4290
+      4590
      ],
      [
       "3½x6 ft, 6 inch",
@@ -16466,13 +16466,13 @@
      ],
      [
       "6x6 ft, 10 inch",
-      11390
+      11990
      ]
     ]
    }
   ],
   "cat": "bedding",
-  "price": 4290,
+  "price": 4590,
   "unit": "1 mattress",
   "added": "2026-11-29",
   "nosale": true,
@@ -16540,7 +16540,7 @@
      ],
      [
       "6x6 ft, 12 inch",
-      13590
+      13990
      ]
     ]
    }
@@ -16562,7 +16562,7 @@
     "v": [
      [
       "3½x6 ft, 8 inch",
-      8290
+      8990
      ],
      [
       "4x6 ft, 8 inch",
@@ -16620,7 +16620,7 @@
    }
   ],
   "cat": "bedding",
-  "price": 8290,
+  "price": 8990,
   "unit": "1 mattress",
   "added": "2026-11-29",
   "nosale": true,
