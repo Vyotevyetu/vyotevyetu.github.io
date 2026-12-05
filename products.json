@@ -12127,20 +12127,64 @@
   "id": "pump-manual",
   "cat": "dispensers",
   "name": "💧 Manual water pump for 18–20L bottles",
-  "detail": "Hand-press drinking water pump that fits standard 18.9L and 20L water bottles. No electricity or batteries, with a dust cap on the spout. Any 2 water pumps (manual + electric) KES 1,290",
+  "detail": "Hand-press drinking water pump that fits standard 18.9L and 20L water bottles. No electricity or batteries, comes with extension tubes and a dust cap on the spout. About 9.5 x 20cm. Any 2 water pumps (manual + electric) KES 1,290",
   "price": 650,
   "unit": "1 pc",
   "added": "2026-11-26",
+  "imgs": [
+   "pump-manual-g1",
+   "pump-manual-g2",
+   "pump-manual-g3",
+   "pump-manual-g4"
+  ],
   "sub": "Bottle water pumps"
  },
  {
   "id": "pump-electric",
   "cat": "dispensers",
-  "name": "🔋 Rechargeable electric water pump",
-  "detail": "One-touch automatic water pump for 18.9L and 20L bottles. USB rechargeable, stainless steel spout, food-grade silicone tube, pumps several bottles per charge. Any 2 water pumps (manual + electric) KES 1,290",
+  "name": "🔋 Rechargeable electric water pump, classic or premium",
+  "detail": "One-touch automatic water pump for 18.9L and 20L bottles and most jerricans. USB rechargeable (premium uses Type-C), steel spout, food-grade silicone tube, pumps several bottles per charge. Classic KES 790, premium with chrome fold-out spout and 3 timed-pour buttons KES 890 (about 13 x 14cm). White or black. Any 2 water pumps (manual + electric) KES 1,290",
   "price": 790,
   "unit": "1 pc",
   "added": "2026-11-26",
+  "opts": [
+   {
+    "n": "Style",
+    "v": [
+     [
+      "Classic (white or black)",
+      790
+     ],
+     [
+      "Premium chrome spout (white or black)",
+      890
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Classic (white or black)": "pump-electric-1",
+   "Premium chrome spout (white or black)": "pump-electric-2"
+  },
+  "imgs": [
+   "pump-electric-g1",
+   "pump-electric-g2",
+   "pump-electric-g3",
+   "pump-electric-g4",
+   "pump-electric-g5",
+   "pump-electric-g6"
+  ],
   "sub": "Bottle water pumps"
  },
  {
@@ -18665,6 +18709,9 @@
    "White": "tv-stand-mexico-2",
    "Black": "tv-stand-mexico-3"
   },
+  "imgs": [
+   "tv-stand-mexico-g1"
+  ],
   "sub": "TV stands"
  },
  {
@@ -19331,6 +19378,16 @@
     ]
    }
   ],
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-floating",
+  "cat": "furniture",
+  "name": "☕ Executive floating laminated coffee table, oak & white",
+  "price": 6490,
+  "unit": "1 pc",
+  "added": "2026-12-05",
+  "detail": "Modern Z-shaped coffee table in warm oak laminate with a white open shelf that seems to float under the top. Space for books, plants and décor. Ask for dimensions. Delivery charged by distance",
   "sub": "Coffee tables"
  },
  {
