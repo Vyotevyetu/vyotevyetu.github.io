@@ -16232,6 +16232,89 @@
   "sub": "Carpets & rugs"
  },
  {
+  "id": "carpet-5x8-c3",
+  "cat": "mats",
+  "name": "🛋️ Heavy 3D carpet, 5 x 8 ft, collection 3 (16 designs)",
+  "price": 3990,
+  "unit": "1 pc",
+  "added": "2026-12-05",
+  "detail": "Heavy, soft 3D carpet, 5 x 8 feet (about 150 x 240cm), thick plush pile for a comfortable feel underfoot. For the sitting room, bedroom or office. 16 designs: 1 Blue & cream medallion, 2 Brown marble, Greek key, 3 Grey with gold veins, 4 Grey octagon frame, 5 Brown with white square border, 6 Grey & gold distressed frame, 7 Cream lattice, black medallion, 8 Grey with gold rings, 9 Black & gold lattice, Greek key, 10 Pink marble, dark lattice border, 11 Beige & white lattice, 12 Beige floral medallion, 13 Blue & grey triangles, gold lines, 14 Blue & yellow splash, 15 Charcoal & grey, gold lines, 16 Teal with gold birds",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "1 Blue & cream medallion"
+     ],
+     [
+      "2 Brown marble, Greek key"
+     ],
+     [
+      "3 Grey with gold veins"
+     ],
+     [
+      "4 Grey octagon frame"
+     ],
+     [
+      "5 Brown with white square border"
+     ],
+     [
+      "6 Grey & gold distressed frame"
+     ],
+     [
+      "7 Cream lattice, black medallion"
+     ],
+     [
+      "8 Grey with gold rings"
+     ],
+     [
+      "9 Black & gold lattice, Greek key"
+     ],
+     [
+      "10 Pink marble, dark lattice border"
+     ],
+     [
+      "11 Beige & white lattice"
+     ],
+     [
+      "12 Beige floral medallion"
+     ],
+     [
+      "13 Blue & grey triangles, gold lines"
+     ],
+     [
+      "14 Blue & yellow splash"
+     ],
+     [
+      "15 Charcoal & grey, gold lines"
+     ],
+     [
+      "16 Teal with gold birds"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "1 Blue & cream medallion": "carpet-5x8-c3-1",
+   "2 Brown marble, Greek key": "carpet-5x8-c3-2",
+   "3 Grey with gold veins": "carpet-5x8-c3-3",
+   "4 Grey octagon frame": "carpet-5x8-c3-4",
+   "5 Brown with white square border": "carpet-5x8-c3-5",
+   "6 Grey & gold distressed frame": "carpet-5x8-c3-6",
+   "7 Cream lattice, black medallion": "carpet-5x8-c3-7",
+   "8 Grey with gold rings": "carpet-5x8-c3-8",
+   "9 Black & gold lattice, Greek key": "carpet-5x8-c3-9",
+   "10 Pink marble, dark lattice border": "carpet-5x8-c3-10",
+   "11 Beige & white lattice": "carpet-5x8-c3-11",
+   "12 Beige floral medallion": "carpet-5x8-c3-12",
+   "13 Blue & grey triangles, gold lines": "carpet-5x8-c3-13",
+   "14 Blue & yellow splash": "carpet-5x8-c3-14",
+   "15 Charcoal & grey, gold lines": "carpet-5x8-c3-15",
+   "16 Teal with gold birds": "carpet-5x8-c3-16"
+  },
+  "sub": "Carpets & rugs"
+ },
+ {
   "id": "spare-steam-valve-electric",
   "cat": "pressure",
   "name": "⚙️ Steam release valve (pressure limit valve) for electric pressure cookers",
