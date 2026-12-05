@@ -3846,6 +3846,36 @@
   "sub": "Duffle bags"
  },
  {
+  "id": "bag-docs-3layer",
+  "cat": "luggage",
+  "name": "🗂️ 3-layer document storage bag with lock, 37 x 27 x 10.5cm",
+  "price": 1690,
+  "imgs": [
+   "bag-docs-3layer-g1"
+  ],
+  "detail": "Oxford fabric organiser for certificates, title deeds, passports, cards and A4 files. Three layers with passport pockets, card and pen slots, a combination lock and a carry handle. Water resistant, slides over a suitcase handle. Black or grey",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-05",
+  "unit": "1 pc",
+  "vi": {
+   "Black": "bag-docs-3layer-1",
+   "Grey": "bag-docs-3layer-2"
+  },
+  "sub": "Document & travel organisers"
+ },
+ {
   "id": "bear-mug",
   "cat": "mugs",
   "name": "Bear lid glass mug",
@@ -6825,12 +6855,34 @@
  {
   "id": "mosquito-lamp",
   "cat": "home",
-  "name": "Mosquito killer lamp",
-  "detail": "14 cm, one room. 2 for KES 1,750",
+  "name": "🦟 USB mosquito killer lamps: electric shock or suction fan",
+  "detail": "A: Electric shock lamp, about 14cm: violet light draws mosquitoes and the grid zaps them silently. USB powered, with a hanging strap, for bedroom, kitchen, office or camping. KES 950, 2 for KES 1,750. B: Suction fan trap, black: violet LED attracts mosquitoes and a strong fan sucks them into an escape-proof box. No zapping noise, USB powered. KES 1,590",
   "price": 950,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Storage & organisers"
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Electric shock lamp, USB hanging",
+      950
+     ],
+     [
+      "Suction fan trap, USB (black)",
+      1590
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Electric shock lamp, USB hanging": "mosquito-lamp-1",
+   "Suction fan trap, USB (black)": "mosquito-lamp-2"
+  },
+  "imgs": [
+   "mosquito-lamp-g1"
+  ],
+  "sub": "Mosquito killers"
  },
  {
   "id": "bag-storage-houndstooth",
@@ -18688,6 +18740,42 @@
   "sub": "Shoe racks"
  },
  {
+  "id": "shoe-rack-wood-arch",
+  "cat": "storage",
+  "name": "👟 Wooden shoe rack with white steel frame, 4 or 5 layers",
+  "price": 2690,
+  "detail": "Wood-grain shelves on a white arched steel frame. 4 layers KES 2,690, 5 layers KES 3,190. Brown or white shelves",
+  "opts": [
+   {
+    "n": "Layers",
+    "v": [
+     [
+      "4 layers",
+      2690
+     ],
+     [
+      "5 layers",
+      3190
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Brown"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-05",
+  "unit": "1 pc",
+  "sub": "Shoe racks"
+ },
+ {
   "id": "baby-feeding-silicone",
   "cat": "kitchen",
   "name": "👶 6pc silicone baby feeding set",
@@ -19546,6 +19634,45 @@
   "sub": "Flower & décor shelves"
  },
  {
+  "id": "camp-balcony-2",
+  "cat": "furniture",
+  "name": "🪑 2-seater metal outdoor & balcony set, glass table",
+  "price": 13990,
+  "detail": "All-metal bistro set: round textured-glass table and 2 woven-back stacking armchairs in brown. For balconies, gardens, verandas and cafés. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-05",
+  "unit": "1 pc",
+  "sub": "Outdoor & camping"
+ },
+ {
+  "id": "tv-coffee-quilted-set",
+  "cat": "furniture",
+  "name": "📺 Executive imported TV stand & coffee table, quilted white with marble glass",
+  "price": 16490,
+  "detail": "Glossy cream-white imported set with quilted drawer fronts, gold trim and handles, and marble-pattern glass tops. TV stand KES 16,490, coffee table KES 16,490, or both for KES 31,990. Ask for dimensions. Delivery charged by distance",
+  "opts": [
+   {
+    "n": "Choice",
+    "v": [
+     [
+      "TV stand + coffee table set",
+      31990
+     ],
+     [
+      "TV stand only",
+      16490
+     ],
+     [
+      "Coffee table only",
+      16490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-05",
+  "unit": "1 pc",
+  "sub": "TV stands"
+ },
+ {
   "id": "toothpaste-gm",
   "cat": "bathroom",
   "name": "🪥 Good Morning toothpaste dispenser & toothbrush holder",
@@ -19944,5 +20071,15 @@
   ],
   "added": "2026-12-04",
   "sub": "Chopping boards"
+ },
+ {
+  "id": "fruit-rack-fr03",
+  "cat": "kitchen",
+  "name": "🍌 Nunix FR03 3-tier fruit & vegetable rack, 47.5cm",
+  "price": 1990,
+  "detail": "Strong dark grey metal basket rack with 3 tiers and a wooden carry handle, 47.5 x 33 x 17.5cm. For fruit, vegetables, onions and potatoes on the counter",
+  "added": "2026-12-05",
+  "unit": "1 pc",
+  "sub": "Dish racks & kitchen racks"
  }
 ]
