@@ -24,9 +24,10 @@
   "cat": "cookware",
   "name": "🍲 Marwa 30pc stainless cookware set",
   "detail": "7 stainless sufurias 16 to 28cm with glass lids, frying pan with lid, steamer/colander, egg boiler, cooking utensils, knife set with block. Induction base: gas, charcoal jiko, firewood and induction. Boxed",
-  "price": 10490,
+  "price": 9990,
   "unit": "30pc set",
   "added": "2026-11-20",
+  "nosale": true,
   "sub": "Stainless steel cookware"
  },
  {
@@ -18945,16 +18946,6 @@
   "imgs": [
    "tv-stand-mexico-g1"
   ],
-  "sub": "TV stands"
- },
- {
-  "id": "tv-stand-led-shelves",
-  "cat": "furniture",
-  "name": "📺 Executive TV stand with LED shelves & cabinet",
-  "price": 5990,
-  "unit": "1 pc",
-  "detail": "Imported black TV stand with four open shelves lit by warm LED strips, plus a white single-door cabinet with a gold knob. Ask for dimensions. Delivery charged by distance",
-  "added": "2026-12-04",
   "sub": "TV stands"
  },
  {
