@@ -20072,5 +20072,122 @@
   "added": "2026-12-05",
   "unit": "1 pc",
   "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "lug-pilot-cabin",
+  "cat": "luggage",
+  "name": "🧳 Pilot case cabin trolley bag, navy blue",
+  "price": 7490,
+  "unit": "1 pc",
+  "detail": "Soft-shell navy blue and black pilot case, cabin size for hand luggage and business trips. Telescopic aluminium handle, 360° spinner wheels, a large zipped front pocket for laptop and documents, side combination lock and top and side carry handles",
+  "added": "2026-12-06",
+  "sub": "Single suitcases"
+ },
+ {
+  "id": "lock-cable-combo",
+  "cat": "home",
+  "name": "🔐 3-digit combination cable lock for doors, windows & fridges",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Keyless safety lock with a 3-digit code and a strong braided steel cable. Sticks on with strong adhesive pads, no drilling. Use it on fridges, cabinets, drawers, sliding windows and doors to keep kids and others out. White or black. Any 2 locks KES 2,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-06",
+  "vi": {
+   "White": "lock-cable-combo-1"
+  },
+  "sub": "Locks & security"
+ },
+ {
+  "id": "bath-caddy-alu3",
+  "cat": "bathroom",
+  "name": "🚿 3-tier hanging shower caddy, space aluminium",
+  "price": 2990,
+  "unit": "1 pc",
+  "detail": "Rust-proof space aluminium caddy that hangs over the shower head pipe, with a gear-shaped grip cover so it stays steady. 2 deep baskets for shampoo and bottles, a soap dish and 2 hooks for sponges and loofahs. No drilling. Will not rust in a humid bathroom",
+  "vids": [
+   "bath-caddy-alu3"
+  ],
+  "imgs": [
+   "bath-caddy-alu3-g1"
+  ],
+  "added": "2026-12-06",
+  "sub": "Shower caddies & organisers"
+ },
+ {
+  "id": "grillpan-dessini",
+  "cat": "cookers",
+  "name": "🍗 Dessini double-sided grill pan, 36cm or 40cm",
+  "price": 2990,
+  "unit": "1 pc",
+  "detail": "Die-cast aluminium double pan with non-stick coating: a grill side and a flat frying side. Silicone seal and magnetic lock trap heat and steam like a pressure pan, so chicken, fish, meat and chapati cook fast with little oil. Flip to cook both sides. Works on gas and electric stoves",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "36cm",
+      2990
+     ],
+     [
+      "40cm",
+      3290
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-06",
+  "sub": "Charcoal grills & grill pans"
+ },
+ {
+  "id": "egg-box-24",
+  "cat": "storage",
+  "name": "🥚 24-egg stackable storage box with lid",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Clear stackable egg box for the fridge or counter, holds 24 eggs in separate cups so they do not roll or crack. Snap-on lid with a slide vent label to note the date, side clips for stacking. 30.5 x 21.5 x 8.5cm. Grey or amber. Any 2 boxes KES 2,690",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Amber"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "egg-box-24-g1"
+  ],
+  "added": "2026-12-06",
+  "vi": {
+   "Grey": "egg-box-24-1",
+   "Amber": "egg-box-24-2"
+  },
+  "sub": "Storage jars & containers"
+ },
+ {
+  "id": "canister-ceramic-3",
+  "cat": "storage",
+  "name": "☕ Ceramic tea, coffee & sugar canister jars, set of 3 with bamboo tray",
+  "price": 2290,
+  "unit": "3pc set",
+  "detail": "White ceramic jars labelled SUGAR, TEA and COFFEE with airtight bamboo lids, on a matching wooden tray with handles. Keeps tea leaves, coffee and sugar fresh and dry, and looks great on a kitchen counter. A lovely housewarming gift",
+  "added": "2026-12-06",
+  "sub": "Storage jars & containers"
  }
 ]
