@@ -20318,5 +20318,58 @@
   ],
   "added": "2026-12-06",
   "sub": "Soap & lotion dispensers"
+ },
+ {
+  "id": "knife-set-wave6",
+  "cat": "cutlery",
+  "name": "🔪 6pc black wave non-stick knife gift set",
+  "price": 1490,
+  "unit": "6pc set",
+  "detail": "Black non-stick coated knives with a corrugated wave pattern so food does not stick: chopper/cleaver, chef knife, slicing knife and paring knife, plus kitchen scissors and a peeler. Textured black handles with steel collars. In a gift box, great for Christmas and weddings. Any 2 sets KES 2,690",
+  "vids": [
+   "knife-set-wave6"
+  ],
+  "imgs": [
+   "knife-set-wave6-g1",
+   "knife-set-wave6-g2",
+   "knife-set-wave6-g3"
+  ],
+  "added": "2026-12-06",
+  "sub": "Kitchen & butcher knives"
+ },
+ {
+  "id": "gas-lighter-arc",
+  "cat": "cookers",
+  "name": "🔥 Rechargeable electric arc gas lighter, USB",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Flameless electric arc lighter with a long flexible neck, so hands stay far from the flame. No gas or fuel, charge with the USB cable included. Safety switch. Lights gas cookers, ovens, charcoal grills, candles and jikos. Pink, gold, silver or blue. Any 2 lighters KES 1,590",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Gold"
+     ],
+     [
+      "Silver"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-06",
+  "vi": {
+   "Pink": "gas-lighter-arc-1",
+   "Gold": "gas-lighter-arc-2",
+   "Silver": "gas-lighter-arc-3",
+   "Blue": "gas-lighter-arc-4"
+  },
+  "sub": "Gas pipes & accessories"
  }
 ]
