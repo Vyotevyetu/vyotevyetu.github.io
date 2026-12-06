@@ -20183,11 +20183,140 @@
  {
   "id": "canister-ceramic-3",
   "cat": "storage",
-  "name": "☕ Ceramic tea, coffee & sugar canister jars, set of 3 with bamboo tray",
+  "name": "☕ Ceramic tea, coffee & sugar canister jars, set of 3 with bamboo tray, white or black",
   "price": 2290,
   "unit": "3pc set",
-  "detail": "White ceramic jars labelled SUGAR, TEA and COFFEE with airtight bamboo lids, on a matching wooden tray with handles. Keeps tea leaves, coffee and sugar fresh and dry, and looks great on a kitchen counter. A lovely housewarming gift",
+  "detail": "Ceramic jars labelled SUGAR, TEA and COFFEE with airtight bamboo lids, on a matching wooden tray with handles. A white with black writing, B matte black with rose-gold writing. Keeps tea leaves, coffee and sugar fresh and dry, and looks great on a kitchen counter. A lovely housewarming gift",
+  "added": "2026-12-06",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White": "canister-ceramic-3-1",
+   "Black": "canister-ceramic-3-2"
+  },
+  "sub": "Storage jars & containers"
+ },
+ {
+  "id": "bottle-sport-316",
+  "cat": "flasks",
+  "name": "🥤 800ml 316 stainless sport thermos bottle with straw",
+  "price": 1350,
+  "unit": "1 pc",
+  "detail": "Double-wall 316 food-grade stainless steel vacuum bottle, 800ml. Keeps drinks hot or cold for hours. Flip-up straw lid with a lock button, carry loop and a soft wave silicone grip. For gym, school, office and travel. Cream & brown, black & orange, white & teal, grey & lime or army green. Any 2 bottles KES 2,490",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Cream & brown"
+     ],
+     [
+      "Black & orange"
+     ],
+     [
+      "White & teal"
+     ],
+     [
+      "Grey & lime"
+     ],
+     [
+      "Army green"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-06",
+  "sub": "Water bottles"
+ },
+ {
+  "id": "tumbler-lucky-750",
+  "cat": "flasks",
+  "name": "🥤 Lucky Supply Chain vacuum tumbler 750ml with handle & straw, SL-011",
+  "price": 1350,
+  "unit": "1 pc",
+  "detail": "Double-layer vacuum insulated steel tumbler, 750ml, with a big loop handle, a straw lid and a lid strap loop. Keeps coffee hot and juice cold for hours. Fits most car cup holders. White or black. Any 2 tumblers KES 2,490",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-06",
+  "vi": {
+   "White": "tumbler-lucky-750-1",
+   "Black": "tumbler-lucky-750-2"
+  },
+  "sub": "Tumblers & travel cups"
+ },
+ {
+  "id": "dish-rack-3tier-detach",
+  "cat": "kitchen",
+  "name": "🍽️ 3-tier detachable countertop dish rack with drip tray, black or gold",
+  "price": 3290,
+  "unit": "1 pc",
+  "detail": "Compact 3-tier dish rack that fits on the counter: plate rack on top, bowl tier in the middle and a cup and glass grid at the bottom over a drip tray with a drain spout. Side cutlery holder and hooks. Detachable, so the tiers can be used apart. A black carbon steel KES 3,290, B gold KES 3,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black",
+      3290
+     ],
+     [
+      "Gold",
+      3390
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-06",
+  "vi": {
+   "Black": "dish-rack-3tier-detach-1",
+   "Gold": "dish-rack-3tier-detach-2"
+  },
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "jar-honey-400",
+  "cat": "storage",
+  "name": "🍯 Beehive glass honey jar 400ml with dipper & lid",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Beehive-shaped glass jar, 400ml, with a matching glass lid topped with a little bird, and a glass honey dipper. For honey, syrup, jam or sugar. Pretty on the breakfast table and a sweet gift. Any 2 jars KES 1,790",
   "added": "2026-12-06",
   "sub": "Storage jars & containers"
+ },
+ {
+  "id": "disp-sunflower-500",
+  "cat": "bathroom",
+  "name": "🌻 Sunflower glass soap dispenser 500ml",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Thick, heavy glass soap dispenser shaped like a sunflower, 500ml, with a rust-free black pump. For hand wash, lotion, shower gel or dish soap. Refillable. 20cm tall, 7 x 3.5cm base. Smoky grey glass. Any 2 dispensers KES 1,590",
+  "imgs": [
+   "disp-sunflower-500-g1",
+   "disp-sunflower-500-g2"
+  ],
+  "added": "2026-12-06",
+  "sub": "Soap & lotion dispensers"
  }
 ]
