@@ -21618,5 +21618,279 @@
   ],
   "added": "2026-12-07",
   "sub": "Beds"
+ },
+ {
+  "id": "tricycle-kids",
+  "cat": "bikes",
+  "name": "🚲 Kids tricycles with basket",
+  "price": 3490,
+  "unit": "1 pc",
+  "detail": "Sturdy steel kids tricycles with front basket and rubber pedals, for ages about 2 to 5. A basic tricycle (pink, blue, red or green) KES 3,490. B executive with basket and back bin, blue KES 3,990. C executive with parent push handle and backrest, pink KES 4,490",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Basic tricycle with basket",
+      3490
+     ],
+     [
+      "Executive with basket & bin",
+      3990
+     ],
+     [
+      "Executive with push handle",
+      4490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "Basic tricycle with basket": "tricycle-kids-1",
+   "Executive with basket & bin": "tricycle-kids-2",
+   "Executive with push handle": "tricycle-kids-3"
+  },
+  "sub": "Tricycles"
+ },
+ {
+  "id": "bike-crossroad",
+  "cat": "bikes",
+  "name": "🚴 Cross Road kids & teen bicycles, 12\" to 26\"",
+  "price": 5990,
+  "unit": "1 pc",
+  "detail": "Assembled Cross Road bicycles with durable frames, smooth gears on the bigger sizes and trainer wheels on the small ones. Available in different colours. 12\" KES 5,990, 16\" KES 6,490, 20\" KES 6,590, 24\" and 26\" with gears KES 12,490",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "12\"",
+      5990
+     ],
+     [
+      "16\"",
+      6490
+     ],
+     [
+      "20\"",
+      6590
+     ],
+     [
+      "24\"",
+      12490
+     ],
+     [
+      "26\"",
+      12490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Kids bicycles"
+ },
+ {
+  "id": "bike-ladybird",
+  "cat": "bikes",
+  "name": "🐞 Cross Road Lady Bird girls bicycles, 12\" to 26\"",
+  "price": 6990,
+  "unit": "1 pc",
+  "detail": "Pretty girls bicycles with front basket, bell and chain guard, in pink, purple, red, blue and white. 12\" with trainer wheels (2-3 yrs) KES 6,990. 16\" with trainer wheels (4-7 yrs) KES 7,290. 20\" (7-12 yrs) KES 7,990. 26\" (13 yrs and above) KES 12,990",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "12\" with trainer wheels, 2-3 yrs",
+      6990
+     ],
+     [
+      "16\" with trainer wheels, 4-7 yrs",
+      7290
+     ],
+     [
+      "20\", 7-12 yrs",
+      7990
+     ],
+     [
+      "26\", 13 yrs+",
+      12990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Kids bicycles"
+ },
+ {
+  "id": "bike-flexi-mtb",
+  "cat": "bikes",
+  "name": "🚵 Flexi Bikes mountain bike, 24\" or 26\"",
+  "price": 14490,
+  "unit": "1 pc",
+  "detail": "Red and black mountain bike with front suspension, disc brakes, multi-speed gears and mudguards. For teens and adults, town rides and rough roads. 24\" KES 14,490 or 26\" KES 14,990",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "24\"",
+      14490
+     ],
+     [
+      "26\"",
+      14990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Mountain & fat bikes"
+ },
+ {
+  "id": "bike-fat",
+  "cat": "bikes",
+  "name": "🚵 Fat tyre bicycles, 20\" or 26\"",
+  "price": 19990,
+  "unit": "1 pc",
+  "detail": "Big fat-tyre bikes that ride over sand, mud and rough roads. A orange folding full-suspension fat bike with gears and disc brakes: 20\" KES 19,990, 26\" KES 29,990. B white and blue 20\" full-suspension fat bike KES 26,490. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Bike",
+    "v": [
+     [
+      "20\" orange folding (BNQMTB)",
+      19990
+     ],
+     [
+      "26\" orange folding (BNQMTB)",
+      29990
+     ],
+     [
+      "20\" white full suspension",
+      26490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "20\" orange folding (BNQMTB)": "bike-fat-1",
+   "26\" orange folding (BNQMTB)": "bike-fat-1",
+   "20\" white full suspension": "bike-fat-2"
+  },
+  "sub": "Mountain & fat bikes"
+ },
+ {
+  "id": "hoverboard-65",
+  "cat": "bikes",
+  "name": "🛹 6.5 inch self-balancing hoverboard with Bluetooth",
+  "price": 14990,
+  "unit": "1 pc",
+  "detail": "Self-balancing electric hoverboard with 6.5 inch wheels, LED lights and a Bluetooth speaker to play music while riding. Comes in cool graffiti prints. Charger included",
+  "added": "2026-12-07",
+  "sub": "Hoverboards"
+ },
+ {
+  "id": "fridge-samsung",
+  "cat": "microwaves",
+  "name": "🧊 Samsung no frost double door fridges, 226L to 393L",
+  "price": 62990,
+  "unit": "1 pc",
+  "detail": "Samsung top mount freezer fridges with no frost and a digital inverter compressor that saves power and runs quietly. Silver finish. 226L KES 62,990, 348L KES 93,990, 393L KES 96,990. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "226L",
+      62990
+     ],
+     [
+      "348L",
+      93990
+     ],
+     [
+      "393L",
+      96990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Fridges"
+ },
+ {
+  "id": "microwave-samsung",
+  "cat": "microwaves",
+  "name": "🍕 Samsung microwaves, 23L or 32L",
+  "price": 18990,
+  "unit": "1 pc",
+  "detail": "Samsung microwaves with a black glass front and 10 year warranty on the ceramic enamel cavity. 23L digital KES 18,990, 23L with grill (MW4000D) KES 22,490, 32L with grill KES 28,990",
+  "opts": [
+   {
+    "n": "Model",
+    "v": [
+     [
+      "23L digital",
+      18990
+     ],
+     [
+      "23L with grill",
+      22490
+     ],
+     [
+      "32L with grill",
+      28990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Microwaves with grill"
+ },
+ {
+  "id": "tv-stand-trolley-mobile",
+  "cat": "furniture",
+  "name": "📺 Mobile TV trolley stands on wheels, 32\" to 100\"",
+  "price": 13990,
+  "unit": "1 pc",
+  "detail": "Heavy-duty height-adjustable TV floor stands on lockable wheels, with a shelf for a decoder, laptop or speaker. For offices, schools, churches, events and homes. Model 1500 fits 32\"-75\" KES 13,990. GJ-1700 fits 32\"-75\" KES 14,990. AVA1500-60-P1 fits 32\"-75\" KES 15,990. GJ-1800 fits 60\"-100\" KES 19,490",
+  "opts": [
+   {
+    "n": "Model",
+    "v": [
+     [
+      "Model 1500, 32\"-75\"",
+      13990
+     ],
+     [
+      "GJ-1700, 32\"-75\"",
+      14990
+     ],
+     [
+      "AVA1500-60-P1, 32\"-75\"",
+      15990
+     ],
+     [
+      "GJ-1800, 60\"-100\"",
+      19490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-glass-bracket",
+  "cat": "furniture",
+  "name": "📺 3-tier black marble glass TV stand with wall bracket (TV1001)",
+  "price": 5990,
+  "unit": "1 pc",
+  "detail": "Tempered glass TV stand with a black marble-look top, 3 shelves for decoder and speakers, and a built-in TV mounting bracket so the TV stands above. Fits most flat TVs",
+  "added": "2026-12-07",
+  "sub": "TV stands"
  }
 ]
