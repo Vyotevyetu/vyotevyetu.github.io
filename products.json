@@ -2073,11 +2073,55 @@
  {
   "id": "glass-cooker",
   "cat": "cookers",
-  "name": "Glass top gas cooker",
-  "detail": "Ailyons, 2 burners, 3 designs",
-  "price": 2290,
+  "name": "🔥 2 burner glass top gas cookers, table top (Ailyons, ElectroMate, Rashnik)",
+  "detail": "Tempered glass table-top gas cookers with 2 burners and auto ignition. Easy to wipe clean and save gas. A Ailyons GS014-1 red flower, B Ailyons GS014-4 blue flower, C Ailyons GS014-5 yellow flower, D Ailyons GS015-1 silver leaf (offer), E ElectroMate GS002 dandelion, F ElectroMate GS004 red flower, G Rashnik RN-1500 green leaf. Gas pipe and regulator not included",
+  "price": 1990,
   "unit": "1 pc",
   "added": "2026-11-01",
+  "opts": [
+   {
+    "n": "Model",
+    "v": [
+     [
+      "Ailyons GS014-1 red flower",
+      2290
+     ],
+     [
+      "Ailyons GS014-4 blue flower",
+      2290
+     ],
+     [
+      "Ailyons GS014-5 yellow flower",
+      2290
+     ],
+     [
+      "Ailyons GS015-1 silver leaf",
+      1990
+     ],
+     [
+      "ElectroMate GS002 dandelion",
+      2190
+     ],
+     [
+      "ElectroMate GS004 red flower",
+      2190
+     ],
+     [
+      "Rashnik RN-1500 green leaf",
+      2290
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Ailyons GS014-1 red flower": "glass-cooker-1",
+   "Ailyons GS014-4 blue flower": "glass-cooker-2",
+   "Ailyons GS014-5 yellow flower": "glass-cooker-3",
+   "Ailyons GS015-1 silver leaf": "glass-cooker-4",
+   "ElectroMate GS002 dandelion": "glass-cooker-5",
+   "ElectroMate GS004 red flower": "glass-cooker-6",
+   "Rashnik RN-1500 green leaf": "glass-cooker-7"
+  },
   "sub": "Gas cookers"
  },
  {
@@ -20371,5 +20415,116 @@
    "Blue": "gas-lighter-arc-4"
   },
   "sub": "Gas pipes & accessories"
+ },
+ {
+  "id": "cooker-steel-gs017",
+  "cat": "cookers",
+  "name": "🔥 Ailyons GS017 stainless steel 2 burner gas cooker",
+  "price": 1790,
+  "unit": "1 pc",
+  "detail": "Table-top 2 burner gas cooker with a stainless steel body and strong pan supports. Simple, tough and easy to clean, great for students, bedsitters and small kitchens. Silver or blue metallic. Gas pipe and regulator not included",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Silver"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Silver": "cooker-steel-gs017-1",
+   "Blue": "cooker-steel-gs017-2"
+  },
+  "added": "2026-12-07",
+  "sub": "Gas cookers"
+ },
+ {
+  "id": "hotplate-electric",
+  "cat": "cookers",
+  "name": "⚡ Electric hot plate cooker, single or double",
+  "price": 1350,
+  "unit": "1 pc",
+  "detail": "Cast iron electric hot plates with a temperature knob and power light. Heats fast, no gas needed, cooks with any sufuria or pan. A single plate (0-002) KES 1,350, B double plate (0-004) KES 1,990 to cook 2 dishes at once",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Single plate (0-002)",
+      1350
+     ],
+     [
+      "Double plate (0-004)",
+      1990
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Single plate (0-002)": "hotplate-electric-1",
+   "Double plate (0-004)": "hotplate-electric-2"
+  },
+  "added": "2026-12-07",
+  "sub": "Electric hot plates"
+ },
+ {
+  "id": "wd-afk8849",
+  "cat": "dispensers",
+  "name": "🎵 Ailyons AFK-8849 tea bar dispenser with Bluetooth music",
+  "price": 10490,
+  "unit": "1 pc",
+  "detail": "Smart black tea bar water dispenser with a built-in Bluetooth speaker, LED display with temperature presets, an electric kettle and a glass coffee pot on top, and storage cabinet below. Hot & normal KES 10,490 or hot & cold KES 11,490",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Hot & normal",
+      10490
+     ],
+     [
+      "Hot & cold",
+      11490
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "wd-afk8849-g1"
+  ],
+  "added": "2026-12-07",
+  "sub": "Standing & table top dispensers"
+ },
+ {
+  "id": "blender-vitron-vb202",
+  "cat": "blenders",
+  "name": "🥤 Vitron VB-202 Homeluxe heavy-duty blender 2L, 800W",
+  "price": 2990,
+  "unit": "1 pc",
+  "detail": "Commercial-style 2 litre blender, 800W, 26,000 rpm with serrated 6-blade, speed knob and pulse switches. Comes with a dry grinder cup and a tamper stick. Crushes ice, smoothies, juice and nuts. Lake blue or navy blue",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Lake blue"
+     ],
+     [
+      "Navy blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Lake blue": "blender-vitron-vb202-1",
+   "Navy blue": "blender-vitron-vb202-2"
+  },
+  "added": "2026-12-07",
+  "sub": "Blenders & grinders"
  }
 ]
