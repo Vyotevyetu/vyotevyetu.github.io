@@ -21186,5 +21186,333 @@
   "detail": "White standing water dispenser with hot, cold and normal taps, child-safe hot tap, drip tray and storage cabinet below. Fits 18.9 or 20 litre bottles",
   "added": "2026-12-07",
   "sub": "Standing & table top dispensers"
+ },
+ {
+  "id": "mirror-oval-40x60",
+  "cat": "bathroom",
+  "name": "🪞 Executive oval vanity wall mirror 40 x 60cm",
+  "price": 4290,
+  "unit": "1 pc",
+  "detail": "Frameless-look oval wall mirror, 40cm wide and 60cm tall, with a thin metal rim. For bathrooms, dressing areas and hallways. Easy to wall mount",
+  "added": "2026-12-07",
+  "sub": "Mirrors"
+ },
+ {
+  "id": "washer-midea-topload",
+  "cat": "microwaves",
+  "name": "🧺 Midea top load fully automatic washing machine, 9kg to 16kg",
+  "price": 33990,
+  "unit": "1 pc",
+  "detail": "Midea fully automatic top loaders with HealthGuard drum clean, one-touch smart wash, turbo wash and power-off restart. Just load, add soap and press start. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "9kg",
+      33990
+     ],
+     [
+      "11kg",
+      41990
+     ],
+     [
+      "14kg",
+      47990
+     ],
+     [
+      "16kg",
+      59990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-midea-twintub",
+  "cat": "microwaves",
+  "name": "🧺 Midea twin tub washing machine, 10kg to 14kg",
+  "price": 25990,
+  "unit": "1 pc",
+  "detail": "Midea Deep Clean semi-automatic twin tub: wash in one tub, spin dry in the other. Saves water and power, with a lint filter and clear lids. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "10kg",
+      25990
+     ],
+     [
+      "12kg",
+      30990
+     ],
+     [
+      "14kg",
+      32990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-lg-topload",
+  "cat": "microwaves",
+  "name": "🧺 LG fully automatic top load washing machine, 12kg or 14kg",
+  "price": 69990,
+  "unit": "1 pc",
+  "detail": "LG fully automatic top loader in dark silver, with digital controls and big drum for family laundry, duvets and curtains. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "12kg",
+      69990
+     ],
+     [
+      "14kg",
+      73990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "fridge-lg-234",
+  "cat": "microwaves",
+  "name": "🧊 LG 234L no frost double door fridge, silver",
+  "price": 58990,
+  "unit": "1 pc",
+  "detail": "LG 234 litre no frost refrigerator with top mounted freezer, silver finish. Right size for a family kitchen. No defrosting needed. Delivery quoted per item",
+  "added": "2026-12-07",
+  "sub": "Fridges"
+ },
+ {
+  "id": "microwave-midea-builtin",
+  "cat": "microwaves",
+  "name": "🍕 Midea 25L 900W built-in microwave with grill",
+  "price": 25990,
+  "unit": "1 pc",
+  "detail": "2-in-1 built-in microwave oven with grill, 25 litres, 900W, black glass front with a control dial. Fits into kitchen cabinets for a clean modern look. Stainless (AG925BVE-SS) or black (AG925BVE-BK)",
+  "opts": [
+   {
+    "n": "Finish",
+    "v": [
+     [
+      "Stainless (AG925BVE-SS)"
+     ],
+     [
+      "Black (AG925BVE-BK)"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Built-in microwaves"
+ },
+ {
+  "id": "hood-midea",
+  "cat": "cookers",
+  "name": "💨 Midea built-in cooker hood, 60cm or 90cm",
+  "price": 10990,
+  "unit": "1 pc",
+  "detail": "Black slim built-in kitchen extractor hood with grease filter and 2 lights, removes smoke and cooking smells. 60cm (MH60F49EM21BB-BS) or 90cm (MH90F49EM2488-BS)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "60cm (MH60F49EM21BB-BS)",
+      10990
+     ],
+     [
+      "90cm (MH90F49EM2488-BS)",
+      15490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Built-in hobs & hoods"
+ },
+ {
+  "id": "hob-midea",
+  "cat": "cookers",
+  "name": "🔥 Midea built-in glass gas hob, 60cm or 90cm",
+  "price": 20990,
+  "unit": "1 pc",
+  "detail": "Black tempered glass built-in gas hob with cast iron pan supports and metal knobs. A 60cm with 4 burners KES 20,990. B 90cm with 5 burners including a big wok burner (MG90GQ095AL1B-BS) KES 27,490. Gas pipe and regulator not included",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "60cm 4 burner",
+      20990
+     ],
+     [
+      "90cm 5 burner (MG90GQ095AL1B-BS)",
+      27490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "60cm 4 burner": "hob-midea-1",
+   "90cm 5 burner (MG90GQ095AL1B-BS)": "hob-midea-2"
+  },
+  "sub": "Built-in hobs & hoods"
+ },
+ {
+  "id": "bed-bubble",
+  "cat": "furniture",
+  "name": "🛏️ Executive modern bubble bed, upholstered",
+  "price": 25990,
+  "unit": "1 bed",
+  "detail": "Soft upholstered bed with a deep bubble-roll frame and tall padded headboard, plywood base. Available in different colours, ask for the colour you want. Mattress not included. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "4x6",
+      25990
+     ],
+     [
+      "5x6",
+      26990
+     ],
+     [
+      "6x6",
+      28990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Beds"
+ },
+ {
+  "id": "bed-chester",
+  "cat": "furniture",
+  "name": "🛏️ Executive chester bed, fully covered",
+  "price": 19490,
+  "unit": "1 bed",
+  "detail": "Fully upholstered white chester bed with a pleated headboard and footboard trimmed with gold lines, plywood base. Mattress not included. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "4x6",
+      19490
+     ],
+     [
+      "5x6",
+      21990
+     ],
+     [
+      "6x6",
+      24490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Beds"
+ },
+ {
+  "id": "bed-mocket",
+  "cat": "furniture",
+  "name": "🛏️ Executive mocket bed with buttoned headboard",
+  "price": 14490,
+  "unit": "1 bed",
+  "detail": "Wooden bed frame in white or black with a tufted buttoned headboard and padded footboard, plywood base. Mattress not included. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "4x6",
+      14490
+     ],
+     [
+      "5x6",
+      16990
+     ],
+     [
+      "6x6",
+      17990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Beds"
+ },
+ {
+  "id": "bed-wooden",
+  "cat": "furniture",
+  "name": "🛏️ Pure wooden complete bed with slats",
+  "price": 5490,
+  "unit": "1 bed",
+  "detail": "Solid wooden bed with a slatted headboard and wooden slats, strong and simple. Mattress not included. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "3x6",
+      5490
+     ],
+     [
+      "3½x6",
+      5990
+     ],
+     [
+      "4x6",
+      6990
+     ],
+     [
+      "5x6",
+      8790
+     ],
+     [
+      "6x6",
+      9990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Beds"
+ },
+ {
+  "id": "bed-kids-car",
+  "cat": "furniture",
+  "name": "🚗 Kids race car bed 3x6",
+  "price": 12990,
+  "unit": "1 bed",
+  "detail": "Fun turquoise race car bed for boys and girls, with smiling face, number 11, side wheels and wooden slats. Size 3x6 ft. Mattress not included. Delivery quoted per item",
+  "added": "2026-12-07",
+  "sub": "Beds"
+ },
+ {
+  "id": "bed-double-decker",
+  "cat": "furniture",
+  "name": "🛏️ Hardwood double decker bed, 3½x6 top & 4x6 bottom",
+  "price": 16990,
+  "unit": "1 bed",
+  "detail": "Strong hardwood bunk bed with a 3½x6 ft top bed, a wider 4x6 ft bottom bed, guard rails and a built-in ladder. Great for kids rooms and hostels. Mattresses not included. Delivery quoted per item",
+  "added": "2026-12-07",
+  "sub": "Beds"
  }
 ]
