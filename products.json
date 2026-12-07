@@ -21514,5 +21514,109 @@
   "detail": "Strong hardwood bunk bed with a 3½x6 ft top bed, a wider 4x6 ft bottom bed, guard rails and a built-in ladder. Great for kids rooms and hostels. Mattresses not included. Delivery quoted per item",
   "added": "2026-12-07",
   "sub": "Beds"
+ },
+ {
+  "id": "tumbler-40oz-quencher",
+  "cat": "flasks",
+  "name": "🥤 40oz 1200ml quencher tumbler with handle & straw, flower or marble print",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Big 1200ml (40oz) double-wall vacuum tumbler with handle, 3-way lid and straw, keeps drinks cold or hot for hours and fits most car cup holders. A flower prints in pink, black, lilac, white and blue. B marble prints in grey, white, purple, blue and navy. Any 2 tumblers KES 3,690",
+  "opts": [
+   {
+    "n": "Print",
+    "v": [
+     [
+      "Flower print"
+     ],
+     [
+      "Marble print"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "tumbler-40oz-quencher-g1",
+   "tumbler-40oz-quencher-g2",
+   "tumbler-40oz-quencher-g3",
+   "tumbler-40oz-quencher-g4",
+   "tumbler-40oz-quencher-g5"
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "Flower print": "tumbler-40oz-quencher-1",
+   "Marble print": "tumbler-40oz-quencher-2"
+  },
+  "sub": "Tumblers & travel cups"
+ },
+ {
+  "id": "tumbler-40oz-monster",
+  "cat": "flasks",
+  "name": "🥤 40oz 1200ml cute monster print tumbler with handle & straw, gift box",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "1200ml (40oz) double-wall vacuum tumbler with a colourful cute monster print, lilac handle, straw lid and its own printed gift box. A fun gift for teens and collectors. Any 2 tumblers KES 3,690",
+  "added": "2026-12-07",
+  "sub": "Tumblers & travel cups"
+ },
+ {
+  "id": "mug-transit-470",
+  "cat": "flasks",
+  "name": "☕ 470ml slim transit travel mug, leakproof",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Light slim stainless travel mug, 470ml, with a leakproof screw lid. Keeps coffee and tea hot on the way to work. Navy, sage green, pink, lavender, black or blush. Any 2 mugs KES 2,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Navy"
+     ],
+     [
+      "Sage green"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Lavender"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Blush"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Tea flasks"
+ },
+ {
+  "id": "bed-kids-princess",
+  "cat": "furniture",
+  "name": "👑 Kids princess bed 3x6, pink & white",
+  "price": 11490,
+  "unit": "1 bed",
+  "detail": "Pink and white girls bed with princess prints, wooden slats, size 3x6 ft. A without side rail and drawer KES 11,490. B with safety side rail and pull-out underbed drawer KES 14,990. Mattress not included. Delivery quoted per item",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Plain (no rail, no drawer)",
+      11490
+     ],
+     [
+      "With side rail & underbed drawer",
+      14990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Beds"
  }
 ]
