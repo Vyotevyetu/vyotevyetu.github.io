@@ -20744,5 +20744,138 @@
   ],
   "added": "2026-12-07",
   "sub": "Waterproof shoe covers"
+ },
+ {
+  "id": "cookset-uakeen",
+  "name": "✨ Uakeen hammered tri-ply stainless cookware set, silver 9pc or gold 8pc",
+  "price": 14990,
+  "unit": "1 set",
+  "detail": "Premium tri-ply stainless steel with a hammered mirror finish and a honeycomb non-stick inside. Heavy, even heating, works on gas, electric, ceramic and induction. A silver 9pc (VK56): 24cm casserole 4.5L, 28cm casserole 7L, 32cm wok 5.4L, 22cm pizza pan 0.6L, 28cm deep fry pan 3.8L, with steel and glass lids. B gold 8pc (VK99): 18cm saucepan 2L, 24cm casserole 4.5L, 28cm casserole 7L, 28cm deep fry pan 3.8L, with glass lids. A showpiece Christmas or wedding gift",
+  "opts": [
+   {
+    "n": "Set",
+    "v": [
+     [
+      "Silver 9pc (VK56)"
+     ],
+     [
+      "Gold 8pc (VK99)"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "cookset-uakeen",
+   "cookset-uakeen-2"
+  ],
+  "imgs": [
+   "cookset-uakeen-g1"
+  ],
+  "cat": "cookware",
+  "added": "2026-12-07",
+  "vi": {
+   "Silver 9pc (VK56)": "cookset-uakeen-1",
+   "Gold 8pc (VK99)": "cookset-uakeen-2"
+  },
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "cookset-kettle-wood12",
+  "name": "🫖 12pc stainless cookware set with whistling kettle, wood-look handles",
+  "price": 4490,
+  "unit": "1 set",
+  "detail": "Stainless steel pots and saucepan with glass lids, a frying pan with lid and a whistling kettle, all with brown wood-look handles that stay cool. A complete starter kitchen set for a new home",
+  "cat": "cookware",
+  "added": "2026-12-07",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "pots-steel-10",
+  "name": "🍲 10pc stainless steel cooking pots with lids",
+  "price": 3990,
+  "unit": "1 set",
+  "detail": "5 flat-bottom stainless steel pots with matching steel lids and black handles, 5 sizes from small to big. Sit firm on the stove, easy to wash, for everyday cooking of ugali, rice, stew and tea",
+  "cat": "cookware",
+  "added": "2026-12-07",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "cookset-signature-12",
+  "name": "✨ Signature 12pc stainless cookware set",
+  "price": 9490,
+  "unit": "1 set",
+  "detail": "Heavy mirror-polished stainless steel belly pots with glass lids, a frying pan and a saucepan, with orange silicone-grip handles. Works on all cooktops including induction",
+  "cat": "cookware",
+  "added": "2026-12-07",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "eb-2423-12",
+  "name": "✨ Edenberg 12pc stainless cookware set (2423)",
+  "price": 9490,
+  "unit": "1 set",
+  "detail": "6 belly pots with tempered glass lids, 16, 18, 20, 22 and 24cm, plus a 24cm frying pan, 12 pieces in all. Durable rust-resistant stainless steel, even heat, works on all cooktops including induction",
+  "cat": "cookware",
+  "added": "2026-12-07",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "eb-2421-10",
+  "name": "✨ Edenberg 10pc stainless cookware set (EB-2421)",
+  "price": 9490,
+  "unit": "1 set",
+  "detail": "Mirror-polished stainless steel pots with glass lids, a saucepan and a frying pan, 10 pieces in all. Even heat, works on all cooktops including induction",
+  "cat": "cookware",
+  "added": "2026-12-07",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "eb-516-6",
+  "name": "🍲 Edenberg 6pc big stock pots with lids, 16L to 23L (EB-516)",
+  "price": 11490,
+  "unit": "1 set",
+  "detail": "3 tall stainless steel stock pots with glass lids: 30cm 16.3L, 32cm 19.3L and 34cm 22.7L. For big families, parties, schools and catering. Even heat, works on all cooktops",
+  "cat": "cookware",
+  "added": "2026-12-07",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "dessini-set",
+  "name": "🖤 Dessini die-cast non-stick cookware set, 10pc or 23pc",
+  "price": 6490,
+  "unit": "1 set",
+  "detail": "Black die-cast aluminium pots with granite non-stick inside and big mirror steel dome lids. B 10pc: 5 pots with lids KES 6,490. A 23pc: pots with lids, a frying pan, a double grill pan, a 7pc cooking tools set with stand and oven gloves KES 10,990",
+  "opts": [
+   {
+    "n": "Set",
+    "v": [
+     [
+      "10pc set",
+      6490
+     ],
+     [
+      "23pc set",
+      10990
+     ]
+    ]
+   }
+  ],
+  "cat": "cookware",
+  "added": "2026-12-07",
+  "vi": {
+   "23pc set": "dessini-set-1",
+   "10pc set": "dessini-set-2"
+  },
+  "sub": "Non-stick & granite sets"
+ },
+ {
+  "id": "cookset-diamond-2645",
+  "name": "💎 Diamond-pattern stainless cookware set, 4 pots 20 to 26cm (2645)",
+  "price": 5490,
+  "unit": "1 set",
+  "detail": "4 stainless steel pots with a 3D diamond pattern, glass lids and rose-gold handles and knobs: 20, 22, 24 and 26cm. Shiny, easy to clean, works on gas, electric and induction. A beautiful gift set",
+  "cat": "cookware",
+  "added": "2026-12-07",
+  "sub": "Stainless steel cookware"
  }
 ]
