@@ -14303,8 +14303,8 @@
  {
   "id": "garlic-tools",
   "cat": "kitchen",
-  "name": "🧄 Garlic press, chopper & crusher",
-  "detail": "Crush garlic and ginger in seconds, no smelly fingers. A stainless squeeze press KES 590, B garlic chopper with 2 changeable blades and catch cup KES 450, C rocker crusher, assorted colour handles KES 390. Any 2 garlic tools KES 790",
+  "name": "🧄 Garlic press, chopper & crushers",
+  "detail": "Crush garlic and ginger in seconds, no smelly fingers. A stainless squeeze press KES 590, B garlic chopper with 2 changeable blades and catch cup KES 450, C rocker crusher, assorted colour handles KES 390. Any 2 garlic tools KES 790. D ring garlic press: curved stainless grater, just rock it over the cloves",
   "price": 390,
   "unit": "1 pc",
   "added": "2026-11-27",
@@ -14323,6 +14323,10 @@
      [
       "Squeeze garlic press",
       590
+     ],
+     [
+      "Ring garlic press, curved",
+      390
      ]
     ]
    }
@@ -14330,7 +14334,8 @@
   "vi": {
    "Squeeze garlic press": "garlic-tools-1",
    "Garlic chopper, 2 blades": "garlic-tools-2",
-   "Rocker garlic crusher": "garlic-tools-3"
+   "Rocker garlic crusher": "garlic-tools-3",
+   "Ring garlic press, curved": "garlic-tools-4"
   },
   "imgs": [
    "garlic-tools-g1",
@@ -20526,5 +20531,218 @@
   },
   "added": "2026-12-07",
   "sub": "Blenders & grinders"
+ },
+ {
+  "id": "blender-happyhome-3l",
+  "cat": "blenders",
+  "name": "🥤 HappyHome commercial blender 3L, 4500W",
+  "price": 2890,
+  "unit": "1 pc",
+  "detail": "Heavy-duty commercial blender with a 3 litre jug, 4500W motor, speed knob and on/off and pulse switches. Comes with a dry grinder cup and a tamper stick. For smoothies, juice, ice, nuts and soup, at home or for a juice business. Red",
+  "added": "2026-12-07",
+  "sub": "Blenders & grinders"
+ },
+ {
+  "id": "blender-electromate-bd",
+  "cat": "blenders",
+  "name": "🥤 ElectroMate 2-in-1 blender & grinder 1.5L, 350W",
+  "price": 1690,
+  "unit": "1 pc",
+  "detail": "1.5 litre plastic jug blender with a dry grinder cup and stainless steel blades. 5 buttons: whip, puree, crumb, chop and pulse. A white (BD01) or B black (BD002)",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White (BD01)"
+     ],
+     [
+      "Black (BD002)"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "White (BD01)": "blender-electromate-bd-1",
+   "Black (BD002)": "blender-electromate-bd-2"
+  },
+  "sub": "Blenders & grinders"
+ },
+ {
+  "id": "blender-ailyons-tyb205",
+  "cat": "blenders",
+  "name": "🥤 Ailyons TYB-205 Pro 2-in-1 blender 1.6L, 4-speed, blue",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Ailyons 1.6 litre unbreakable jug blender with a 4-speed knob and a dry grinder cup. Navy blue",
+  "added": "2026-12-07",
+  "sub": "Blenders & grinders"
+ },
+ {
+  "id": "rain-poncho",
+  "cat": "umbrellas",
+  "name": "🧥 Unisex rain poncho with hood",
+  "price": 1390,
+  "unit": "1 pc",
+  "detail": "Adult rain poncho that covers you and your bag, for boda rides, walking and farm work. A PVC navy blue with zip and hood KES 1,390, folds into its own pouch. B heavier PU black with cap peak, front pocket and snap sides KES 2,290",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "PVC, navy blue",
+      1390
+     ],
+     [
+      "PU with cap & pocket, black",
+      2290
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "PVC, navy blue": "rain-poncho-1",
+   "PU with cap & pocket, black": "rain-poncho-2"
+  },
+  "sub": "Raincoats & ponchos"
+ },
+ {
+  "id": "raincoat-eva-kids",
+  "cat": "umbrellas",
+  "name": "🧒 Kids EVA raincoat with hood",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Light, durable EVA raincoat for school children, with hood and snap buttons. Fits about 90-150cm height. White, purple, sky blue, yellow or pink. Any 2 raincoats KES 1,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "Sky blue"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "White": "raincoat-eva-kids-1",
+   "Purple": "raincoat-eva-kids-2",
+   "Sky blue": "raincoat-eva-kids-3",
+   "Yellow": "raincoat-eva-kids-4",
+   "Pink": "raincoat-eva-kids-5"
+  },
+  "sub": "Raincoats & ponchos"
+ },
+ {
+  "id": "raincoat-eva-adult",
+  "cat": "umbrellas",
+  "name": "🧥 Adult EVA raincoat with hood",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Light, reusable long EVA raincoat with hood, snap buttons and elastic cuffs. Black, grey, purple, white, blue or pink. Any 2 raincoats KES 1,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Grey"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "White"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "Black": "raincoat-eva-adult-1",
+   "Grey": "raincoat-eva-adult-2",
+   "Purple": "raincoat-eva-adult-3",
+   "White": "raincoat-eva-adult-4",
+   "Blue": "raincoat-eva-adult-5",
+   "Pink": "raincoat-eva-adult-6"
+  },
+  "sub": "Raincoats & ponchos"
+ },
+ {
+  "id": "shoecover-silicone",
+  "cat": "umbrellas",
+  "name": "👟 Silicone waterproof shoe covers, pair",
+  "price": 450,
+  "unit": "1 pair",
+  "detail": "Stretchy latex/silicone covers that pull over your shoes to keep them dry and clean in rain, mud and sand. Anti-slip sole, reusable, fits in a pocket. Black. Sizes M or L. Any 2 pairs KES 790",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "M"
+     ],
+     [
+      "L"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Waterproof shoe covers"
+ },
+ {
+  "id": "shoecover-boot",
+  "cat": "umbrellas",
+  "name": "🥾 Waterproof zip boot covers, pair",
+  "price": 690,
+  "unit": "1 pair",
+  "detail": "Knee-high waterproof covers that zip over your shoes for muddy rainy days, hikes and building sites. Foldable and reusable, black. M 37/38, L 39/40, XL 41/42, XXL 43/44, XXXL 45/46. Any 2 pairs KES 1,190",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "M 37/38"
+     ],
+     [
+      "L 39/40"
+     ],
+     [
+      "XL 41/42"
+     ],
+     [
+      "XXL 43/44"
+     ],
+     [
+      "XXXL 45/46"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Waterproof shoe covers"
  }
 ]
