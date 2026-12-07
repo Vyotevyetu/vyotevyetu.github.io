@@ -20877,5 +20877,314 @@
   "cat": "cookware",
   "added": "2026-12-07",
   "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "food-warmer",
+  "cat": "business",
+  "name": "🍟 Chips & food warmer display cabinet",
+  "price": 5990,
+  "unit": "1 pc",
+  "detail": "Glass display cabinet that keeps chips, samosas, chicken and mandazi warm and on show at your hotel, café or kibanda. A single display with glass shelf KES 5,990. B double insert with 4 stainless trays, thermostat knob and power light KES 7,990",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Single display (plain)",
+      5990
+     ],
+     [
+      "Double insert, 4 trays",
+      7990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "Single display (plain)": "food-warmer-1",
+   "Double insert, 4 trays": "food-warmer-2"
+  },
+  "sub": "Food warmers & displays"
+ },
+ {
+  "id": "atm-vending",
+  "cat": "business",
+  "name": "🥛 Milk & cooking oil ATM vending machines",
+  "price": 23990,
+  "unit": "1 pc",
+  "detail": "Coin and token dispensing machines with a keypad meter, to sell milk, salad cooking oil or paraffin by the litre. 20 litre salad oil ATM, 20 litre milk ATM (non-cooling) or 20 litre paraffin ATM KES 23,990 each. 100 litre fresh milk ATM with built-in cooling KES 72,990. Delivery quoted per machine",
+  "opts": [
+   {
+    "n": "Machine",
+    "v": [
+     [
+      "20L cooking oil (salad) ATM",
+      23990
+     ],
+     [
+      "20L milk ATM, non-cooling",
+      23990
+     ],
+     [
+      "20L paraffin ATM (MDF)",
+      23990
+     ],
+     [
+      "100L milk ATM with cooling",
+      72990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "20L cooking oil (salad) ATM": "atm-vending-1",
+   "20L milk ATM, non-cooling": "atm-vending-2",
+   "100L milk ATM with cooling": "atm-vending-3"
+  },
+  "sub": "Milk & oil ATMs"
+ },
+ {
+  "id": "wheelbarrow-heavy",
+  "cat": "home",
+  "name": "🛞 Heavy gauge wheelbarrow, blue",
+  "price": 5490,
+  "unit": "1 pc",
+  "detail": "Strong heavy-gauge steel wheelbarrow with a big pneumatic tyre and steel frame, for construction sites, farms, gardens and carrying water or produce. Delivery quoted per piece",
+  "added": "2026-12-07",
+  "sub": "Garden & outdoor"
+ },
+ {
+  "id": "mixer-roch-4l",
+  "cat": "blenders",
+  "name": "🎂 Roch 4L stand mixer RDM-6616-D, 6 speeds",
+  "price": 10490,
+  "unit": "1 pc",
+  "detail": "Commercial-style tilt-head stand mixer with a 4 litre stainless bowl, 6 speeds with pulse, splash guard, and whisk, dough hook and beater included. For cakes, bread, chapati and mandazi dough. Grey",
+  "added": "2026-12-07",
+  "sub": "Stand mixers"
+ },
+ {
+  "id": "yoga-mat-7mm",
+  "cat": "fitness",
+  "name": "🧘 EVA yoga & exercise mat 7mm",
+  "price": 1790,
+  "unit": "1 pc",
+  "detail": "Thick 7mm soft EVA mat for yoga, home workouts, stretching and kids play. Non-slip, light and easy to roll. Pink, orange, blue, purple or green. Any 2 mats KES 3,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Orange"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Yoga & exercise mats"
+ },
+ {
+  "id": "dumbbell-hex",
+  "cat": "fitness",
+  "name": "🏋️ Hexagonal rubber dumbbells, 2.5kg to 30kg (per piece)",
+  "price": 1390,
+  "unit": "1 pc",
+  "detail": "Rubber-coated hex dumbbells that do not roll, with knurled chrome handles. Price is per dumbbell: 2.5kg KES 1,390, 5kg 2,190, 10kg 3,790, 12.5kg 4,990, 17kg 5,290, 20kg 6,190, 25kg 6,990, 30kg 8,290",
+  "opts": [
+   {
+    "n": "Weight",
+    "v": [
+     [
+      "2.5kg",
+      1390
+     ],
+     [
+      "5kg",
+      2190
+     ],
+     [
+      "10kg",
+      3790
+     ],
+     [
+      "12.5kg",
+      4990
+     ],
+     [
+      "17kg",
+      5290
+     ],
+     [
+      "20kg",
+      6190
+     ],
+     [
+      "25kg",
+      6990
+     ],
+     [
+      "30kg",
+      8290
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Dumbbells & weights"
+ },
+ {
+  "id": "dumbbell-set-york50",
+  "cat": "fitness",
+  "name": "🏋️ York 50kg adjustable dumbbell & barbell set with case",
+  "price": 11990,
+  "unit": "1 set",
+  "detail": "50kg cast iron weight set in a carry case: 2 dumbbell handles, a barbell bar that joins them, spin-lock collars and plates. Build a full home gym for curls, presses and squats",
+  "added": "2026-12-07",
+  "sub": "Dumbbells & weights"
+ },
+ {
+  "id": "washer-ailyons-twintub",
+  "cat": "microwaves",
+  "name": "🧺 Ailyons twin tub washing machine, 8kg or 10kg",
+  "price": 20990,
+  "unit": "1 pc",
+  "detail": "Semi-automatic twin tub washing machine: wash in one tub, spin dry in the other. Saves water and power, easy to use. 8kg KES 20,990 or 10kg (AWTT10H) KES 27,990. 1 year warranty",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "8kg",
+      20990
+     ],
+     [
+      "10kg",
+      27990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-tcl-front",
+  "cat": "microwaves",
+  "name": "🧺 TCL front load washing machines, 9kg to 12kg",
+  "price": 46990,
+  "unit": "1 pc",
+  "detail": "TCL front loaders with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. P1109FLG 9kg wash & spin, P2110FLG 10kg, C7110FLG 10kg, C2110 10/6kg wash & dry, C510 10kg with WiFi, C510 10/7kg wash & dry with WiFi, P612FLG 12kg, C512WDG 12kg wash & dry",
+  "opts": [
+   {
+    "n": "Model",
+    "v": [
+     [
+      "P1109FLG 9kg wash & spin",
+      46990
+     ],
+     [
+      "P2110FLG 10kg wash & spin",
+      47990
+     ],
+     [
+      "C7110FLG 10kg wash & spin",
+      49990
+     ],
+     [
+      "C2110 10/6kg wash & dry",
+      51490
+     ],
+     [
+      "C510 10kg wash & spin, WiFi",
+      53990
+     ],
+     [
+      "C510 10/7kg wash & dry, WiFi",
+      63990
+     ],
+     [
+      "P612FLG 12kg wash & spin",
+      64490
+     ],
+     [
+      "C512WDG 12kg wash & dry",
+      72990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "fridge-lg-519",
+  "cat": "microwaves",
+  "name": "🧊 LG side by side fridge 519L, no frost",
+  "price": 124990,
+  "unit": "1 pc",
+  "detail": "Big 519 litre LG side by side refrigerator with no frost, silver finish, freezer on one side and fridge on the other. For big families and offices. Delivery quoted",
+  "added": "2026-12-07",
+  "sub": "Fridges"
+ },
+ {
+  "id": "fan-urk",
+  "cat": "microwaves",
+  "name": "🌀 URK fans: wall fan or 16\" standing fan with remote",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Quiet URK fans for hot days. A wall fan (URK-11) with 5 blades and pull cords. B 16 inch modern standing fan (URK-8) with remote control and 8 speeds",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Wall fan (URK-11)"
+     ],
+     [
+      "16\" standing fan with remote (URK-8)"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-07",
+  "vi": {
+   "Wall fan (URK-11)": "fan-urk-1",
+   "16\" standing fan with remote (URK-8)": "fan-urk-2"
+  },
+  "sub": "Fans"
+ },
+ {
+  "id": "cooker-unitech-5g",
+  "cat": "cookers",
+  "name": "🔥 Unitech 60 x 90 5 burner full gas standing cooker with oven",
+  "price": 30990,
+  "unit": "1 pc",
+  "detail": "Freestanding 60 x 90cm stainless steel cooker with 5 gas burners, glass top cover, gas oven and storage drawer. For big families and serious cooks. Gas pipe and regulator not included",
+  "added": "2026-12-07",
+  "sub": "Gas cookers"
+ },
+ {
+  "id": "wd-roch-rwd20c",
+  "cat": "dispensers",
+  "name": "❄️ Roch RWD-20C executive standing dispenser, 3 taps",
+  "price": 7490,
+  "unit": "1 pc",
+  "detail": "White standing water dispenser with hot, cold and normal taps, child-safe hot tap, drip tray and storage cabinet below. Fits 18.9 or 20 litre bottles",
+  "added": "2026-12-07",
+  "sub": "Standing & table top dispensers"
  }
 ]
