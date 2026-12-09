@@ -369,6 +369,9 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
 .hall{display:flex;justify-content:space-between;align-items:center;margin:18px 0 0}
 .hall h2{margin:0;font-size:1.1rem}
 
+.hb-promos .c{position:relative;overflow:visible;background-image:radial-gradient(circle at 50% 35%,#fff 0,transparent 70%)!important}
+.hb-promos .c img{width:118%;height:118%;object-fit:contain;margin-top:-6%;filter:drop-shadow(0 3px 3px rgba(0,0,0,.22))}
+.hb-promos .c em{position:absolute;top:-4px;right:-6px;background:#d9412e;color:#fff;font:800 .58rem/1 var(--body);font-style:normal;padding:3px 5px;border-radius:8px;border:2px solid #fff}
 .catwrap{display:block}
 .rail{display:none}
 .rail-on .catwrap{display:flex;gap:10px;align-items:flex-start}
@@ -1270,8 +1273,9 @@ function fromHash() {
 
 /* ===== Jumia-style home (preview) ===== */
 (function(){
-const PROMOS=[["🔥","Deals","#c=deals","#d9412e"],["🆕","New arrivals","#c=new","#f5a524"],["🎄","Christmas","#c=decor","#0b5d43"],["💸","Under 500","#c=all&b=u500","#fff7ea"],
- ["🍲","Cookware","#c=cookware","#f3dcc5"],["🏠","Home upgrades","#c=furniture","#d8e9df"],["🍿","Start a business","#c=business","#ffe1a8"],["🛋️","Carpets & mats","#c=mats","#efe1d1"],["🛏️","Bedding","#c=bedding","#dfe6f3"],["🛁","Bathroom","#c=bathroom","#d9eef0"]];
+const PROMOS=[["deals","Deals","#c=deals","#ffe3dc","−%"],["new","New arrivals","#c=new","#fff0cf","NEW"],["xmas","Christmas","#c=decor","#dcefe4"],["u500","Under 500","#c=all&b=u500","#fff7ea","500"],
+ ["cook","Cookware","#c=cookware","#f3e4d6"],["home","Home upgrades","#c=furniture","#e3eee8"],["biz","Start a business","#c=business","#ffeac2"],["mats","Carpets & mats","#efe5d9"],["bed","Bedding","#c=bedding","#e2e8f4"],["bath","Bathroom","#c=bathroom","#ddf0f2"]];
+PROMOS[7]=["mats","Carpets & mats","#c=mats","#efe5d9"];
 const live=p=>!p.soldout;
 const by=(f,n=14)=>PRODUCTS.filter(p=>live(p)&&f(p));
 const fresh=(a,b)=>(b.added||"").localeCompare(a.added||"")||pct(b.price,b.was)-pct(a.price,a.was);
@@ -1293,7 +1297,7 @@ function rows(){
 }
 const card=p=>`<div class="hc"><button class="im" type="button" data-view="${p.id}" aria-label="${esc(p.name)}"><img src="${TH(p.id)}" alt="${esc(p.name)}" loading="lazy" width="260" height="260"></button>${isNew(p)?'<span class="tg">NEW</span>':pct(p.price,p.was)?'<span class="tg">-'+pct(p.price,p.was)+'%</span>':""}<span class="hb" data-hb="${p.id}">${buyHTML(p)}</span><div class="b"><p class="n">${esc(p.name.replace(/^\W+\s*/,""))}</p><div>${p.was?'<span class="w">'+fmt(p.was)+'</span>':""}</div><span class="p">${hasFrom(p)?"From ":""}${fmt(p.price)}</span></div></div>`;
 function renderHome(){
- $("hpromos").innerHTML=PROMOS.map(x=>`<a class="pb" href="${x[2]}"><span class="c" style="background:${x[3]}">${x[0]}</span>${x[1]}</a>`).join("");
+ $("hpromos").innerHTML=PROMOS.map(x=>`<a class="pb" href="${x[2]}"><span class="c" style="background:${x[3]}"><img src="img/cat/${x[0]}.png" alt="" loading="lazy">${x[4]?`<em>${x[4]}</em>`:""}</span>${x[1]}</a>`).join("");
  $("hrows").innerHTML=rows().map(r=>`<section class="hsec ${r.c||""}"><div class="hh"><div><h2>${r.t}</h2>${r.cd?'<span class="cd">⏱ <b class="hcd"></b></span>':`<p class="sub">${r.s}</p>`}</div><a class="see" href="${r.href}">See all →</a></div><div class="hb-row">${r.L.map(card).join("")}</div></section>`).join("");
  tick();
 }
