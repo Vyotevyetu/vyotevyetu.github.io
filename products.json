@@ -2125,6 +2125,33 @@
   "sub": "Gas cookers"
  },
  {
+  "id": "cooker-glass3-gs0146",
+  "cat": "cookers",
+  "name": "🔥 Ailyons GS014-6 3 burner glass top gas cooker",
+  "price": 2890,
+  "unit": "1 pc",
+  "detail": "Table-top gas cooker with 3 burners: 2 big brass burners and a small centre burner for simmering. Tempered black glass top with a flower print, easy to wipe clean. White or red trim. Gas pipe and regulator not included",
+  "opts": [
+   {
+    "n": "Trim",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Red"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White": "cooker-glass3-gs0146-white",
+   "Red": "cooker-glass3-gs0146-red"
+  },
+  "added": "2026-12-09",
+  "sub": "3 burner gas cookers"
+ },
+ {
   "id": "three-burner",
   "cat": "cookers",
   "name": "3 burner gas cooker",
@@ -2132,7 +2159,7 @@
   "price": 1990,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Gas cookers"
+  "sub": "3 burner gas cookers"
  },
  {
   "id": "bbq-x",
@@ -3496,6 +3523,83 @@
   "unit": "3pc set",
   "added": "2026-11-20",
   "sub": "Suitcase sets"
+ },
+ {
+  "id": "beach-set-5pc",
+  "cat": "luggage",
+  "name": "🏖️ 5pc beach set: tote bag, sun hat, shades, slides & beach mat",
+  "price": 2690,
+  "unit": "5pc set",
+  "detail": "Everything for a beach day or holiday in one matching set: 1 big tote bag with rope handles and mesh pockets, 1 woven sun hat, 1 pair of sunglasses, 1 pair of slides and 1 non-slip, water-absorbent beach mat (100 x 70cm). Beige & gold anchors, brown, pink, black or sky blue. A great Christmas or holiday gift. Any 2 beach sets KES 4,790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Beige & gold anchors"
+     ],
+     [
+      "Brown"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Sky blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Beige & gold anchors": "beach-set-5pc-beige",
+   "Brown": "beach-set-5pc-brown",
+   "Pink": "beach-set-5pc-pink",
+   "Black": "beach-set-5pc-black",
+   "Sky blue": "beach-set-5pc-sky"
+  },
+  "added": "2026-12-09",
+  "sub": "Beach sets"
+ },
+ {
+  "id": "beach-set-4pc",
+  "cat": "luggage",
+  "name": "👒 4pc beach set: tote bag, sun hat, shades & cross slides",
+  "price": 2490,
+  "unit": "4pc set",
+  "detail": "Matching holiday set: 1 woven tote bag with a starfish pattern, 1 woven sun hat with beads, 1 pair of sunglasses and 1 pair of cross-strap slides. Pink, beige, lilac or black. A great Christmas or holiday gift. Any 2 beach sets KES 4,790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Beige"
+     ],
+     [
+      "Lilac"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Pink": "beach-set-4pc-pink",
+   "Beige": "beach-set-4pc-beige",
+   "Lilac": "beach-set-4pc-lilac",
+   "Black": "beach-set-4pc-black"
+  },
+  "imgs": [
+   "beach-set-4pc-g1"
+  ],
+  "added": "2026-12-09",
+  "sub": "Beach sets"
  },
  {
   "id": "lug-rose-shell",
@@ -8736,6 +8840,40 @@
   "sub": "Christmas trees"
  },
  {
+  "id": "tree-skirt-snowflake",
+  "cat": "decor",
+  "name": "❄️ Knitted snowflake Christmas tree skirt",
+  "price": 1890,
+  "unit": "1 pc",
+  "detail": "Soft knitted tree skirt with a big snowflake and a striped border. Ties at the back, hides the tree stand and makes a neat base for gifts. Black & white, red & white, or black & red",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black & white"
+     ],
+     [
+      "Red & white"
+     ],
+     [
+      "Black & red"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black & white": "tree-skirt-snowflake-bw",
+   "Red & white": "tree-skirt-snowflake-rw",
+   "Black & red": "tree-skirt-snowflake-br"
+  },
+  "imgs": [
+   "tree-skirt-snowflake-g1"
+  ],
+  "added": "2026-12-09",
+  "sub": "Christmas trees"
+ },
+ {
   "id": "ornament-icicles-12",
   "cat": "decor",
   "name": "❄️ Crystal icicle ornaments, 12 pcs",
@@ -11425,10 +11563,10 @@
   "id": "mat-kitchen-rubber-2pc",
   "cat": "mats",
   "name": "🧡 Printed kitchen mat set, 2pc, heavy rubber grip",
-  "detail": "Set of 2 printed kitchen floor mats: a 40 x 120cm runner for the sink and cooker plus a 40 x 60cm mat. 4mm thick with a heavy rubber non-slip underside, wipe clean, does not curl. 23 prints: A Geometric grey, B Cooking gold, C Welcome gold, D Blue marble Greek key, E Starfish beach, F Yellow & grey art, G Gold marble Greek key, H Emerald & gold, I Home white marble, J Home black & gold, K Black & gold marble, L Palm beach, M Kitchen knife, N Kitchen carpet gold wave, O Cooking grey & black, P Kitchen, seasoned with love, Q Cutlery gold & silver, R Home black marble, S Cooking is love, beige, T Blue & white diamonds, U Home blue & gold marble, V Kitchen Cuisine Love, wooden spoons, W Cooking gold pans, navy. Any 2 kitchen mat sets KES 2,590",
+  "detail": "Set of 2 printed kitchen floor mats: a 40 x 120cm runner for the sink and cooker plus a 40 x 60cm mat. 4mm thick with a heavy rubber non-slip underside, wipe clean, does not curl. 29 prints: A Geometric grey, B Cooking gold, C Welcome gold, D Blue marble Greek key, E Starfish beach, F Yellow & grey art, G Gold marble Greek key, H Emerald & gold, I Home white marble, J Home black & gold, K Black & gold marble, L Palm beach, M Kitchen knife, N Kitchen carpet gold wave, O Cooking grey & black, P Kitchen, seasoned with love, Q Cutlery gold & silver, R Home black marble, S Cooking is love, beige, T Blue & white diamonds, U Home blue & gold marble, V Kitchen Cuisine Love, wooden spoons, W Cooking gold pans, navy, X The kitchen grid & cutlery, navy, Y White marble, Greek key border, Z Grey & gold marble swirl, AA KITCHEN dark splash, AB Black marble, white veins, AC KITCHEN gold baroque frame. Any 2 kitchen mat sets KES 2,590",
   "price": 1390,
   "unit": "2pc set",
-  "added": "2026-11-24",
+  "added": "2026-12-09",
   "opts": [
    {
     "n": "Print",
@@ -11501,6 +11639,24 @@
      ],
      [
       "W Cooking gold pans, navy"
+     ],
+     [
+      "X The kitchen grid & cutlery, navy"
+     ],
+     [
+      "Y White marble, Greek key border"
+     ],
+     [
+      "Z Grey & gold marble swirl"
+     ],
+     [
+      "AA KITCHEN dark splash"
+     ],
+     [
+      "AB Black marble, white veins"
+     ],
+     [
+      "AC KITCHEN gold baroque frame"
      ]
     ]
    }
@@ -11528,7 +11684,13 @@
    "T Blue & white diamonds": "mat-kitchen-rubber-2pc-20",
    "U Home blue & gold marble": "mat-kitchen-rubber-2pc-21",
    "V Kitchen Cuisine Love, wooden spoons": "mat-kitchen-rubber-2pc-22",
-   "W Cooking gold pans, navy": "mat-kitchen-rubber-2pc-23"
+   "W Cooking gold pans, navy": "mat-kitchen-rubber-2pc-23",
+   "X The kitchen grid & cutlery, navy": "mat-kitchen-rubber-2pc-x1",
+   "Y White marble, Greek key border": "mat-kitchen-rubber-2pc-x2",
+   "Z Grey & gold marble swirl": "mat-kitchen-rubber-2pc-x6",
+   "AA KITCHEN dark splash": "mat-kitchen-rubber-2pc-x8",
+   "AB Black marble, white veins": "mat-kitchen-rubber-2pc-x9",
+   "AC KITCHEN gold baroque frame": "mat-kitchen-rubber-2pc-x10"
   },
   "sub": "Door, floor & kitchen mats"
  },
@@ -11633,42 +11795,66 @@
   "id": "carpet-light-3d",
   "cat": "mats",
   "name": "🛋️ Light 3D carpet, 180 x 270cm",
-  "detail": "Lightweight 3D-printed carpet, 180 x 270cm (about 6 x 9 ft), easy to lift, wash and move. Modern prints for the sitting room or bedroom. 6 designs in stock: No. 3 Beige & black blocks, No. 4 Red & cream retro, No. 6 Taupe with gold frame, No. 8 Grey with ornate border, No. 11 Black & grey frame, No. 12 Beige, navy border & lines. Any 2 light carpets KES 5,490",
+  "detail": "Lightweight 3D-printed carpet, 180 x 270cm (about 6 x 9 ft), easy to lift, wash and move. Modern prints for the sitting room or bedroom. 12 designs in stock: No. 1 Black marble, gold veins, No. 6 Taupe with gold frame, No. 7 Black marble, gold diagonal frame, No. 8 Grey with ornate border, No. 9 Grey with gold chevron lines, No. 10 Grey splash, rust & navy, No. 11 Black & grey frame, No. 12 Beige, navy border & lines, No. 13 Grey damask, navy border, No. 14 White & gold abstract, No. 15 Grey, teal & gold circles, No. 16 Grey with striped border. Any 2 light carpets KES 5,490",
   "price": 2990,
   "unit": "1 carpet",
-  "added": "2026-11-24",
+  "added": "2026-12-09",
   "opts": [
    {
     "n": "Design",
     "v": [
      [
-      "No. 3 Beige & black blocks"
-     ],
-     [
-      "No. 4 Red & cream retro"
+      "No. 1 Black marble, gold veins"
      ],
      [
       "No. 6 Taupe with gold frame"
      ],
      [
+      "No. 7 Black marble, gold diagonal frame"
+     ],
+     [
       "No. 8 Grey with ornate border"
+     ],
+     [
+      "No. 9 Grey with gold chevron lines"
+     ],
+     [
+      "No. 10 Grey splash, rust & navy"
      ],
      [
       "No. 11 Black & grey frame"
      ],
      [
       "No. 12 Beige, navy border & lines"
+     ],
+     [
+      "No. 13 Grey damask, navy border"
+     ],
+     [
+      "No. 14 White & gold abstract"
+     ],
+     [
+      "No. 15 Grey, teal & gold circles"
+     ],
+     [
+      "No. 16 Grey with striped border"
      ]
     ]
    }
   ],
   "vi": {
-   "No. 3 Beige & black blocks": "carpet-light-3d-1",
-   "No. 4 Red & cream retro": "carpet-light-3d-2",
+   "No. 1 Black marble, gold veins": "carpet-light-3d-n1",
    "No. 6 Taupe with gold frame": "carpet-light-3d-3",
+   "No. 7 Black marble, gold diagonal frame": "carpet-light-3d-n7",
    "No. 8 Grey with ornate border": "carpet-light-3d-5",
+   "No. 9 Grey with gold chevron lines": "carpet-light-3d-n9",
+   "No. 10 Grey splash, rust & navy": "carpet-light-3d-n10",
    "No. 11 Black & grey frame": "carpet-light-3d-6",
-   "No. 12 Beige, navy border & lines": "carpet-light-3d-8"
+   "No. 12 Beige, navy border & lines": "carpet-light-3d-8",
+   "No. 13 Grey damask, navy border": "carpet-light-3d-n13",
+   "No. 14 White & gold abstract": "carpet-light-3d-n14",
+   "No. 15 Grey, teal & gold circles": "carpet-light-3d-n15",
+   "No. 16 Grey with striped border": "carpet-light-3d-n16"
   },
   "sub": "Carpets & rugs"
  },
@@ -11858,7 +12044,7 @@
   "id": "sweeper-carpet",
   "cat": "home",
   "name": "🧹 Manual carpet sweeper brush, 2 rollers",
-  "detail": "Push-along carpet sweeper with 2 rolling brushes that pick up crumbs, dust, hair and pet fur from carpets and sofas, no electricity needed. Opens to empty. Blue or pink. Any 2 sweepers KES 990",
+  "detail": "Push-along carpet sweeper with 2 rolling brushes that pick up crumbs, dust, hair and pet fur from carpets and sofas, no electricity needed. Opens to empty. Blue, pink or green. Any 2 sweepers KES 990",
   "price": 590,
   "unit": "1 pc",
   "added": "2026-11-24",
@@ -11871,14 +12057,22 @@
      ],
      [
       "Pink"
+     ],
+     [
+      "Green"
      ]
     ]
    }
   ],
   "vi": {
    "Blue": "sweeper-carpet-1",
-   "Pink": "sweeper-carpet-2"
+   "Pink": "sweeper-carpet-2",
+   "Green": "sweeper-carpet-3"
   },
+  "imgs": [
+   "sweeper-carpet-g1",
+   "sweeper-carpet-g2"
+  ],
   "sub": "Cleaning supplies"
  },
  {
@@ -15968,7 +16162,7 @@
   "id": "carpet-hd-6x9",
   "cat": "mats",
   "name": "🛋️ HD print carpet, 6 x 9 ft (180 x 270cm)",
-  "detail": "New-print HD carpet, 6 x 9 feet (about 180 x 270cm), soft velvet-touch top with sharp, rich modern prints. Fills a big sitting room or bedroom. 12 designs in stock: F1 Blue & gold stripe steps, F2 Rust & grey, navy lines, F3 Navy & gold distressed, F4 Beige arches, gold lines, F6 Sage & blush shapes, F8 Taupe & grey blocks, F9 Grey & tan arches, F10 Grey criss-cross lines, E1 Rust half-moons & stripes, E3 Rust & cream line arches, E5 Gold tree rings, E6 Navy & rust blocks. Any 2 HD carpets KES 6,690",
+  "detail": "New-print HD carpet, 6 x 9 feet (about 180 x 270cm), soft velvet-touch top with sharp, rich modern prints. Fills a big sitting room or bedroom. 6 designs in stock: F2 Rust & grey, navy lines, F7 Blue ombre stripes, F8 Taupe & grey blocks, F9 Grey & tan arches, E5 Gold tree rings, E7 Navy & gold tree rings. Any 2 HD carpets KES 6,690",
   "price": 3490,
   "unit": "1 carpet",
   "opts": [
@@ -15976,19 +16170,10 @@
     "n": "Design",
     "v": [
      [
-      "F1 Blue & gold stripe steps"
-     ],
-     [
       "F2 Rust & grey, navy lines"
      ],
      [
-      "F3 Navy & gold distressed"
-     ],
-     [
-      "F4 Beige arches, gold lines"
-     ],
-     [
-      "F6 Sage & blush shapes"
+      "F7 Blue ombre stripes"
      ],
      [
       "F8 Taupe & grey blocks"
@@ -15997,37 +16182,22 @@
       "F9 Grey & tan arches"
      ],
      [
-      "F10 Grey criss-cross lines"
-     ],
-     [
-      "E1 Rust half-moons & stripes"
-     ],
-     [
-      "E3 Rust & cream line arches"
-     ],
-     [
       "E5 Gold tree rings"
      ],
      [
-      "E6 Navy & rust blocks"
+      "E7 Navy & gold tree rings"
      ]
     ]
    }
   ],
-  "added": "2026-11-28",
+  "added": "2026-12-09",
   "vi": {
-   "F1 Blue & gold stripe steps": "carpet-hd-6x9-1",
    "F2 Rust & grey, navy lines": "carpet-hd-6x9-2",
-   "F3 Navy & gold distressed": "carpet-hd-6x9-3",
-   "F4 Beige arches, gold lines": "carpet-hd-6x9-4",
-   "F6 Sage & blush shapes": "carpet-hd-6x9-5",
+   "F7 Blue ombre stripes": "carpet-hd-6x9-f7",
    "F8 Taupe & grey blocks": "carpet-hd-6x9-6",
    "F9 Grey & tan arches": "carpet-hd-6x9-7",
-   "F10 Grey criss-cross lines": "carpet-hd-6x9-8",
-   "E1 Rust half-moons & stripes": "carpet-hd-6x9-9",
-   "E3 Rust & cream line arches": "carpet-hd-6x9-10",
    "E5 Gold tree rings": "carpet-hd-6x9-11",
-   "E6 Navy & rust blocks": "carpet-hd-6x9-12"
+   "E7 Navy & gold tree rings": "carpet-hd-6x9-e7"
   },
   "sub": "Carpets & rugs"
  },
@@ -16035,7 +16205,7 @@
   "id": "carpet-american-5x8",
   "cat": "mats",
   "name": "🛋️ American carpet with rubber underside, 5 x 8 ft",
-  "detail": "Thick, soft American carpet with an embossed Greek-key pattern and a rubber non-slip underside, 5 x 8 feet (about 150 x 240cm). Better quality than HD and 3D carpets, stays flat and does not slide. Cream, beige or grey. Any 2 American carpets KES 9,490",
+  "detail": "Thick, soft American carpet with an embossed Greek-key pattern and a rubber non-slip underside, 5 x 8 feet (about 150 x 240cm). Better quality than HD and 3D carpets, stays flat and does not slide. Grey or beige (cream sold out). Any 2 American carpets KES 9,490",
   "price": 4990,
   "unit": "1 carpet",
   "opts": [
@@ -16043,13 +16213,10 @@
     "n": "Colour",
     "v": [
      [
-      "Cream"
+      "Grey"
      ],
      [
       "Beige"
-     ],
-     [
-      "Grey"
      ]
     ]
    }
@@ -16057,8 +16224,7 @@
   "added": "2026-11-28",
   "vi": {
    "Grey": "carpet-american-5x8-1",
-   "Beige": "carpet-american-5x8-2",
-   "Cream": "carpet-american-5x8-3"
+   "Beige": "carpet-american-5x8-2"
   },
   "sub": "Carpets & rugs"
  },
@@ -16134,6 +16300,48 @@
    "White": "mat-bath-pebble-4",
    "Black": "mat-bath-pebble-5"
   },
+  "sub": "Bathroom accessories"
+ },
+ {
+  "id": "mat-bath-oval",
+  "cat": "bathroom",
+  "name": "🛁 Oval antislip bath mat with suction cups, 80 x 40cm",
+  "detail": "Oval antislip bath / shower mat, 80 x 40cm, with suction cups underneath, drain holes and soft massage bubbles. Stops slips in the shower or bathtub, rinses clean. Black, white, chocolate brown, beige or grey. Any 2 shower mats KES 1,590 (mix with the footprint shower mats)",
+  "price": 890,
+  "unit": "1 mat",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "White"
+     ],
+     [
+      "Chocolate brown"
+     ],
+     [
+      "Beige"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "mat-bath-oval-black",
+   "White": "mat-bath-oval-white",
+   "Chocolate brown": "mat-bath-oval-brown",
+   "Beige": "mat-bath-oval-beige",
+   "Grey": "mat-bath-oval-grey"
+  },
+  "imgs": [
+   "mat-bath-oval-g1"
+  ],
+  "added": "2026-12-09",
   "sub": "Bathroom accessories"
  },
  {
