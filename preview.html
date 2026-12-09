@@ -397,6 +397,41 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
 .dock{bottom:62px!important}
 body{padding-bottom:70px}
 .toast{bottom:150px!important}
+
+.htabs{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 8px;margin-bottom:4px;border-bottom:1px solid #ebe2d0}
+.htabs::-webkit-scrollbar{display:none}
+.htabs a{flex:0 0 auto;font-weight:700;font-size:.84rem;color:#5b5b52;text-decoration:none;padding:4px 0;position:relative}
+.htabs a.on{color:#0b5d43;font-weight:900}.htabs a.on::after{content:"";position:absolute;left:20%;right:20%;bottom:-3px;height:3px;border-radius:3px;background:#0b5d43}
+.vhero{position:relative;border-radius:18px;overflow:hidden;margin:8px 0 12px;aspect-ratio:2/1}
+.vhero .tr{display:flex;height:100%;transition:transform .5s ease}
+.vhero .sl{flex:0 0 100%;display:flex;align-items:center;justify-content:space-between;padding:14px 10px 14px 18px;text-decoration:none;position:relative;overflow:hidden}
+.vhero .sl .tx{position:relative;z-index:1;max-width:58%}
+.vhero .sl small{display:inline-block;font:800 .62rem var(--body);letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.22)}
+.vhero .sl h3{margin:6px 0 4px;font-size:1.32rem;line-height:1.08;font-weight:900}
+.vhero .sl p{margin:0 0 8px;font-size:.76rem;opacity:.9}
+.vhero .sl .go{display:inline-block;font:800 .74rem var(--body);padding:6px 12px;border-radius:999px;background:#fff;color:#14231c}
+.vhero .sl img{position:absolute;right:-4px;bottom:6px;height:88%;max-width:46%;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.3))}
+.vhero .sl img.b{right:34%;height:46%;bottom:8px;max-width:22%}
+.vhero .sl::before{content:"";position:absolute;right:-40px;top:-30px;width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.14)}
+.vhero .dots{position:absolute;left:0;right:0;bottom:7px;display:flex;justify-content:center;gap:5px}
+.vhero .dots i{width:6px;height:6px;border-radius:3px;background:rgba(255,255,255,.55);transition:width .3s}
+.vhero .dots i.on{width:16px;background:#fff}
+.hb-promos{display:grid!important;grid-template-columns:repeat(5,1fr);gap:10px 4px!important;overflow:visible!important}
+.hb-promos .pb{width:auto!important;font-size:.66rem!important;line-height:1.15}
+.hb-promos .c{width:56px!important;height:56px!important}
+.cd{background:none!important;padding:0!important;gap:3px!important}
+.cd b{display:inline-flex;gap:3px;align-items:center}
+.cd b span{background:#14231c;color:#fff;border-radius:5px;min-width:22px;padding:3px 3px;text-align:center;font:800 .78rem var(--body)}
+.cd b em{font-style:normal;font-weight:900;opacity:.9}
+.quads{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.qd{background:#fff;border-radius:16px;padding:10px 10px 8px;box-shadow:0 1px 4px rgba(0,0,0,.08);text-decoration:none;color:#14231c;display:block}
+.qd h3{margin:0 0 8px;font-size:.88rem;line-height:1.2;font-weight:900;min-height:2.4em}
+.qd .g{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.qd .g div{border-radius:10px;overflow:hidden;background:#f3eee3;aspect-ratio:1}
+.qd .g img{width:100%;height:100%;object-fit:cover;display:block}
+.qd .g p{margin:3px 0 0;font-size:.62rem;font-weight:700;color:#5b5b52;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qd .m{display:block;margin-top:8px;font-size:.74rem;font-weight:800;color:#0b5d43}
+.qhead{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0 0}.qhead h2{margin:0;font-size:1.1rem}
 </style>
 </head>
 <body>
@@ -416,6 +451,8 @@ body{padding-bottom:70px}
   <a class="salebar" id="salebar" href="#c=deals" hidden><b><span id="sbn"></span>: up to 20% off · hot deals inside</b><span>Ends in <i id="sbt"></i></span></a>
 
   <section id="home" aria-label="Shop highlights">
+  <nav class="htabs" id="htabs"></nav>
+  <div class="vhero" id="vhero"></div>
   <div class="hb-row hb-promos" id="hpromos"></div>
   <div id="hrows"></div>
   <div class="hall"><h2>All products</h2></div>
@@ -1298,10 +1335,10 @@ function rows(){
 const card=p=>`<div class="hc"><button class="im" type="button" data-view="${p.id}" aria-label="${esc(p.name)}"><img src="${TH(p.id)}" alt="${esc(p.name)}" loading="lazy" width="260" height="260"></button>${isNew(p)?'<span class="tg">NEW</span>':pct(p.price,p.was)?'<span class="tg">-'+pct(p.price,p.was)+'%</span>':""}<span class="hb" data-hb="${p.id}">${buyHTML(p)}</span><div class="b"><p class="n">${esc(p.name.replace(/^\W+\s*/,""))}</p><div>${p.was?'<span class="w">'+fmt(p.was)+'</span>':""}</div><span class="p">${hasFrom(p)?"From ":""}${fmt(p.price)}</span></div></div>`;
 function renderHome(){
  $("hpromos").innerHTML=PROMOS.map(x=>`<a class="pb" href="${x[2]}"><span class="c" style="background:${x[3]}"><img src="img/cat/${x[0]}.png" alt="" loading="lazy">${x[4]?`<em>${x[4]}</em>`:""}</span>${x[1]}</a>`).join("");
- $("hrows").innerHTML=rows().map(r=>`<section class="hsec ${r.c||""}"><div class="hh"><div><h2>${r.t}</h2>${r.cd?'<span class="cd">⏱ <b class="hcd"></b></span>':`<p class="sub">${r.s}</p>`}</div><a class="see" href="${r.href}">See all →</a></div><div class="hb-row">${r.L.map(card).join("")}</div></section>`).join("");
+ $("hrows").innerHTML=rows().map(r=>`<section class="hsec ${r.c||""}"><div class="hh"><div><h2>${r.t}</h2>${r.cd?'<span class="cd">Ends in <b class="hcd"></b></span>':`<p class="sub">${r.s}</p>`}</div><a class="see" href="${r.href}">See all →</a></div><div class="hb-row">${r.L.map(card).join("")}</div></section>`).join("");
  tick();
 }
-function tick(){ if(!SALE_ON) return; let d=Math.max(0,Date.parse(SALE.end)-Date.now())/1000;const dd=Math.floor(d/86400);d%=86400;const t=(dd?dd+"d ":"")+[d/3600,d%3600/60,d%60].map(x=>String(Math.floor(x)).padStart(2,"0")).join(":");document.querySelectorAll(".hcd").forEach(e=>e.textContent=t);}
+function tick(){ if(!SALE_ON) return; let d=Math.max(0,Date.parse(SALE.end)-Date.now())/1000;const dd=Math.floor(d/86400);d%=86400;const t=(dd?dd+"d ":"")+[d/3600,d%3600/60,d%60].map(x=>String(Math.floor(x)).padStart(2,"0")).join(":");const bx=t.replace(/(\d+)d /,"$1d:").split(":").map(v=>`<span>${v}</span>`).join("<em>:</em>");document.querySelectorAll(".hcd").forEach(e=>e.innerHTML=bx);}
 setInterval(tick,1000);
 const _ch=change; change=function(id,d){_ch(id,d);const b=baseId(id);document.querySelectorAll('[data-hb="'+b+'"]').forEach(e=>e.innerHTML=buyHTML(byId[b]));};
 const _ov=openV; openV=function(id){try{let r=JSON.parse(localStorage.getItem("vv_recent")||"[]").filter(x=>x!==id);r.unshift(id);localStorage.setItem("vv_recent",JSON.stringify(r.slice(0,20)))}catch(e){}return _ov.apply(this,arguments);};
@@ -1333,6 +1370,36 @@ $("bnav").addEventListener("click",e=>{const b=e.target.closest("[data-nav]");if
 });
 const bd=$("badge"),nb=$("bnbadge");const sync=()=>{nb.textContent=bd.textContent;nb.dataset.z=bd.textContent.trim()||"0";};new MutationObserver(sync).observe(bd,{childList:true,characterData:true,subtree:true});sync();
 renderRail();markNav();
+})();
+
+
+/* ===== v3 hero, tabs, quad cards ===== */
+(function(){
+const TABS=[["all","All"],["decor","Christmas"],["cookware","Cookware"],["sets","Dinner sets"],["microwaves","Appliances"],["mats","Carpets"],["bedding","Bedding"],["furniture","Furniture"],["business","Business"],["storage","Storage"]];
+$("htabs").innerHTML=TABS.map(([k,t])=>`<a href="#c=${k}" class="${k==="all"?"on":""}">${t}</a>`).join("");
+const SL=[
+ {bg:"linear-gradient(120deg,#b3261e,#e0532f)",c:"#fff",k:(typeof SALE_ON!=="undefined"&&SALE_ON?SALE.emoji+" "+SALE.name:"Deals"),h:"Up to 20% off kitchen & home",p:(typeof SALE_ON!=="undefined"&&SALE_ON?"Ends "+SALE.ends:"Fresh deals every week"),go:"Shop deals",href:"#c=deals",img:"img/cat/deals.png",img2:"img/cat/cook.png"},
+ {bg:"linear-gradient(120deg,#0b5d43,#1c8a63)",c:"#fff",k:"🎄 Christmas shop",h:"Trees, skirts & festive décor",p:"Get the house ready for the holidays",go:"Decorate now",href:"#c=decor",img:"img/cat/xmas.png"},
+ {bg:"linear-gradient(120deg,#f5a524,#ffcf6b)",c:"#14231c",k:"🆕 New this week",h:"Fresh stock just landed",p:"New items added every week",go:"See what's new",href:"#c=new",img:"img/cat/new.png"},
+ {bg:"linear-gradient(120deg,#7a3e14,#b8692d)",c:"#fff",k:"🍿 Start a business",h:"Popcorn, fryers & milk ATMs",p:"Machines that pay for themselves",go:"Browse machines",href:"#c=business",img:"img/cat/biz.png"}];
+$("vhero").innerHTML=`<div class="tr">${SL.map(x=>`<a class="sl" href="${x.href}" style="background:${x.bg};color:${x.c}"><div class="tx"><small>${x.k}</small><h3>${x.h}</h3><p>${x.p}</p><span class="go">${x.go} →</span></div>${x.img2?`<img class="b" src="${x.img2}" alt="">`:""}<img src="${x.img}" alt=""></a>`).join("")}</div><div class="dots">${SL.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div>`;
+let hi=0;const tr=$("vhero").querySelector(".tr"),ds=$("vhero").querySelectorAll(".dots i");
+const go=i=>{hi=(i+SL.length)%SL.length;tr.style.transform=`translateX(-${hi*100}%)`;ds.forEach((d,j)=>d.classList.toggle("on",j===hi));};
+let tm=setInterval(()=>go(hi+1),4500);let sx=null;
+$("vhero").addEventListener("touchstart",e=>{sx=e.touches[0].clientX;clearInterval(tm)},{passive:true});
+$("vhero").addEventListener("touchend",e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(hi+(dx<0?1:-1));sx=null;tm=setInterval(()=>go(hi+1),4500)},{passive:true});
+$("vhero").addEventListener("click",e=>{if(sx===null&&Math.abs(0)>0)e.preventDefault()});
+const live=p=>!p.soldout&&!p.of;
+const pick4=f=>{const L=PRODUCTS.filter(p=>live(p)&&f(p)).sort((a,b)=>(b.added||"").localeCompare(a.added||""));const out=[],seen=new Set();for(const p of L){if(seen.has(p.sub))continue;seen.add(p.sub);out.push(p);if(out.length===4)break;}for(const p of L){if(out.length===4)break;if(!out.includes(p))out.push(p);}return out;};
+const Q=[["Hosting essentials for the festive season","#c=sets",p=>["sets","plates","glass","trays"].includes(p.cat)],
+ ["Christmas décor for every room","#c=decor",p=>p.cat==="decor"],
+ ["Upgrade your cookware","#c=cookware",p=>["cookware","pressure","hotpots"].includes(p.cat)],
+ ["Refresh the bedroom","#c=bedding",p=>["bedding","mats"].includes(p.cat)],
+ ["Appliances that save time","#c=microwaves",p=>["microwaves","blenders","kettles","dispensers"].includes(p.cat)],
+ ["Gifts from KES 500 to 1,000","#c=all&b=500",p=>p.price<=1000&&p.price>=500]];
+const html=`<div class="qhead"><h2>Shop by need</h2></div><div class="quads">${Q.map(([t,h,f])=>`<a class="qd" href="${h}"><h3>${t}</h3><div class="g">${pick4(f).map(p=>`<div><img src="${TH(p.id)}" alt="" loading="lazy"></div>`).join("")}</div><span class="m">See more →</span></a>`).join("")}</div>`;
+const place=()=>{const f=document.querySelector("#hrows .hsec");if(f&&!document.querySelector(".quads"))f.insertAdjacentHTML("afterend",html);};
+place();const o=new MutationObserver(place);o.observe($("hrows"),{childList:true});
 })();
 
 fromHash(); addEventListener("hashchange", fromHash);
