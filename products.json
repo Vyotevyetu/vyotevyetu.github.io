@@ -12768,11 +12768,20 @@
   "id": "bp-monitor-arm",
   "cat": "home",
   "name": "❤️ Digital upper-arm blood pressure monitor",
-  "detail": "Automatic digital blood pressure monitor with upper-arm cuff (22–42cm). One-button reading of systolic, diastolic and pulse on a clear LCD screen. Battery powered, for home use. Type ACMNP-1",
+  "detail": "Automatic digital blood pressure monitor with upper-arm cuff (22–32cm). One-button reading of systolic, diastolic and pulse on a clear LCD screen with WHO colour indicator, date and time. Speaker reads results aloud. 2 users x 99 memories. Runs on 4 AAA batteries or a USB cable (not rechargeable). Size 11.5 x 9.6 x 5.9cm",
   "price": 2190,
   "unit": "1 pc",
   "added": "2026-11-26",
   "hero": 1790,
+  "imgs": [
+   "bp-monitor-arm-g1",
+   "bp-monitor-arm-g2",
+   "bp-monitor-arm-g3",
+   "bp-monitor-arm-g4"
+  ],
+  "vids": [
+   "bp-monitor-arm-1"
+  ],
   "sub": "Health & personal care"
  },
  {
@@ -22690,5 +22699,65 @@
   "detail": "Tempered glass TV stand with a black marble-look top, 3 shelves for decoder and speakers, and a built-in TV mounting bracket so the TV stands above. Fits most flat TVs",
   "added": "2026-12-07",
   "sub": "TV stands"
+ },
+ {
+  "id": "carafe-flip-15",
+  "cat": "jugs",
+  "name": "🧃 Clear carafe pitcher bottle with flip-top lid, 1.5L",
+  "detail": "1.5 litre (50oz) clear food-grade PET carafe with a leak-proof flip-top lid. Square base fits the fridge door. For juice, water, milk, iced tea or dry foods like cereals and beans. 31.5cm tall, 8.8 x 8.8cm base. Hand wash only, not for hot drinks or the microwave. Any 2 carafes KES 1,290. Any 4 carafes KES 2,390",
+  "price": 690,
+  "unit": "1 pc",
+  "added": "2026-12-09",
+  "imgs": [
+   "carafe-flip-15-g1",
+   "carafe-flip-15-g2",
+   "carafe-flip-15-g3",
+   "carafe-flip-15-g4"
+  ],
+  "vids": [
+   "carafe-flip-15-1"
+  ],
+  "sub": "Plastic & acrylic jugs"
+ },
+ {
+  "id": "wallpaper-flute",
+  "cat": "home",
+  "name": "🪵 Flute panel self-adhesive wallpaper, 45cm x 5m",
+  "detail": "Peel-and-stick PVC wallpaper with a slatted wood flute panel look. Roll 45cm wide x 5m long, covers about 2.25 square metres. Waterproof and wipe-clean. For TV walls, bedrooms, living rooms, cabinets and furniture makeovers. 4 colours: A Yellow stripe A701, B Gray stripe A702, C White stripe A703, D Orange stripe A705. Any 3 rolls KES 2,190. Any 6 rolls KES 3,990",
+  "price": 790,
+  "unit": "1 roll",
+  "added": "2026-12-09",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Yellow stripe A701"
+     ],
+     [
+      "Gray stripe A702"
+     ],
+     [
+      "White stripe A703"
+     ],
+     [
+      "Orange stripe A705"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Yellow stripe A701": "wallpaper-flute-yellow",
+   "Gray stripe A702": "wallpaper-flute-gray",
+   "White stripe A703": "wallpaper-flute-white",
+   "Orange stripe A705": "wallpaper-flute-orange"
+  },
+  "imgs": [
+   "wallpaper-flute-g1",
+   "wallpaper-flute-g2",
+   "wallpaper-flute-g3",
+   "wallpaper-flute-g4"
+  ],
+  "sub": "Wallpaper & wall décor"
  }
 ]
