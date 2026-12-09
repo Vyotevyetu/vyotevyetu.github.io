@@ -432,6 +432,23 @@ body{padding-bottom:70px}
 .qd .g p{margin:3px 0 0;font-size:.62rem;font-weight:700;color:#5b5b52;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .qd .m{display:block;margin-top:8px;font-size:.74rem;font-weight:800;color:#0b5d43}
 .qhead{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0 0}.qhead h2{margin:0;font-size:1.1rem}
+
+.vtabs{position:sticky;z-index:5;display:flex;justify-content:space-around;background:#000;border-bottom:1px solid #262626;padding:0 6px}
+.vtabs button{flex:1;border:0;background:none;color:#9a9a9a;font:700 .8rem var(--body);padding:10px 0 9px;position:relative;cursor:pointer}
+.vtabs button.on{color:#fff}.vtabs button.on::after{content:"";position:absolute;left:28%;right:28%;bottom:0;height:3px;border-radius:3px;background:#f5a524}
+.vbar{position:fixed;left:0;right:0;bottom:0;z-index:62;display:none;align-items:center;gap:8px;background:#fff;padding:8px 10px max(8px,env(safe-area-inset-bottom));box-shadow:0 -6px 18px rgba(0,0,0,.25)}
+.viewer.open~.vbar,.vbar.show{display:flex}
+.vbar .ic{flex:0 0 46px;border:0;background:none;color:#3b3b35;display:flex;flex-direction:column;align-items:center;gap:1px;font:700 .62rem var(--body);text-decoration:none;position:relative;cursor:pointer}
+.vbar .ic svg{width:22px;height:22px}
+.vbar .ic i{position:absolute;top:-4px;right:4px;background:#d9412e;color:#fff;font:800 .58rem var(--body);font-style:normal;min-width:16px;height:16px;border-radius:8px;display:grid;place-items:center;padding:0 3px}
+.vbar .ic i[data-z="0"]{display:none}
+.vbar .bt{flex:1;height:46px;border-radius:999px;font:800 .86rem var(--body);cursor:pointer}
+.vbar .ad{background:#fff;color:#0b5d43;border:2px solid #0b5d43}
+.vbar .or{background:#0b5d43;color:#fff;border:2px solid #0b5d43}
+.viewer.open .vrel{padding-bottom:90px}
+.viewer.open .vhint{display:none}
+#vbuy{display:none}
+.vrow .price{flex:1}
 </style>
 </head>
 <body>
@@ -494,6 +511,12 @@ body{padding-bottom:70px}
  <button type="button" data-nav="wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1121 12z"/></svg>Chat</button>
  <button type="button" data-nav="cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 016 0"/></svg>Order<i id="bnbadge" data-z="0">0</i></button>
 </nav>
+<div class="vbar" id="vbar">
+ <a class="ic" id="vbchat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1121 12z"/></svg>Chat</a>
+ <button class="ic" type="button" id="vbcart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 016 0"/></svg>Order<i id="vbbadge" data-z="0">0</i></button>
+ <button class="bt ad" type="button" id="vbadd">Add to cart</button>
+ <button class="bt or" type="button" id="vbnow">Order now</button>
+</div>
 <div class="toast" id="toast" role="status"></div>
 
 <div class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle">
@@ -516,7 +539,7 @@ body{padding-bottom:70px}
 </div>
 
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Product photo">
-  <div class="vtop"><button class="vbtn" id="vclose" type="button" aria-label="Close photo">✕</button><div class="vmid"><button type="button" class="vcat" id="vcat"></button><span id="vcount"></span></div><button class="vbtn" id="vzoom" type="button">Zoom</button></div>
+  <div class="vtop" id="vtopbar"><button class="vbtn" id="vclose" type="button" aria-label="Close photo">✕</button><div class="vmid"><button type="button" class="vcat" id="vcat"></button><span id="vcount"></span></div><button class="vbtn" id="vzoom" type="button">Zoom</button></div>
   <div id="fsv" hidden><img id="fsimg" alt=""><div class="fsbar"><button type="button" id="fsdl">⬇ Download</button><button type="button" id="fsx" aria-label="Close full screen">✕</button></div></div><div class="vstage" id="vstage"><img id="vimg" alt="" style="transition:opacity .2s"><video id="vvid" playsinline controls loop preload="none" hidden style="position:absolute;inset:0;margin:auto;width:100%;height:100%;max-height:100%;object-fit:contain;background:#000"></video><button type="button" id="vall" class="vall" hidden>◀ Main photo</button></div>
   <button class="vnav prev" id="vprev" type="button" aria-label="Previous product">‹</button>
   <button class="vnav next" id="vnext" type="button" aria-label="Next product">›</button>
@@ -1400,6 +1423,38 @@ const Q=[["Hosting essentials for the festive season","#c=sets",p=>["sets","plat
 const html=`<div class="qhead"><h2>Shop by need</h2></div><div class="quads">${Q.map(([t,h,f])=>`<a class="qd" href="${h}"><h3>${t}</h3><div class="g">${pick4(f).map(p=>`<div><img src="${TH(p.id)}" alt="" loading="lazy"></div>`).join("")}</div><span class="m">See more →</span></a>`).join("")}</div>`;
 const place=()=>{const f=document.querySelector("#hrows .hsec");if(f&&!document.querySelector(".quads"))f.insertAdjacentHTML("afterend",html);};
 place();const o=new MutationObserver(place);o.observe($("hrows"),{childList:true});
+})();
+
+
+/* ===== v4 product page ===== */
+(function(){
+const V=$("viewer"),top=$("vtopbar");
+top.insertAdjacentHTML("afterend",`<nav class="vtabs" id="vtabs"><button type="button" data-t="p" class="on">Product</button><button type="button" data-t="d">Details</button><button type="button" data-t="v">Delivery</button><button type="button" data-t="r">Similar</button></nav>`);
+const tabs=$("vtabs");const setOn=k=>tabs.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.t===k));
+const fixTop=()=>{tabs.style.top=top.offsetHeight+"px";};
+tabs.addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b)return;const t=b.dataset.t;
+ if(t==="p"){V.scrollTo({top:0,behavior:"smooth"});setOn("p");}
+ if(t==="d"){$("vinfo").click();}
+ if(t==="v"){openSheet("Delivery & payment",`<ul><li>Delivery in Nairobi by rider, same or next day</li><li>Countrywide and worldwide delivery available</li><li>Delivery is at the customer's cost, quoted on WhatsApp</li><li>Pay by M-Pesa to 0114 308 114 once your order is confirmed</li><li>Questions? Tap Chat below</li></ul>`);}
+ if(t==="r"){const r=$("vrel");V.scrollTo({top:r.offsetTop-top.offsetHeight-tabs.offsetHeight,behavior:"smooth"});setOn("r");}
+});
+V.addEventListener("scroll",()=>{const r=$("vrel");setOn(V.scrollTop+top.offsetHeight+tabs.offsetHeight+40>=r.offsetTop&&r.offsetHeight>40?"r":"p");},{passive:true});
+const bar=$("vbar"),bd=$("badge"),vb=$("vbbadge");
+const sync=()=>{vb.textContent=bd.textContent;vb.dataset.z=bd.textContent.trim()||"0";const p=byId[vid];if(!p)return;
+ const inc=$("vbuy").querySelector('[data-act="inc"]'),st=$("vbuy").querySelector(".step output");
+ $("vbadd").textContent=p.soldout?"Sold out":st?`In cart (${st.textContent}) · add 1`:"Add to cart";
+ $("vbchat").href=$("vask").href||("https://wa.me/"+PHONE);};
+new MutationObserver(sync).observe(bd,{childList:true,characterData:true,subtree:true});
+new MutationObserver(sync).observe($("vbuy"),{childList:true,subtree:true});
+const needPick=()=>{const o=$("vopts");toast("Choose an option first");if(o)V.scrollTo({top:Math.max(0,o.getBoundingClientRect().top+V.scrollTop-200),behavior:"smooth"});};
+function add(){const p=byId[vid];if(p.soldout){window.open($("vbuy").querySelector(".sold")?.href||"https://wa.me/"+PHONE,"_blank");return false;}
+ const inc=$("vbuy").querySelector('[data-act="inc"]');if(!inc){needPick();return false;}inc.click();return true;}
+$("vbadd").addEventListener("click",()=>{if(add())toast("Added to your order ✓");});
+$("vbnow").addEventListener("click",()=>{const has=$("vbuy").querySelector(".step");if(!has&&!add())return;closeV(false);setTimeout(openPanel,350);});
+$("vbcart").addEventListener("click",()=>{closeV(false);setTimeout(openPanel,350);});
+const _o=openV;openV=function(){const r=_o.apply(this,arguments);bar.classList.add("show");fixTop();setOn("p");V.scrollTop=0;sync();return r;};
+const _c=closeV;closeV=function(){bar.classList.remove("show");return _c.apply(this,arguments);};
+const _s=showV;showV=function(){const r=_s.apply(this,arguments);setOn("p");sync();return r;};
 })();
 
 fromHash(); addEventListener("hashchange", fromHash);
