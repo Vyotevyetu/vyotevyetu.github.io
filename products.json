@@ -2081,57 +2081,85 @@
   "sub": "Gas cookers"
  },
  {
-  "id": "glass-cooker",
+  "id": "glass-cooker-gs014",
   "cat": "cookers",
-  "name": "🔥 2 burner glass top gas cookers, table top (Ailyons, ElectroMate, Rashnik)",
-  "detail": "Tempered glass table-top gas cookers with 2 burners and auto ignition. Easy to wipe clean and save gas. A Ailyons GS014-1 red flower, B Ailyons GS014-4 blue flower, C Ailyons GS014-5 yellow flower, D Ailyons GS015-1 silver leaf (offer), E ElectroMate GS002 dandelion, F ElectroMate GS004 red flower, G Rashnik RN-1500 green leaf. Gas pipe and regulator not included",
-  "price": 1990,
+  "name": "🔥 Ailyons GS014 2 burner glass top gas cooker, flower print",
+  "price": 2290,
   "unit": "1 pc",
+  "detail": "Tempered glass table-top gas cooker with 2 burners and auto ignition. Easy to wipe clean, saves gas. Red, blue or yellow flower print. Gas pipe and regulator not included",
   "added": "2026-11-01",
+  "of": "glass-cooker",
   "opts": [
    {
-    "n": "Model",
+    "n": "Print",
     "v": [
      [
-      "Ailyons GS014-1 red flower",
-      2290
+      "Red flower (GS014-1)"
      ],
      [
-      "Ailyons GS014-4 blue flower",
-      2290
+      "Blue flower (GS014-4)"
      ],
      [
-      "Ailyons GS014-5 yellow flower",
-      2290
-     ],
-     [
-      "Ailyons GS015-1 silver leaf",
-      1990
-     ],
-     [
-      "ElectroMate GS002 dandelion",
-      2190
-     ],
-     [
-      "ElectroMate GS004 red flower",
-      2190
-     ],
-     [
-      "Rashnik RN-1500 green leaf",
-      2290
+      "Yellow flower (GS014-5)"
      ]
     ]
    }
   ],
   "vi": {
-   "Ailyons GS014-1 red flower": "glass-cooker-1",
-   "Ailyons GS014-4 blue flower": "glass-cooker-2",
-   "Ailyons GS014-5 yellow flower": "glass-cooker-3",
-   "Ailyons GS015-1 silver leaf": "glass-cooker-4",
-   "ElectroMate GS002 dandelion": "glass-cooker-5",
-   "ElectroMate GS004 red flower": "glass-cooker-6",
-   "Rashnik RN-1500 green leaf": "glass-cooker-7"
+   "Red flower (GS014-1)": "glass-cooker-1",
+   "Blue flower (GS014-4)": "glass-cooker-2",
+   "Yellow flower (GS014-5)": "glass-cooker-3"
   },
+  "sub": "Gas cookers"
+ },
+ {
+  "id": "glass-cooker-gs015",
+  "cat": "cookers",
+  "name": "🔥 Ailyons GS015-1 2 burner glass top gas cooker, silver leaf",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Tempered glass table-top gas cooker with 2 burners, auto ignition and a silver leaf print. Easy to wipe clean, saves gas. Gas pipe and regulator not included",
+  "added": "2026-11-01",
+  "of": "glass-cooker",
+  "sub": "Gas cookers"
+ },
+ {
+  "id": "glass-cooker-electromate",
+  "cat": "cookers",
+  "name": "🔥 ElectroMate 2 burner glass top gas cooker",
+  "price": 2190,
+  "unit": "1 pc",
+  "detail": "Tempered glass table-top gas cooker with 2 burners and auto ignition. Easy to wipe clean, saves gas. Dandelion print (GS002) or red flower print (GS004). Gas pipe and regulator not included",
+  "added": "2026-11-01",
+  "of": "glass-cooker",
+  "opts": [
+   {
+    "n": "Print",
+    "v": [
+     [
+      "Dandelion (GS002)"
+     ],
+     [
+      "Red flower (GS004)"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Dandelion (GS002)": "glass-cooker-5",
+   "Red flower (GS004)": "glass-cooker-6"
+  },
+  "sub": "Gas cookers"
+ },
+ {
+  "id": "glass-cooker-rashnik",
+  "cat": "cookers",
+  "name": "🔥 Rashnik RN-1500 2 burner glass top gas cooker, green leaf",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Tempered glass table-top gas cooker with 2 burners, auto ignition and a green leaf print. Easy to wipe clean, saves gas. Gas pipe and regulator not included",
+  "added": "2026-11-01",
+  "of": "glass-cooker",
   "sub": "Gas cookers"
  },
  {
@@ -6954,41 +6982,36 @@
   "sub": "Kitchen tools & gadgets"
  },
  {
-  "id": "squeezer-767",
+  "id": "squeezer-767-classic",
   "cat": "kitchen",
-  "name": "🍋 Lemon squeezers: classic, extra heavy or coloured",
-  "detail": "Hand press for lemons and limes: all the juice, no seeds. A classic stainless KES 450, B extra heavy large stainless KES 1,090, C coloured aluminium (yellow or green) KES 690. Great add-on to any order",
+  "name": "🍋 Classic stainless lemon squeezer",
   "price": 450,
   "unit": "1 pc",
+  "detail": "Hand press for lemons and limes: all the juice, no seeds. Stainless steel, easy to wash. Great add-on to any order",
   "added": "2026-11-22",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Classic stainless",
-      450
-     ],
-     [
-      "Extra heavy, large",
-      1090
-     ],
-     [
-      "Coloured aluminium",
-      690
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Classic stainless": "squeezer-767-1",
-   "Extra heavy, large": "squeezer-767-2",
-   "Coloured aluminium": "squeezer-767-3"
-  },
-  "imgs": [
-   "squeezer-767-g1",
-   "squeezer-767-g2"
-  ],
+  "of": "squeezer-767",
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "squeezer-767-heavy",
+  "cat": "kitchen",
+  "name": "🍋 Extra heavy large lemon squeezer",
+  "price": 1090,
+  "unit": "1 pc",
+  "detail": "Big heavy-duty stainless lemon and lime press for hotels, juice bars and busy kitchens. All the juice, no seeds",
+  "added": "2026-11-22",
+  "of": "squeezer-767",
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "squeezer-767-coloured",
+  "cat": "kitchen",
+  "name": "🍋 Coloured aluminium lemon squeezer",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Strong aluminium hand press for lemons and limes in yellow or green. All the juice, no seeds",
+  "added": "2026-11-22",
+  "of": "squeezer-767",
   "sub": "Kitchen tools & gadgets"
  },
  {
@@ -7012,35 +7035,25 @@
   "sub": "Storage & organisers"
  },
  {
-  "id": "mosquito-lamp",
+  "id": "mosquito-lamp-shock",
   "cat": "home",
-  "name": "🦟 USB mosquito killer lamps: electric shock or suction fan",
-  "detail": "A: Electric shock lamp, about 14cm: violet light draws mosquitoes and the grid zaps them silently. USB powered, with a hanging strap, for bedroom, kitchen, office or camping. KES 950, 2 for KES 1,750. B: Suction fan trap, black: violet LED attracts mosquitoes and a strong fan sucks them into an escape-proof box. No zapping noise, USB powered. KES 1,590",
+  "name": "🦟 Electric shock mosquito killer lamp, USB",
   "price": 950,
   "unit": "1 pc",
+  "detail": "About 14cm: violet light draws mosquitoes and the grid zaps them silently. USB powered, with a hanging strap, for bedroom, kitchen, office or camping. Any 2 KES 1,750",
   "added": "2026-11-01",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Electric shock lamp, USB hanging",
-      950
-     ],
-     [
-      "Suction fan trap, USB (black)",
-      1590
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Electric shock lamp, USB hanging": "mosquito-lamp-1",
-   "Suction fan trap, USB (black)": "mosquito-lamp-2"
-  },
-  "imgs": [
-   "mosquito-lamp-g1"
-  ],
+  "of": "mosquito-lamp",
+  "sub": "Mosquito killers"
+ },
+ {
+  "id": "mosquito-lamp-suction",
+  "cat": "home",
+  "name": "🦟 Suction fan mosquito trap, USB, black",
+  "price": 1590,
+  "unit": "1 pc",
+  "detail": "Violet LED attracts mosquitoes and a strong fan sucks them into an escape-proof box. No zapping noise, USB powered",
+  "added": "2026-11-01",
+  "of": "mosquito-lamp",
   "sub": "Mosquito killers"
  },
  {
@@ -8972,28 +8985,23 @@
   "sub": "Bows, stockings & ornaments"
  },
  {
-  "id": "ornament-star-cejay",
+  "id": "ornament-star-cejay-small",
   "cat": "decor",
-  "name": "⭐ Glitter star tree topper, small or big",
-  "detail": "Plastic glitter star that slips onto the top of your tree. Small layered star in gold or pink-silver, or a big 3D gold star. Add-on",
+  "name": "⭐ Small glitter star tree topper",
   "price": 290,
   "unit": "1 star",
+  "detail": "Layered glitter star that slips onto the top of your tree. Gold or pink-silver. Add-on",
   "added": "2026-11-23",
+  "of": "ornament-star-cejay",
   "opts": [
    {
-    "n": "Style",
+    "n": "Colour",
     "v": [
      [
-      "Small gold",
-      290
+      "Small gold"
      ],
      [
-      "Small pink-silver",
-      290
-     ],
-     [
-      "Big 3D gold",
-      390
+      "Small pink-silver"
      ]
     ]
    }
@@ -9005,35 +9013,30 @@
   "sub": "Bows, stockings & ornaments"
  },
  {
-  "id": "ornament-bells",
+  "id": "ornament-bells-small",
   "cat": "decor",
-  "name": "🔔 Christmas bells hanging decor",
-  "detail": "Shiny double bells with red bow, hang on the door, wall or tree. Small pair in gold or silver, or big gold bells with Merry Christmas and pine sprig. Add-on",
+  "name": "🔔 Small Christmas bells pair with red bow",
   "price": 290,
   "unit": "1 pack",
+  "detail": "Shiny double bells with red bow, hang on the door, wall or tree. Gold or silver. Add-on",
   "added": "2026-11-23",
+  "of": "ornament-bells",
   "opts": [
    {
-    "n": "Style",
+    "n": "Colour",
     "v": [
      [
-      "Small pair, gold",
-      290
+      "Small pair, gold"
      ],
      [
-      "Small pair, silver",
-      290
-     ],
-     [
-      "Big Merry Christmas bells",
-      390
+      "Small pair, silver"
      ]
     ]
    }
   ],
   "vi": {
-   "Small pair, silver": "ornament-bells-1",
-   "Small pair, gold": "ornament-bells-2"
+   "Small pair, gold": "ornament-bells-2",
+   "Small pair, silver": "ornament-bells-1"
   },
   "sub": "Bows, stockings & ornaments"
  },
@@ -10239,34 +10242,36 @@
   "sub": "Spoons & forks"
  },
  {
-  "id": "knife-kitchen",
+  "id": "knife-kitchen-kj7631",
   "cat": "cutlery",
-  "name": "🔪 Stainless kitchen & butcher knives",
-  "detail": "Sharp stainless steel knives in a sheath. Feng & Feng kitchen knife with plastic handle (KJ7631, pink, green or red), Feng & Feng wooden handle knife (KM8035), or Oubaili butcher knife (RD-8025, black, red or teal). Any 3 knives KES 590",
+  "name": "🔪 Feng & Feng kitchen knife, plastic handle (KJ7631)",
   "price": 250,
   "unit": "1 pc",
+  "detail": "Sharp stainless steel kitchen knife in a sheath, plastic handle in pink, green or red. Any 3 knives KES 590",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Kitchen knife, plastic handle (KJ7631)"
-     ],
-     [
-      "Wooden handle knife (KM8035)"
-     ],
-     [
-      "Butcher knife (RD-8025)"
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Butcher knife (RD-8025)": "knife-kitchen-1",
-   "Wooden handle knife (KM8035)": "knife-kitchen-2",
-   "Kitchen knife, plastic handle (KJ7631)": "knife-kitchen-3"
-  },
+  "of": "knife-kitchen",
+  "sub": "Kitchen & butcher knives"
+ },
+ {
+  "id": "knife-kitchen-km8035",
+  "cat": "cutlery",
+  "name": "🔪 Feng & Feng wooden handle knife (KM8035)",
+  "price": 250,
+  "unit": "1 pc",
+  "detail": "Sharp stainless steel kitchen knife with a wooden handle, in a sheath. Any 3 knives KES 590",
+  "added": "2026-11-23",
+  "of": "knife-kitchen",
+  "sub": "Kitchen & butcher knives"
+ },
+ {
+  "id": "knife-kitchen-rd8025",
+  "cat": "cutlery",
+  "name": "🔪 Oubaili butcher knife (RD-8025)",
+  "price": 250,
+  "unit": "1 pc",
+  "detail": "Sharp stainless steel butcher knife in a sheath, black, red or teal handle. For meat and bones. Any 3 knives KES 590",
+  "added": "2026-11-23",
+  "of": "knife-kitchen",
   "sub": "Kitchen & butcher knives"
  },
  {
@@ -10687,123 +10692,168 @@
   "sub": "Spoons & forks"
  },
  {
-  "id": "ladle-shiny",
+  "id": "ladle-shiny-soup",
   "cat": "cutlery",
-  "name": "✨ Shiny stainless serving spoons: soup ladle, rice spoon, egg turner",
-  "detail": "Mirror-shine heavy stainless steel with a thick tube handle and hanging hole. A soup ladle (mwiko wa supu), B rice serving spoon, C slotted egg and chapati turner. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "name": "✨ Shiny stainless soup ladle",
   "price": 490,
   "unit": "1 pc",
+  "detail": "Mirror-shine heavy stainless steel soup ladle (mwiko wa supu) with a thick tube handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "A Soup ladle"
-     ],
-     [
-      "B Rice spoon"
-     ],
-     [
-      "C Egg turner"
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "A Soup ladle": "ladle-shiny-1",
-   "B Rice spoon": "ladle-shiny-2",
-   "C Egg turner": "ladle-shiny-3"
-  },
+  "of": "ladle-shiny",
   "sub": "Serving spoons & ladles"
  },
  {
-  "id": "ladle-engraved",
+  "id": "ladle-shiny-rice",
   "cat": "cutlery",
-  "name": "🥄 Engraved stainless serving spoons, ladle, turner & spaghetti spoon",
-  "detail": "Yachule Boutique long stainless steel serving tools with a swirl-engraved handle and hanging hole: rice spoon, serving spoon, soup ladle, slotted turner, carving fork or heavy spaghetti spoon. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "name": "✨ Shiny stainless rice serving spoon",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Mirror-shine heavy stainless steel rice serving spoon with a thick tube handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-shiny",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-shiny-turner",
+  "cat": "cutlery",
+  "name": "✨ Shiny stainless egg & chapati turner",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Mirror-shine heavy stainless steel slotted turner for eggs and chapati, thick tube handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-shiny",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-engraved-rice",
+  "cat": "cutlery",
+  "name": "🥄 Engraved stainless rice spoon",
   "price": 550,
   "unit": "1 pc",
+  "detail": "Yachule Boutique long stainless steel rice spoon with a swirl-engraved handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Rice spoon",
-      550
-     ],
-     [
-      "Serving spoon",
-      550
-     ],
-     [
-      "Soup ladle",
-      550
-     ],
-     [
-      "Slotted turner",
-      550
-     ],
-     [
-      "Carving fork",
-      550
-     ],
-     [
-      "Spaghetti spoon",
-      590
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Slotted turner": "ladle-engraved-1",
-   "Carving fork": "ladle-engraved-2",
-   "Soup ladle": "ladle-engraved-3",
-   "Spaghetti spoon": "ladle-engraved-4"
-  },
+  "of": "ladle-engraved",
   "sub": "Serving spoons & ladles"
  },
  {
-  "id": "ladle-floral",
+  "id": "ladle-engraved-serving",
   "cat": "cutlery",
-  "name": "🥄 Budget stainless cooking spoons: rice, soup, egg & mandazi",
-  "detail": "Light stainless steel cooking and serving tools with flower-pressed handles: short rice serving spoon, long rice spoon, long soup ladle, long egg turner, long mandazi spoon (slotted, for frying and draining) or carving fork. Any 4 budget spoons KES 890",
+  "name": "🥄 Engraved stainless serving spoon",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Yachule Boutique long stainless steel serving spoon with a swirl-engraved handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-engraved",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-engraved-soup",
+  "cat": "cutlery",
+  "name": "🥄 Engraved stainless soup ladle",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Yachule Boutique long stainless steel soup ladle with a swirl-engraved handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-engraved",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-engraved-slotted",
+  "cat": "cutlery",
+  "name": "🥄 Engraved stainless slotted turner",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Yachule Boutique long stainless steel slotted turner with a swirl-engraved handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-engraved",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-engraved-carving",
+  "cat": "cutlery",
+  "name": "🥄 Engraved stainless carving fork",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Yachule Boutique long stainless steel carving fork with a swirl-engraved handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-engraved",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-engraved-spaghetti",
+  "cat": "cutlery",
+  "name": "🥄 Engraved stainless spaghetti spoon",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Yachule Boutique long stainless steel spaghetti spoon with a swirl-engraved handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-engraved",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-floral-short-rice",
+  "cat": "cutlery",
+  "name": "🥄 Budget stainless short rice serving spoon",
   "price": 290,
   "unit": "1 pc",
+  "detail": "Light stainless steel short rice serving spoon with a flower-pressed handle. Any 4 budget spoons KES 890",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Short rice serving spoon"
-     ],
-     [
-      "Long rice spoon"
-     ],
-     [
-      "Long soup ladle"
-     ],
-     [
-      "Long egg turner"
-     ],
-     [
-      "Long mandazi spoon"
-     ],
-     [
-      "Carving fork"
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Long egg turner": "ladle-floral-1",
-   "Long mandazi spoon": "ladle-floral-2",
-   "Long soup ladle": "ladle-floral-3",
-   "Carving fork": "ladle-floral-4",
-   "Long rice spoon": "ladle-floral-5"
-  },
+  "of": "ladle-floral",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-floral-rice",
+  "cat": "cutlery",
+  "name": "🥄 Budget stainless long rice spoon",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Light stainless steel long rice spoon with a flower-pressed handle. Any 4 budget spoons KES 890",
+  "added": "2026-11-23",
+  "of": "ladle-floral",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-floral-soup",
+  "cat": "cutlery",
+  "name": "🥄 Budget stainless long soup ladle",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Light stainless steel long soup ladle with a flower-pressed handle. Any 4 budget spoons KES 890",
+  "added": "2026-11-23",
+  "of": "ladle-floral",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-floral-turner",
+  "cat": "cutlery",
+  "name": "🥄 Budget stainless long egg turner",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Light stainless steel long egg turner with a flower-pressed handle. Any 4 budget spoons KES 890",
+  "added": "2026-11-23",
+  "of": "ladle-floral",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-floral-mandazi",
+  "cat": "cutlery",
+  "name": "🥄 Budget stainless long mandazi spoon",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Light stainless steel long mandazi spoon with a flower-pressed handle. Slotted, for frying and draining. Any 4 budget spoons KES 890",
+  "added": "2026-11-23",
+  "of": "ladle-floral",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-floral-fork",
+  "cat": "cutlery",
+  "name": "🥄 Budget stainless carving fork",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Light stainless steel carving fork with a flower-pressed handle. Any 4 budget spoons KES 890",
+  "added": "2026-11-23",
+  "of": "ladle-floral",
   "sub": "Serving spoons & ladles"
  },
  {
@@ -10894,32 +10944,25 @@
   "sub": "Kitchen & butcher knives"
  },
  {
-  "id": "spoon-serving-plain",
+  "id": "spoon-serving-plain-heavy",
   "cat": "cutlery",
-  "name": "🥄 Plain stainless serving spoons",
-  "detail": "Short stainless steel serving spoons with a hanging hole. A heavy-gauge mirror finish, or B light satin finish in its own bag. For rice, githeri, stews and hotels. Any 4 plain serving spoons KES 690",
+  "name": "🥄 Heavy mirror stainless serving spoon",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Short heavy-gauge mirror-finish stainless serving spoon with a hanging hole. For rice, githeri, stews and hotels. Any 4 plain serving spoons KES 690",
+  "added": "2026-11-23",
+  "of": "spoon-serving-plain",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "spoon-serving-plain-light",
+  "cat": "cutlery",
+  "name": "🥄 Light satin stainless serving spoon",
   "price": 190,
   "unit": "1 pc",
+  "detail": "Short light satin-finish stainless serving spoon in its own bag, with a hanging hole. For rice, githeri, stews and hotels. Any 4 plain serving spoons KES 690",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "A Heavy",
-      290
-     ],
-     [
-      "B Light",
-      190
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "A Heavy": "spoon-serving-plain-1",
-   "B Light": "spoon-serving-plain-2"
-  },
+  "of": "spoon-serving-plain",
   "sub": "Serving spoons & ladles"
  },
  {
@@ -11043,30 +11086,25 @@
   "sub": "Measuring cups & jugs"
  },
  {
-  "id": "ladle-table-mirror",
+  "id": "ladle-table-mirror-spoon",
   "cat": "cutlery",
-  "name": "✨ Mirror-polish table serving spoon & sauce ladle",
-  "detail": "Heavy mirror-polish stainless steel for serving at the table: A serving spoon for rice, pilau and salads, B round sauce and soup ladle. Matches mirror cutlery sets. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "name": "✨ Mirror-polish table serving spoon",
   "price": 490,
   "unit": "1 pc",
+  "detail": "Heavy mirror-polish stainless steel serving spoon for rice, pilau and salads at the table. Matches mirror cutlery sets. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "A Serving spoon"
-     ],
-     [
-      "B Sauce ladle"
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "A Serving spoon": "ladle-table-mirror-1",
-   "B Sauce ladle": "ladle-table-mirror-2"
-  },
+  "of": "ladle-table-mirror",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-table-mirror-ladle",
+  "cat": "cutlery",
+  "name": "✨ Mirror-polish sauce & soup ladle",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Heavy mirror-polish stainless steel round ladle for sauce and soup at the table. Matches mirror cutlery sets. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-table-mirror",
   "sub": "Serving spoons & ladles"
  },
  {
@@ -11174,78 +11212,91 @@
   "sub": "Serving spoons & ladles"
  },
  {
-  "id": "ladle-wave",
+  "id": "ladle-wave-serving",
   "cat": "cutlery",
-  "name": "🥄 Wave-engraved serving spoon, ladle, turner, fork & spaghetti spoon",
-  "detail": "Long stainless steel kitchen tools with a wave-engraved flat handle and hanging hole: serving spoon, soup ladle, slotted turner, carving fork or spaghetti spoon. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "name": "🥄 Wave-engraved stainless serving spoon",
   "price": 550,
   "unit": "1 pc",
+  "detail": "Long stainless steel serving spoon with a wave-engraved flat handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Serving spoon",
-      550
-     ],
-     [
-      "Soup ladle",
-      550
-     ],
-     [
-      "Slotted turner",
-      550
-     ],
-     [
-      "Carving fork",
-      550
-     ],
-     [
-      "Spaghetti spoon",
-      590
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Serving spoon": "ladle-wave-1",
-   "Soup ladle": "ladle-wave-2",
-   "Slotted turner": "ladle-wave-3",
-   "Carving fork": "ladle-wave-4",
-   "Spaghetti spoon": "ladle-wave-5"
-  },
+  "of": "ladle-wave",
   "sub": "Serving spoons & ladles"
  },
  {
-  "id": "ladle-yachule-plain",
+  "id": "ladle-wave-soup",
   "cat": "cutlery",
-  "name": "✨ Yachule mirror skimmer, serving spoon & carving fork",
-  "detail": "Yachule Boutique heavy mirror-polish stainless steel with a smooth flat handle: slotted skimmer for mandazi and chips, long serving spoon, or carving fork for meat. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "name": "🥄 Wave-engraved stainless soup ladle",
   "price": 550,
   "unit": "1 pc",
+  "detail": "Long stainless steel soup ladle with a wave-engraved flat handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Skimmer"
-     ],
-     [
-      "Serving spoon"
-     ],
-     [
-      "Carving fork"
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Skimmer": "ladle-yachule-plain-1",
-   "Serving spoon": "ladle-yachule-plain-2",
-   "Carving fork": "ladle-yachule-plain-3"
-  },
+  "of": "ladle-wave",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-wave-slotted",
+  "cat": "cutlery",
+  "name": "🥄 Wave-engraved stainless slotted turner",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Long stainless steel slotted turner with a wave-engraved flat handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-wave",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-wave-carving",
+  "cat": "cutlery",
+  "name": "🥄 Wave-engraved stainless carving fork",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Long stainless steel carving fork with a wave-engraved flat handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-wave",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-wave-spaghetti",
+  "cat": "cutlery",
+  "name": "🥄 Wave-engraved stainless spaghetti spoon",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Long stainless steel spaghetti spoon with a wave-engraved flat handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-wave",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-yachule-plain-skimmer",
+  "cat": "cutlery",
+  "name": "✨ Yachule mirror slotted skimmer",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Yachule Boutique heavy mirror-polish stainless slotted skimmer with a smooth flat handle, for mandazi and chips. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-yachule-plain",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-yachule-plain-spoon",
+  "cat": "cutlery",
+  "name": "✨ Yachule mirror long serving spoon",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Yachule Boutique heavy mirror-polish stainless long serving spoon with a smooth flat handle. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-yachule-plain",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "ladle-yachule-plain-fork",
+  "cat": "cutlery",
+  "name": "✨ Yachule mirror carving fork",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Yachule Boutique heavy mirror-polish stainless carving fork for meat, smooth flat handle. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "added": "2026-11-23",
+  "of": "ladle-yachule-plain",
   "sub": "Serving spoons & ladles"
  },
  {
@@ -11357,88 +11408,69 @@
   "sub": "Cutlery sets"
  },
  {
-  "id": "spoonholder-cylinder",
+  "id": "spoonholder-cylinder-steel",
   "cat": "cutlery",
-  "name": "🥄 Cutlery holder cylinder, brushed steel or black",
-  "detail": "Tall cutlery holder with drain slots so spoons, forks and knives dry fast and stand upright. A brushed stainless steel (1549), B black coated (2194). Counter, dish rack or hotel table. Any 2 cutlery cylinders KES 1,290",
+  "name": "🥄 Brushed steel cutlery holder cylinder (1549)",
   "price": 690,
   "unit": "1 pc",
+  "detail": "Tall brushed stainless steel cutlery holder with drain slots so spoons, forks and knives dry fast and stand upright. Counter, dish rack or hotel table. Any 2 cutlery cylinders KES 1,290",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "A Brushed steel (1549)",
-      690
-     ],
-     [
-      "B Black (2194)",
-      790
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "A Brushed steel (1549)": "spoonholder-cylinder-1",
-   "B Black (2194)": "spoonholder-cylinder-2"
-  },
+  "of": "spoonholder-cylinder",
   "sub": "Spoon & cutlery holders"
  },
  {
-  "id": "ladle-jiaminc",
+  "id": "spoonholder-cylinder-black",
   "cat": "cutlery",
-  "name": "🥄 JiaMinc serving spoon & long kitchen fork, grey grip",
-  "detail": "Mirror stainless steel head with a comfortable grey grip handle and hanging hole. A short serving spoon (S-4) for rice and stews, B long kitchen fork (S-6) for meat and nyama choma. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
+  "name": "🥄 Black cutlery holder cylinder (2194)",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Tall black-coated cutlery holder with drain slots so spoons, forks and knives dry fast and stand upright. Counter, dish rack or hotel table. Any 2 cutlery cylinders KES 1,290",
+  "added": "2026-11-23",
+  "of": "spoonholder-cylinder",
+  "sub": "Spoon & cutlery holders"
+ },
+ {
+  "id": "ladle-jiaminc-spoon",
+  "cat": "cutlery",
+  "name": "🥄 JiaMinc serving spoon, grey grip (S-4)",
   "price": 390,
   "unit": "1 pc",
+  "detail": "Short mirror stainless serving spoon for rice and stews, comfortable grey grip handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "A Serving spoon (S-4)",
-      390
-     ],
-     [
-      "B Kitchen fork (S-6)",
-      450
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "A Serving spoon (S-4)": "ladle-jiaminc-1",
-   "B Kitchen fork (S-6)": "ladle-jiaminc-2"
-  },
+  "of": "ladle-jiaminc",
   "sub": "Serving spoons & ladles"
  },
  {
-  "id": "serviette-holder",
-  "cat": "kitchen",
-  "name": "🧻 Serviette holder, clear acrylic or steel",
-  "detail": "Napkin and serviette holder for the dining table, hotels and cafés. A clear acrylic with swirl pattern (6-2), B brushed stainless steel with flower cut-out (6-1). Any 2 serviette holders KES 790",
+  "id": "ladle-jiaminc-fork",
+  "cat": "cutlery",
+  "name": "🥄 JiaMinc long kitchen fork, grey grip (S-6)",
   "price": 450,
   "unit": "1 pc",
+  "detail": "Long mirror stainless kitchen fork for meat and nyama choma, comfortable grey grip handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "A Clear acrylic (6-2)"
-     ],
-     [
-      "B Steel flower (6-1)"
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "A Clear acrylic (6-2)": "serviette-holder-1",
-   "B Steel flower (6-1)": "serviette-holder-2"
-  },
+  "of": "ladle-jiaminc",
+  "sub": "Serving spoons & ladles"
+ },
+ {
+  "id": "serviette-holder-acrylic",
+  "cat": "kitchen",
+  "name": "🧻 Clear acrylic serviette holder (6-2)",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Clear acrylic napkin and serviette holder with a swirl pattern for the dining table, hotels and cafés. Any 2 serviette holders KES 790",
+  "added": "2026-11-23",
+  "of": "serviette-holder",
+  "sub": "Kitchen towels & holders"
+ },
+ {
+  "id": "serviette-holder-steel",
+  "cat": "kitchen",
+  "name": "🧻 Steel flower serviette holder (6-1)",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Brushed stainless steel napkin and serviette holder with a flower cut-out, for the dining table, hotels and cafés. Any 2 serviette holders KES 790",
+  "added": "2026-11-23",
+  "of": "serviette-holder",
   "sub": "Kitchen towels & holders"
  },
  {
@@ -11556,32 +11588,25 @@
   "sub": "Kitchen & butcher knives"
  },
  {
-  "id": "knife-358",
+  "id": "knife-358-santoku",
   "cat": "cutlery",
-  "name": "🔪 Riveted kitchen knives: A wood santoku, B blue vintage",
-  "detail": "Sharp stainless steel blades with riveted handles. A wood-look santoku chef knife with chrome bolster (358-2) for chopping meat and vegetables, B blue grip vintage kitchen knife (358-1). Any 2 big knives KES 690 (mix with AIFEL, bread and all-steel knives)",
+  "name": "🔪 Wood santoku chef knife, riveted (358-2)",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Sharp stainless santoku chef knife with a riveted wood-look handle and chrome bolster, for chopping meat and vegetables. Any 2 big knives KES 690 (mix with AIFEL, bread and all-steel knives)",
+  "added": "2026-11-23",
+  "of": "knife-358",
+  "sub": "Kitchen & butcher knives"
+ },
+ {
+  "id": "knife-358-blue",
+  "cat": "cutlery",
+  "name": "🔪 Blue vintage kitchen knife, riveted (358-1)",
   "price": 390,
   "unit": "1 pc",
+  "detail": "Sharp stainless kitchen knife with a riveted blue grip handle. Any 2 big knives KES 690 (mix with AIFEL, bread and all-steel knives)",
   "added": "2026-11-23",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "A Wood santoku (358-2)",
-      450
-     ],
-     [
-      "B Blue vintage (358-1)",
-      390
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "A Wood santoku (358-2)": "knife-358-1",
-   "B Blue vintage (358-1)": "knife-358-2"
-  },
+  "of": "knife-358",
   "sub": "Kitchen & butcher knives"
  },
  {
@@ -12518,27 +12543,15 @@
   "sub": "Bottle water pumps"
  },
  {
-  "id": "pump-electric",
+  "id": "pump-electric-classic",
   "cat": "dispensers",
-  "name": "🔋 Rechargeable electric water pump, classic or premium",
-  "detail": "One-touch automatic water pump for 18.9L and 20L bottles and most jerricans. USB rechargeable (premium uses Type-C), steel spout, food-grade silicone tube, pumps several bottles per charge. Classic KES 790, premium with chrome fold-out spout and 3 timed-pour buttons KES 890 (about 13 x 14cm). White or black. Any 2 water pumps (manual + electric) KES 1,290",
+  "name": "🔋 Rechargeable electric water pump, classic",
   "price": 790,
   "unit": "1 pc",
+  "detail": "One-touch automatic water pump for 18.9L and 20L bottles and most jerricans. USB rechargeable, steel spout, food-grade silicone tube, pumps several bottles per charge. White or black. Any 2 water pumps (manual + electric) KES 1,290",
   "added": "2026-11-26",
+  "of": "pump-electric",
   "opts": [
-   {
-    "n": "Style",
-    "v": [
-     [
-      "Classic (white or black)",
-      790
-     ],
-     [
-      "Premium chrome spout (white or black)",
-      890
-     ]
-    ]
-   },
    {
     "n": "Colour",
     "v": [
@@ -12551,10 +12564,38 @@
     ]
    }
   ],
-  "vi": {
-   "Classic (white or black)": "pump-electric-1",
-   "Premium chrome spout (white or black)": "pump-electric-2"
-  },
+  "imgs": [
+   "pump-electric-g1",
+   "pump-electric-g2",
+   "pump-electric-g3",
+   "pump-electric-g4",
+   "pump-electric-g5",
+   "pump-electric-g6"
+  ],
+  "sub": "Bottle water pumps"
+ },
+ {
+  "id": "pump-electric-premium",
+  "cat": "dispensers",
+  "name": "🔋 Rechargeable water pump, premium chrome spout, Type-C",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "One-touch automatic water pump for 18.9L and 20L bottles and most jerricans. Type-C rechargeable, chrome fold-out spout and 3 timed-pour buttons, about 13 x 14cm. White or black. Any 2 water pumps (manual + electric) KES 1,290",
+  "added": "2026-11-26",
+  "of": "pump-electric",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
   "imgs": [
    "pump-electric-g1",
    "pump-electric-g2",
@@ -13994,34 +14035,36 @@
   "sub": "Baking & pastry tools"
  },
  {
-  "id": "mug-colour-6stand",
+  "id": "mug-colour-6stand-straight",
   "cat": "mugs",
-  "name": "☕ Coloured ceramic mugs, 6pcs",
-  "detail": "6 plain glossy ceramic mugs in one colour. 3 shapes: straight, round and tapered, in about 10 colours. Tea, coffee, uji. Any 2 sets KES 1,790",
+  "name": "☕ Coloured ceramic mugs, straight shape, 6pcs",
   "price": 990,
   "unit": "6pc set",
+  "detail": "6 plain glossy ceramic straight mugs in one colour, about 10 colours (photo: pink). Tea, coffee, uji. Any 2 sets KES 1,790",
   "added": "2026-11-26",
-  "opts": [
-   {
-    "n": "Style",
-    "v": [
-     [
-      "Pink straight"
-     ],
-     [
-      "Orange round"
-     ],
-     [
-      "Mint tapered"
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Pink straight": "mug-colour-6stand-1",
-   "Orange round": "mug-colour-6stand-2",
-   "Mint tapered": "mug-colour-6stand-3"
-  },
+  "of": "mug-colour-6stand",
+  "sub": "Printed & coloured mugs"
+ },
+ {
+  "id": "mug-colour-6stand-round",
+  "cat": "mugs",
+  "name": "☕ Coloured ceramic mugs, round shape, 6pcs",
+  "price": 990,
+  "unit": "6pc set",
+  "detail": "6 plain glossy ceramic round mugs in one colour, about 10 colours (photo: orange). Tea, coffee, uji. Any 2 sets KES 1,790",
+  "added": "2026-11-26",
+  "of": "mug-colour-6stand",
+  "sub": "Printed & coloured mugs"
+ },
+ {
+  "id": "mug-colour-6stand-tapered",
+  "cat": "mugs",
+  "name": "☕ Coloured ceramic mugs, tapered shape, 6pcs",
+  "price": 990,
+  "unit": "6pc set",
+  "detail": "6 plain glossy ceramic tapered mugs in one colour, about 10 colours (photo: mint). Tea, coffee, uji. Any 2 sets KES 1,790",
+  "added": "2026-11-26",
+  "of": "mug-colour-6stand",
   "sub": "Printed & coloured mugs"
  },
  {
@@ -14627,48 +14670,47 @@
   "sub": "Glass jugs"
  },
  {
-  "id": "garlic-tools",
+  "id": "garlic-tools-rocker",
   "cat": "kitchen",
-  "name": "🧄 Garlic press, chopper & crushers",
-  "detail": "Crush garlic and ginger in seconds, no smelly fingers. A stainless squeeze press KES 590, B garlic chopper with 2 changeable blades and catch cup KES 450, C rocker crusher, assorted colour handles KES 390. Any 2 garlic tools KES 790. D ring garlic press: curved stainless grater, just rock it over the cloves",
+  "name": "🧄 Rocker garlic crusher",
   "price": 390,
   "unit": "1 pc",
+  "detail": "Rock it over the cloves to crush garlic and ginger in seconds, no smelly fingers. Assorted colour handles. Any 2 garlic tools KES 790",
   "added": "2026-11-27",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Rocker garlic crusher",
-      390
-     ],
-     [
-      "Garlic chopper, 2 blades",
-      450
-     ],
-     [
-      "Squeeze garlic press",
-      590
-     ],
-     [
-      "Ring garlic press, curved",
-      390
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Squeeze garlic press": "garlic-tools-1",
-   "Garlic chopper, 2 blades": "garlic-tools-2",
-   "Rocker garlic crusher": "garlic-tools-3",
-   "Ring garlic press, curved": "garlic-tools-4"
-  },
-  "imgs": [
-   "garlic-tools-g1",
-   "garlic-tools-g2",
-   "garlic-tools-g3",
-   "garlic-tools-g4"
-  ],
+  "of": "garlic-tools",
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "garlic-tools-chopper",
+  "cat": "kitchen",
+  "name": "🧄 Garlic chopper with 2 blades & catch cup",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Chop garlic, ginger and onion in seconds with 2 changeable blades and a catch cup, no smelly fingers. Any 2 garlic tools KES 790",
+  "added": "2026-11-27",
+  "of": "garlic-tools",
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "garlic-tools-press",
+  "cat": "kitchen",
+  "name": "🧄 Stainless squeeze garlic press",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Stainless steel squeeze press: crush garlic and ginger in seconds, no smelly fingers. Any 2 garlic tools KES 790",
+  "added": "2026-11-27",
+  "of": "garlic-tools",
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "garlic-tools-ring",
+  "cat": "kitchen",
+  "name": "🧄 Ring garlic press, curved stainless",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Curved stainless garlic grater: just rock it over the cloves. Easy to wash. Any 2 garlic tools KES 790",
+  "added": "2026-11-27",
+  "of": "garlic-tools",
   "sub": "Kitchen tools & gadgets"
  },
  {
@@ -16111,37 +16153,38 @@
   "sub": "Pressure cooker spare parts"
  },
  {
-  "id": "spare-plug-prestige",
+  "id": "spare-plug-prestige-generic",
   "cat": "pressure",
-  "name": "⚙️ Pressure cooker safety valves, incl. Prestige metallic safety plug",
-  "detail": "Safety valves for manual pressure cookers. The safety valve releases steam if the vent gets blocked, so replace it when it leaks or after it has blown. Generic safety valves fit most cookers; the original Prestige metallic safety plug fits Prestige Popular and stainless steel cookers. Send us a photo of your lid on WhatsApp if unsure.",
+  "name": "⚙️ Pressure cooker safety valve (fits most cookers)",
   "price": 550,
   "unit": "1 piece",
+  "detail": "Generic safety valve for manual pressure cookers. It releases steam if the vent gets blocked, so replace it when it leaks or after it has blown. Send us a photo of your lid on WhatsApp if unsure.",
   "added": "2026-11-28",
-  "opts": [
-   {
-    "n": "Valve",
-    "v": [
-     [
-      "Safety valve",
-      550
-     ],
-     [
-      "Prestige metallic safety plug",
-      550
-     ],
-     [
-      "Saral safety valve",
-      550
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Safety valve": "spare-plug-prestige-2",
-   "Prestige metallic safety plug": "spare-plug-prestige-1",
-   "Saral safety valve": "spare-plug-prestige-3"
-  },
+  "of": "spare-plug-prestige",
+  "nosale": true,
+  "sub": "Pressure cooker spare parts"
+ },
+ {
+  "id": "spare-plug-prestige-prestige",
+  "cat": "pressure",
+  "name": "⚙️ Prestige metallic safety plug (original)",
+  "price": 550,
+  "unit": "1 piece",
+  "detail": "Original Prestige metallic safety plug for Prestige Popular and stainless steel pressure cookers. Replace it when it leaks or after it has blown. Send us a photo of your lid on WhatsApp if unsure.",
+  "added": "2026-11-28",
+  "of": "spare-plug-prestige",
+  "nosale": true,
+  "sub": "Pressure cooker spare parts"
+ },
+ {
+  "id": "spare-plug-prestige-saral",
+  "cat": "pressure",
+  "name": "⚙️ Saral pressure cooker safety valve",
+  "price": 550,
+  "unit": "1 piece",
+  "detail": "Safety valve for Saral pressure cookers. Replace it when it leaks or after it has blown. Send us a photo of your lid on WhatsApp if unsure.",
+  "added": "2026-11-28",
+  "of": "spare-plug-prestige",
   "nosale": true,
   "sub": "Pressure cooker spare parts"
  },
@@ -16261,32 +16304,26 @@
   "sub": "Pressure cooker spare parts"
  },
  {
-  "id": "spare-vent-tube",
+  "id": "spare-vent-tube-steel",
   "cat": "pressure",
-  "name": "⚙️ Pressure cooker vent tube (steam pipe)",
-  "detail": "Replacement vent tube for manual pressure cookers, the pipe on the lid that the weight sits on. Replace it if it is blocked, bent or loose. Steel vent tube with nut for most one-handle cookers, or the long brass vent tube for two-handle cookers. Send us a photo of your lid on WhatsApp if unsure.",
+  "name": "⚙️ Steel pressure cooker vent tube with nut",
   "price": 650,
   "unit": "1 piece",
-  "opts": [
-   {
-    "n": "Tube",
-    "v": [
-     [
-      "Steel vent tube",
-      650
-     ],
-     [
-      "Brass vent tube, two-handle cookers",
-      850
-     ]
-    ]
-   }
-  ],
+  "detail": "Replacement steel vent tube (steam pipe) with nut for most one-handle manual pressure cookers: the pipe the weight sits on. Replace it if blocked, bent or loose. Send us a photo of your lid on WhatsApp if unsure.",
   "added": "2026-11-28",
-  "vi": {
-   "Steel vent tube": "spare-vent-tube-1",
-   "Brass vent tube, two-handle cookers": "spare-vent-tube-2"
-  },
+  "of": "spare-vent-tube",
+  "nosale": true,
+  "sub": "Pressure cooker spare parts"
+ },
+ {
+  "id": "spare-vent-tube-brass",
+  "cat": "pressure",
+  "name": "⚙️ Long brass vent tube for two-handle pressure cookers",
+  "price": 850,
+  "unit": "1 piece",
+  "detail": "Replacement long brass vent tube (steam pipe) for two-handle manual pressure cookers. Replace it if blocked, bent or loose. Send us a photo of your lid on WhatsApp if unsure.",
+  "added": "2026-11-28",
+  "of": "spare-vent-tube",
   "nosale": true,
   "sub": "Pressure cooker spare parts"
  },
@@ -17250,37 +17287,45 @@
   "sub": "Lunch boxes"
  },
  {
-  "id": "cover-washing-machine",
+  "id": "cover-washing-machine-front",
   "cat": "home",
-  "name": "🧺 Washing machine cover, waterproof, front or top load",
-  "detail": "Waterproof, sun-proof silver-coated cover that keeps dust, water and sun off your washing machine, size 80 x 60 x 45cm, fits standard machines up to 12kg. Front-load covers have a zip flap so you can open the door without removing the cover. Front load: silver or black. Top load: silver",
+  "name": "🧺 Front load washing machine cover, waterproof",
   "price": 1290,
   "unit": "1 cover",
+  "detail": "Waterproof, sun-proof cover for front-load machines up to 12kg, 80 x 60 x 45cm, with a zip flap so you open the door without removing the cover. Silver or black",
+  "added": "2026-11-29",
+  "of": "cover-washing-machine",
   "opts": [
    {
-    "n": "Type",
+    "n": "Colour",
     "v": [
      [
-      "Front load, silver"
+      "Silver"
      ],
      [
-      "Front load, black"
-     ],
-     [
-      "Top load, silver"
+      "Black"
      ]
     ]
    }
   ],
-  "added": "2026-11-29",
   "vi": {
-   "Front load, silver": "cover-washing-machine-1",
-   "Front load, black": "cover-washing-machine-2",
-   "Top load, silver": "cover-washing-machine-3"
+   "Silver": "cover-washing-machine-1",
+   "Black": "cover-washing-machine-2"
   },
   "vids": [
    "cover-washing-machine-1"
   ],
+  "sub": "Cleaning supplies"
+ },
+ {
+  "id": "cover-washing-machine-top",
+  "cat": "home",
+  "name": "🧺 Top load washing machine cover, waterproof, silver",
+  "price": 1290,
+  "unit": "1 cover",
+  "detail": "Waterproof, sun-proof silver-coated cover for top-load machines up to 12kg, 80 x 60 x 45cm. Keeps dust, water and sun off",
+  "added": "2026-11-29",
+  "of": "cover-washing-machine",
   "sub": "Cleaning supplies"
  },
  {
@@ -18247,42 +18292,58 @@
   "sub": "Home theatre & speakers"
  },
  {
-  "id": "sound-ailyons-21",
+  "id": "sound-ailyons-21-elp2401k",
   "cat": "furniture",
-  "name": "🔊 Ailyons 2.1 subwoofer speaker system, 5 models",
+  "name": "🔊 Ailyons ELP2401K 2.1 subwoofer speaker system",
   "price": 3290,
   "unit": "1 set",
-  "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. Models ELP2401K, Bluetouch, ELP2403K, ELP2402K, ELP2406K. 1 year warranty",
-  "opts": [
-   {
-    "n": "Model",
-    "v": [
-     [
-      "ELP2401K"
-     ],
-     [
-      "Bluetouch"
-     ],
-     [
-      "ELP2403K"
-     ],
-     [
-      "ELP2402K"
-     ],
-     [
-      "ELP2406K"
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "ELP2401K": "sound-ailyons-21-elp2401k",
-   "Bluetouch": "sound-ailyons-21-bluetouch",
-   "ELP2403K": "sound-ailyons-21-elp2403k",
-   "ELP2402K": "sound-ailyons-21-elp2402k",
-   "ELP2406K": "sound-ailyons-21-elp2406k"
-  },
+  "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. 1 year warranty",
   "added": "2026-12-09",
+  "of": "sound-ailyons-21",
+  "sub": "Home theatre & speakers"
+ },
+ {
+  "id": "sound-ailyons-21-bluetouch",
+  "cat": "furniture",
+  "name": "🔊 Ailyons Bluetouch 2.1 subwoofer speaker system",
+  "price": 3290,
+  "unit": "1 set",
+  "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. 1 year warranty",
+  "added": "2026-12-09",
+  "of": "sound-ailyons-21",
+  "sub": "Home theatre & speakers"
+ },
+ {
+  "id": "sound-ailyons-21-elp2403k",
+  "cat": "furniture",
+  "name": "🔊 Ailyons ELP2403K 2.1 subwoofer speaker system",
+  "price": 3290,
+  "unit": "1 set",
+  "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. 1 year warranty",
+  "added": "2026-12-09",
+  "of": "sound-ailyons-21",
+  "sub": "Home theatre & speakers"
+ },
+ {
+  "id": "sound-ailyons-21-elp2402k",
+  "cat": "furniture",
+  "name": "🔊 Ailyons ELP2402K 2.1 subwoofer speaker system",
+  "price": 3290,
+  "unit": "1 set",
+  "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. 1 year warranty",
+  "added": "2026-12-09",
+  "of": "sound-ailyons-21",
+  "sub": "Home theatre & speakers"
+ },
+ {
+  "id": "sound-ailyons-21-elp2406k",
+  "cat": "furniture",
+  "name": "🔊 Ailyons ELP2406K 2.1 subwoofer speaker system",
+  "price": 3290,
+  "unit": "1 set",
+  "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. 1 year warranty",
+  "added": "2026-12-09",
+  "of": "sound-ailyons-21",
   "sub": "Home theatre & speakers"
  },
  {
@@ -18583,37 +18644,36 @@
   "sub": "Melamine plates"
  },
  {
-  "id": "mel-saucer-16",
+  "id": "mel-saucer-16-diya",
   "cat": "plates",
-  "name": "🍵 White melamine saucers 16cm, 6pcs",
+  "name": "🍵 Diya white melamine saucers 16cm, 6pcs (DP1027)",
   "price": 590,
   "unit": "6pc set",
-  "detail": "Plain white unbreakable melamine saucers for tea cups and mugs, small cakes and snacks. Light, glossy and easy to wash. A: Diya DP1027 16cm KES 590. B: Plain wide saucers WO2429 KES 690. C: Kip 6.5 inch (401536) premium thick melamine KES 1,390. Set of 6",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Diya DP1027 16cm",
-      590
-     ],
-     [
-      "Plain wide WO2429",
-      690
-     ],
-     [
-      "Kip 401536 6.5 inch",
-      1390
-     ]
-    ]
-   }
-  ],
+  "detail": "Plain white unbreakable melamine saucers for tea cups and mugs, small cakes and snacks. Light, glossy and easy to wash. Set of 6",
   "added": "2026-12-04",
-  "vi": {
-   "Diya DP1027 16cm": "mel-saucer-16-1",
-   "Plain wide WO2429": "mel-saucer-16-2",
-   "Kip 401536 6.5 inch": "mel-saucer-16-3"
-  },
+  "of": "mel-saucer-16",
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-saucer-16-wide",
+  "cat": "plates",
+  "name": "🍵 Plain wide white melamine saucers, 6pcs (WO2429)",
+  "price": 690,
+  "unit": "6pc set",
+  "detail": "Wide plain white unbreakable melamine saucers for cups, mugs and snacks. Light, glossy and easy to wash. Set of 6",
+  "added": "2026-12-04",
+  "of": "mel-saucer-16",
+  "sub": "Melamine plates"
+ },
+ {
+  "id": "mel-saucer-16-kip",
+  "cat": "plates",
+  "name": "🍵 Kip premium thick melamine saucers 6.5 inch, 6pcs",
+  "price": 1390,
+  "unit": "6pc set",
+  "detail": "Kip 6.5 inch (401536) premium thick white melamine saucers, unbreakable and glossy. Set of 6",
+  "added": "2026-12-04",
+  "of": "mel-saucer-16",
   "sub": "Melamine plates"
  },
  {
@@ -18710,42 +18770,47 @@
   "sub": "Stainless steel plates"
  },
  {
-  "id": "saucer-ceramic-6",
+  "id": "saucer-ceramic-6-signature",
   "cat": "plates",
-  "name": "☕ White ceramic, opal glass & porcelain saucers, 6pcs",
+  "name": "☕ Signature white ceramic saucers for 14cl cups, 6pcs",
   "price": 990,
   "unit": "6pc set",
-  "detail": "Plain white saucers to complete your tea and coffee cups. A: Signature white ceramic saucers for 14cl cups, dishwasher safe, KES 990. B: Plain white ceramic saucers KES 1,190. C: Luminarc opal glass saucers, light and chip resistant, KES 1,990. D: Bonna premium porcelain coffee saucers 16cm, made in Turkey, KES 2,990. Set of 6",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Signature white 14cl",
-      990
-     ],
-     [
-      "Plain white ceramic",
-      1190
-     ],
-     [
-      "Luminarc opal glass",
-      1990
-     ],
-     [
-      "Bonna porcelain 16cm (Turkey)",
-      2990
-     ]
-    ]
-   }
-  ],
+  "detail": "Plain white Signature ceramic saucers for 14cl cups, dishwasher safe. Set of 6",
   "added": "2026-12-04",
-  "vi": {
-   "Signature white 14cl": "saucer-ceramic-6-1",
-   "Plain white ceramic": "saucer-ceramic-6-2",
-   "Luminarc opal glass": "saucer-ceramic-6-3",
-   "Bonna porcelain 16cm (Turkey)": "saucer-ceramic-6-4"
-  },
+  "of": "saucer-ceramic-6",
+  "sub": "Ceramic & opal plates"
+ },
+ {
+  "id": "saucer-ceramic-6-plain",
+  "cat": "plates",
+  "name": "☕ Plain white ceramic saucers, 6pcs",
+  "price": 1190,
+  "unit": "6pc set",
+  "detail": "Plain white ceramic saucers to complete your tea and coffee cups. Set of 6",
+  "added": "2026-12-04",
+  "of": "saucer-ceramic-6",
+  "sub": "Ceramic & opal plates"
+ },
+ {
+  "id": "saucer-ceramic-6-luminarc",
+  "cat": "plates",
+  "name": "☕ Luminarc opal glass saucers, 6pcs",
+  "price": 1990,
+  "unit": "6pc set",
+  "detail": "Luminarc white opal glass saucers, light and chip resistant. Set of 6",
+  "added": "2026-12-04",
+  "of": "saucer-ceramic-6",
+  "sub": "Ceramic & opal plates"
+ },
+ {
+  "id": "saucer-ceramic-6-bonna",
+  "cat": "plates",
+  "name": "☕ Bonna porcelain coffee saucers 16cm, 6pcs",
+  "price": 2990,
+  "unit": "6pc set",
+  "detail": "Bonna premium white porcelain coffee saucers 16cm, made in Turkey. Set of 6",
+  "added": "2026-12-04",
+  "of": "saucer-ceramic-6",
   "sub": "Ceramic & opal plates"
  },
  {
@@ -19151,25 +19216,15 @@
   "sub": "Shoe racks"
  },
  {
-  "id": "shoe-rack-exec-9",
+  "id": "shoe-rack-exec-9-xframe",
   "cat": "storage",
-  "name": "👟 Executive tall wooden shoe racks",
+  "name": "👟 Executive X-frame wooden shoe rack with 2 drawers",
   "price": 11490,
   "unit": "1 pc",
-  "detail": "Tall wooden shoe racks. A: X-frame sides with 6 open shelves and 2 bottom drawers, white or black (also works as a bookshelf). B: White 2-column rack with 8 rows and boot spaces. Ask for dimensions. Delivery charged by distance",
+  "detail": "Tall wooden shoe rack with X-frame sides, 6 open shelves and 2 bottom drawers. Also works as a bookshelf. White or black. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
+  "of": "shoe-rack-exec-9",
   "opts": [
-   {
-    "n": "Style",
-    "v": [
-     [
-      "X-frame with drawers"
-     ],
-     [
-      "2-column open rack"
-     ]
-    ]
-   },
    {
     "n": "Colour",
     "v": [
@@ -19177,15 +19232,22 @@
       "White"
      ],
      [
-      "Black (X-frame only)"
+      "Black"
      ]
     ]
    }
   ],
-  "vi": {
-   "X-frame with drawers": "shoe-rack-exec-9-1",
-   "2-column open rack": "shoe-rack-exec-9-2"
-  },
+  "sub": "Shoe racks"
+ },
+ {
+  "id": "shoe-rack-exec-9-2col",
+  "cat": "storage",
+  "name": "👟 Executive white 2-column wooden shoe rack",
+  "price": 11490,
+  "unit": "1 pc",
+  "detail": "Tall white wooden shoe rack with 2 columns, 8 rows and boot spaces. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "shoe-rack-exec-9",
   "sub": "Shoe racks"
  },
  {
@@ -19577,34 +19639,36 @@
   "sub": "Coffee tables"
  },
  {
-  "id": "coffee-glass-3",
+  "id": "coffee-glass-3-wavy-oak",
   "cat": "furniture",
-  "name": "☕ Executive 2-tier glass coffee table, 3 models",
+  "name": "☕ Wavy clear glass coffee table, oak base",
   "price": 5490,
   "unit": "1 table",
-  "detail": "Tempered glass coffee table with a printed lower glass shelf and chrome or black legs. A Wavy clear glass with flower print and oak base, B Oval SMZ-80 with black rim and colourful flower shelf, C Wavy black FCT1006 with silver scroll print. Delivery charged by distance",
-  "opts": [
-   {
-    "n": "Model",
-    "v": [
-     [
-      "A Wavy clear, oak base"
-     ],
-     [
-      "B Oval SMZ-80, flower shelf"
-     ],
-     [
-      "C Wavy black FCT1006"
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "A Wavy clear, oak base": "coffee-glass-3-wave",
-   "B Oval SMZ-80, flower shelf": "coffee-glass-3-smz80",
-   "C Wavy black FCT1006": "coffee-glass-3-fct1006"
-  },
+  "detail": "Tempered wavy clear glass top with a flower-print lower glass shelf and oak base. Delivery charged by distance",
   "added": "2026-12-09",
+  "of": "coffee-glass-3",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-glass-3-smz80",
+  "cat": "furniture",
+  "name": "☕ Oval glass coffee table SMZ-80, flower shelf",
+  "price": 5490,
+  "unit": "1 table",
+  "detail": "Oval tempered glass coffee table with a black rim and a colourful flower-print lower shelf. Delivery charged by distance",
+  "added": "2026-12-09",
+  "of": "coffee-glass-3",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-glass-3-fct1006",
+  "cat": "furniture",
+  "name": "☕ Wavy black glass coffee table FCT1006",
+  "price": 5490,
+  "unit": "1 table",
+  "detail": "Wavy black tempered glass coffee table with a silver scroll print lower shelf and chrome legs. Delivery charged by distance",
+  "added": "2026-12-09",
+  "of": "coffee-glass-3",
   "sub": "Coffee tables"
  },
  {
@@ -19699,52 +19763,69 @@
   "sub": "TV stands"
  },
  {
-  "id": "tv-stand-box-marble",
+  "id": "tv-stand-box-marble-black",
   "cat": "furniture",
-  "name": "📺 Executive box TV stand with marble top, 6 styles",
+  "name": "📺 Executive box TV stand, black marble top",
   "price": 11490,
   "unit": "1 pc",
-  "detail": "Long executive box TV stand with a glossy marble-look top, drawers, cabinets and an open middle shelf on gold or black legs. Styles: black marble top, grey-white marble top, quilted white with black marble, quilted white with white-gold marble, fluted white with rounded marble top, or all-white grooved. Ask for dimensions. Delivery charged by distance",
+  "detail": "Long executive box TV stand, black marble top, with drawers, cabinets and an open middle shelf on gold or black legs. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
-  "opts": [
-   {
-    "n": "Style",
-    "v": [
-     [
-      "Black marble top",
-      11490
-     ],
-     [
-      "Grey-white marble top",
-      11490
-     ],
-     [
-      "Quilted white, black marble top",
-      11490
-     ],
-     [
-      "Quilted white, white-gold marble top",
-      11490
-     ],
-     [
-      "Fluted white, rounded marble top",
-      11490
-     ],
-     [
-      "All-white grooved",
-      11490
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Black marble top": "tv-stand-box-marble-1",
-   "Grey-white marble top": "tv-stand-box-marble-2",
-   "Quilted white, black marble top": "tv-stand-box-marble-3",
-   "Quilted white, white-gold marble top": "tv-stand-box-marble-4",
-   "Fluted white, rounded marble top": "tv-stand-box-marble-5",
-   "All-white grooved": "tv-stand-box-marble-6"
-  },
+  "of": "tv-stand-box-marble",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-box-marble-greywhite",
+  "cat": "furniture",
+  "name": "📺 Executive box TV stand, grey-white marble top",
+  "price": 11490,
+  "unit": "1 pc",
+  "detail": "Long executive box TV stand, grey-white marble top, with drawers, cabinets and an open middle shelf on gold or black legs. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-box-marble",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-box-marble-quilted-black",
+  "cat": "furniture",
+  "name": "📺 Executive box TV stand, quilted white, black marble top",
+  "price": 11490,
+  "unit": "1 pc",
+  "detail": "Long executive box TV stand, quilted white, black marble top, with drawers, cabinets and an open middle shelf on gold or black legs. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-box-marble",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-box-marble-quilted-gold",
+  "cat": "furniture",
+  "name": "📺 Executive box TV stand, quilted white, white-gold marble top",
+  "price": 11490,
+  "unit": "1 pc",
+  "detail": "Long executive box TV stand, quilted white, white-gold marble top, with drawers, cabinets and an open middle shelf on gold or black legs. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-box-marble",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-box-marble-fluted",
+  "cat": "furniture",
+  "name": "📺 Executive box TV stand, fluted white, rounded marble top",
+  "price": 11490,
+  "unit": "1 pc",
+  "detail": "Long executive box TV stand, fluted white, rounded marble top, with drawers, cabinets and an open middle shelf on gold or black legs. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-box-marble",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-box-marble-grooved",
+  "cat": "furniture",
+  "name": "📺 Executive box TV stand, all-white grooved",
+  "price": 11490,
+  "unit": "1 pc",
+  "detail": "Long executive box TV stand, all-white grooved, with drawers, cabinets and an open middle shelf on gold or black legs. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-box-marble",
   "sub": "TV stands"
  },
  {
@@ -19817,29 +19898,12 @@
  {
   "id": "tv-stand-flower",
   "cat": "furniture",
-  "name": "📺 TV stand with side flower & décor shelf",
+  "name": "📺 TV stand with side flower & décor shelf (set)",
   "price": 14490,
   "unit": "1 pc",
-  "detail": "TV stand with drawers, cabinets and an open middle, plus a matching tall side shelf for flowers, décor and lights. Buy the full set, or the TV stand or flower shelf alone. White & black, or white quilted with gold trim. Ask for dimensions. Delivery charged by distance",
+  "detail": "TV stand with drawers, cabinets and an open middle, plus a matching tall side shelf for flowers, décor and lights. White & black, or white quilted with gold trim. TV stand and flower shelf also sold separately. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
   "opts": [
-   {
-    "n": "Choice",
-    "v": [
-     [
-      "Full set (TV stand + flower shelf)",
-      14490
-     ],
-     [
-      "TV stand only",
-      10490
-     ],
-     [
-      "Flower shelf only",
-      5490
-     ]
-    ]
-   },
    {
     "n": "Colour",
     "v": [
@@ -19856,6 +19920,62 @@
    "White & black": "tv-stand-flower-1",
    "White & gold": "tv-stand-flower-2",
    "Flower shelf only": "tv-stand-flower-3"
+  },
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-flower-tv",
+  "cat": "furniture",
+  "name": "📺 TV stand with drawers & open middle (flower set design)",
+  "price": 10490,
+  "unit": "1 pc",
+  "detail": "TV stand with drawers, cabinets and an open middle. White & black, or white quilted with gold trim. Matching flower shelf sold separately. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-flower",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White & black"
+     ],
+     [
+      "White & gold"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White & black": "tv-stand-flower-1",
+   "White & gold": "tv-stand-flower-2"
+  },
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-flower-shelf",
+  "cat": "furniture",
+  "name": "🌸 Tall flower & décor side shelf",
+  "price": 5490,
+  "unit": "1 pc",
+  "detail": "Tall side shelf for flowers, décor and lights that matches the flower-set TV stand. White & black, or white & gold. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-flower",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White & black"
+     ],
+     [
+      "White & gold"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White & black": "tv-stand-flower-1",
+   "White & gold": "tv-stand-flower-2"
   },
   "sub": "TV stands"
  },
@@ -20014,72 +20134,85 @@
   "sub": "Coffee tables"
  },
  {
-  "id": "tv-stand-fireplace",
+  "id": "tv-stand-fireplace-fluted",
   "cat": "furniture",
-  "name": "🔥 Executive TV stands with built-in electric fireplace, 4 styles",
-  "price": 15990,
+  "name": "🔥 TV stand with electric fireplace, fluted white, gold legs",
+  "price": 16490,
   "unit": "1 pc",
-  "detail": "TV stands with a working electric fireplace (flame effect) in the middle, drawers and cabinets. Styles: fluted white with gold legs, white with black lines and a built-in lit décor tower, warm wood finish with slatted doors, or white 2-tier with black marble top and gold corners. Ask for dimensions. Delivery charged by distance",
+  "detail": "TV stand with a working electric fireplace (flame effect) in the middle, fluted white doors, drawers and gold legs. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
-  "opts": [
-   {
-    "n": "Style",
-    "v": [
-     [
-      "Fluted white, gold legs",
-      16490
-     ],
-     [
-      "White & black lines with décor tower",
-      16990
-     ],
-     [
-      "Wood finish, slatted doors",
-      15990
-     ],
-     [
-      "White 2-tier, black marble top",
-      16490
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Fluted white, gold legs": "tv-stand-fireplace-1",
-   "White & black lines with décor tower": "tv-stand-fireplace-2",
-   "Wood finish, slatted doors": "tv-stand-fireplace-3",
-   "White 2-tier, black marble top": "tv-stand-fireplace-4"
-  },
+  "of": "tv-stand-fireplace",
   "sub": "TV stands"
  },
  {
-  "id": "coffee-marble-gold",
+  "id": "tv-stand-fireplace-tower",
   "cat": "furniture",
-  "name": "☕ Executive coffee table with gold-vein marble top",
+  "name": "🔥 TV stand with electric fireplace & lit décor tower",
+  "price": 16990,
+  "unit": "1 pc",
+  "detail": "White TV stand with black lines, a working electric fireplace (flame effect) and a built-in lit décor tower. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-fireplace",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-fireplace-wood",
+  "cat": "furniture",
+  "name": "🔥 Wood finish TV stand with electric fireplace",
+  "price": 15990,
+  "unit": "1 pc",
+  "detail": "Warm wood finish TV stand with slatted doors and a working electric fireplace (flame effect) in the middle. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-fireplace",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-fireplace-2tier",
+  "cat": "furniture",
+  "name": "🔥 White 2-tier TV stand with fireplace, black marble top",
+  "price": 16490,
+  "unit": "1 pc",
+  "detail": "White 2-tier TV stand with a black marble top, gold corners and a working electric fireplace (flame effect). Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "tv-stand-fireplace",
+  "sub": "TV stands"
+ },
+ {
+  "id": "coffee-marble-gold-drawers",
+  "cat": "furniture",
+  "name": "☕ White marble-top coffee table with black drawers",
   "price": 9990,
   "unit": "1 pc",
-  "detail": "Glossy coffee table with a white and gold marble-look top, gold trim, drawers and open shelves on gold feet. White with black drawers, white wavy frame, or black wavy frame. Ask for dimensions. Delivery charged by distance",
+  "detail": "Glossy white coffee table with a white and gold marble-look top, gold trim, black drawers and open shelves on gold feet. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
+  "of": "coffee-marble-gold",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-marble-gold-wavy",
+  "cat": "furniture",
+  "name": "☕ Wavy-frame coffee table, gold-vein marble top",
+  "price": 9990,
+  "unit": "1 pc",
+  "detail": "Coffee table with a wavy frame, white and gold marble-look top, gold trim and open shelves on gold feet. White or black frame. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "coffee-marble-gold",
   "opts": [
    {
-    "n": "Style",
+    "n": "Colour",
     "v": [
      [
-      "White with black drawers"
+      "White"
      ],
      [
-      "White wavy frame"
-     ],
-     [
-      "Black wavy frame"
+      "Black"
      ]
     ]
    }
   ],
   "vi": {
-   "White with black drawers": "coffee-marble-gold-1",
-   "White wavy frame": "coffee-marble-gold-2",
-   "Black wavy frame": "coffee-marble-gold-3"
+   "White": "coffee-marble-gold-2",
+   "Black": "coffee-marble-gold-3"
   },
   "sub": "Coffee tables"
  },
@@ -20137,30 +20270,33 @@
  {
   "id": "coffee-stools",
   "cat": "furniture",
-  "name": "☕ Marble-top coffee table with 2 matching stools",
+  "name": "☕ Marble-top coffee table with 2 matching stools (set)",
   "price": 15990,
   "unit": "1 pc",
-  "detail": "Grey coffee table with a glass/marble-look top, drawer and lower shelf, with two matching pedestal stools on gold feet. Buy the set, the table alone or extra stools. Other designs and colours available. Ask for dimensions. Delivery charged by distance",
+  "detail": "Grey coffee table with a glass/marble-look top, drawer and lower shelf, with two matching pedestal stools on gold feet. Table and stools also sold separately. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
-  "opts": [
-   {
-    "n": "Choice",
-    "v": [
-     [
-      "Table + 2 stools",
-      15990
-     ],
-     [
-      "Coffee table only",
-      9990
-     ],
-     [
-      "1 stool",
-      3990
-     ]
-    ]
-   }
-  ],
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-stools-table",
+  "cat": "furniture",
+  "name": "☕ Grey marble-top coffee table with drawer",
+  "price": 9990,
+  "unit": "1 pc",
+  "detail": "Grey coffee table with a glass/marble-look top, drawer and lower shelf. Matching stools sold separately. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "coffee-stools",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-stools-stool",
+  "cat": "furniture",
+  "name": "🪑 Pedestal stool on gold feet, grey",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Grey pedestal stool on gold feet that matches the marble-top coffee table. Sold singly. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-04",
+  "of": "coffee-stools",
   "sub": "Coffee tables"
  },
  {
@@ -20196,30 +20332,33 @@
  {
   "id": "tv-coffee-quilted-set",
   "cat": "furniture",
-  "name": "📺 Executive imported TV stand & coffee table, quilted white with marble glass",
-  "price": 16490,
-  "detail": "Glossy cream-white imported set with quilted drawer fronts, gold trim and handles, and marble-pattern glass tops. TV stand KES 16,490, coffee table KES 16,490, or both for KES 31,990. Ask for dimensions. Delivery charged by distance",
-  "opts": [
-   {
-    "n": "Choice",
-    "v": [
-     [
-      "TV stand + coffee table set",
-      31990
-     ],
-     [
-      "TV stand only",
-      16490
-     ],
-     [
-      "Coffee table only",
-      16490
-     ]
-    ]
-   }
-  ],
+  "name": "📺 Executive imported TV stand & coffee table set, quilted white",
+  "price": 31990,
+  "detail": "Glossy cream-white imported set with quilted drawer fronts, gold trim and handles, and marble-pattern glass tops. TV stand and coffee table also sold separately. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-05",
   "unit": "1 pc",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-coffee-quilted-set-tv",
+  "cat": "furniture",
+  "name": "📺 Executive imported quilted white TV stand",
+  "price": 16490,
+  "unit": "1 pc",
+  "detail": "Glossy cream-white imported TV stand with quilted drawer fronts, gold trim and handles and a marble-pattern glass top. Matching coffee table sold separately. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-05",
+  "of": "tv-coffee-quilted-set",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-coffee-quilted-set-table",
+  "cat": "furniture",
+  "name": "☕ Executive imported quilted white coffee table",
+  "price": 16490,
+  "unit": "1 pc",
+  "detail": "Glossy cream-white imported coffee table with quilted drawer fronts, gold trim and handles and a marble-pattern glass top. Matching TV stand sold separately. Ask for dimensions. Delivery charged by distance",
+  "added": "2026-12-05",
+  "of": "tv-coffee-quilted-set",
   "sub": "TV stands"
  },
  {
@@ -20994,32 +21133,25 @@
   "sub": "Gas cookers"
  },
  {
-  "id": "hotplate-electric",
+  "id": "hotplate-electric-single",
   "cat": "cookers",
-  "name": "⚡ Electric hot plate cooker, single or double",
+  "name": "⚡ Electric hot plate, single (0-002)",
   "price": 1350,
   "unit": "1 pc",
-  "detail": "Cast iron electric hot plates with a temperature knob and power light. Heats fast, no gas needed, cooks with any sufuria or pan. A single plate (0-002) KES 1,350, B double plate (0-004) KES 1,990 to cook 2 dishes at once",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Single plate (0-002)",
-      1350
-     ],
-     [
-      "Double plate (0-004)",
-      1990
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "Single plate (0-002)": "hotplate-electric-1",
-   "Double plate (0-004)": "hotplate-electric-2"
-  },
+  "detail": "Cast iron single electric hot plate with a temperature knob and power light. Heats fast, no gas needed, cooks with any sufuria or pan",
   "added": "2026-12-07",
+  "of": "hotplate-electric",
+  "sub": "Electric hot plates"
+ },
+ {
+  "id": "hotplate-electric-double",
+  "cat": "cookers",
+  "name": "⚡ Electric hot plate, double (0-004)",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Cast iron double electric hot plate: cook 2 dishes at once. Temperature knobs and power light, heats fast, no gas needed",
+  "added": "2026-12-07",
+  "of": "hotplate-electric",
   "sub": "Electric hot plates"
  },
  {
@@ -21125,32 +21257,25 @@
   "sub": "Blenders & grinders"
  },
  {
-  "id": "rain-poncho",
+  "id": "rain-poncho-pvc",
   "cat": "umbrellas",
-  "name": "🧥 Unisex rain poncho with hood",
+  "name": "🧥 PVC rain poncho with hood, navy blue",
   "price": 1390,
   "unit": "1 pc",
-  "detail": "Adult rain poncho that covers you and your bag, for boda rides, walking and farm work. A PVC navy blue with zip and hood KES 1,390, folds into its own pouch. B heavier PU black with cap peak, front pocket and snap sides KES 2,290",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "PVC, navy blue",
-      1390
-     ],
-     [
-      "PU with cap & pocket, black",
-      2290
-     ]
-    ]
-   }
-  ],
+  "detail": "Adult PVC rain poncho with zip and hood that covers you and your bag, for boda rides, walking and farm work. Folds into its own pouch",
   "added": "2026-12-07",
-  "vi": {
-   "PVC, navy blue": "rain-poncho-1",
-   "PU with cap & pocket, black": "rain-poncho-2"
-  },
+  "of": "rain-poncho",
+  "sub": "Raincoats & ponchos"
+ },
+ {
+  "id": "rain-poncho-pu",
+  "cat": "umbrellas",
+  "name": "🧥 Heavy PU rain poncho with cap & pocket, black",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Heavier black PU rain poncho with a cap peak, front pocket and snap sides. Covers you and your bag on boda rides, walking and farm work",
+  "added": "2026-12-07",
+  "of": "rain-poncho",
   "sub": "Raincoats & ponchos"
  },
  {
@@ -21291,71 +21416,66 @@
   "sub": "Waterproof shoe covers"
  },
  {
-  "id": "car-mats-5seat",
+  "id": "car-mats-5seat-universal",
   "cat": "umbrellas",
-  "name": "🚗 Heavy duty 5 seater car floor mats, 5pc",
+  "name": "🚗 Universal heavy duty car floor mats, steel heel plates, 5pc",
   "price": 2290,
   "unit": "5pc set",
-  "detail": "Full set of 5 heavy rubber car floor mats (2 front, 2 rear, 1 middle), deep edges trap mud and water, wash clean. A Universal grey rubber with steel heel plates KES 2,290; B Black quilted with red logo KES 2,490; C Black & red rubber with red logo KES 2,490",
-  "opts": [
-   {
-    "n": "Style",
-    "v": [
-     [
-      "A Universal, steel heel plates",
-      2290
-     ],
-     [
-      "B Black quilted, red logo",
-      2490
-     ],
-     [
-      "C Black & red rubber, red logo",
-      2490
-     ]
-    ]
-   }
-  ],
-  "vi": {
-   "A Universal, steel heel plates": "car-mats-5seat-universal",
-   "B Black quilted, red logo": "car-mats-5seat-quilted",
-   "C Black & red rubber, red logo": "car-mats-5seat-redrubber"
-  },
+  "detail": "Full set of 5 heavy grey rubber car floor mats (2 front, 2 rear, 1 middle) with steel heel plates. Deep edges trap mud and water, wash clean",
   "added": "2026-12-09",
+  "of": "car-mats-5seat",
   "sub": "Car floor mats"
  },
  {
-  "id": "cookset-uakeen",
-  "name": "✨ Uakeen hammered tri-ply stainless cookware set, silver 9pc or gold 8pc",
+  "id": "car-mats-5seat-quilted",
+  "cat": "umbrellas",
+  "name": "🚗 Black quilted car floor mats with red logo, 5pc",
+  "price": 2490,
+  "unit": "5pc set",
+  "detail": "Full set of 5 black quilted car floor mats with a red logo (2 front, 2 rear, 1 middle). Deep edges trap mud and water, wash clean",
+  "added": "2026-12-09",
+  "of": "car-mats-5seat",
+  "sub": "Car floor mats"
+ },
+ {
+  "id": "car-mats-5seat-redrubber",
+  "cat": "umbrellas",
+  "name": "🚗 Black & red rubber car floor mats with red logo, 5pc",
+  "price": 2490,
+  "unit": "5pc set",
+  "detail": "Full set of 5 heavy black and red rubber car floor mats with a red logo (2 front, 2 rear, 1 middle). Deep edges trap mud and water, wash clean",
+  "added": "2026-12-09",
+  "of": "car-mats-5seat",
+  "sub": "Car floor mats"
+ },
+ {
+  "id": "cookset-uakeen-silver9",
+  "cat": "cookware",
+  "name": "✨ Uakeen hammered tri-ply cookware set, silver 9pc (VK56)",
   "price": 14990,
   "unit": "1 set",
-  "detail": "Premium tri-ply stainless steel with a hammered mirror finish and a honeycomb non-stick inside. Heavy, even heating, works on gas, electric, ceramic and induction. A silver 9pc (VK56): 24cm casserole 4.5L, 28cm casserole 7L, 32cm wok 5.4L, 22cm pizza pan 0.6L, 28cm deep fry pan 3.8L, with steel and glass lids. B gold 8pc (VK99): 18cm saucepan 2L, 24cm casserole 4.5L, 28cm casserole 7L, 28cm deep fry pan 3.8L, with glass lids. A showpiece Christmas or wedding gift",
-  "opts": [
-   {
-    "n": "Set",
-    "v": [
-     [
-      "Silver 9pc (VK56)"
-     ],
-     [
-      "Gold 8pc (VK99)"
-     ]
-    ]
-   }
-  ],
+  "detail": "Premium tri-ply stainless steel with a hammered mirror finish and honeycomb non-stick inside. Gas, electric, ceramic and induction. 24cm casserole 4.5L, 28cm casserole 7L, 32cm wok 5.4L, 22cm pizza pan 0.6L, 28cm deep fry pan 3.8L, with steel and glass lids. A showpiece Christmas or wedding gift",
+  "added": "2026-12-07",
+  "of": "cookset-uakeen",
   "vids": [
    "cookset-uakeen",
    "cookset-uakeen-2"
   ],
-  "imgs": [
-   "cookset-uakeen-g1"
-  ],
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "cookset-uakeen-gold8",
   "cat": "cookware",
+  "name": "✨ Uakeen hammered tri-ply cookware set, gold 8pc (VK99)",
+  "price": 14990,
+  "unit": "1 set",
+  "detail": "Premium tri-ply stainless steel with a hammered gold mirror finish and honeycomb non-stick inside. Gas, electric, ceramic and induction. 18cm saucepan 2L, 24cm casserole 4.5L, 28cm casserole 7L, 28cm deep fry pan 3.8L, with glass lids. A showpiece Christmas or wedding gift",
   "added": "2026-12-07",
-  "vi": {
-   "Silver 9pc (VK56)": "cookset-uakeen-1",
-   "Gold 8pc (VK99)": "cookset-uakeen-2"
-  },
+  "of": "cookset-uakeen",
+  "vids": [
+   "cookset-uakeen",
+   "cookset-uakeen-2"
+  ],
   "sub": "Stainless steel cookware"
  },
  {
@@ -21458,32 +21578,25 @@
   "sub": "Stainless steel cookware"
  },
  {
-  "id": "food-warmer",
+  "id": "food-warmer-single",
   "cat": "business",
-  "name": "🍟 Chips & food warmer display cabinet",
+  "name": "🍟 Chips & food warmer display, single",
   "price": 5990,
   "unit": "1 pc",
-  "detail": "Glass display cabinet that keeps chips, samosas, chicken and mandazi warm and on show at your hotel, café or kibanda. A single display with glass shelf KES 5,990. B double insert with 4 stainless trays, thermostat knob and power light KES 7,990",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Single display (plain)",
-      5990
-     ],
-     [
-      "Double insert, 4 trays",
-      7990
-     ]
-    ]
-   }
-  ],
+  "detail": "Glass display cabinet with a glass shelf that keeps chips, samosas, chicken and mandazi warm and on show at your hotel, café or kibanda",
   "added": "2026-12-07",
-  "vi": {
-   "Single display (plain)": "food-warmer-1",
-   "Double insert, 4 trays": "food-warmer-2"
-  },
+  "of": "food-warmer",
+  "sub": "Food warmers & displays"
+ },
+ {
+  "id": "food-warmer-double",
+  "cat": "business",
+  "name": "🍟 Chips & food warmer, double insert with 4 trays",
+  "price": 7990,
+  "unit": "1 pc",
+  "detail": "Glass food warmer with a double insert, 4 stainless trays, thermostat knob and power light. Keeps chips, samosas, chicken and mandazi warm and on show",
+  "added": "2026-12-07",
+  "of": "food-warmer",
   "sub": "Food warmers & displays"
  },
  {
@@ -21522,41 +21635,47 @@
   "sub": "Chips fryers & cutters"
  },
  {
-  "id": "atm-vending",
+  "id": "atm-vending-oil20",
   "cat": "business",
-  "name": "🥛 Milk & cooking oil ATM vending machines",
+  "name": "🛢️ 20L cooking oil (salad) ATM vending machine",
   "price": 23990,
   "unit": "1 pc",
-  "detail": "Coin and token dispensing machines with a keypad meter, to sell milk, salad cooking oil or paraffin by the litre. 20 litre salad oil ATM, 20 litre milk ATM (non-cooling) or 20 litre paraffin ATM KES 23,990 each. 100 litre fresh milk ATM with built-in cooling KES 72,990. Delivery quoted per machine",
-  "opts": [
-   {
-    "n": "Machine",
-    "v": [
-     [
-      "20L cooking oil (salad) ATM",
-      23990
-     ],
-     [
-      "20L milk ATM, non-cooling",
-      23990
-     ],
-     [
-      "20L paraffin ATM (MDF)",
-      23990
-     ],
-     [
-      "100L milk ATM with cooling",
-      72990
-     ]
-    ]
-   }
-  ],
+  "detail": "Coin and token dispensing machine with a keypad meter to sell salad cooking oil by the litre. 20 litre tank. Delivery quoted per machine",
   "added": "2026-12-07",
-  "vi": {
-   "20L cooking oil (salad) ATM": "atm-vending-1",
-   "20L milk ATM, non-cooling": "atm-vending-2",
-   "100L milk ATM with cooling": "atm-vending-3"
-  },
+  "of": "atm-vending",
+  "sub": "Milk & oil ATMs"
+ },
+ {
+  "id": "atm-vending-milk20",
+  "cat": "business",
+  "name": "🥛 20L milk ATM vending machine, non-cooling",
+  "price": 23990,
+  "unit": "1 pc",
+  "detail": "Coin and token dispensing machine with a keypad meter to sell milk by the litre. 20 litre tank, non-cooling. Delivery quoted per machine",
+  "added": "2026-12-07",
+  "of": "atm-vending",
+  "sub": "Milk & oil ATMs"
+ },
+ {
+  "id": "atm-vending-paraffin20",
+  "cat": "business",
+  "name": "⛽ 20L paraffin ATM vending machine (MDF)",
+  "price": 23990,
+  "unit": "1 pc",
+  "detail": "Coin and token dispensing machine with a keypad meter to sell paraffin by the litre. 20 litre tank, MDF body. Delivery quoted per machine",
+  "added": "2026-12-07",
+  "of": "atm-vending",
+  "sub": "Milk & oil ATMs"
+ },
+ {
+  "id": "atm-vending-milk100",
+  "cat": "business",
+  "name": "🥛 100L milk ATM with cooling",
+  "price": 72990,
+  "unit": "1 pc",
+  "detail": "Fresh milk ATM with built-in cooling, 100 litre tank, coin and token keypad meter. Sell milk by the litre all day. Delivery quoted per machine",
+  "added": "2026-12-07",
+  "of": "atm-vending",
   "sub": "Milk & oil ATMs"
  },
  {
@@ -21706,52 +21825,91 @@
   "sub": "Washing machines"
  },
  {
-  "id": "washer-tcl-front",
+  "id": "washer-tcl-front-p1109flg",
   "cat": "microwaves",
-  "name": "🧺 TCL front load washing machines, 9kg to 12kg",
+  "name": "🧺 TCL P1109FLG 9kg, wash & spin front load washing machine",
   "price": 46990,
   "unit": "1 pc",
-  "detail": "TCL front loaders with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. P1109FLG 9kg wash & spin, P2110FLG 10kg, C7110FLG 10kg, C2110 10/6kg wash & dry, C510 10kg with WiFi, C510 10/7kg wash & dry with WiFi, P612FLG 12kg, C512WDG 12kg wash & dry",
-  "opts": [
-   {
-    "n": "Model",
-    "v": [
-     [
-      "P1109FLG 9kg wash & spin",
-      46990
-     ],
-     [
-      "P2110FLG 10kg wash & spin",
-      47990
-     ],
-     [
-      "C7110FLG 10kg wash & spin",
-      49990
-     ],
-     [
-      "C2110 10/6kg wash & dry",
-      51490
-     ],
-     [
-      "C510 10kg wash & spin, WiFi",
-      53990
-     ],
-     [
-      "C510 10/7kg wash & dry, WiFi",
-      63990
-     ],
-     [
-      "P612FLG 12kg wash & spin",
-      64490
-     ],
-     [
-      "C512WDG 12kg wash & dry",
-      72990
-     ]
-    ]
-   }
-  ],
+  "detail": "TCL front loader P1109FLG 9kg wash & spin, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
   "added": "2026-12-07",
+  "of": "washer-tcl-front",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-tcl-front-p2110flg",
+  "cat": "microwaves",
+  "name": "🧺 TCL P2110FLG 10kg, wash & spin front load washing machine",
+  "price": 47990,
+  "unit": "1 pc",
+  "detail": "TCL front loader P2110FLG 10kg wash & spin, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
+  "added": "2026-12-07",
+  "of": "washer-tcl-front",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-tcl-front-c7110flg",
+  "cat": "microwaves",
+  "name": "🧺 TCL C7110FLG 10kg, wash & spin front load washing machine",
+  "price": 49990,
+  "unit": "1 pc",
+  "detail": "TCL front loader C7110FLG 10kg wash & spin, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
+  "added": "2026-12-07",
+  "of": "washer-tcl-front",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-tcl-front-c2110-wd",
+  "cat": "microwaves",
+  "name": "🧺 TCL C2110 10/6kg, wash & dry front load washing machine",
+  "price": 51490,
+  "unit": "1 pc",
+  "detail": "TCL front loader C2110 10/6kg wash & dry, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
+  "added": "2026-12-07",
+  "of": "washer-tcl-front",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-tcl-front-c510-wifi",
+  "cat": "microwaves",
+  "name": "🧺 TCL C510 10kg, wash & spin, WiFi front load washing machine",
+  "price": 53990,
+  "unit": "1 pc",
+  "detail": "TCL front loader C510 10kg wash & spin, WiFi, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
+  "added": "2026-12-07",
+  "of": "washer-tcl-front",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-tcl-front-c510-wd",
+  "cat": "microwaves",
+  "name": "🧺 TCL C510 10/7kg, wash & dry, WiFi front load washing machine",
+  "price": 63990,
+  "unit": "1 pc",
+  "detail": "TCL front loader C510 10/7kg wash & dry, WiFi, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
+  "added": "2026-12-07",
+  "of": "washer-tcl-front",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-tcl-front-p612flg",
+  "cat": "microwaves",
+  "name": "🧺 TCL P612FLG 12kg, wash & spin front load washing machine",
+  "price": 64490,
+  "unit": "1 pc",
+  "detail": "TCL front loader P612FLG 12kg wash & spin, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
+  "added": "2026-12-07",
+  "of": "washer-tcl-front",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-tcl-front-c512wdg-wd",
+  "cat": "microwaves",
+  "name": "🧺 TCL C512WDG 12kg, wash & dry front load washing machine",
+  "price": 72990,
+  "unit": "1 pc",
+  "detail": "TCL front loader C512WDG 12kg wash & dry, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
+  "added": "2026-12-07",
+  "of": "washer-tcl-front",
   "sub": "Washing machines"
  },
  {
@@ -21765,30 +21923,25 @@
   "sub": "Fridges"
  },
  {
-  "id": "fan-urk",
+  "id": "fan-urk-wall",
   "cat": "microwaves",
-  "name": "🌀 URK fans: wall fan or 16\" standing fan with remote",
+  "name": "🌀 URK-11 wall fan, 5 blades",
   "price": 2490,
   "unit": "1 pc",
-  "detail": "Quiet URK fans for hot days. A wall fan (URK-11) with 5 blades and pull cords. B 16 inch modern standing fan (URK-8) with remote control and 8 speeds",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Wall fan (URK-11)"
-     ],
-     [
-      "16\" standing fan with remote (URK-8)"
-     ]
-    ]
-   }
-  ],
+  "detail": "Quiet URK wall fan with 5 blades and pull cords. Saves floor space in bedrooms, shops and offices",
   "added": "2026-12-07",
-  "vi": {
-   "Wall fan (URK-11)": "fan-urk-1",
-   "16\" standing fan with remote (URK-8)": "fan-urk-2"
-  },
+  "of": "fan-urk",
+  "sub": "Fans"
+ },
+ {
+  "id": "fan-urk-stand16",
+  "cat": "microwaves",
+  "name": "🌀 URK-8 16\" standing fan with remote",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Quiet modern 16 inch standing fan with remote control and 8 speeds. Height-adjustable, for the sitting room, bedroom or office",
+  "added": "2026-12-07",
+  "of": "fan-urk",
   "sub": "Fans"
  },
  {
@@ -22244,37 +22397,36 @@
   "sub": "Beds"
  },
  {
-  "id": "tricycle-kids",
+  "id": "tricycle-kids-basic",
   "cat": "bikes",
-  "name": "🚲 Kids tricycles with basket",
+  "name": "🚲 Kids tricycle with basket",
   "price": 3490,
   "unit": "1 pc",
-  "detail": "Sturdy steel kids tricycles with front basket and rubber pedals, for ages about 2 to 5. A basic tricycle (pink, blue, red or green) KES 3,490. B executive with basket and back bin, blue KES 3,990. C executive with parent push handle and backrest, pink KES 4,490",
-  "opts": [
-   {
-    "n": "Type",
-    "v": [
-     [
-      "Basic tricycle with basket",
-      3490
-     ],
-     [
-      "Executive with basket & bin",
-      3990
-     ],
-     [
-      "Executive with push handle",
-      4490
-     ]
-    ]
-   }
-  ],
+  "detail": "Sturdy steel kids tricycle with front basket and rubber pedals, for ages about 2 to 5. Pink, blue, red or green",
   "added": "2026-12-07",
-  "vi": {
-   "Basic tricycle with basket": "tricycle-kids-1",
-   "Executive with basket & bin": "tricycle-kids-2",
-   "Executive with push handle": "tricycle-kids-3"
-  },
+  "of": "tricycle-kids",
+  "sub": "Tricycles"
+ },
+ {
+  "id": "tricycle-kids-bin",
+  "cat": "bikes",
+  "name": "🚲 Executive kids tricycle with basket & back bin, blue",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Sturdy steel executive tricycle with front basket, back bin and rubber pedals, for ages about 2 to 5. Blue",
+  "added": "2026-12-07",
+  "of": "tricycle-kids",
+  "sub": "Tricycles"
+ },
+ {
+  "id": "tricycle-kids-push",
+  "cat": "bikes",
+  "name": "🚲 Executive kids tricycle with parent push handle, pink",
+  "price": 4490,
+  "unit": "1 pc",
+  "detail": "Sturdy steel executive tricycle with a parent push handle, backrest, front basket and rubber pedals, for ages about 2 to 5. Pink",
+  "added": "2026-12-07",
+  "of": "tricycle-kids",
   "sub": "Tricycles"
  },
  {
@@ -22373,37 +22525,44 @@
   "sub": "Mountain & fat bikes"
  },
  {
-  "id": "bike-fat",
+  "id": "bike-fat-orange",
   "cat": "bikes",
-  "name": "🚵 Fat tyre bicycles, 20\" or 26\"",
+  "name": "🚵 Orange folding fat tyre bicycle (BNQMTB), 20\" or 26\"",
   "price": 19990,
   "unit": "1 pc",
-  "detail": "Big fat-tyre bikes that ride over sand, mud and rough roads. A orange folding full-suspension fat bike with gears and disc brakes: 20\" KES 19,990, 26\" KES 29,990. B white and blue 20\" full-suspension fat bike KES 26,490. Delivery quoted per item",
+  "detail": "Folding full-suspension fat-tyre bike with gears and disc brakes. Rides over sand, mud and rough roads. 20\" KES 19,990 or 26\" KES 29,990. Delivery quoted per item",
+  "added": "2026-12-07",
+  "of": "bike-fat",
   "opts": [
    {
-    "n": "Bike",
+    "n": "Size",
     "v": [
      [
-      "20\" orange folding (BNQMTB)",
+      "20\"",
       19990
      ],
      [
-      "26\" orange folding (BNQMTB)",
+      "26\"",
       29990
-     ],
-     [
-      "20\" white full suspension",
-      26490
      ]
     ]
    }
   ],
-  "added": "2026-12-07",
   "vi": {
-   "20\" orange folding (BNQMTB)": "bike-fat-1",
-   "26\" orange folding (BNQMTB)": "bike-fat-1",
-   "20\" white full suspension": "bike-fat-2"
+   "20\"": "bike-fat-1",
+   "26\"": "bike-fat-1"
   },
+  "sub": "Mountain & fat bikes"
+ },
+ {
+  "id": "bike-fat-white20",
+  "cat": "bikes",
+  "name": "🚵 White & blue 20\" full suspension fat tyre bicycle",
+  "price": 26490,
+  "unit": "1 pc",
+  "detail": "White and blue 20\" full-suspension fat-tyre bike that rides over sand, mud and rough roads. Delivery quoted per item",
+  "added": "2026-12-07",
+  "of": "bike-fat",
   "sub": "Mountain & fat bikes"
  },
  {
@@ -22446,65 +22605,80 @@
   "sub": "Fridges"
  },
  {
-  "id": "microwave-samsung",
+  "id": "microwave-samsung-23d",
   "cat": "microwaves",
-  "name": "🍕 Samsung microwaves, 23L or 32L",
+  "name": "🍕 Samsung 23L digital microwave",
   "price": 18990,
   "unit": "1 pc",
-  "detail": "Samsung microwaves with a black glass front and 10 year warranty on the ceramic enamel cavity. 23L digital KES 18,990, 23L with grill (MW4000D) KES 22,490, 32L with grill KES 28,990",
-  "opts": [
-   {
-    "n": "Model",
-    "v": [
-     [
-      "23L digital",
-      18990
-     ],
-     [
-      "23L with grill",
-      22490
-     ],
-     [
-      "32L with grill",
-      28990
-     ]
-    ]
-   }
-  ],
+  "detail": "Samsung 23L digital microwave with a black glass front and 10 year warranty on the ceramic enamel cavity",
   "added": "2026-12-07",
+  "of": "microwave-samsung",
+  "sub": "Digital & manual microwaves"
+ },
+ {
+  "id": "microwave-samsung-23g",
+  "cat": "microwaves",
+  "name": "🍕 Samsung 23L microwave with grill (MW4000D)",
+  "price": 22490,
+  "unit": "1 pc",
+  "detail": "Samsung 23L microwave with grill (MW4000D), black glass front, 10 year warranty on the ceramic enamel cavity",
+  "added": "2026-12-07",
+  "of": "microwave-samsung",
   "sub": "Microwaves with grill"
  },
  {
-  "id": "tv-stand-trolley-mobile",
+  "id": "microwave-samsung-32g",
+  "cat": "microwaves",
+  "name": "🍕 Samsung 32L microwave with grill",
+  "price": 28990,
+  "unit": "1 pc",
+  "detail": "Big Samsung 32L microwave with grill, black glass front, 10 year warranty on the ceramic enamel cavity",
+  "added": "2026-12-07",
+  "of": "microwave-samsung",
+  "sub": "Microwaves with grill"
+ },
+ {
+  "id": "tv-stand-trolley-mobile-1500",
   "cat": "furniture",
-  "name": "📺 Mobile TV trolley stands on wheels, 32\" to 100\"",
+  "name": "📺 Mobile TV trolley stand Model 1500, fits 32\"-75\"",
   "price": 13990,
   "unit": "1 pc",
-  "detail": "Heavy-duty height-adjustable TV floor stands on lockable wheels, with a shelf for a decoder, laptop or speaker. For offices, schools, churches, events and homes. Model 1500 fits 32\"-75\" KES 13,990. GJ-1700 fits 32\"-75\" KES 14,990. AVA1500-60-P1 fits 32\"-75\" KES 15,990. GJ-1800 fits 60\"-100\" KES 19,490",
-  "opts": [
-   {
-    "n": "Model",
-    "v": [
-     [
-      "Model 1500, 32\"-75\"",
-      13990
-     ],
-     [
-      "GJ-1700, 32\"-75\"",
-      14990
-     ],
-     [
-      "AVA1500-60-P1, 32\"-75\"",
-      15990
-     ],
-     [
-      "GJ-1800, 60\"-100\"",
-      19490
-     ]
-    ]
-   }
-  ],
+  "detail": "Heavy-duty height-adjustable TV floor stand on lockable wheels, fits 32\"-75\" TVs, with a shelf for a decoder, laptop or speaker. For offices, schools, churches, events and homes",
   "added": "2026-12-07",
+  "of": "tv-stand-trolley-mobile",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-trolley-mobile-gj1700",
+  "cat": "furniture",
+  "name": "📺 Mobile TV trolley stand GJ-1700, fits 32\"-75\"",
+  "price": 14990,
+  "unit": "1 pc",
+  "detail": "Heavy-duty height-adjustable TV floor stand on lockable wheels, fits 32\"-75\" TVs, with a shelf for a decoder, laptop or speaker. For offices, schools, churches, events and homes",
+  "added": "2026-12-07",
+  "of": "tv-stand-trolley-mobile",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-trolley-mobile-ava1500",
+  "cat": "furniture",
+  "name": "📺 Mobile TV trolley stand AVA1500-60-P1, fits 32\"-75\"",
+  "price": 15990,
+  "unit": "1 pc",
+  "detail": "Heavy-duty height-adjustable TV floor stand on lockable wheels, fits 32\"-75\" TVs, with a shelf for a decoder, laptop or speaker. For offices, schools, churches, events and homes",
+  "added": "2026-12-07",
+  "of": "tv-stand-trolley-mobile",
+  "sub": "TV stands"
+ },
+ {
+  "id": "tv-stand-trolley-mobile-gj1800",
+  "cat": "furniture",
+  "name": "📺 Mobile TV trolley stand GJ-1800, fits 60\"-100\"",
+  "price": 19490,
+  "unit": "1 pc",
+  "detail": "Heavy-duty height-adjustable TV floor stand on lockable wheels, fits 60\"-100\" TVs, with a shelf for a decoder, laptop or speaker. For offices, schools, churches, events and homes",
+  "added": "2026-12-07",
+  "of": "tv-stand-trolley-mobile",
   "sub": "TV stands"
  },
  {
