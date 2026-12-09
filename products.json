@@ -2021,6 +2021,16 @@
   "sub": "Popcorn machines"
  },
  {
+  "id": "biz-popcorn-imported",
+  "cat": "business",
+  "name": "🍿 Imported commercial popcorn machine, red",
+  "price": 14990,
+  "unit": "1 machine",
+  "detail": "Imported cart-style popcorn machine with a stainless steel kettle, warming light and glass display cabinet. Pops fresh batches fast for shops, schools, events and cinemas. Delivery charged by distance",
+  "added": "2026-12-09",
+  "sub": "Popcorn machines"
+ },
+ {
   "id": "biz-sugarcane-full",
   "cat": "business",
   "name": "🥤 Complete sugarcane juice machine with stand",
@@ -8874,6 +8884,33 @@
   "sub": "Christmas trees"
  },
  {
+  "id": "tree-skirt-3in1",
+  "cat": "decor",
+  "name": "🎄 3-in-1 Christmas tree skirt: snowman, reindeer & Santa",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Deep red tree skirt with soft felt and plush appliqué snowman, reindeer and Santa, white felt snowflakes and a striped red & green border. Hides the tree stand and makes a cosy base for gifts. Kids love it",
+  "imgs": [
+   "tree-skirt-3in1-g1",
+   "tree-skirt-3in1-g2"
+  ],
+  "added": "2026-12-09",
+  "sub": "Christmas trees"
+ },
+ {
+  "id": "tree-skirt-truck",
+  "cat": "decor",
+  "name": "🚚 Red truck Merry Christmas tree skirt, plaid border",
+  "price": 1890,
+  "unit": "1 pc",
+  "detail": "Natural beige linen-look tree skirt with a red vintage truck carrying Christmas trees and gnomes, 'Merry Christmas' print and a red & black buffalo plaid border. Farmhouse style, hides the tree stand",
+  "imgs": [
+   "tree-skirt-truck-g1"
+  ],
+  "added": "2026-12-09",
+  "sub": "Christmas trees"
+ },
+ {
   "id": "ornament-icicles-12",
   "cat": "decor",
   "name": "❄️ Crystal icicle ornaments, 12 pcs",
@@ -14390,6 +14427,16 @@
   "sub": "Drinking glasses"
  },
  {
+  "id": "gl-pineapple-5229",
+  "cat": "glass",
+  "name": "🍍 Pineapple cut drinking glasses 350ml, 6pcs (5229)",
+  "price": 990,
+  "unit": "6pc set",
+  "detail": "Heavy clear glasses with a diamond-cut pineapple pattern at the base, 350ml each. Set of 6, for water, juice and soda. Any 2 sets KES 1,890",
+  "added": "2026-12-09",
+  "sub": "Drinking glasses"
+ },
+ {
   "id": "gl-whisky-8707",
   "cat": "glass",
   "name": "💎 Diamond-cut whisky glasses 300ml, 6pcs (8707-11)",
@@ -18115,6 +18162,65 @@
   "sub": "Home theatre & speakers"
  },
  {
+  "id": "sound-ailyons-21",
+  "cat": "furniture",
+  "name": "🔊 Ailyons 2.1 subwoofer speaker system, 5 models",
+  "price": 3290,
+  "unit": "1 set",
+  "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. Models ELP2401K, Bluetouch, ELP2403K, ELP2402K, ELP2406K. 1 year warranty",
+  "opts": [
+   {
+    "n": "Model",
+    "v": [
+     [
+      "ELP2401K"
+     ],
+     [
+      "Bluetouch"
+     ],
+     [
+      "ELP2403K"
+     ],
+     [
+      "ELP2402K"
+     ],
+     [
+      "ELP2406K"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "ELP2401K": "sound-ailyons-21-elp2401k",
+   "Bluetouch": "sound-ailyons-21-bluetouch",
+   "ELP2403K": "sound-ailyons-21-elp2403k",
+   "ELP2402K": "sound-ailyons-21-elp2402k",
+   "ELP2406K": "sound-ailyons-21-elp2406k"
+  },
+  "added": "2026-12-09",
+  "sub": "Home theatre & speakers"
+ },
+ {
+  "id": "sound-soundbar-sb401k",
+  "cat": "furniture",
+  "name": "🔊 Ailyons 2.1 soundbar with subwoofer (SB401K)",
+  "price": 4290,
+  "unit": "1 set",
+  "detail": "Slim soundbar with a separate subwoofer for fuller TV sound. Bluetooth, USB, AUX and optical input, remote included. 1 year warranty",
+  "added": "2026-12-09",
+  "sub": "Home theatre & speakers"
+ },
+ {
+  "id": "sound-soundbar-sb601k",
+  "cat": "furniture",
+  "name": "🔊 Ailyons SB601K 2.1 soundbar, big wooden subwoofer",
+  "price": 8490,
+  "unit": "1 set",
+  "detail": "Premium 2.1 soundbar with a big wooden subwoofer, 18000W PMPO. Bluetooth, HDMI ARC, optical, USB and remote. Deep cinema sound for big TVs. 1 year warranty",
+  "added": "2026-12-09",
+  "sub": "Home theatre & speakers"
+ },
+ {
   "id": "wardrobe-srl-hw01",
   "cat": "furniture",
   "name": "👗 Smart Raha Life portable fabric wardrobe 130cm (HW01)",
@@ -19159,6 +19265,16 @@
   "sub": "Outdoor & camping"
  },
  {
+  "id": "camp-table-180",
+  "cat": "furniture",
+  "name": "🏕️ Big foldable table 180 x 74 x 74cm",
+  "price": 8990,
+  "unit": "1 table",
+  "detail": "6ft foldable table, 180 x 74cm and 74cm high, with a white blow-moulded top and steel legs. Folds in half like a suitcase with a carry handle. Seats 6 to 8, great for events, catering, markets and camping. Delivery charged by distance",
+  "added": "2026-12-09",
+  "sub": "Outdoor & camping"
+ },
+ {
   "id": "tv-stand-american-45",
   "cat": "furniture",
   "name": "📺 American flats executive TV stand 4.5ft",
@@ -19303,6 +19419,39 @@
   "sub": "Desks, chairs & dressing tables"
  },
  {
+  "id": "dresser-fdt1502",
+  "cat": "furniture",
+  "name": "💄 Brown dressing table with sliding mirror & stool (FDT1502)",
+  "price": 14490,
+  "unit": "1 set",
+  "detail": "Glossy brown dressing table, 102 x 46 x 152cm, with a sliding mirror, lockable drawer, side shelves, 4 drawers and a padded stool. Delivery charged by distance",
+  "added": "2026-12-09",
+  "sub": "Desks, chairs & dressing tables"
+ },
+ {
+  "id": "dresser-mirror-floor",
+  "cat": "furniture",
+  "name": "🪞 Full length standing mirror on wheels with shoe rack",
+  "price": 4490,
+  "unit": "1 mirror",
+  "detail": "Tall arched full-length dressing mirror in a metal frame, on lockable wheels with a shoe rack at the bottom. Tilts to the angle you want. Black or white",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-09",
+  "sub": "Desks, chairs & dressing tables"
+ },
+ {
   "id": "coffee-mdf-grey",
   "cat": "furniture",
   "name": "☕ Grey oak MDF coffee table with white steel frame",
@@ -19340,6 +19489,37 @@
   "unit": "1 pc",
   "detail": "Curvy oval coffee table with a white marble-look top, a lower shelf and splayed wooden legs. Light, easy to move, great for small sitting rooms. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
+  "sub": "Coffee tables"
+ },
+ {
+  "id": "coffee-glass-3",
+  "cat": "furniture",
+  "name": "☕ Executive 2-tier glass coffee table, 3 models",
+  "price": 5490,
+  "unit": "1 table",
+  "detail": "Tempered glass coffee table with a printed lower glass shelf and chrome or black legs. A Wavy clear glass with flower print and oak base, B Oval SMZ-80 with black rim and colourful flower shelf, C Wavy black FCT1006 with silver scroll print. Delivery charged by distance",
+  "opts": [
+   {
+    "n": "Model",
+    "v": [
+     [
+      "A Wavy clear, oak base"
+     ],
+     [
+      "B Oval SMZ-80, flower shelf"
+     ],
+     [
+      "C Wavy black FCT1006"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Wavy clear, oak base": "coffee-glass-3-wave",
+   "B Oval SMZ-80, flower shelf": "coffee-glass-3-smz80",
+   "C Wavy black FCT1006": "coffee-glass-3-fct1006"
+  },
+  "added": "2026-12-09",
   "sub": "Coffee tables"
  },
  {
@@ -19490,6 +19670,43 @@
   "unit": "1 pc",
   "detail": "Imported light oak 1.2 metre desk with two drawers, a side shelf and a footrest shelf. For students and home offices. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
+  "sub": "Desks, chairs & dressing tables"
+ },
+ {
+  "id": "desk-kids-adjust",
+  "cat": "furniture",
+  "name": "🎒 Adjustable kids study desk & chair set",
+  "price": 5490,
+  "unit": "desk + chair",
+  "detail": "Kids study table with matching chair, both height-adjustable so they grow with your child. Tilting desk top, cup holder and bright printed design. Pink princess print or blue racing car print. Delivery charged by distance",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink, princess print"
+     ],
+     [
+      "Blue, racing car print"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Pink, princess print": "desk-kids-adjust-pink",
+   "Blue, racing car print": "desk-kids-adjust-blue"
+  },
+  "added": "2026-12-09",
+  "sub": "Desks, chairs & dressing tables"
+ },
+ {
+  "id": "chair-fold-white",
+  "cat": "furniture",
+  "name": "🪑 Executive white folding chair, steel frame",
+  "price": 4290,
+  "unit": "1 chair",
+  "detail": "Strong white folding chair with a moulded seat and back, grey powder-coated steel frame and carry handle. Folds flat for storage. For events, offices, gardens and extra guests",
+  "added": "2026-12-09",
   "sub": "Desks, chairs & dressing tables"
  },
  {
@@ -20954,6 +21171,40 @@
   "sub": "Waterproof shoe covers"
  },
  {
+  "id": "car-mats-5seat",
+  "cat": "umbrellas",
+  "name": "🚗 Heavy duty 5 seater car floor mats, 5pc",
+  "price": 2290,
+  "unit": "5pc set",
+  "detail": "Full set of 5 heavy rubber car floor mats (2 front, 2 rear, 1 middle), deep edges trap mud and water, wash clean. A Universal grey rubber with steel heel plates KES 2,290; B Black quilted with red logo KES 2,490; C Black & red rubber with red logo KES 2,490",
+  "opts": [
+   {
+    "n": "Style",
+    "v": [
+     [
+      "A Universal, steel heel plates",
+      2290
+     ],
+     [
+      "B Black quilted, red logo",
+      2490
+     ],
+     [
+      "C Black & red rubber, red logo",
+      2490
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Universal, steel heel plates": "car-mats-5seat-universal",
+   "B Black quilted, red logo": "car-mats-5seat-quilted",
+   "C Black & red rubber, red logo": "car-mats-5seat-redrubber"
+  },
+  "added": "2026-12-09",
+  "sub": "Car floor mats"
+ },
+ {
   "id": "cookset-uakeen",
   "name": "✨ Uakeen hammered tri-ply stainless cookware set, silver 9pc or gold 8pc",
   "price": 14990,
@@ -21116,6 +21367,41 @@
   "sub": "Food warmers & displays"
  },
  {
+  "id": "biz-fryer-10l",
+  "cat": "business",
+  "name": "🍟 Commercial chips deep fryer 10L, single or double",
+  "price": 8490,
+  "unit": "1 fryer",
+  "detail": "Electric stainless steel chips deep fryer on a steel stand, with wire frying baskets, thermostat knobs and power lights. Single 10L KES 8,490 or double 10L + 10L KES 16,490. For chips kiosks, hotels and schools",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "Single 10L",
+      8490
+     ],
+     [
+      "Double 10L + 10L",
+      16490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-09",
+  "sub": "Chips fryers & cutters"
+ },
+ {
+  "id": "biz-chips-cutter",
+  "cat": "business",
+  "name": "🥔 Commercial chips cutter with stand",
+  "price": 3490,
+  "unit": "1 pc",
+  "detail": "Heavy lever potato chips cutter fixed on a steel table stand. Cuts a whole potato into even chips in one press. Pairs with the deep fryer and chips warmer",
+  "added": "2026-12-09",
+  "sub": "Chips fryers & cutters"
+ },
+ {
   "id": "atm-vending",
   "cat": "business",
   "name": "🥛 Milk & cooking oil ATM vending machines",
@@ -21161,7 +21447,17 @@
   "unit": "1 pc",
   "detail": "Strong heavy-gauge steel wheelbarrow with a big pneumatic tyre and steel frame, for construction sites, farms, gardens and carrying water or produce. Delivery quoted per piece",
   "added": "2026-12-07",
-  "sub": "Garden & outdoor"
+  "sub": "Trolleys & wheelbarrows"
+ },
+ {
+  "id": "trolley-hand",
+  "cat": "home",
+  "name": "🛒 Heavy duty hand trolley (luggage & load trolley)",
+  "price": 6490,
+  "unit": "1 pc",
+  "detail": "Strong blue steel hand trolley with a flat nose plate, solid rubber wheels and grip handles. Moves sacks, boxes, gas cylinders, luggage and stock in shops, stores and homes",
+  "added": "2026-12-09",
+  "sub": "Trolleys & wheelbarrows"
  },
  {
   "id": "mixer-roch-4l",
