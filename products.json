@@ -8284,6 +8284,37 @@
   "sub": "Christmas trees"
  },
  {
+  "id": "vase-donut-2pc",
+  "cat": "decor",
+  "name": "🏺 Ceramic donut flower vases, set of 2",
+  "price": 2490,
+  "unit": "2pc set",
+  "detail": "Modern matte porcelain donut vases, big (18 x 19cm) and super big (22 x 23cm). For dried flowers, pampas or fresh stems on a shelf, table or TV stand. Black or white. A lovely Christmas gift",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "vase-donut-2pc-black",
+   "White": "vase-donut-2pc-white"
+  },
+  "imgs": [
+   "vase-donut-2pc-g1",
+   "vase-donut-2pc-g2"
+  ],
+  "added": "2026-12-09",
+  "sub": "Vases & home décor"
+ },
+ {
   "id": "tree-snow-pine",
   "cat": "decor",
   "name": "❄️ Snow-flocked pine Christmas tree, 5ft to 8ft",
@@ -12842,6 +12873,40 @@
   "sub": "Toilet brushes"
  },
  {
+  "id": "toilet-brush-double",
+  "cat": "bathroom",
+  "name": "🚽 Double sided toilet brush with matching stand, 43cm",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Curved toilet brush with bristles on both sides to clean under the rim, plus a small scrub brush built into the stand. Stand 11 x 11cm, brush 43cm tall. Pink, green or blue. Any 2 toilet brushes KES 1,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Pink": "toilet-brush-double-pink",
+   "Green": "toilet-brush-double-green",
+   "Blue": "toilet-brush-double-blue"
+  },
+  "vids": [
+   "toilet-brush-double-1"
+  ],
+  "added": "2026-12-09",
+  "sub": "Toilet brushes"
+ },
+ {
   "id": "curtain-glitter-string",
   "cat": "home",
   "name": "✨ Glitter string door curtain with sequins, 100x200cm",
@@ -13183,6 +13248,19 @@
   "unit": "1 pc",
   "added": "2026-11-26",
   "sub": "Cleaning supplies"
+ },
+ {
+  "id": "hanger-8hook",
+  "cat": "home",
+  "name": "👔 Stainless steel 8-hook hanger for belts, ties & scarves",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Thick stainless steel multi-hook hanger, 37cm wide, with a swivel hook. Hangs belts, ties, scarves, bags or vests neatly on one rail and saves wardrobe space. Any 3 hangers KES 1,190",
+  "vids": [
+   "hanger-8hook-1"
+  ],
+  "added": "2026-12-09",
+  "sub": "Wardrobe organisers"
  },
  {
   "id": "pill-planner-21",
@@ -13874,11 +13952,18 @@
  {
   "id": "clean-mop-twist",
   "cat": "home",
-  "name": "🧽 Self-wringing twist mop",
-  "detail": "Twist the green handle to squeeze the mop head dry: no bucket wringer, no wet hands. Microfibre head reaches under sofas and beds. Long steel handle with hanging hook. Any 2 mops KES 1,350",
-  "price": 750,
+  "name": "🧽 Self-wringing twist mop, big 144cm",
+  "detail": "Twist the green handle to squeeze the mop head dry: no bucket wringer, no wet hands. Big upgraded size: 144cm tall, 55cm wide head. Microfibre head reaches under sofas and beds, long steel handle with hanging hook. Any 2 mops KES 1,450",
+  "price": 790,
   "unit": "1 pc",
-  "added": "2026-11-26",
+  "added": "2026-12-09",
+  "imgs": [
+   "clean-mop-twist-g1"
+  ],
+  "vids": [
+   "clean-mop-twist-1",
+   "clean-mop-twist-2"
+  ],
   "sub": "Cleaning supplies"
  },
  {
@@ -20161,6 +20246,41 @@
   "imgs": [
    "toothpaste-gm-g1"
   ],
+  "sub": "Bathroom accessories"
+ },
+ {
+  "id": "toothpaste-zgt",
+  "cat": "bathroom",
+  "name": "🪥 Toothpaste dispenser + 5 toothbrush holder",
+  "price": 590,
+  "unit": "1 set",
+  "detail": "Wall-mounted automatic toothpaste squeezer with a 5-slot toothbrush holder with dust cover. Sticks on with adhesive, no drilling. Push the brush in and it dispenses the right amount. Blue, black, green or plain white. Any 2 sets KES 1,090",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Blue": "toothpaste-zgt-blue",
+   "Black": "toothpaste-zgt-black",
+   "Green": "toothpaste-zgt-green",
+   "White": "toothpaste-zgt-white"
+  },
+  "added": "2026-12-09",
   "sub": "Bathroom accessories"
  },
  {
