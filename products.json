@@ -24311,5 +24311,210 @@
    }
   ],
   "sub": "Food warmers & displays"
+ },
+ {
+  "id": "chafe-lamp-e5070",
+  "cat": "hotpots",
+  "name": "💡 Signature double-lamp food warming station CS-PW-E5070",
+  "detail": "Electric buffet warmer with two stainless heat lamps, a sneeze guard and a heated stainless steel base. Adjustable 30–85°C, overheat protection. 70 x 50 x 65cm, about 8.5kg. For hotels, restaurants and buffets",
+  "unit": "1 pc",
+  "price": 36990,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-round5-gold",
+  "cat": "hotpots",
+  "name": "🍲 Signature 5L round chafing dish with gold legs CS-WH-831G",
+  "detail": "Round stainless steel chafing dish with golden legs and handles, 5 litres, single compartment. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 7990,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-oval55",
+  "cat": "hotpots",
+  "name": "🍲 Signature 5.5L oval chafing dish CS-WH-8361",
+  "detail": "Oval stainless steel chafing dish with a stainless lid and two fuel holders, 5.5 litres, single compartment. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 8990,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-9l-window",
+  "cat": "hotpots",
+  "name": "🍲 Signature 9L chafing dish with glass window CS-WH-8234",
+  "detail": "Rectangular stainless chafing dish with a glass window in the lid so guests see the food, 9 litres, double compartment. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 17490,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-9l-gold-rolltop",
+  "cat": "hotpots",
+  "name": "✨ Signature 9L gold rolltop chafing dish CS-RA2302G",
+  "detail": "Luxury gold-finish rectangular rolltop chafing dish with glass window, 9 litres, double compartment. Lid rolls back for easy serving. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 21990,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-6l-rolltop",
+  "cat": "hotpots",
+  "name": "🍲 Signature 6L round rolltop chafing dish CS-RA2102",
+  "detail": "Round stainless steel rolltop chafing dish with glass window, 6 litres, single compartment. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 13490,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-6l-gold-rolltop",
+  "cat": "hotpots",
+  "name": "✨ Signature 6L gold round rolltop chafing dish CS-RA2102G",
+  "detail": "Gold-finish round rolltop chafing dish with glass window, 6 litres, single compartment. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 16990,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-6l-heavy-rolltop",
+  "cat": "hotpots",
+  "name": "🍲 Signature 6L extra heavy duty round rolltop CS-RC-2102",
+  "detail": "Extra heavy duty round rolltop chafing dish with glass window and pillar legs, 6 litres, single compartment. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 22490,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-6l-gold-hanging",
+  "cat": "hotpots",
+  "name": "✨ Signature 6L gold round chafing dish with hanging stand CS-WHM-010G",
+  "detail": "Gold round chafing dish whose lid hangs on a stand while you serve, 6 litres. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 14490,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-8l-gold-99051",
+  "cat": "hotpots",
+  "name": "👑 Signature 8L gold round chafing dish, 2 partitions DF-99051",
+  "detail": "Ornate gold round chafing dish with an arched lace stand, hanging lid and a removable 2-partition stainless insert, 8 litres. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 14490,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-8l-gold-99436",
+  "cat": "hotpots",
+  "name": "👑 Signature 8L gold round chafing dish, glass lid DF-99436",
+  "detail": "Ornate gold round chafing dish with an arched lace stand, hanging glass lid and removable stainless insert, 8 litres. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 14490,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-8l-gold-68050",
+  "cat": "hotpots",
+  "name": "👑 Signature 8L gold round chafing dish DF-68050",
+  "detail": "Gold round chafing dish with a cut-out pattern body, hanging stand and removable stainless insert, 8 litres. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 14490,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-8l-gold-68599",
+  "cat": "hotpots",
+  "name": "👑 Signature 8L gold filigree chafing dish DF-68599",
+  "detail": "Gold filigree round chafing dish with a hanging stand and removable stainless insert, 8 litres. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 14490,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-8l-gold-68230",
+  "cat": "hotpots",
+  "name": "👑 Signature 8L gold dome chafing dish DF-68230",
+  "detail": "Gold dome round chafing dish with a flower cut-out body, glass top and removable stainless insert, 8 litres. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 14490,
+  "added": "2026-12-10",
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-sg433",
+  "cat": "hotpots",
+  "name": "🍲 Signature 9L stainless chafing dish SG-433, single, double or triple",
+  "detail": "Rectangular stainless steel chafing dish with a lift-up lid and mirror polish, 9 litres total. Choose 1 big pan, 2 pans of 4.5L or 3 pans of 3L. Uses chafing fuel or gel (not included). For weddings, harambees, church events, hotels and catering",
+  "unit": "1 pc",
+  "price": 7490,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Compartments",
+    "v": [
+     [
+      "Single 9L"
+     ],
+     [
+      "Double 2 x 4.5L"
+     ],
+     [
+      "Triple 3 x 3L"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Single 9L": "chafe-sg433-1",
+   "Double 2 x 4.5L": "chafe-sg433-2",
+   "Triple 3 x 3L": "chafe-sg433-3"
+  },
+  "sub": "Chafing dishes & food warmers"
+ },
+ {
+  "id": "chafe-sg433-insert",
+  "cat": "hotpots",
+  "name": "🥘 Spare stainless food pans for 9L chafing dish SG-433",
+  "detail": "Replacement stainless steel food pan inserts for the Signature SG-433 9L chafing dish. Food grade, easy to clean. Single 9L pan, 2 pans of 4.5L or 3 pans of 3L",
+  "unit": "1 set",
+  "price": 2990,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Single pan for 433/1",
+      2990
+     ],
+     [
+      "2 pans for 433/2",
+      3290
+     ],
+     [
+      "3 pans for 433/3",
+      3490
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Single pan for 433/1": "chafe-sg433-insert-1",
+   "2 pans for 433/2": "chafe-sg433-insert-2",
+   "3 pans for 433/3": "chafe-sg433-insert-3"
+  },
+  "sub": "Chafing dishes & food warmers"
  }
 ]
