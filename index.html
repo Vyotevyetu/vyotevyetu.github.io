@@ -449,6 +449,17 @@ body{padding-bottom:70px}
 .viewer.open .vhint{display:none}
 #vbuy{display:none}
 .vrow .price{flex:1}
+
+/* compact section header */
+.tools{padding-top:6px!important;padding-bottom:6px!important}
+.tools .row>div:first-child{min-width:0;flex:1}
+.count{font:800 .92rem/1.25 var(--body)!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.season{font-size:.68rem!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:0!important}
+.csh{width:34px!important;min-height:34px!important;height:34px}
+.csh svg{width:15px;height:15px}
+.sort{height:34px!important;font-size:.76rem!important;padding:0 26px 0 10px!important;background-position:right 9px center!important;max-width:118px}
+.bnav .mid .bub svg{width:24px;height:24px;color:#14231c}
+.bnav .dl{font-size:20px;line-height:24px;height:24px}
 </style>
 </head>
 <body>
@@ -505,9 +516,9 @@ body{padding-bottom:70px}
 </div></div>
 
 <nav class="bnav" id="bnav" aria-label="Shop menu">
- <button type="button" data-nav="home" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1z"/></svg>Home</button>
+ <button type="button" data-nav="deals"><span class="dl">🔥</span>Deals</button>
  <button type="button" data-nav="cats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>Categories</button>
- <button type="button" data-nav="deals" class="mid"><span class="bub">🔥</span>Deals</button>
+ <button type="button" data-nav="home" class="mid on"><span class="bub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1z"/></svg></span>Home</button>
  <button type="button" data-nav="wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1121 12z"/></svg>Chat</button>
  <button type="button" data-nav="cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 016 0"/></svg>Order<i id="bnbadge" data-z="0">0</i></button>
 </nav>
@@ -774,7 +785,7 @@ function renderGrid(scroll) {
   renderSubs(); renderBud();
   const list = visible();
   $("season").textContent = sort === "rec" && !query.trim() ? "Sorted for now: " + SEASON.label : "";
-  $("count").innerHTML = `${query.trim() ? "Results for “" + esc(query.trim()) + "”" : cat === "all" ? "All products" : cat === "new" ? "New arrivals" : cat === "deals" ? "🔥 Deals" : esc(sub || CATNAME[cat])}${bud ? " · " + BUD.find(x => x[0] === bud)[1] : ""}<small>${list.length}</small>`;
+  $("count").innerHTML = `${query.trim() ? "Results for “" + esc(query.trim()) + "”" : cat === "all" ? "All products" : cat === "new" ? "New arrivals" : cat === "deals" ? "🔥 Deals" : esc(sub || CATNAME[cat].split(":")[0])}${bud ? " · " + BUD.find(x => x[0] === bud)[1] : ""}<small>${list.length}</small>`;
   $("grid").innerHTML = list.length ? list.map((p, i) => `
     <article class="card${p.soldout ? " out" : ""}" style="animation-delay:${Math.min(i, 12) * 30}ms">
       <button class="ph" type="button" data-view="${p.id}" aria-label="View photo of ${esc(p.name)}">
