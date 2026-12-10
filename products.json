@@ -17710,7 +17710,7 @@
   "id": "blanket-fleece-ribbed",
   "cat": "bedding",
   "name": "🛏️ Ribbed velvet fleece blanket, plain, 6x6",
-  "detail": "Heavy, good-quality ribbed velvet fleece blanket in plain colours. Thick, soft and warm, for the bed or the sofa. Size 6 x 6. White, yellow, coral pink, royal blue, maroon, navy, grey or beige. Any 2 ribbed velvet blankets KES 2,990",
+  "detail": "Heavy, good-quality ribbed velvet fleece blanket in plain colours. Thick, soft and warm, for the bed or the sofa. Size 6 x 6. White, yellow, coral pink, royal blue, maroon, navy, grey, beige, dark grey, light grey, sky blue, chocolate brown, black or turquoise blue. Any 2 ribbed velvet blankets KES 2,990",
   "price": 1590,
   "unit": "1 pc",
   "added": "2026-11-30",
@@ -17741,6 +17741,24 @@
      ],
      [
       "Beige"
+     ],
+     [
+      "Dark grey"
+     ],
+     [
+      "Sky blue"
+     ],
+     [
+      "Chocolate brown"
+     ],
+     [
+      "Light grey"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Turquoise blue"
      ]
     ]
    }
@@ -17753,8 +17771,17 @@
    "Maroon": "blanket-fleece-ribbed-5",
    "Navy": "blanket-fleece-ribbed-6",
    "Grey": "blanket-fleece-ribbed-7",
-   "Beige": "blanket-fleece-ribbed-8"
+   "Beige": "blanket-fleece-ribbed-8",
+   "Dark grey": "blanket-fleece-ribbed-dark-grey",
+   "Sky blue": "blanket-fleece-ribbed-sky-blue",
+   "Chocolate brown": "blanket-fleece-ribbed-chocolate-brown",
+   "Light grey": "blanket-fleece-ribbed-light-grey",
+   "Black": "blanket-fleece-ribbed-black",
+   "Turquoise blue": "blanket-fleece-ribbed-turquoise-blue"
   },
+  "imgs": [
+   "blanket-fleece-ribbed-g-bree"
+  ],
   "sub": "Blankets"
  },
  {
@@ -22978,7 +23005,7 @@
   "vids": [
    "knee-sleeve-straps-1"
   ],
-  "sub": "Knee & body supports"
+  "sub": "Massagers & body supports"
  },
  {
   "id": "spice-rack-windmill18",
@@ -23044,5 +23071,179 @@
    "mat-shower-scrub-4560-1"
   ],
   "sub": "Bathroom accessories"
+ },
+ {
+  "id": "massage-gun-hotcold",
+  "cat": "fitness",
+  "name": "💆 Hot & cold mini massage gun, 6 speeds, 6 heads",
+  "detail": "Rechargeable percussion massage gun with a matt finish. 6 speeds and 6 heads: hot compress head, cold (ice gel) head, round, flat, fork and precision heads. Eases sore muscles, stiff neck, back and legs after work or the gym. USB charging cable included. Black, blue, white or grey",
+  "price": 2990,
+  "unit": "1 set",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "White"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "massage-gun-hotcold-black",
+   "Blue": "massage-gun-hotcold-blue",
+   "White": "massage-gun-hotcold-white",
+   "Grey": "massage-gun-hotcold-grey"
+  },
+  "vids": [
+   "massage-gun-hotcold-1"
+  ],
+  "sub": "Massagers & body supports"
+ },
+ {
+  "id": "lint-remover-handle",
+  "cat": "home",
+  "name": "🧶 Rechargeable lint remover with long handle",
+  "detail": "Electric fabric shaver with a new 6-blade head that removes fuzz and bobbles from sweaters, school jumpers, coats, sofas and curtains. Long easy-grip handle, one-button on/off, USB rechargeable. Dark green or white",
+  "price": 990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Dark green"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Dark green": "lint-remover-handle-green",
+   "White": "lint-remover-handle-white"
+  },
+  "sub": "Cleaning supplies"
+ },
+ {
+  "id": "lug-duffle-sk",
+  "cat": "luggage",
+  "name": "👜 Sk Fashion weekend duffle bag",
+  "detail": "Water-resistant nylon weekend and gym duffle bag by Sk Fashion. Zip front pocket, compartments inside, padded top handle and a detachable shoulder strap. A Grey or B Black",
+  "price": 1590,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Grey"
+     ],
+     [
+      "B Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Grey": "lug-duffle-sk-grey",
+   "B Black": "lug-duffle-sk-black"
+  },
+  "sub": "Duffle bags"
+ },
+ {
+  "id": "bag-pu-leather",
+  "cat": "bags",
+  "name": "🎒 Unisex PU leather backpack",
+  "detail": "Smart PU leather backpack for work, school, college and travel. Main zip compartment, zip front pocket, padded straps and a top carry loop. Grey, brown check, black, beige pattern or navy",
+  "price": 1690,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Brown check"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Beige pattern"
+     ],
+     [
+      "Navy"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Grey": "bag-pu-leather-grey",
+   "Brown check": "bag-pu-leather-brown-check",
+   "Black": "bag-pu-leather-black",
+   "Beige pattern": "bag-pu-leather-beige-pattern",
+   "Navy": "bag-pu-leather-navy"
+  },
+  "sub": "School & laptop backpacks"
+ },
+ {
+  "id": "pillow-case-throw45",
+  "cat": "bedding",
+  "name": "🛋️ Throw pillow case, 45 x 45cm",
+  "detail": "Soft zip-up cushion cover for sofa and bed throw pillows, 45 x 45cm. Case only, insert not included (fits our 45 x 45cm throw pillow insert). Red, squares print, charcoal, yellow, triangles print or brown. Any 2 cases KES 890. Any 4 cases KES 1,690",
+  "price": 490,
+  "unit": "1 case",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red"
+     ],
+     [
+      "Squares print"
+     ],
+     [
+      "Charcoal"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Triangles print"
+     ],
+     [
+      "Brown"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Red": "pillow-case-throw45-red",
+   "Squares print": "pillow-case-throw45-squares-print",
+   "Charcoal": "pillow-case-throw45-charcoal",
+   "Yellow": "pillow-case-throw45-yellow",
+   "Triangles print": "pillow-case-throw45-triangles-print",
+   "Brown": "pillow-case-throw45-brown"
+  },
+  "sub": "Pillows"
  }
 ]
