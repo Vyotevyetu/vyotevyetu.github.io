@@ -23498,5 +23498,66 @@
    "set-ombre-18-1"
   ],
   "sub": "Dinner sets"
+ },
+ {
+  "id": "foodcover-elastic-100",
+  "cat": "kitchen",
+  "name": "🍅 Elastic fridge food covers, 100pcs pack",
+  "detail": "Stretchy clear food covers with elastic edges, like little shower caps for bowls and plates. Keep food fresh in the fridge and flies off leftovers. Fit round, square and oval bowls, plates and containers. 100 covers per pack. Any 3 packs KES 890",
+  "price": 350,
+  "unit": "100pc pack",
+  "added": "2026-12-10",
+  "vids": [
+   "foodcover-elastic-100-1"
+  ],
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "scale-bmi-okok",
+  "cat": "home",
+  "name": "⚖️ Smart BMI body weight scale with phone app, black",
+  "detail": "Bluetooth body composition scale that works with the free OKOK app: readings show on your phone. Measures weight, BMI, body fat, skeletal muscle, bone mass, subcutaneous and visceral fat, protein and calories. Tempered glass top, blue LCD with room temperature. Up to 180kg. Batteries included. Black",
+  "price": 1690,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Health & personal care"
+ },
+ {
+  "id": "hair-comb-straightener",
+  "cat": "home",
+  "name": "💇 Electric hair straightener comb",
+  "detail": "Heated ceramic straightening brush that combs and straightens in one pass. Also smooths beards and brows and gives soft curls. Adjustable heat buttons, swivel cord, 220–240V plug-in. Colours: A White, B Black, C Green, D Red",
+  "price": 1190,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A White"
+     ],
+     [
+      "B Black"
+     ],
+     [
+      "C Green"
+     ],
+     [
+      "D Red"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A White": "hair-comb-straightener-white",
+   "B Black": "hair-comb-straightener-black",
+   "C Green": "hair-comb-straightener-green",
+   "D Red": "hair-comb-straightener-red"
+  },
+  "imgs": [
+   "hair-comb-straightener-g1"
+  ],
+  "sub": "Health & personal care"
  }
 ]
