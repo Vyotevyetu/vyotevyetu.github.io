@@ -460,6 +460,7 @@ body{padding-bottom:70px}
 .sort{height:34px!important;font-size:.76rem!important;padding:0 26px 0 10px!important;background-position:right 9px center!important;max-width:118px}
 .bnav .mid .bub svg{width:24px;height:24px;color:#14231c}
 .bnav .dl{font-size:20px;line-height:24px;height:24px}
+.count small.cn{display:inline-block;margin:0 6px 0 0;padding:1px 7px;border-radius:999px;background:#0b5d43;color:#fff;font:800 .7rem/1.5 var(--body);vertical-align:1px}
 </style>
 </head>
 <body>
@@ -785,7 +786,7 @@ function renderGrid(scroll) {
   renderSubs(); renderBud();
   const list = visible();
   $("season").textContent = sort === "rec" && !query.trim() ? "Sorted for now: " + SEASON.label : "";
-  $("count").innerHTML = `${query.trim() ? "Results for “" + esc(query.trim()) + "”" : cat === "all" ? "All products" : cat === "new" ? "New arrivals" : cat === "deals" ? "🔥 Deals" : esc(sub || CATNAME[cat].split(":")[0])}${bud ? " · " + BUD.find(x => x[0] === bud)[1] : ""}<small>${list.length}</small>`;
+  $("count").innerHTML = `<small class="cn">${list.length}</small>${query.trim() ? "Results for “" + esc(query.trim()) + "”" : cat === "all" ? "All products" : cat === "new" ? "New arrivals" : cat === "deals" ? "🔥 Deals" : esc(sub || CATNAME[cat].split(":")[0])}${bud ? " · " + BUD.find(x => x[0] === bud)[1] : ""}`;
   $("grid").innerHTML = list.length ? list.map((p, i) => `
     <article class="card${p.soldout ? " out" : ""}" style="animation-delay:${Math.min(i, 12) * 30}ms">
       <button class="ph" type="button" data-view="${p.id}" aria-label="View photo of ${esc(p.name)}">
