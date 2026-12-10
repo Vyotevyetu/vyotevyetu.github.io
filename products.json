@@ -23429,5 +23429,74 @@
    "F Purple": "mat-bathroom-quickdry-purple"
   },
   "sub": "Bathroom accessories"
+ },
+ {
+  "id": "mat-toilet-fluffy3",
+  "cat": "bathroom",
+  "name": "🚽 Naji fluffy 3-in-1 toilet mat set",
+  "detail": "Thick, soft chenille and shaggy toilet mat set by Naji: big bath mat, U-shaped toilet base mat and toilet lid cover. Strong water absorption with a non-slip back. 5 colours: A Taupe, B Charcoal black, C Light mocha, D Beige gold, E Grey. Any 2 sets KES 4,590",
+  "price": 2490,
+  "unit": "3pc set",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Taupe"
+     ],
+     [
+      "B Charcoal black"
+     ],
+     [
+      "C Light mocha"
+     ],
+     [
+      "D Beige gold"
+     ],
+     [
+      "E Grey"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Taupe": "mat-toilet-fluffy3-taupe",
+   "B Charcoal black": "mat-toilet-fluffy3-charcoal-black",
+   "C Light mocha": "mat-toilet-fluffy3-light-mocha",
+   "D Beige gold": "mat-toilet-fluffy3-beige-gold",
+   "E Grey": "mat-toilet-fluffy3-grey"
+  },
+  "sub": "Toilet mat sets"
+ },
+ {
+  "id": "mat-zigzag-multi",
+  "cat": "mats",
+  "name": "🌈 Naji rainbow zigzag fluffy floor mat",
+  "detail": "Soft tufted multicolour zigzag mat by Naji for the bathroom, kitchen, entrance or bedroom. Thick fluffy top, non-slip printed back. Rectangle with rounded corners",
+  "price": 990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "imgs": [
+   "mat-zigzag-multi-g1"
+  ],
+  "sub": "Door, floor & kitchen mats"
+ },
+ {
+  "id": "set-ombre-18",
+  "cat": "sets",
+  "name": "🖤 Black & white ombre ceramic dinner set, 18pcs",
+  "detail": "Half black, half white swirl ceramic dinner set with a glossy, heavy-quality finish. Easy to clean. 6 dinner plates 10 inch, 6 side plates 8 inch and 6 soup bowls 5 inch. Plate stand not included",
+  "price": 8490,
+  "unit": "18pc set",
+  "added": "2026-12-10",
+  "imgs": [
+   "set-ombre-18-g1",
+   "set-ombre-18-g2"
+  ],
+  "vids": [
+   "set-ombre-18-1"
+  ],
+  "sub": "Dinner sets"
  }
 ]
