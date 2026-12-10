@@ -23890,5 +23890,426 @@
    }
   ],
   "sub": "Chapati pans, frying pans & sizzlers"
+ },
+ {
+  "id": "sikka-set4",
+  "cat": "cookware",
+  "name": "🍲 Sikka aluminium sufurias 12 to 15, 4pcs",
+  "detail": "Medium-quality Sikka aluminium sufuria set, sizes 12, 13, 14 and 15 that nest inside each other. Light, heats fast, for everyday ugali, rice and stew. Lids not included",
+  "unit": "4pc set",
+  "price": 1690,
+  "added": "2026-12-10",
+  "sub": "Aluminium sufuria sets"
+ },
+ {
+  "id": "uken-basin-dolphin",
+  "cat": "plates",
+  "name": "🐬 Uken dolphin stainless steel basin set",
+  "detail": "Hammered-scale stainless steel basins with a dolphin-embossed base by Uken. For washing, kneading dough, mixing and serving. Buy one size or the full 11pc set (20 to 40cm)",
+  "unit": "1 pc",
+  "price": 550,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "20cm",
+      550
+     ],
+     [
+      "22cm",
+      590
+     ],
+     [
+      "24cm",
+      650
+     ],
+     [
+      "26cm",
+      750
+     ],
+     [
+      "28cm",
+      850
+     ],
+     [
+      "30cm",
+      950
+     ],
+     [
+      "32cm",
+      1050
+     ],
+     [
+      "34cm",
+      1150
+     ],
+     [
+      "36cm",
+      1250
+     ],
+     [
+      "38cm",
+      1350
+     ],
+     [
+      "40cm",
+      1450
+     ],
+     [
+      "Full set 11pcs (20–40cm)",
+      7990
+     ]
+    ]
+   }
+  ],
+  "sub": "Bowls"
+ },
+ {
+  "id": "uken-basin-sunflower",
+  "cat": "plates",
+  "name": "🌻 Uken sunflower stainless steel basin set",
+  "detail": "Embossed sunflower-pattern stainless steel basins by Uken. For washing, kneading dough, mixing and serving. Buy one size or the full 11pc set (24 to 50cm)",
+  "unit": "1 pc",
+  "price": 450,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "24cm",
+      450
+     ],
+     [
+      "26cm",
+      550
+     ],
+     [
+      "28cm",
+      590
+     ],
+     [
+      "30cm",
+      690
+     ],
+     [
+      "32cm",
+      790
+     ],
+     [
+      "34cm",
+      850
+     ],
+     [
+      "36cm",
+      950
+     ],
+     [
+      "38cm",
+      1050
+     ],
+     [
+      "40cm",
+      1150
+     ],
+     [
+      "45cm",
+      1350
+     ],
+     [
+      "50cm",
+      1590
+     ],
+     [
+      "Full set 11pcs (24–50cm)",
+      7490
+     ]
+    ]
+   }
+  ],
+  "sub": "Bowls"
+ },
+ {
+  "id": "uken-basin-ring",
+  "cat": "plates",
+  "name": "💍 Uken Ring Yaige stainless steel basin set",
+  "detail": "Heavy shiny stainless steel basins with an embossed ring rim by Uken. For washing, kneading, mixing and serving. Buy one size or the full 11pc set (24 to 50cm)",
+  "unit": "1 pc",
+  "price": 650,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "24cm",
+      650
+     ],
+     [
+      "26cm",
+      690
+     ],
+     [
+      "28cm",
+      750
+     ],
+     [
+      "30cm",
+      850
+     ],
+     [
+      "32cm",
+      950
+     ],
+     [
+      "34cm",
+      1050
+     ],
+     [
+      "36cm",
+      1150
+     ],
+     [
+      "38cm",
+      1250
+     ],
+     [
+      "40cm",
+      1350
+     ],
+     [
+      "45cm",
+      1690
+     ],
+     [
+      "50cm",
+      1990
+     ],
+     [
+      "Full set 11pcs (24–50cm)",
+      8990
+     ]
+    ]
+   }
+  ],
+  "sub": "Bowls"
+ },
+ {
+  "id": "uken-basin-barley",
+  "cat": "plates",
+  "name": "🌾 Uken barley flower stainless steel bowl set",
+  "detail": "Barley-flower embossed stainless steel serving bowls by Uken, with a matching cover plate. Buy one size or the full 5pc set (30 to 50cm)",
+  "unit": "1 pc",
+  "price": 450,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "30cm",
+      450
+     ],
+     [
+      "36cm",
+      590
+     ],
+     [
+      "40cm",
+      690
+     ],
+     [
+      "46cm",
+      850
+     ],
+     [
+      "50cm",
+      1090
+     ],
+     [
+      "Full set 5pcs (30–50cm)",
+      3490
+     ]
+    ]
+   }
+  ],
+  "sub": "Bowls"
+ },
+ {
+  "id": "uken-oil-filter",
+  "cat": "kitchen",
+  "name": "🍟 Uken stainless oil filter basket with plate",
+  "detail": "Stainless steel mesh draining basket with handles that sits on a matching plate. Drain chips, mandazi, samosa and fried chicken, and catch the oil. 20cm or 22cm",
+  "unit": "1 set",
+  "price": 550,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "20cm",
+      550
+     ],
+     [
+      "22cm",
+      650
+     ]
+    ]
+   }
+  ],
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "uken-fruit-basket",
+  "cat": "kitchen",
+  "name": "🍎 Uken stainless steel mesh fruit basket with handles",
+  "detail": "Round stainless steel mesh basket with two handles for washing and draining fruit, vegetables and rice. 20cm to 30cm",
+  "unit": "1 pc",
+  "price": 750,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "20cm",
+      750
+     ],
+     [
+      "22cm",
+      850
+     ],
+     [
+      "24cm",
+      950
+     ],
+     [
+      "26cm",
+      1050
+     ],
+     [
+      "30cm",
+      1150
+     ]
+    ]
+   }
+  ],
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "uken-tray-hammered",
+  "cat": "trays",
+  "name": "✨ Uken extra heavy hammered steel serving tray",
+  "detail": "Extra-heavy hammered stainless steel rectangular serving tray with chrome handles by Uken. Mirror shine for tea, drinks and serving guests. 22cm to 53cm",
+  "unit": "1 pc",
+  "price": 3490,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "22cm",
+      3490
+     ],
+     [
+      "28cm",
+      4290
+     ],
+     [
+      "32cm",
+      4790
+     ],
+     [
+      "40cm",
+      5190
+     ],
+     [
+      "53cm",
+      6190
+     ]
+    ]
+   }
+  ],
+  "sub": "Steel trays & sinia plates"
+ },
+ {
+  "id": "uken-strainer",
+  "cat": "kitchen",
+  "name": "🍚 Uken square stainless steel rice strainer",
+  "detail": "Deep square perforated stainless steel strainer by Uken for washing and draining rice, beans, pasta and vegetables. 26cm to 32cm",
+  "unit": "1 pc",
+  "price": 850,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "26cm",
+      850
+     ],
+     [
+      "28cm",
+      990
+     ],
+     [
+      "30cm",
+      1150
+     ],
+     [
+      "32cm",
+      1290
+     ]
+    ]
+   }
+  ],
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "food-carrier-40l",
+  "cat": "business",
+  "name": "🍱 40L insulated food warmer carrier with steel pans",
+  "detail": "Commercial insulated food carrier that keeps food hot or cold for hours. Comes with removable stainless steel pans and lids, strong latches and side handles. For caterers, hotels, schools and events. Single 40L pan, double 2 x 20L or triple 3 x 13.4L. Orange, blue or red",
+  "unit": "1 pc",
+  "price": 15990,
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Pans",
+    "v": [
+     [
+      "Single 40L",
+      15990
+     ],
+     [
+      "Double 2 x 20L",
+      16490
+     ],
+     [
+      "Triple 3 x 13.4L",
+      16990
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Orange"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Red"
+     ]
+    ]
+   }
+  ],
+  "sub": "Food warmers & displays"
  }
 ]
