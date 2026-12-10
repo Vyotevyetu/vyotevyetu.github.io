@@ -24801,5 +24801,114 @@
    "heel-grips-1"
   ],
   "sub": "Health & personal care"
+ },
+ {
+  "id": "footpad-adjust-4",
+  "cat": "home",
+  "name": "🧺 Heavy-duty adjustable-height anti-vibration pads, 4pcs",
+  "detail": "Wavy screw-up feet for washing machines, fridges, dryers and cabinets. Twist to raise from 8cm to 11cm and level the machine, lock ring holds the height, rubber base stops shaking, walking and noise. Lifts the machine so you can clean under it. Fits feet up to 4.8cm wide, base 7cm. Set of 4. Any 2 sets KES 1,290",
+  "price": 690,
+  "unit": "4pc set",
+  "added": "2026-12-10",
+  "imgs": [
+   "footpad-adjust-4-g1",
+   "footpad-adjust-4-g2",
+   "footpad-adjust-4-g3",
+   "footpad-adjust-4-g4",
+   "footpad-adjust-4-g5"
+  ],
+  "vids": [
+   "footpad-adjust-4-1"
+  ],
+  "sub": "Appliance accessories"
+ },
+ {
+  "id": "laundry-trolley-3",
+  "cat": "home",
+  "name": "🧺 3-section laundry hamper trolley on wheels (YX9301-3)",
+  "detail": "Rolling dirty-clothes sorter with 3 removable fabric bags (dark, light, colour) on a black steel frame with handles. 4 swivel wheels, flat top shelf for folded clothes. 57-60 x 33-34 x 76-78cm. Easy to assemble, steel pipe frame",
+  "price": 2490,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "imgs": [
+   "laundry-trolley-3-g1",
+   "laundry-trolley-3-g2",
+   "laundry-trolley-3-g3"
+  ],
+  "sub": "Laundry & drying"
+ },
+ {
+  "id": "bag-kibaobei",
+  "cat": "bags",
+  "name": "🎒 Kibaobei heavy-capacity school backpack, Grade 1-3",
+  "detail": "Roomy Oxford-fabric school backpack by Kibaobei with a big zip compartment, front flap pocket with clip buckles, side bottle pockets and quality padded straps. For Grade 1 to 3. Navy blue, pink, lilac or teal green",
+  "price": 1490,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Navy blue"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Lilac"
+     ],
+     [
+      "Teal green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Navy blue": "bag-kibaobei-navy-blue",
+   "Pink": "bag-kibaobei-pink",
+   "Lilac": "bag-kibaobei-lilac",
+   "Teal green": "bag-kibaobei-teal-green"
+  },
+  "sub": "Kindergarten bags"
+ },
+ {
+  "id": "bag-kids-3d-pencil",
+  "cat": "bags",
+  "name": "🎒 3D cartoon school bag with pencil case, PP1 to Grade 3",
+  "detail": "Glossy raised 3D-front school backpack with a matching zip pencil case clipped on. Two front zip pockets, roomy main compartment, side pocket and padded straps. For PP1, PP2 and Grade 1 to 3. 5 designs: A Bat hero, B Spider hero, C Shield hero, D Crowned kitty, E Baby unicorn",
+  "price": 1290,
+  "unit": "1 bag + pencil case",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Bat hero"
+     ],
+     [
+      "B Spider hero"
+     ],
+     [
+      "C Shield hero"
+     ],
+     [
+      "D Crowned kitty"
+     ],
+     [
+      "E Baby unicorn"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Bat hero": "bag-kids-3d-pencil-bat-hero",
+   "B Spider hero": "bag-kids-3d-pencil-spider-hero",
+   "C Shield hero": "bag-kids-3d-pencil-shield-hero",
+   "D Crowned kitty": "bag-kids-3d-pencil-crowned-kitty",
+   "E Baby unicorn": "bag-kids-3d-pencil-baby-unicorn"
+  },
+  "sub": "Kindergarten bags"
  }
 ]
