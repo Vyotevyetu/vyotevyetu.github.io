@@ -22924,5 +22924,60 @@
    "clothesline-5m-2"
   ],
   "sub": "Laundry & drying"
+ },
+ {
+  "id": "car-window-organizer",
+  "cat": "umbrellas",
+  "name": "🚗 Car window 4-in-1 organizer: cup, phone & storage, black",
+  "detail": "Slots into the gap between the car door window and the door panel, no drilling. 4 in 1: cup holder with grip tabs (7.1cm), phone holder slot, storage box for keys, coins or cigarettes, and 2 hooks for bags, keys or an umbrella. Comes with a coin holder and spare double-sided tapes. 20.2 x 17.6 x 9.1cm. Fits most cars, trucks and SUVs. Any 2 organizers KES 2,390",
+  "price": 1290,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "imgs": [
+   "car-window-organizer-g1",
+   "car-window-organizer-g2",
+   "car-window-organizer-g4",
+   "car-window-organizer-g3"
+  ],
+  "vids": [
+   "car-window-organizer-1"
+  ],
+  "sub": "Car accessories"
+ },
+ {
+  "id": "knee-sleeve-straps",
+  "cat": "fitness",
+  "name": "🦵 Knee support compression sleeve with straps, green-black",
+  "detail": "Breathable knit knee sleeve with two adjustable Velcro straps for extra support and a silicone anti-slip cuff. For running, football, gym, walking and stairs. Machine washable. Sold as 1 sleeve. Sizes: L (thigh 45–50cm) or XL (thigh 50–55cm). Any 2 sleeves KES 1,290",
+  "price": 690,
+  "unit": "1 sleeve",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "L (thigh 45–50cm)"
+     ],
+     [
+      "XL (thigh 50–55cm)"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "L (thigh 45–50cm)": "knee-sleeve-straps-l",
+   "XL (thigh 50–55cm)": "knee-sleeve-straps-xl"
+  },
+  "imgs": [
+   "knee-sleeve-straps-g1",
+   "knee-sleeve-straps-g2",
+   "knee-sleeve-straps-g3",
+   "knee-sleeve-straps-g4"
+  ],
+  "vids": [
+   "knee-sleeve-straps-1"
+  ],
+  "sub": "Knee & body supports"
  }
 ]
