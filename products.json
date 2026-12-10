@@ -1,5 +1,128 @@
 [
  {
+  "id": "cereal-jar-adix",
+  "cat": "storage",
+  "name": "🥣 Adix cereal jar with pour lid, 2L or 4L",
+  "detail": "Made-in-Kenya clear food-grade cereal jar with an airtight coloured lid and a small flip-open pouring cap. For rice, beans, maize, green grams, lentils, flour, sugar and cereals. 2L slim jar (red, green or blue lid) or 4L wide jar (purple lid)",
+  "price": 350,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "2L",
+      350
+     ],
+     [
+      "4L",
+      450
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "2L": "cereal-jar-adix-2l",
+   "4L": "cereal-jar-adix-4l"
+  },
+  "sub": "Storage jars & containers"
+ },
+ {
+  "id": "mug-kenstar-915",
+  "cat": "mugs",
+  "name": "☕ KenStar ribbed acrylic fashion mugs, 6pcs (#915)",
+  "detail": "6 ribbed see-through plastic mugs with handles in assorted colours: clear, olive, coral, teal and grey. Light, strong and easy to clean. For tea, coffee, cocoa and juice",
+  "price": 690,
+  "unit": "6pc set",
+  "added": "2026-12-10",
+  "sub": "Plastic & melamine mugs"
+ },
+ {
+  "id": "hanger-kenstar-kids",
+  "cat": "home",
+  "name": "👕 KenStar kids clothes hangers with bow, 3pcs (KH02)",
+  "detail": "Small plastic hangers sized for children's clothes, with a bow and non-slip shoulders. Pack of 3 in one colour: pink, red, green, blue or white",
+  "price": 390,
+  "unit": "3pc pack",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Red"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "sub": "Wardrobe organisers"
+ },
+ {
+  "id": "hp-casserole-black3",
+  "cat": "hotpots",
+  "name": "🖤 Black & gold woven-look insulated casseroles, 3pcs (4, 5, 6L)",
+  "detail": "Set of 3 big insulated casseroles: 4L, 5L and 6L. Black woven-texture body with a gold mosaic band, stainless inner bowls that keep food hot for hours. Boxed, model 3016. A showpiece for weddings and family functions",
+  "price": 22990,
+  "unit": "3pc set",
+  "added": "2026-12-10",
+  "sub": "Insulated hotpots"
+ },
+ {
+  "id": "flask-dallah-1l",
+  "cat": "flasks",
+  "name": "✨ Marble dallah flask 1L, gold spout",
+  "detail": "1 litre glass-lined vacuum flask in a dallah shape with a shiny gold lid, spout and handle. Keeps tea and coffee hot. Glass inner (handle with care). 3 designs: white marble, wood grain, black marble",
+  "price": 3790,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "White marble"
+     ],
+     [
+      "Wood grain"
+     ],
+     [
+      "Black marble"
+     ]
+    ]
+   }
+  ],
+  "sub": "Tea flasks"
+ },
+ {
+  "id": "kit-cookie-press",
+  "cat": "kitchen",
+  "name": "🍪 Stainless cookie & biscuit press, 20 discs + 4 icing nozzles",
+  "detail": "Hand cookie press gun: fill with dough, click a disc on and squeeze out 20 cookie shapes (flowers, hearts, rings and more). Also comes with 4 icing nozzles for decorating cakes and cupcakes. Comes apart for washing",
+  "price": 1490,
+  "unit": "1 set",
+  "added": "2026-12-10",
+  "imgs": [
+   "kit-cookie-press-g1"
+  ],
+  "vids": [
+   "kit-cookie-press-1"
+  ],
+  "sub": "Baking & pastry tools"
+ },
+ {
   "id": "rack-kenstar-bamboo4",
   "cat": "kitchen",
   "name": "🧺 KenStar bamboo-weave rectangle rack, 4 tiers",
