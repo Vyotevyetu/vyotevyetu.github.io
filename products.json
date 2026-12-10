@@ -24910,5 +24910,189 @@
    "E Baby unicorn": "bag-kids-3d-pencil-baby-unicorn"
   },
   "sub": "Kindergarten bags"
+ },
+ {
+  "id": "bag-school-happy",
+  "cat": "bags",
+  "name": "🎒 Cartoon school backpack, skater boy print, black-red",
+  "detail": "Light nylon school backpack with a bright skater-boy print, two zip compartments, side mesh bottle pocket and padded straps. Black with red trim. Good value for nursery and lower primary",
+  "price": 890,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "sub": "Kindergarten bags"
+ },
+ {
+  "id": "bag-school-exec",
+  "cat": "bags",
+  "name": "🎒 Executive 3D school backpack with pencil case, skater boy",
+  "detail": "Glossy raised 3D-front school backpack with a smiling skater-boy design, galaxy print, two front zip pockets and a matching zip pencil case clipped on. Padded straps and side bottle pocket. Navy blue",
+  "price": 1390,
+  "unit": "1 bag + pencil case",
+  "added": "2026-12-10",
+  "sub": "Kindergarten bags"
+ },
+ {
+  "id": "bag-school-oxford-brown",
+  "cat": "bags",
+  "name": "🎒 Large-capacity Oxford school backpack, brown",
+  "detail": "Big Oxford-fabric school backpack in brown with many zip pockets, a name window and reflective strips. Strong, water-resistant and roomy for books, lunch box and water bottle",
+  "price": 1990,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "sub": "School & laptop backpacks"
+ },
+ {
+  "id": "bag-school-oxford-pink",
+  "cat": "bags",
+  "name": "🎒 Large-capacity Oxford school backpack, pink-blue (Gao Xiang)",
+  "detail": "Big Oxford-fabric Gao Xiang school backpack in pink with a pink-to-blue front flap and clip buckles. Roomy main compartment, reflective strips, padded straps",
+  "price": 1990,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "sub": "School & laptop backpacks"
+ },
+ {
+  "id": "bag-school-unicorn",
+  "cat": "bags",
+  "name": "🦄 3D rainbow unicorn school backpack, pink",
+  "detail": "Glossy raised 3D rainbow unicorn front with unicorn badges, pink with teal trim. Big zip compartment and padded straps. For nursery and lower primary girls",
+  "price": 1490,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "sub": "Kindergarten bags"
+ },
+ {
+  "id": "bag-school-kitty",
+  "cat": "bags",
+  "name": "🎒 3D purple kitty school backpack",
+  "detail": "Glossy raised 3D purple kitty-in-a-bow design with heart background, pink trim and starry top panel. Zip compartment, side pockets and padded straps",
+  "price": 1090,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "sub": "Kindergarten bags"
+ },
+ {
+  "id": "bag-school-dolly",
+  "cat": "bags",
+  "name": "🎒 Red princess-girl school backpack",
+  "detail": "Red school backpack with a pink princess-girl and castle print, silver dots and a crown front pocket. Zip compartments and padded straps",
+  "price": 1090,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "sub": "Kindergarten bags"
+ },
+ {
+  "id": "bag-sling-usb",
+  "cat": "bags",
+  "name": "👜 Unisex chest sling bag with USB port, grey",
+  "detail": "Compact crossbody chest bag with an adjustable strap, two zip pockets and a USB charging port and earphone hole. For phone, wallet, keys and power bank. Grey",
+  "price": 1090,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "sub": "Handbags & sling bags"
+ },
+ {
+  "id": "handbag-3in1-croc",
+  "cat": "bags",
+  "name": "👜 3-in-1 croc-pattern women's handbag set (W566)",
+  "detail": "Corporate croc-texture tote with two top handles and detachable shoulder strap, plus a matching zip clutch and card holder. Handbag 28 x 11 x 24cm, clutch 20 x 7 x 14cm, card holder 11 x 7cm. Heart and key charms. 8 colours: black, pink, wine red, khaki, tan brown, green, grey, coffee",
+  "price": 2590,
+  "unit": "3pc set",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Wine red"
+     ],
+     [
+      "Khaki"
+     ],
+     [
+      "Tan brown"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Grey"
+     ],
+     [
+      "Coffee"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "handbag-3in1-croc-black",
+   "Pink": "handbag-3in1-croc-pink",
+   "Wine red": "handbag-3in1-croc-wine-red",
+   "Khaki": "handbag-3in1-croc-khaki",
+   "Tan brown": "handbag-3in1-croc-tan-brown",
+   "Green": "handbag-3in1-croc-green",
+   "Grey": "handbag-3in1-croc-grey",
+   "Coffee": "handbag-3in1-croc-coffee"
+  },
+  "imgs": [
+   "handbag-3in1-croc-g1"
+  ],
+  "sub": "Handbags & sling bags"
+ },
+ {
+  "id": "cab-steel-4door",
+  "cat": "furniture",
+  "name": "🗄️ 4-door lockable steel office cabinet, grey",
+  "detail": "Tall metal storage cupboard with 4 lockable doors and adjustable shelves inside. For offices, schools, shops and home files",
+  "price": 18990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Office cabinets & lockers"
+ },
+ {
+  "id": "cab-locker-12",
+  "cat": "furniture",
+  "name": "🔐 12-door metal staff locker, 3 columns",
+  "detail": "Steel staff locker with 12 compartments, each with its own lock and keys and air vents. For offices, schools, gyms, hospitals and factories",
+  "price": 23990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Office cabinets & lockers"
+ },
+ {
+  "id": "cab-steel-glass",
+  "cat": "furniture",
+  "name": "🗄️ Steel filing cabinet with glass doors, drawers & lockers",
+  "detail": "Tall grey office cabinet with lockable glass-door top shelves, 3 drawers, a small locker and a big lockable bottom cupboard. For offices, clinics and schools",
+  "price": 23490,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Office cabinets & lockers"
+ },
+ {
+  "id": "cab-steel-2door",
+  "cat": "furniture",
+  "name": "🗄️ 2-door lockable steel cupboard with shelves",
+  "detail": "Full-height grey metal cupboard with 2 lockable doors and 5 adjustable shelves. For offices, stores and schools",
+  "price": 19490,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Office cabinets & lockers"
+ },
+ {
+  "id": "cab-filing-4drawer",
+  "cat": "furniture",
+  "name": "🗄️ 4-drawer lockable steel filing cabinet",
+  "detail": "Grey metal filing cabinet with 4 full-extension drawers for hanging files and a central lock. For offices, schools and home documents",
+  "price": 19490,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Office cabinets & lockers"
  }
 ]
