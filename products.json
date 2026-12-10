@@ -12849,13 +12849,30 @@
  {
   "id": "oil-auto-630",
   "name": "🫗 Automatic flip-top glass oil dispenser, 630ml",
-  "detail": "Glass oil jar with a lid that opens by itself when you tilt it and closes when you set it down. Automatic return flow, so no drips or oily residue. Measurement marks on the glass, comfortable handle. Any 2 oil bottles KES 1,290",
+  "detail": "Glass oil jar with a lid that opens by itself when you tilt it and closes when you set it down. Automatic return flow, so no drips or oily residue. Measurement marks on the glass, comfortable handle. Green or black. Comes with spice labels. Any 2 oil bottles KES 1,290",
   "price": 690,
   "cat": "kitchen",
   "unit": "1 pc",
   "added": "2026-11-26",
   "imgs": [
+   "oil-auto-630-g2",
    "oil-auto-630-g1"
+  ],
+  "vids": [
+   "oil-auto-630-1"
+  ],
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
   ],
   "sub": "Oil bottles & sprayers"
  },
@@ -24637,5 +24654,78 @@
    "chopper-push-dice-1"
   ],
   "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "grinder-meat-3l",
+  "cat": "blenders",
+  "name": "🥩 Electric meat grinder & food chopper, 3L, green",
+  "detail": "Electric chopper with a 3 litre clear acrylic bowl and double stainless steel blades. Minces meat, onions, garlic, vegetables, nuts and baby food in seconds. One-press top button, lid locks on. 24 x 22 x 15cm",
+  "price": 2190,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "imgs": [
+   "grinder-meat-3l-g1"
+  ],
+  "sub": "Blenders & grinders"
+ },
+ {
+  "id": "chopper-pull-mini",
+  "cat": "kitchen",
+  "name": "🧄 Manual pull-string mini chopper",
+  "detail": "Hand-pull chopper with sharp stainless blades inside a clear bowl. A few pulls of the string finely chops onions, garlic, tomatoes, chillies, herbs and nuts with no electricity and no crying. Easy to take apart and rinse. Any 3 choppers KES 1,390",
+  "price": 550,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "imgs": [
+   "chopper-pull-mini-g1",
+   "chopper-pull-mini-g2"
+  ],
+  "vids": [
+   "chopper-pull-mini-1"
+  ],
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "toothpaste-2cup",
+  "cat": "bathroom",
+  "name": "🪥 Toothpaste dispenser & toothbrush holder with 2 cups",
+  "detail": "Wall-mount toothpaste squeezer and toothbrush stand with a pink and a blue rinsing cup. Sticks on with the adhesive pad, no drilling. BPA-free plastic, drain holes keep it dry. Any 2 KES 1,190",
+  "price": 650,
+  "unit": "1 set",
+  "added": "2026-12-10",
+  "imgs": [
+   "toothpaste-2cup-g1"
+  ],
+  "sub": "Toothbrush & toothpaste holders"
+ },
+ {
+  "id": "pardini-set4-705",
+  "cat": "cookware",
+  "name": "🍲 Pardini stainless steel cooking pots with lids, 4pcs (705/4A)",
+  "detail": "Pardini Professionals stainless steel stock pots with matching steel lids and strong side handles. 4 sizes: 18cm, 20cm, 22cm and 24cm. Even heating, works on gas, electric and charcoal. Code 705/4A",
+  "price": 9990,
+  "unit": "4pc set",
+  "added": "2026-12-10",
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "milkcan-lion-45",
+  "cat": "jugs",
+  "name": "🥛 Lion Brand aluminium milk can with lock, 4.5L",
+  "detail": "Kenyan-made food-grade aluminium milk can with a lockable clip lid and carry handle. 4.5 litres. Leak-proof for storing and carrying milk, maziwa lala and other drinks. For homes, dairy farmers and milk vendors",
+  "price": 1290,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Milk cans"
+ },
+ {
+  "id": "pardini-stockpot-31",
+  "cat": "cookware",
+  "name": "🍲 Pardini aluminium stock pot with lid, 31 litres (709/34)",
+  "detail": "Big heavy-duty Pardini aluminium stock pot with lid and sturdy side handles. 31 litres, 38cm wide and 38cm tall. For soups, stews, rice, githeri and boiling in bulk at home, hotels, schools and catering. Code 709/34",
+  "price": 9990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Big catering sufurias"
  }
 ]
