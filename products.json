@@ -22979,5 +22979,70 @@
    "knee-sleeve-straps-1"
   ],
   "sub": "Knee & body supports"
+ },
+ {
+  "id": "spice-rack-windmill18",
+  "cat": "storage",
+  "name": "🎡 Windmill rotating spice rack with 18 glass jars",
+  "detail": "Windmill-style 2-tier rack that turns 360° so every jar is in reach. 18 glass spice jars, about 180ml each (9.5 x 5cm), with black shaker-and-pour lids. Comes with chalkboard sticker labels, a white marker pen and a silicone funnel. Rack 34cm tall, 23cm wide. ABS + PP plastic frame",
+  "price": 2990,
+  "unit": "18 jars + rack",
+  "added": "2026-12-10",
+  "imgs": [
+   "spice-rack-windmill18-g1",
+   "spice-rack-windmill18-g2",
+   "spice-rack-windmill18-g3",
+   "spice-rack-windmill18-g4"
+  ],
+  "vids": [
+   "spice-rack-windmill18-1"
+  ],
+  "sub": "Spice jars & shakers"
+ },
+ {
+  "id": "mat-shower-scrub-4560",
+  "cat": "bathroom",
+  "name": "🦶 Antislip shower mat with foot scrub pad, 45 x 60cm",
+  "detail": "Soft rubber shower mat with suction cups underneath so it stays put, drain holes and massage bumps. Built-in bristle pad scrubs your feet as you shower. 45 x 60cm, rolls up to wash and dry. Grey, blue, green, beige or cream white. Any 2 mats KES 1,890",
+  "price": 990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Beige"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Cream white"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Grey": "mat-shower-scrub-4560-grey",
+   "Green": "mat-shower-scrub-4560-green",
+   "Beige": "mat-shower-scrub-4560-beige",
+   "Blue": "mat-shower-scrub-4560-blue",
+   "Cream white": "mat-shower-scrub-4560-cream-white"
+  },
+  "imgs": [
+   "mat-shower-scrub-4560-g1",
+   "mat-shower-scrub-4560-g2"
+  ],
+  "vids": [
+   "mat-shower-scrub-4560-1"
+  ],
+  "sub": "Bathroom accessories"
  }
 ]
