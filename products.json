@@ -1,5 +1,110 @@
 [
  {
+  "id": "fruit-rack-round-5tier",
+  "cat": "kitchen",
+  "name": "🔄 5-layer round rotating metal fruit rack with wheels",
+  "detail": "High quality black metal mesh rack with 5 round baskets that swing out, plus a flat top for a rice cooker or pot. Stack it straight in a corner or swing the baskets open. Lockable wheels. For onions, potatoes, fruit and vegetables",
+  "price": 6490,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "fruit-rack-square-5tier",
+  "cat": "kitchen",
+  "name": "🔄 5-layer square rotating metal fruit rack with wheels",
+  "detail": "High quality black metal mesh rack with 5 square baskets that swing out, plus a top tray for a pot. Stands slim in a corner or opens out. Lockable wheels. For onions, potatoes, fruit and vegetables",
+  "price": 6490,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "shoe-rack-8",
+  "cat": "storage",
+  "name": "👟 8-layer shoe rack, steel tubes with black joints",
+  "detail": "Tall, slim 8-layer shoe rack with steel tubes and black joints and handles. Holds about 24 pairs. Easy to assemble, no tools",
+  "price": 2190,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Shoe racks"
+ },
+ {
+  "id": "tray-fold-fruit3",
+  "cat": "trays",
+  "name": "🍇 Folding 3-plate fruit & snack stand",
+  "detail": "3 plates (20cm each) on a stand with a carry handle: opens into a tiered stand and 2 side plates (49.5cm wide), then folds shut into a smiley-face case 30 x 20cm. For fruit, sweets, nuts and snacks. 3 colours: pink, blue, green",
+  "price": 590,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Pink": "tray-fold-fruit3-pink",
+   "Blue": "tray-fold-fruit3-blue",
+   "Green": "tray-fold-fruit3-green"
+  },
+  "imgs": [
+   "tray-fold-fruit3-g1",
+   "tray-fold-fruit3-g2",
+   "tray-fold-fruit3-g3"
+  ],
+  "vids": [
+   "tray-fold-fruit3-1",
+   "tray-fold-fruit3-2"
+  ],
+  "sub": "Melamine & plastic trays"
+ },
+ {
+  "id": "spice-rack-rotating3",
+  "cat": "storage",
+  "name": "🔄 3-tier 360° rotating spice & organiser shelf",
+  "detail": "Turntable shelf with 3 round trays on a steel pole, each tray spins 360° and the height adjusts. About 56–59cm tall, trays 24–30.5cm wide. Use all 3 tiers, or as a 2-tier plus a single tray. For spices, oils and sauces in the kitchen, toiletries in the bathroom, or the dressing table. 2 colours: black or green",
+  "price": 2690,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "spice-rack-rotating3-black",
+   "Green": "spice-rack-rotating3-green"
+  },
+  "imgs": [
+   "spice-rack-rotating3-g1",
+   "spice-rack-rotating3-g2",
+   "spice-rack-rotating3-g3"
+  ],
+  "vids": [
+   "spice-rack-rotating3-1"
+  ],
+  "sub": "Spice jars & shakers"
+ },
+ {
   "id": "fruit-rack-2tier-handle",
   "cat": "kitchen",
   "name": "🍎 2-tier metal fruit basket stand with wooden handle",
