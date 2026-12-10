@@ -17597,34 +17597,102 @@
   "id": "blanket-masai-fleece",
   "cat": "bedding",
   "name": "🧣 Maasai shuka fleece blanket, 150 x 200cm",
-  "detail": "Warm Maasai shuka check blanket backed with soft fleece, 150 x 200cm. For the bed, sofa, picnics, travel and cold evenings, and a proudly Kenyan gift. Red & black, yellow & green, blue check or black & white. Any 2 Maasai fleece blankets KES 5,790",
+  "detail": "Warm Maasai shuka check blanket backed with soft fleece, 150 x 200cm. For the bed, sofa, picnics, travel and cold evenings, and a proudly Kenyan gift. 21 prints, each with a matching fleece back colour. Any 2 Maasai fleece blankets KES 5,790",
   "price": 2990,
   "unit": "1 blanket",
   "added": "2026-11-30",
   "opts": [
    {
-    "n": "Colour",
+    "n": "Print",
     "v": [
      [
-      "Red & black"
+      "1. Black & white check, white fleece"
      ],
      [
-      "Yellow & green"
+      "2. Yellow tartan, yellow fleece"
      ],
      [
-      "Blue check"
+      "3. Orange & green check, orange fleece"
      ],
      [
-      "Black & white"
+      "4. Turquoise tartan, red fleece"
+     ],
+     [
+      "5. Red & white tartan, magenta fleece"
+     ],
+     [
+      "6. Red & blue check, navy fleece"
+     ],
+     [
+      "7. Green tartan, black fleece"
+     ],
+     [
+      "8. Red, black & yellow check, yellow fleece"
+     ],
+     [
+      "9. Red tartan, blue fleece"
+     ],
+     [
+      "10. Red & blue check, red fleece"
+     ],
+     [
+      "11. Red & black check, orange fleece"
+     ],
+     [
+      "12. Orange & green check, green fleece"
+     ],
+     [
+      "13. Black & white check, grey fleece"
+     ],
+     [
+      "14. Red & blue small check, grey fleece"
+     ],
+     [
+      "15. Pink, turquoise & black check, purple fleece"
+     ],
+     [
+      "16. Blue tartan, navy fleece"
+     ],
+     [
+      "17. Red & orange check, orange fleece"
+     ],
+     [
+      "18. Blue & sky blue check, navy fleece"
+     ],
+     [
+      "19. Blue & black check, black fleece"
+     ],
+     [
+      "20. Red & black check, black fleece"
+     ],
+     [
+      "21. Black & white tartan with red lines, white fleece"
      ]
     ]
    }
   ],
   "vi": {
-   "Red & black": "blanket-masai-fleece-1",
-   "Yellow & green": "blanket-masai-fleece-2",
-   "Blue check": "blanket-masai-fleece-3",
-   "Black & white": "blanket-masai-fleece-4"
+   "1. Black & white check, white fleece": "blanket-masai-fleece-p1",
+   "2. Yellow tartan, yellow fleece": "blanket-masai-fleece-p2",
+   "3. Orange & green check, orange fleece": "blanket-masai-fleece-p3",
+   "4. Turquoise tartan, red fleece": "blanket-masai-fleece-p4",
+   "5. Red & white tartan, magenta fleece": "blanket-masai-fleece-p5",
+   "6. Red & blue check, navy fleece": "blanket-masai-fleece-p6",
+   "7. Green tartan, black fleece": "blanket-masai-fleece-p7",
+   "8. Red, black & yellow check, yellow fleece": "blanket-masai-fleece-p8",
+   "9. Red tartan, blue fleece": "blanket-masai-fleece-p9",
+   "10. Red & blue check, red fleece": "blanket-masai-fleece-p10",
+   "11. Red & black check, orange fleece": "blanket-masai-fleece-p11",
+   "12. Orange & green check, green fleece": "blanket-masai-fleece-p12",
+   "13. Black & white check, grey fleece": "blanket-masai-fleece-p13",
+   "14. Red & blue small check, grey fleece": "blanket-masai-fleece-p14",
+   "15. Pink, turquoise & black check, purple fleece": "blanket-masai-fleece-p15",
+   "16. Blue tartan, navy fleece": "blanket-masai-fleece-p16",
+   "17. Red & orange check, orange fleece": "blanket-masai-fleece-p17",
+   "18. Blue & sky blue check, navy fleece": "blanket-masai-fleece-p18",
+   "19. Blue & black check, black fleece": "blanket-masai-fleece-p19",
+   "20. Red & black check, black fleece": "blanket-masai-fleece-p20",
+   "21. Black & white tartan with red lines, white fleece": "blanket-masai-fleece-p21"
   },
   "sub": "Blankets"
  },
