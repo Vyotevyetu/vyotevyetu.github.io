@@ -24721,11 +24721,85 @@
  {
   "id": "pardini-stockpot-31",
   "cat": "cookware",
-  "name": "🍲 Pardini aluminium stock pot with lid, 31 litres (709/34)",
-  "detail": "Big heavy-duty Pardini aluminium stock pot with lid and sturdy side handles. 31 litres, 38cm wide and 38cm tall. For soups, stews, rice, githeri and boiling in bulk at home, hotels, schools and catering. Code 709/34",
-  "price": 9990,
+  "name": "🍲 Pardini aluminium stock pots with lid, 17 to 43 litres",
+  "detail": "Heavy-duty Pardini Professionale aluminium stock pots with matching lid and strong stainless side handles. Heats evenly for soups, stews, rice, githeri and boiling in bulk at home, hotels, schools and catering. 5 sizes: 17L (29 x 28cm), 21L (31 x 30cm), 31L (38 x 38cm), 37L (37 x 36cm), 43L (39 x 38cm)",
+  "price": 6490,
   "unit": "1 pc",
   "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "17L (29 x 28cm) 709/28",
+      6490
+     ],
+     [
+      "21L (31 x 30cm) 709/30",
+      7690
+     ],
+     [
+      "31L (38 x 38cm) 709/34",
+      9990
+     ],
+     [
+      "37L (37 x 36cm) 709/36",
+      10990
+     ],
+     [
+      "43L (39 x 38cm) 709/38",
+      11790
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "17L (29 x 28cm) 709/28": "pardini-stockpot-17",
+   "21L (31 x 30cm) 709/30": "pardini-stockpot-21",
+   "31L (38 x 38cm) 709/34": "pardini-stockpot-31",
+   "37L (37 x 36cm) 709/36": "pardini-stockpot-37",
+   "43L (39 x 38cm) 709/38": "pardini-stockpot-43"
+  },
   "sub": "Big catering sufurias"
+ },
+ {
+  "id": "soup-kip-399210",
+  "cat": "plates",
+  "name": "🍲 Kip bright speckled soup plates, 6pcs (399210)",
+  "detail": "Kip round deep soup plates with a bright orange speckled finish. Durable, food-safe and stylish for soups, stews, pilau and githeri. Sold as a set of 6. Code 399210",
+  "price": 2690,
+  "unit": "6pcs",
+  "added": "2026-12-10",
+  "sub": "Soup plates & platters"
+ },
+ {
+  "id": "heel-grips",
+  "cat": "home",
+  "name": "👠 Anti-wear heel grips for shoes, 1 pair",
+  "detail": "Soft cushioned self-adhesive heel pads that stick inside the back of your shoes. Stop blisters and rubbing, and make loose shoes fit snug. For heels, flats, sneakers and school shoes. Sold per pair (2 pieces). Beige or black. Any 3 pairs KES 450. Any 6 pairs KES 790",
+  "price": 190,
+  "unit": "1 pair",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Beige"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "heel-grips-g1",
+   "heel-grips-g2"
+  ],
+  "vids": [
+   "heel-grips-1"
+  ],
+  "sub": "Health & personal care"
  }
 ]
