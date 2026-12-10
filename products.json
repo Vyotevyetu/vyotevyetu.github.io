@@ -23627,5 +23627,268 @@
    "hair-comb-straightener-g1"
   ],
   "sub": "Health & personal care"
+ },
+ {
+  "id": "uken-bowl",
+  "cat": "plates",
+  "name": "🥣 Uken heavy stainless steel bowl (basin), 26 to 50cm",
+  "detail": "Heavy-duty mirror-finish stainless steel bowl, made in India by Uken. For mixing, kneading dough, washing vegetables, serving and storing. Easy to clean. 4 sizes: 26cm, 30cm, 40cm, 50cm",
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "price": 590,
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "26cm",
+      590
+     ],
+     [
+      "30cm",
+      690
+     ],
+     [
+      "40cm",
+      1290
+     ],
+     [
+      "50cm",
+      1790
+     ]
+    ]
+   }
+  ],
+  "sub": "Bowls"
+ },
+ {
+  "id": "uken-plate-ss",
+  "cat": "plates",
+  "name": "🍽️ Uken stainless steel dinner plates, 6pcs",
+  "detail": "Mirror-finish stainless steel plates by Uken, made in India. Unbreakable, rust-free and easy to clean, for home, school, hotels and events. Sold as a set of 6. 8.5 inch (22cm) light, 9.5 inch (24cm) light or 9.5 inch (24cm) heavy duty",
+  "unit": "6pcs",
+  "added": "2026-12-10",
+  "price": 890,
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "8.5 inch light",
+      890
+     ],
+     [
+      "9.5 inch light",
+      1090
+     ],
+     [
+      "9.5 inch heavy",
+      1690
+     ]
+    ]
+   }
+  ],
+  "sub": "Stainless steel plates"
+ },
+ {
+  "id": "uken-fishtray",
+  "cat": "trays",
+  "name": "🐟 Uken stainless steel fish tray",
+  "detail": "Fish-shaped stainless steel serving tray by Uken with embossed scales and tail. Mirror finish, made in India. Perfect for serving fried or grilled fish, nyama choma and platters. 3 sizes: 35cm, 40cm, 45cm",
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "price": 690,
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "35cm",
+      690
+     ],
+     [
+      "40cm",
+      890
+     ],
+     [
+      "45cm",
+      1090
+     ]
+    ]
+   }
+  ],
+  "sub": "Steel trays & sinia plates"
+ },
+ {
+  "id": "uken-milkpan",
+  "cat": "cookware",
+  "name": "🥛 Uken hammered stainless milk pan, 22cm",
+  "detail": "Hammered stainless steel milk pan with a wooden handle by Uken. 22cm, with pouring lips on both sides. For boiling milk, tea, porridge and sauces. Mirror finish, made in India",
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "price": 1990,
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "uken-riceplate",
+  "cat": "plates",
+  "name": "🍚 Uken stainless steel rice plates, 6pcs",
+  "detail": "Round deep stainless steel rice plates by Uken, mirror finish, made in India. Unbreakable and easy to clean, great for ugali, rice and stew, schools and big families. Sold as a set of 6. 20cm, 22cm or 24cm",
+  "unit": "6pcs",
+  "added": "2026-12-10",
+  "price": 490,
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "20cm",
+      490
+     ],
+     [
+      "22cm",
+      550
+     ],
+     [
+      "24cm",
+      650
+     ]
+    ]
+   }
+  ],
+  "sub": "Stainless steel plates"
+ },
+ {
+  "id": "uken-pan-light",
+  "cat": "cookware",
+  "name": "🍳 Uken non-stick fry pan, light",
+  "detail": "Lightweight non-stick frying pan by Uken with a cool-touch handle. Cooks with less oil and cleans easily. 25cm or 30cm",
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "price": 650,
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "25cm",
+      650
+     ],
+     [
+      "30cm",
+      850
+     ]
+    ]
+   }
+  ],
+  "sub": "Chapati pans, frying pans & sizzlers"
+ },
+ {
+  "id": "uken-wok",
+  "cat": "cookware",
+  "name": "🥘 Uken heavy stainless steel wok with wooden handle",
+  "detail": "Heavy-duty stainless steel wok by Uken with a long wooden handle and a helper handle. Great for stir-fry, chips, mandazi and big family cooking. Made in India. 38cm, 40cm or 43cm",
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "price": 1390,
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "38cm",
+      1390
+     ],
+     [
+      "40cm",
+      1490
+     ],
+     [
+      "43cm",
+      1690
+     ]
+    ]
+   }
+  ],
+  "sub": "Stainless steel cookware"
+ },
+ {
+  "id": "uken-oval-deep",
+  "cat": "trays",
+  "name": "🍽️ Uken stainless steel oval deep dish",
+  "detail": "Deep oval stainless steel serving dish by Uken, heavy duty with a mirror finish. For rice, pilau, stews, fish and meat. Made in India. 30cm or 35cm. Any 2 oval dishes KES 850",
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "price": 450,
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "30cm",
+      450
+     ],
+     [
+      "35cm",
+      490
+     ]
+    ]
+   }
+  ],
+  "sub": "Steel trays & sinia plates"
+ },
+ {
+  "id": "uken-pan-granite",
+  "cat": "cookware",
+  "name": "🍳 Uken non-stick granite fry pan",
+  "detail": "Granite-coated non-stick frying pan by Uken with a cool-touch handle. Less oil, easy to clean. 24cm or 26cm",
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "price": 890,
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "24cm",
+      890
+     ],
+     [
+      "26cm",
+      1090
+     ]
+    ]
+   }
+  ],
+  "sub": "Chapati pans, frying pans & sizzlers"
+ },
+ {
+  "id": "uken-pan-honeycomb",
+  "cat": "cookware",
+  "name": "🍳 Uken stainless steel honeycomb fry pan",
+  "detail": "Premium tri-ply stainless steel frying pan by Uken with a honeycomb non-stick pattern inside and a stainless handle. Sears, fries and lasts for years. 24cm, 26cm or 28cm",
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "price": 1990,
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "24cm",
+      1990
+     ],
+     [
+      "26cm",
+      2190
+     ],
+     [
+      "28cm",
+      2390
+     ]
+    ]
+   }
+  ],
+  "sub": "Chapati pans, frying pans & sizzlers"
  }
 ]
