@@ -23245,5 +23245,189 @@
    "Brown": "pillow-case-throw45-brown"
   },
   "sub": "Pillows"
+ },
+ {
+  "id": "bag-kids-3d",
+  "cat": "bags",
+  "name": "🎒 3D cartoon school backpack, playgroup to Grade 2",
+  "detail": "Raised 3D-print hard-front school bag for small children, playgroup to Grade 2. Water-resistant, partitioned inside, padded straps. 9 designs: red race car, princess & unicorn, bat hero, super hero, snow princess, spider hero, astronaut, ladybug girl, shield hero",
+  "price": 1290,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Red race car"
+     ],
+     [
+      "Princess & unicorn"
+     ],
+     [
+      "Bat hero"
+     ],
+     [
+      "Super hero"
+     ],
+     [
+      "Snow princess"
+     ],
+     [
+      "Spider hero"
+     ],
+     [
+      "Astronaut"
+     ],
+     [
+      "Ladybug girl"
+     ],
+     [
+      "Shield hero"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Red race car": "bag-kids-3d-red-race-car",
+   "Princess & unicorn": "bag-kids-3d-princess-unicorn",
+   "Bat hero": "bag-kids-3d-bat-hero",
+   "Super hero": "bag-kids-3d-super-hero",
+   "Snow princess": "bag-kids-3d-snow-princess",
+   "Spider hero": "bag-kids-3d-spider-hero",
+   "Astronaut": "bag-kids-3d-astronaut",
+   "Ladybug girl": "bag-kids-3d-ladybug-girl",
+   "Shield hero": "bag-kids-3d-shield-hero"
+  },
+  "sub": "Kindergarten bags"
+ },
+ {
+  "id": "lug-duffle-jinyubo",
+  "cat": "luggage",
+  "name": "👜 Jinyubo gym & travel duffle bag",
+  "detail": "Water-resistant canvas duffle bag by Jinyubo for the gym, weekend trips or school. Big main compartment with inner zip pocket, end pocket and padded handles, plus a shoulder strap. Beige, navy blue or mint green",
+  "price": 1590,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Beige"
+     ],
+     [
+      "Navy blue"
+     ],
+     [
+      "Mint green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Beige": "lug-duffle-jinyubo-beige",
+   "Navy blue": "lug-duffle-jinyubo-navy-blue",
+   "Mint green": "lug-duffle-jinyubo-mint-green"
+  },
+  "sub": "Duffle bags"
+ },
+ {
+  "id": "bag-bagvault",
+  "cat": "bags",
+  "name": "🎒 Bagvault high school backpack, grey",
+  "detail": "Roomy partitioned backpack for high school, college or work. Several zip compartments, side mesh bottle pockets, padded breathable back and adjustable straps. Grey with red trim",
+  "price": 1490,
+  "unit": "1 bag",
+  "added": "2026-12-10",
+  "sub": "School & laptop backpacks"
+ },
+ {
+  "id": "laundry-basket-lid70",
+  "cat": "home",
+  "name": "🧺 Big laundry basket with lid, about 70 litres, white",
+  "detail": "Rattan-look plastic laundry hamper with a fitted lid and hand slots. Big size 46 x 42 x 32cm, holds about 70 litres of clothes. Airy weave keeps clothes fresh. White with navy trim",
+  "price": 1390,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Laundry & drying"
+ },
+ {
+  "id": "sofa-inflatable",
+  "cat": "furniture",
+  "name": "🛋️ Inflatable lounge chair with foot stool & pump",
+  "detail": "Soft flocked inflatable lazy chair with a matching foot stool, plus a manual pump. Light, quick to blow up and pack away, for the sitting room, bedroom, balcony or camping. Colours: A Blue, B Black, C Maroon, D Beige",
+  "price": 3490,
+  "unit": "chair + stool",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Blue"
+     ],
+     [
+      "B Black"
+     ],
+     [
+      "C Maroon"
+     ],
+     [
+      "D Beige"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Blue": "sofa-inflatable-blue",
+   "B Black": "sofa-inflatable-black",
+   "C Maroon": "sofa-inflatable-maroon",
+   "D Beige": "sofa-inflatable-beige"
+  },
+  "sub": "Inflatable seats & bean bags"
+ },
+ {
+  "id": "mat-bathroom-quickdry",
+  "cat": "bathroom",
+  "name": "🛁 Quick-dry \"BATHROOM\" floor mat, anti-slip rubber back",
+  "detail": "High-density absorbent bathroom mat that soaks up water fast and dries quickly, with an anti-slip rubber back. Rectangle with rounded corners and BATHROOM print. 6 colours: A Navy & plum, B Brown, C Sage & brown, D Orange, E Taupe, F Purple. Any 2 mats KES 1,090",
+  "price": 590,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Navy & plum"
+     ],
+     [
+      "B Brown"
+     ],
+     [
+      "C Sage & brown"
+     ],
+     [
+      "D Orange"
+     ],
+     [
+      "E Taupe"
+     ],
+     [
+      "F Purple"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Navy & plum": "mat-bathroom-quickdry-navy-plum",
+   "B Brown": "mat-bathroom-quickdry-brown",
+   "C Sage & brown": "mat-bathroom-quickdry-sage-brown",
+   "D Orange": "mat-bathroom-quickdry-orange",
+   "E Taupe": "mat-bathroom-quickdry-taupe",
+   "F Purple": "mat-bathroom-quickdry-purple"
+  },
+  "sub": "Bathroom accessories"
  }
 ]
