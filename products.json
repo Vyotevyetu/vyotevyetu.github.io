@@ -1,5 +1,158 @@
 [
  {
+  "id": "fruit-rack-2tier-handle",
+  "cat": "kitchen",
+  "name": "🍎 2-tier metal fruit basket stand with wooden handle",
+  "detail": "A-frame fruit and vegetable stand with 2 wire baskets and a wooden carry handle. Keeps fruit airy on the counter or dining table and lifts off for serving. 2 colours: all black, or black frame with gold baskets",
+  "price": 1690,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Gold & black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "fruit-rack-2tier-handle-black",
+   "Gold & black": "fruit-rack-2tier-handle-gold"
+  },
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "fruit-rack-4tier-wheels",
+  "cat": "kitchen",
+  "name": "🥕 4-layer round fruit & vegetable rack with wheels",
+  "detail": "4 round ventilated black plastic baskets on strong steel poles, with a top handle and smooth 360° wheels. For onions, potatoes, tomatoes and fruit; keeps produce fresh and the kitchen tidy",
+  "price": 1790,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "fruit-rack-5tier-rotating",
+  "cat": "kitchen",
+  "name": "🔄 5-layer rotating fruit & vegetable rack with top tray",
+  "detail": "5 round ventilated plastic baskets that swing out to the side, plus a flat top tray for a pot or tray. Black frame on wheels; fits in a narrow kitchen corner",
+  "price": 2290,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "bath-corner-pole-shelf",
+  "cat": "bathroom",
+  "name": "🚿 Telescopic corner pole shelf, 4 shelves",
+  "detail": "Floor-to-ceiling tension pole with 4 white corner shelves (33.5 x 21.5cm) and towel bars. Adjusts from 100cm up to 260cm, holds up to 18kg, no drilling. For the shower, bathroom or kitchen corner",
+  "price": 2190,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Shower caddies & organisers"
+ },
+ {
+  "id": "bath-toilet-rack-3tier",
+  "cat": "bathroom",
+  "name": "🚽 Over-the-toilet rack, 3 shelves, 156cm",
+  "detail": "White steel space-saver that stands over the toilet: 3 shelves for towels and toiletries, side hooks for hand towels and a toilet-roll holder. 156cm tall, 47cm wide, 25cm deep. No drilling",
+  "price": 2690,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Shower caddies & organisers"
+ },
+ {
+  "id": "shoe-rack-coat-5",
+  "cat": "storage",
+  "name": "👟 Coat & shoe rack, 5 shelves with hooks",
+  "detail": "Hat, coat and bag hooks on top with 5 shoe shelves below, for the door or bedroom. Easy to assemble. 2 colours: white or black",
+  "price": 1990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White": "shoe-rack-coat-5-white",
+   "Black": "shoe-rack-coat-5-black"
+  },
+  "sub": "Shoe racks"
+ },
+ {
+  "id": "bath-corner-shelf",
+  "cat": "bathroom",
+  "name": "🧴 Black corner shelf, stick-on, 36 x 26.7cm",
+  "detail": "Black iron wire corner shelf, 36 x 26.7cm. Sticks on tiles with 2 strong adhesive pads, no drilling. For the bathroom or kitchen",
+  "price": 690,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Shower caddies & organisers"
+ },
+ {
+  "id": "rack-kitchen-6tier",
+  "cat": "kitchen",
+  "name": "🗄️ 6-tier multipurpose kitchen organiser rack",
+  "detail": "Tall black metal rack with 6 shelves for the microwave, oven, rice cooker, kettle, toaster and jars. Saves counter space in a small kitchen",
+  "price": 2290,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "rack-microwave-3tier",
+  "cat": "kitchen",
+  "name": "🍲 3-tier microwave & counter organiser rack",
+  "detail": "Countertop stand that fits over a microwave or toaster oven: 2 upper shelves for jars and small appliances and side hooks for utensils and towels. Heavy-duty black metal frame",
+  "price": 2490,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "dish-rack-black-countertop",
+  "cat": "kitchen",
+  "name": "🍽️ All-black metal countertop dish rack, 2 or 3 tier",
+  "detail": "Black metal dish rack with plate slots on top, a bowl tier below and a drip tray. Side cutlery holder, scissors hook and a chopping-board holder. Choose 2-tier, or 3-tier with an extra middle shelf",
+  "price": 2190,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "2-tier",
+      2190
+     ],
+     [
+      "3-tier",
+      2690
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "2-tier": "dish-rack-black-countertop-2",
+   "3-tier": "dish-rack-black-countertop-3"
+  },
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
   "id": "granite-set",
   "cat": "cookware",
   "name": "🍳 K.A.L M0451 granite cookware set",
