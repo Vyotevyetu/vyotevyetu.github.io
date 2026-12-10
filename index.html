@@ -461,6 +461,10 @@ body{padding-bottom:70px}
 .bnav .mid .bub svg{width:24px;height:24px;color:#14231c}
 .bnav .dl{font-size:20px;line-height:24px;height:24px}
 .count small.cn{display:inline-block;margin:0 6px 0 0;padding:1px 7px;border-radius:999px;background:#0b5d43;color:#fff;font:800 .7rem/1.5 var(--body);vertical-align:1px}
+
+/* product photo takes over half the screen */
+.vstage:not(.zoom){height:58vh;height:58dvh;min-height:300px}
+.vstage:not(.zoom) img{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain}
 </style>
 </head>
 <body>
@@ -1129,7 +1133,7 @@ function relOf(p) { const pool = PRODUCTS.filter(x => x.id !== p.id && !x.soldou
   return out; }
 function renderRel(p) { const r = relOf(p), box = $("vrel"); $("vmore").hidden = !r.length;
   box.innerHTML = r.length ? `<h4>You may also like</h4><div class="rg">${r.map(x => `<button type="button" class="rc" data-rel="${x.id}"><img src="${TH(x.id)}" alt="" loading="lazy"><b>${esc(x.name)}</b><span>${hasFrom(x) ? "From " : ""}${fmt(x.price)}${x.was ? ` <s>${fmt(x.was)}</s>` : ""}</span></button>`).join("")}</div>` : ""; }
-function fitStage() { const h = viewer.clientHeight - document.querySelector(".viewer .vtop").offsetHeight - document.querySelector(".viewer .vbot").offsetHeight; vstage.style.height = Math.max(220, h) + "px"; }
+function fitStage() { const h = viewer.clientHeight - document.querySelector(".viewer .vtop").offsetHeight - document.querySelector(".viewer .vbot").offsetHeight; vstage.style.height = Math.max(300, Math.round(viewer.clientHeight * 0.58)) + "px"; }
 $("vrel").addEventListener("click", e => { const b = e.target.closest("[data-rel]"); if (!b) return; const id = b.dataset.rel; gc("related/" + id, "Related tapped: " + byId[id].name);
   if (!vlist.includes(id)) { const i = vlist.indexOf(vid); vlist = vlist.slice(0, i + 1).concat([id], vlist.slice(i + 1)); } showV(id); });
 $("vmore").addEventListener("click", () => viewer.scrollTo({ top: $("vrel").offsetTop - 60, behavior: "smooth" }));
