@@ -1,5 +1,120 @@
 [
  {
+  "id": "washer-lg-front",
+  "cat": "microwaves",
+  "name": "🧺 LG front load washing machine, wash & spin, 8kg to 15kg",
+  "detail": "Genuine LG fully automatic front load washer with inverter direct drive motor (10-year motor warranty), digital display and programmes for cotton, mixed, easy care, wool, sportswear, delicates and quick 30. Sizes 8, 9, 11, 12, 13 and 15kg. Delivery charged by distance",
+  "price": 66990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "8kg",
+      66990
+     ],
+     [
+      "9kg",
+      74990
+     ],
+     [
+      "11kg",
+      95990
+     ],
+     [
+      "12kg",
+      107990
+     ],
+     [
+      "13kg",
+      122990
+     ],
+     [
+      "15kg",
+      147990
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "washer-lg-front-g1"
+  ],
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-lg-front-wd",
+  "cat": "microwaves",
+  "name": "🧺 LG front load washer dryer, wash & dry, 9/5kg to 20/12kg",
+  "detail": "Genuine LG front load washer dryer: washes and dries in one machine, with inverter direct drive motor. Sizes given as wash/dry capacity: 9/5, 10.5/7, 12/8, 13/7, 15/8 and 20/12kg. Delivery charged by distance",
+  "price": 97990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Size (wash/dry)",
+    "v": [
+     [
+      "9/5kg",
+      97990
+     ],
+     [
+      "10.5/7kg",
+      128990
+     ],
+     [
+      "12/8kg",
+      133990
+     ],
+     [
+      "13/7kg",
+      152990
+     ],
+     [
+      "15/8kg",
+      180990
+     ],
+     [
+      "20/12kg",
+      218990
+     ]
+    ]
+   }
+  ],
+  "sub": "Washing machines"
+ },
+ {
+  "id": "washer-lg-dryer-8",
+  "cat": "microwaves",
+  "name": "🌀 LG 8kg front load heat pump dryer, black",
+  "detail": "LG 8kg tumble dryer with heat pump (saves power) and sensor dry that stops when clothes are dry. Big LED display, child lock, dark silver/black. Delivery charged by distance",
+  "price": 79990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Washing machines"
+ },
+ {
+  "id": "microwave-lg-ms2032gas",
+  "cat": "microwaves",
+  "name": "🍕 LG NeoChef 20L digital microwave, black (MS2032GAS)",
+  "detail": "LG MS2032GAS 20L solo microwave with digital touch panel, auto cook menus, EasyClean antibacterial coating and Smart Diagnosis. Black finish",
+  "price": 16990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Digital & manual microwaves"
+ },
+ {
+  "id": "bedside-joyside",
+  "cat": "furniture",
+  "name": "🛏️ Executive Joyside S-shape bedside table, white",
+  "detail": "Modern white S-shape bedside or side table with 2 open shelves: top for a lamp and phone, middle for books, bottom for a basket. Easy to wipe",
+  "price": 2690,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Bedside cabinets"
+ },
+ {
   "id": "fruit-rack-round-5tier",
   "cat": "kitchen",
   "name": "🔄 5-layer round rotating metal fruit rack with wheels",
@@ -134,21 +249,39 @@
  {
   "id": "fruit-rack-4tier-wheels",
   "cat": "kitchen",
-  "name": "🥕 4-layer round fruit & vegetable rack with wheels",
-  "detail": "4 round ventilated black plastic baskets on strong steel poles, with a top handle and smooth 360° wheels. For onions, potatoes, tomatoes and fruit; keeps produce fresh and the kitchen tidy",
-  "price": 1790,
+  "name": "🥕 Round fruit & vegetable rack with wheels, 3, 4 or 5 layers",
+  "detail": "Round ventilated black plastic baskets on strong steel poles, with a flat top tray and smooth wheels. The baskets swing out to the side so you can reach in easily, or stack straight to fit a corner. For onions, potatoes, tomatoes and fruit. 3, 4 or 5 layers",
+  "price": 1590,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Dish racks & kitchen racks"
- },
- {
-  "id": "fruit-rack-5tier-rotating",
-  "cat": "kitchen",
-  "name": "🔄 5-layer rotating fruit & vegetable rack with top tray",
-  "detail": "5 round ventilated plastic baskets that swing out to the side, plus a flat top tray for a pot or tray. Black frame on wheels; fits in a narrow kitchen corner",
-  "price": 2290,
-  "unit": "1 pc",
-  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Layers",
+    "v": [
+     [
+      "3 layers",
+      1590
+     ],
+     [
+      "4 layers",
+      1790
+     ],
+     [
+      "5 layers",
+      2190
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "3 layers": "fruit-rack-4tier-wheels-3",
+   "4 layers": "fruit-rack-4tier-wheels-4",
+   "5 layers": "fruit-rack-4tier-wheels-5"
+  },
+  "imgs": [
+   "fruit-rack-4tier-wheels-g1",
+   "fruit-rack-4tier-wheels-g2"
+  ],
   "sub": "Dish racks & kitchen racks"
  },
  {
