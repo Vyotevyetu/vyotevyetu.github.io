@@ -1,5 +1,217 @@
 [
  {
+  "id": "rack-kenstar-bamboo4",
+  "cat": "kitchen",
+  "name": "🧺 KenStar bamboo-weave rectangle rack, 4 tiers",
+  "detail": "Made-in-Kenya plastic rack with a woven bamboo look and 4 open trays, about 53.5 x 35 x 85cm. For fruit and vegetables, kitchen items, toys, towels, clothes or shop display. Strong, light and easy to wipe. 4 colours: white & black, cream & brown, blue, green & brown",
+  "price": 2190,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White & black"
+     ],
+     [
+      "Cream & brown"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Green & brown"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "White & black": "rack-kenstar-bamboo4-white",
+   "Cream & brown": "rack-kenstar-bamboo4-cream",
+   "Blue": "rack-kenstar-bamboo4-blue",
+   "Green & brown": "rack-kenstar-bamboo4-green"
+  },
+  "vids": [
+   "rack-kenstar-bamboo4-1"
+  ],
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "shoe-rack-kenstar5",
+  "cat": "storage",
+  "name": "👟 KenStar bamboo-weave shoe rack, 5 tiers",
+  "detail": "Made-in-Kenya plastic shoe rack with a woven bamboo look, 5 shelves with dividers, black and silver. About 53 x 35 x 107cm. For the entrance, closet or bedroom",
+  "price": 2590,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "sub": "Shoe racks"
+ },
+ {
+  "id": "bath-corner-adix4",
+  "cat": "bathroom",
+  "name": "🧴 Adix plastic corner rack, 4 layers",
+  "detail": "Slim 4-layer corner rack, 44cm tall, 25.5 x 17cm. Stands in any corner or hangs on the wall. For the bathroom, kitchen or dressing table. 5 colours: white, cyan, pink, grey, blue",
+  "price": 590,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Cyan"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Grey"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "sub": "Shower caddies & organisers"
+ },
+ {
+  "id": "spice-rack-adix",
+  "cat": "storage",
+  "name": "🧂 Adix spice rack with 4 containers",
+  "detail": "Brown stand with 4 clear spice containers with flip lids and easy-pour spouts. Food grade, BPA free; containers lift out for washing. Boxed",
+  "price": 790,
+  "unit": "1 set",
+  "added": "2026-12-10",
+  "sub": "Spice jars & shakers"
+ },
+ {
+  "id": "dish-rack-kenpoly-dd1",
+  "cat": "kitchen",
+  "name": "🍽️ Kenpoly Double Decker dish rack 1",
+  "detail": "Kenpoly 2-tier plastic-coated dish rack: plate slots below, cups and bowls on top. Rust resistant, easy to clean and assemble. Colours: blue or red",
+  "price": 1990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Red"
+     ]
+    ]
+   }
+  ],
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "dish-rack-kenstar-tray",
+  "cat": "kitchen",
+  "name": "🍽️ KenStar kitchen dish tray with base (KDT01)",
+  "detail": "Plastic dish drainer with plate slots, cutlery cups and a drip base that keeps the counter dry. 53.5 x 41 x 19.5cm. Colours: blue, white, green",
+  "price": 990,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "White"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Blue": "dish-rack-kenstar-tray-blue",
+   "White": "dish-rack-kenstar-tray-white",
+   "Green": "dish-rack-kenstar-tray-green"
+  },
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "fruit-rack-kenstar-pickup",
+  "cat": "kitchen",
+  "name": "🧺 KenStar 4-tier stackable pick-up baskets",
+  "detail": "4 open-front plastic baskets that stack into a tower, 84cm tall, 45 x 34cm. For fruit and vegetables, toys, towels or laundry. Colours: white, maroon, blue, green",
+  "price": 1790,
+  "unit": "4pc set",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Maroon"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "sub": "Dish racks & kitchen racks"
+ },
+ {
+  "id": "bowl-kenstar-2000",
+  "cat": "plates",
+  "name": "🍲 KenStar serving bowl with lid, 2L",
+  "detail": "2000ml plastic serving bowl with handles and a clear lid. Microwave safe; for serving, warming and storing food. Colours: peach, green, red, yellow. 🔥 Any 4 for 790 · Any 6 for 1,090",
+  "price": 290,
+  "unit": "1 pc",
+  "added": "2026-12-10",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Peach"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Red"
+     ],
+     [
+      "Yellow"
+     ]
+    ]
+   }
+  ],
+  "sub": "Bowls"
+ },
+ {
+  "id": "mug-kenstar-cm500",
+  "cat": "mugs",
+  "name": "🍺 KenStar acrylic cheers mugs 500ml, 6pcs (CM500)",
+  "detail": "Clear unbreakable acrylic mugs with a hexagon pattern and handle, about 500ml each. For juice, beer, parties and outdoor use",
+  "price": 890,
+  "unit": "6pc set",
+  "added": "2026-12-10",
+  "sub": "Plastic & melamine mugs"
+ },
+ {
   "id": "washer-lg-front",
   "cat": "microwaves",
   "name": "🧺 LG front load washing machine, wash & spin, 8kg to 15kg",
