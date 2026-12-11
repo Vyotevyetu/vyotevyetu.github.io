@@ -1,5 +1,75 @@
 [
  {
+  "id": "clean-mop-triangle",
+  "cat": "home",
+  "name": "🧽 Triangle wall & ceiling cleaning mop",
+  "detail": "Rotating triangle microfibre head on a long stainless extendable handle. Reaches corners, walls, ceilings, windows, AC units and under furniture; the head pad comes off for washing",
+  "price": 890,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "sub": "Cleaning supplies"
+ },
+ {
+  "id": "clean-mini-mop",
+  "cat": "home",
+  "name": "🧽 Mini self-squeezing folding desk mop",
+  "detail": "Pocket-size sponge mop, 24.8cm folded and 29.5cm open with a 15.5cm head. Squeeze it dry by folding the handle. For tables, desks, counters, car glass, windows and spills; hangs on a hook",
+  "price": 490,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "imgs": [
+   "clean-mini-mop-g1",
+   "clean-mini-mop-g2"
+  ],
+  "vids": [
+   "clean-mini-mop-1"
+  ],
+  "sub": "Cleaning supplies"
+ },
+ {
+  "id": "shoe-cabinet-flip",
+  "cat": "storage",
+  "name": "👟 Flip-down shoe cabinet with 2 drawers, white, 100 x 24 x 120cm",
+  "detail": "Slim white flip-bucket shoe cabinet: 2 double-layer flip-down compartments hold 18–24 pairs depending on shoe width, plus 2 top drawers for keys and small items. Only 24cm deep, fits behind a door. 100 x 24 x 120cm. Comes flat-packed in a box, needs assembling. Delivery charged by distance",
+  "price": 18990,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "sub": "Shoe racks"
+ },
+ {
+  "id": "toaster-bh021",
+  "cat": "kettles",
+  "name": "🍞 4-slice toaster BH-021, black",
+  "detail": "Heavy-duty 4-slice toaster with 2 separate browning dials, stop buttons and a 3-pin plug. Black finish, 1-year warranty",
+  "price": 2990,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "sub": "Toasters & sandwich makers"
+ },
+ {
+  "id": "toaster-bh003",
+  "cat": "kettles",
+  "name": "🍞 4-slice long-slot toaster BH-003",
+  "detail": "Heavy-duty toaster with 2 long slots for 4 slices, browning control and a 3-pin plug. White or black, 1-year warranty",
+  "price": 2690,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "sub": "Toasters & sandwich makers"
+ },
+ {
   "id": "bra-bandeau-strapless",
   "cat": "clothing",
   "name": "👙 Strapless bandeau bra with padded cups",
@@ -106,10 +176,29 @@
   "id": "clean-mop-bucket-20",
   "cat": "home",
   "name": "🧹 20L commercial mop bucket with wringer & wheels",
-  "detail": "Heavy-duty 20 litre mop bucket with a press-down plastic wringer, metal pull handle and 4 swivel castor wheels. \"Caution wet floor\" print. For offices, schools, hotels, hospitals and big homes",
-  "price": 11490,
+  "detail": "Heavy-duty 20 litre mop bucket with a press-down plastic wringer, metal pull handle and 4 swivel castor wheels. \"Caution wet floor\" print. For offices, schools, hotels, hospitals and big homes. Yellow 9,490 or blue 11,490",
+  "price": 9490,
   "unit": "1 pc",
   "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Yellow",
+      9490
+     ],
+     [
+      "Blue",
+      11490
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Yellow": "clean-mop-bucket-20-yellow",
+   "Blue": "clean-mop-bucket-20-blue"
+  },
   "sub": "Cleaning supplies"
  },
  {
