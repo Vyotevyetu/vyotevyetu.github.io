@@ -1,5 +1,103 @@
 [
  {
+  "id": "bowl-black-4614",
+  "cat": "plates",
+  "name": "🖤 Glossy black glass bowls, 6pcs (4614)",
+  "detail": "Set of 6 shiny black opal glass bowls for soup, cereal, rice, salads and desserts. Code 4614",
+  "price": 1290,
+  "unit": "6pc set",
+  "added": "2026-12-11",
+  "sub": "Bowls"
+ },
+ {
+  "id": "sandwich-sokany-08102",
+  "cat": "kettles",
+  "name": "🥪 Sokany 4-slice sandwich maker SK-08102, 1400W",
+  "detail": "Big 4-slice non-stick sandwich maker, 1400W, heats top and bottom plates with indicator lights and a cool-touch lock handle. Makes 4 sealed triangle sandwiches at once",
+  "price": 3490,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "sub": "Toasters & sandwich makers"
+ },
+ {
+  "id": "sandwich-rashnik-1711",
+  "cat": "kettles",
+  "name": "🥪 Rashnik 4-slice sandwich maker RN-1711",
+  "detail": "Rashnik Kitchen Series 4-slice non-stick sandwich maker with lock handle and indicator lights. Makes 4 sealed triangle sandwiches at once",
+  "price": 3290,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "sub": "Toasters & sandwich makers"
+ },
+ {
+  "id": "sandwich-sokany-908",
+  "cat": "kettles",
+  "name": "🧇 Sokany 6-in-1 sandwich & waffle maker SK-908",
+  "detail": "One machine with 6 swappable non-stick plates: sandwich, waffle, grill, donut, mini cake balls and fish-shaped cakes. Lock handle and indicator lights",
+  "price": 4990,
+  "unit": "1 set",
+  "added": "2026-12-11",
+  "sub": "Toasters & sandwich makers"
+ },
+ {
+  "id": "sandwich-sokany-grill2",
+  "cat": "kettles",
+  "name": "🥪 Sokany 2-slice grill sandwich maker",
+  "detail": "2-slice panini-style grill maker with ribbed non-stick plates for sandwiches, burgers and grilled toast. Lock handle and indicator lights",
+  "price": 2190,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "sub": "Toasters & sandwich makers"
+ },
+ {
+  "id": "sandwich-reki-2",
+  "cat": "kettles",
+  "name": "🥪 Reki 2-slice sandwich maker",
+  "detail": "Classic 2-slice non-stick sandwich maker with triangle plates that seal and cut the sandwiches. Lock handle and indicator lights",
+  "price": 2190,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "sub": "Toasters & sandwich makers"
+ },
+ {
+  "id": "mwcover-vent",
+  "cat": "kitchen",
+  "name": "🍕 Microwave food cover with steam vent & handle, 26cm",
+  "detail": "Clear dome plate cover, 26cm wide and 11cm high, with an adjustable steam vent and a handle that clips off. Stops splatters in the microwave and keeps flies off food on the table. Handle colours: white, orange, black, yellow",
+  "price": 590,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Handle colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Orange"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Yellow"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "mwcover-vent-g1",
+   "mwcover-vent-g2",
+   "mwcover-vent-g3",
+   "mwcover-vent-g4"
+  ],
+  "vids": [
+   "mwcover-vent-1"
+  ],
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
   "id": "clean-mop-triangle",
   "cat": "home",
   "name": "🧽 Triangle wall & ceiling cleaning mop",
