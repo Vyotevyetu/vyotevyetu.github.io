@@ -1,5 +1,91 @@
 [
  {
+  "id": "sealer-ls245",
+  "cat": "kitchen",
+  "name": "🔒 Rechargeable mini bag sealer with LED display (LS-245)",
+  "detail": "Pocket heat sealer that reseals snack, crisp, milk-powder, spice and food bags to keep them fresh. 6 heat levels for thin to thick bags, LED display, no preheating, auto power off and a hidden cutter to open bags. Magnetic base sticks to the fridge. USB-C rechargeable, about 300 seals per charge. 12.5 x 6.3 x 4cm, seals up to 95mm wide",
+  "price": 1290,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "imgs": [
+   "sealer-ls245-g1",
+   "sealer-ls245-g2",
+   "sealer-ls245-g3",
+   "sealer-ls245-g4",
+   "sealer-ls245-g5",
+   "sealer-ls245-g6",
+   "sealer-ls245-g7",
+   "sealer-ls245-g8",
+   "sealer-ls245-g9"
+  ],
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "bottle-straw-wave",
+  "cat": "flasks",
+  "name": "💧 Wave-pattern straw water bottle with flip lid & strap",
+  "detail": "Textured see-through water bottle with a flip-up lid, built-in straw and carry strap. Colours: grey, pink, blue. About 750–800ml",
+  "price": 450,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Grey": "bottle-straw-wave-grey",
+   "Pink": "bottle-straw-wave-pink",
+   "Blue": "bottle-straw-wave-blue"
+  },
+  "imgs": [
+   "bottle-straw-wave-g1"
+  ],
+  "sub": "Water bottles"
+ },
+ {
+  "id": "bottle-straw-diamond",
+  "cat": "flasks",
+  "name": "💧 Diamond-cut straw water bottle with carry handle",
+  "detail": "Textured see-through water bottle with a carry handle, flip-up spout and straw. Colours: pink, black, blue. About 750–800ml",
+  "price": 450,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Pink": "bottle-straw-diamond-pink",
+   "Black": "bottle-straw-diamond-black",
+   "Blue": "bottle-straw-diamond-blue"
+  },
+  "sub": "Water bottles"
+ },
+ {
   "id": "bowl-black-4614",
   "cat": "plates",
   "name": "🖤 Glossy black glass bowls, 6pcs (4614)",
