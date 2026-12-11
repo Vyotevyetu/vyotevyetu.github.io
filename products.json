@@ -1,5 +1,95 @@
 [
  {
+  "id": "clip-pot-ladle",
+  "cat": "kitchen",
+  "name": "🥄 Pot clip spoon & ladle holder",
+  "detail": "Stainless steel clip with a silicone hook that grips the side of a sufuria, pot or bowl and holds your cooking spoon, ladle or spatula off the counter. Also holds the lid open to let steam out. 7.8 x 5 x 4.5cm. Colours: red, black, grey",
+  "price": 290,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Red": "clip-pot-ladle-red",
+   "Black": "clip-pot-ladle-black",
+   "Grey": "clip-pot-ladle-grey"
+  },
+  "imgs": [
+   "clip-pot-ladle-g1",
+   "clip-pot-ladle-g2",
+   "clip-pot-ladle-g3",
+   "clip-pot-ladle-g4",
+   "clip-pot-ladle-g5",
+   "clip-pot-ladle-g6",
+   "clip-pot-ladle-g7",
+   "clip-pot-ladle-g8",
+   "clip-pot-ladle-g9"
+  ],
+  "sub": "Kitchen tools & gadgets"
+ },
+ {
+  "id": "glove-exfoliate",
+  "cat": "bathroom",
+  "name": "🧤 Exfoliating shower gloves, pair",
+  "detail": "Textured nylon bath gloves that lather soap and scrub off dead skin. Quick-drying, with a hanging loop. Sold as a pair. 5 colours including pink, blue and purple",
+  "price": 250,
+  "unit": "1 pair",
+  "added": "2026-12-11",
+  "vids": [
+   "glove-exfoliate-1"
+  ],
+  "sub": "Bathroom accessories"
+ },
+ {
+  "id": "clean-mop-twist-x",
+  "cat": "home",
+  "name": "🧹 Triangle twist mop with 130cm handle & 2 cloths",
+  "detail": "Rotating triangle head that reaches corners, walls, ceilings and under furniture. Twist the handle to wring the cloth without touching the water. Extendable 130cm stainless handle, 27cm head, comes with 2 washable microfibre cloths. Colours: blue or white",
+  "price": 1290,
+  "unit": "1 set",
+  "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Blue": "clean-mop-twist-x-blue",
+   "White": "clean-mop-twist-x-white"
+  },
+  "imgs": [
+   "clean-mop-twist-x-g1",
+   "clean-mop-twist-x-g2",
+   "clean-mop-twist-x-g3"
+  ],
+  "vids": [
+   "clean-mop-twist-x-1"
+  ],
+  "sub": "Cleaning supplies"
+ },
+ {
   "id": "sealer-ls245",
   "cat": "kitchen",
   "name": "🔒 Rechargeable mini bag sealer with LED display (LS-245)",
