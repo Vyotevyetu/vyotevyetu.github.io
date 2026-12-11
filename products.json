@@ -9819,14 +9819,14 @@
   "sub": "Bows, stockings & ornaments"
  },
  {
-  "id": "ornament-star-cejay-small",
+  "id": "ornament-star-glitter-small",
   "cat": "decor",
   "name": "⭐ Small glitter star tree topper",
   "price": 290,
   "unit": "1 star",
   "detail": "Layered glitter star that slips onto the top of your tree. Gold or pink-silver. Add-on",
   "added": "2026-11-23",
-  "of": "ornament-star-cejay",
+  "of": "ornament-star-glitter",
   "opts": [
    {
     "n": "Colour",
@@ -9841,8 +9841,8 @@
    }
   ],
   "vi": {
-   "Small gold": "ornament-star-cejay-1",
-   "Small pink-silver": "ornament-star-cejay-2"
+   "Small gold": "ornament-star-glitter-1",
+   "Small pink-silver": "ornament-star-glitter-2"
   },
   "sub": "Bows, stockings & ornaments"
  },
