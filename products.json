@@ -1,5 +1,52 @@
 [
  {
+  "id": "bra-bandeau-strapless",
+  "cat": "clothing",
+  "name": "👙 Strapless bandeau bra with padded cups",
+  "detail": "Seamless stretchy strapless bra with soft padded cups, a non-slip silicone grip that stays in place and an adjustable 3-row hook closure. For off-shoulder and strapless dresses and tops. Colours: black or nude. Sizes by underbust/chest: S 80–95cm, M 95–110cm, L 110–125cm, XL 125–145cm, XXL 145cm+",
+  "price": 890,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Nude"
+     ]
+    ]
+   },
+   {
+    "n": "Size",
+    "v": [
+     [
+      "S"
+     ],
+     [
+      "M"
+     ],
+     [
+      "L"
+     ],
+     [
+      "XL"
+     ],
+     [
+      "XXL"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "bra-bandeau-strapless-black",
+   "Nude": "bra-bandeau-strapless-nude"
+  },
+  "sub": "Bras & lingerie"
+ },
+ {
   "id": "posture-vest",
   "cat": "fitness",
   "name": "🧍 Posture corrector vest with cross-back straps",
