@@ -1,5 +1,113 @@
 [
  {
+  "id": "posture-vest",
+  "cat": "fitness",
+  "name": "🧍 Posture corrector vest with cross-back straps",
+  "detail": "Moulded compression vest with crossed elastic webbing across the back, adjustable shoulder straps and a wide lumbar belt with a built-in support plate. Pulls the shoulders back and helps you sit and stand straighter. Breathable and worn under or over clothes, for men and women. Sizes S to XXXL; choose one size up from your usual clothes size and check the size guide photo",
+  "price": 990,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "S"
+     ],
+     [
+      "M"
+     ],
+     [
+      "L"
+     ],
+     [
+      "XL"
+     ],
+     [
+      "XXL"
+     ],
+     [
+      "XXXL"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "posture-vest-g1",
+   "posture-vest-g2",
+   "posture-vest-g3",
+   "posture-vest-g4",
+   "posture-vest-g5"
+  ],
+  "vids": [
+   "posture-vest-1",
+   "posture-vest-2"
+  ],
+  "sub": "Massagers & body supports"
+ },
+ {
+  "id": "mug-1077-gold",
+  "cat": "mugs",
+  "name": "🌀 Ceramic mugs with gold handles, teal pinwheel print, 6pcs (1077)",
+  "detail": "White ceramic mugs with a teal pinwheel flower print, gold handle and gold rim dots. Set of 6, code 1077",
+  "price": 1190,
+  "unit": "6pc set",
+  "added": "2026-12-11",
+  "sub": "Gold mugs"
+ },
+ {
+  "id": "clean-mop-bucket-20",
+  "cat": "home",
+  "name": "🧹 20L commercial mop bucket with wringer & wheels",
+  "detail": "Heavy-duty 20 litre mop bucket with a press-down plastic wringer, metal pull handle and 4 swivel castor wheels. \"Caution wet floor\" print. For offices, schools, hotels, hospitals and big homes",
+  "price": 11490,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "sub": "Cleaning supplies"
+ },
+ {
+  "id": "clean-spin-mop",
+  "cat": "home",
+  "name": "🧽 Microfibre spin mop & bucket with extra head",
+  "detail": "Spin mop with a stainless handle and a bucket with a plastic spin basket to wring the mop dry without touching it. Comes with 2 microfibre heads. Colours: red, black, purple, blue, green",
+  "price": 2190,
+  "unit": "1 set",
+  "added": "2026-12-11",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "sub": "Cleaning supplies"
+ },
+ {
+  "id": "clean-sponge-mop",
+  "cat": "home",
+  "name": "🧽 Self-squeezing sponge mop, 38cm head",
+  "detail": "PVA sponge mop that wrings itself with a pull of the lever, so hands stay dry. 38cm sponge head, 129cm stainless handle. Great for tiles, wood and slippery floors and soaking up spills",
+  "price": 1490,
+  "unit": "1 pc",
+  "added": "2026-12-11",
+  "sub": "Cleaning supplies"
+ },
+ {
   "id": "cereal-jar-adix",
   "cat": "storage",
   "name": "🥣 Adix cereal jar with pour lid, 2L or 4L",
