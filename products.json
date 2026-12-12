@@ -1,5 +1,168 @@
 [
  {
+  "id": "cooker-von-60-3g1e",
+  "cat": "cookers",
+  "sub": "Standing cookers",
+  "name": "🔥 Von 60 x 60 standing cooker, 3 gas + 1 electric, electric oven",
+  "price": 37990,
+  "detail": "60 x 60cm free-standing cooker with 3 gas burners, 1 electric hot plate and a big electric oven with glass door. Cast iron pan supports, glass lid, silver and black finish. Von warranty. Delivery charged by distance",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "coat-rack-steel-16",
+  "cat": "home",
+  "sub": "Wardrobe organisers",
+  "name": "🧥 Stainless steel standing coat rack, 16 hooks",
+  "price": 2990,
+  "detail": "Tall stainless steel coat and hat stand with 16 hooks on 3 levels and a sturdy tripod base. For coats, jackets, bags, hats, scarves and umbrellas. Boxed, easy to assemble",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "coat-stand-metal",
+  "cat": "home",
+  "sub": "Wardrobe organisers",
+  "name": "🧥 Metal coat & hat stand, 42 x 42 x 160cm",
+  "price": 1990,
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "detail": "Metal coat tree with hooks on top and middle and a 4-leg base, 160cm tall, 42 x 42cm footprint. For clothes, bags, hats, scarves and ties at the entrance or bedroom. Black or white",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "laptop-stand-fold",
+  "cat": "home",
+  "sub": "Office & desk",
+  "name": "💻 Foldable adjustable laptop stand, 7 angles",
+  "price": 1290,
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "detail": "Strong metal laptop stand that sets at 7 heights/angles, with non-slip silicone pads. Holds laptops up to 17 inches, tablets and phones. Folds flat to carry. Black or grey",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "hat-straw-flat",
+  "cat": "clothing",
+  "sub": "Hats & accessories",
+  "name": "👒 Flat-top straw summer hat with belt band",
+  "price": 1190,
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Brown"
+     ],
+     [
+      "Cream"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "detail": "Woven straw boater hat with a flat top, wide brim with leather-look edging and a buckled belt band with a gold letter charm. For the beach, outings, weddings and sunny days. Pink, brown, cream or white",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "hat-straw-wide",
+  "cat": "clothing",
+  "sub": "Hats & accessories",
+  "name": "👒 Wide-brim straw sun hat with leather band",
+  "price": 1190,
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Cream"
+     ],
+     [
+      "Brown"
+     ]
+    ]
+   }
+  ],
+  "detail": "Woven straw sun hat with a round crown, wide brim with brown edging and a buckled band with a small badge. Shades the face and neck. Pink, cream or brown",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "raincoat-kids-bagcover",
+  "cat": "umbrellas",
+  "sub": "Raincoats & ponchos",
+  "name": "🧒 Kids raincoat with schoolbag cover, printed",
+  "price": 790,
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green butterfly"
+     ],
+     [
+      "Purple frog"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Blue butterfly"
+     ],
+     [
+      "Pink butterfly"
+     ]
+    ]
+   }
+  ],
+  "detail": "Light, durable EVA school raincoat with hood and an extra back flap that covers the schoolbag so books stay dry. Snap buttons, butterfly or frog print. Green, purple, yellow, blue or pink",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "back-scratcher",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🖐️ Telescopic back scratcher, hand shape",
+  "price": 590,
+  "detail": "Extendable stainless steel back scratcher with a soft plastic hand tip. Reaches the middle of your back, then shortens to pen size with a key chain. Blue",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
   "id": "cooker-mika-58-3g1e",
   "cat": "cookers",
   "sub": "Standing cookers",
@@ -14428,6 +14591,7 @@
   "unit": "1 pc",
   "added": "2026-11-26",
   "imgs": [
+   "oil-pour-spray-600-g1",
    "oil-pour-spray-600-g1"
   ],
   "sub": "Oil bottles & sprayers"
@@ -14442,6 +14606,7 @@
   "added": "2026-11-26",
   "imgs": [
    "oil-auto-630-g2",
+   "oil-auto-630-g1",
    "oil-auto-630-g1"
   ],
   "vids": [
