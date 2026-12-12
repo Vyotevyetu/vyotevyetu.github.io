@@ -1,5 +1,124 @@
 [
  {
+  "id": "cooker-mika-58-3g1e",
+  "cat": "cookers",
+  "sub": "Standing cookers",
+  "name": "🔥 Mika 58 x 58 standing cooker, 3 gas + 1 electric, electric oven",
+  "price": 35990,
+  "opts": [
+   {
+    "n": "Model",
+    "v": [
+     [
+      "Silver",
+      35990
+     ],
+     [
+      "Dark silver, flame failure (MST58UF31E4DG)",
+      38990
+     ],
+     [
+      "Matte black, gas sensor (MST58UF31E4BX)",
+      38990
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Silver": "cooker-mika-58-3g1e-silver",
+   "Dark silver, flame failure (MST58UF31E4DG)": "cooker-mika-58-3g1e-dg",
+   "Matte black, gas sensor (MST58UF31E4BX)": "cooker-mika-58-3g1e-black"
+  },
+  "detail": "Made-in-Turkey 58 x 58cm free-standing cooker with 3 gas burners, 1 rapid electric hot plate and a 58 litre electric oven. Button ignition and glass lid. The MST58UF31E4DG (dark silver) and MST58UF31E4BX (matte black) add flame failure safety that cuts the gas if the flame goes out. Mika warranty. Delivery charged by distance",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "cooker-oryx-50-4g",
+  "cat": "cookers",
+  "sub": "Standing cookers",
+  "name": "🔥 Oryx 50 x 60 full gas standing cooker with gas oven",
+  "price": 24990,
+  "detail": "4 gas burners with cast iron pan supports, a gas oven with glass door and a lift-up lid. Silver and black finish, 50 x 60cm. By Mika, designed in Italy. 1 year warranty. Delivery charged by distance",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "pan-castiron-4",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🍳 Cast iron frying pans (skillets), 4pcs: 16, 20, 20 & 26cm",
+  "price": 5990,
+  "unit": "4pc set",
+  "detail": "100% cast iron skillets in 4 sizes: 16cm, 20cm, 20cm and 26cm. Heavy, durable and naturally non-stick once seasoned. For eggs, steak, chapati, frying and baking. Works on gas, electric, induction and halogen cookers",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "laundry-bra-mesh",
+  "cat": "home",
+  "sub": "Laundry & drying",
+  "name": "👙 Bra washing mesh bag for washing machines",
+  "price": 450,
+  "detail": "Bra-shaped zip-up mesh bag with a carry strap. Holds bras in shape in the washing machine so the cups and wires do not bend or tangle. White mesh with blue zip",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "apron-cooking",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "👩‍🍳 Adult kitchen apron with hand-wipe towels",
+  "price": 450,
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Cream"
+     ],
+     [
+      "Brown"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "detail": "Waterproof cooking apron with a \"COOKING\" utensil print, front pocket and a soft towel on each side to wipe your hands. Adjustable neck strap. Colours: black, cream, brown, green",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "bath-towel-rail-double",
+  "cat": "bathroom",
+  "sub": "Bathroom accessories",
+  "name": "🧺 Stick-on double towel rail, 54cm",
+  "price": 550,
+  "detail": "54cm double pole towel holder with stainless rods and hooks at the ends. Self-adhesive, no drilling. For the bathroom or kitchen. Colours: cream, pink, blue",
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "light-motion-50",
+  "cat": "home",
+  "sub": "Bulbs & lighting",
+  "name": "💡 50cm magnetic motion sensor LED light, USB rechargeable",
+  "price": 790,
+  "detail": "Slim 50cm LED bar that switches on when you walk past and off when you leave. USB rechargeable, sticks on with a magnetic strip. Cold white or warm white, dimmable. For wardrobes, kitchen cabinets, stairs, corridors and bedside",
+  "imgs": [
+   "light-motion-50-g1"
+  ],
+  "vids": [
+   "light-motion-50-1"
+  ],
+  "unit": "1 pc",
+  "added": "2026-12-12"
+ },
+ {
   "id": "cooker-eurochef-oven-3g1e",
   "name": "🔥 Eurochef 3 gas + 1 electric standing cooker with oven, 50 x 55 or 60 x 65",
   "price": 19990,
