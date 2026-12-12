@@ -1,5 +1,103 @@
 [
  {
+  "id": "cooker-eurochef-oven-3g1e",
+  "name": "🔥 Eurochef 3 gas + 1 electric standing cooker with oven, 50 x 55 or 60 x 65",
+  "price": 19990,
+  "sub": "Standing cookers",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "50 x 55cm, silver, 60L oven",
+      19990
+     ],
+     [
+      "60 x 65cm, blue, 80L oven",
+      26990
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "50 x 55cm, silver, 60L oven": "cooker-eurochef-oven-3g1e-55",
+   "60 x 65cm, blue, 80L oven": "cooker-eurochef-oven-3g1e-65"
+  },
+  "detail": "3 gas burners plus a rapid electric hot plate, with an oven below: 60 litres on the 50 x 55cm (silver) or 80 litres on the 60 x 65cm (blue). Pulse ignition, mechanical timer, temperature control, oven light, top and bottom heating elements, rotisserie and oven overheat sensor. Glass lid. 24 months warranty with door-to-door after-sale service. Delivery charged by distance",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "cooker-euroken-55",
+  "name": "🔥 Euroken 50 x 55 standing cooker with oven, all gas or 3 gas + 1 electric",
+  "price": 15990,
+  "sub": "Standing cookers",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "4 gas, gas oven, black",
+      15990
+     ],
+     [
+      "4 gas, gas oven, silver",
+      15990
+     ],
+     [
+      "3 gas + 1 electric, electric oven, black",
+      17990
+     ],
+     [
+      "3 gas + 1 electric, electric oven, silver",
+      17990
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "4 gas, gas oven, black": "cooker-euroken-55-4g-black",
+   "4 gas, gas oven, silver": "cooker-euroken-55-4g-silver",
+   "3 gas + 1 electric, electric oven, black": "cooker-euroken-55-3g1e-black",
+   "3 gas + 1 electric, electric oven, silver": "cooker-euroken-55-3g1e-silver"
+  },
+  "detail": "Compact 50 x 55cm free-standing cooker in black or silver. All-gas model: 4 jet burners, auto ignition and a 55 litre gas oven with glass door. 3 gas + 1 electric model: 3 gas burners, a rapid electric hot plate, 55 litre electric oven with 1800W bottom heating element, timer and pulse ignition (silver one has gold-trim knobs). 24 months warranty with door-to-door after-sale service. Delivery charged by distance",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "cooker-eurochef-ec6024",
+  "name": "🔥 Eurochef EC-6024 3 gas + 1 electric cooker with stand",
+  "price": 8290,
+  "sub": "Standing cookers",
+  "detail": "3 gas burners plus an electric hot plate on a blue enamel top with stainless front, on a stand with 2 shelves and a ribbed lift-up lid. Pulse ignition, thick heavy-duty body. 1 year warranty. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "cooker-eurochef-super2",
+  "name": "🔥 Eurochef ST-SUPER-2 heavy 2 burner gas cooker, multi-jet brass burners",
+  "price": 4190,
+  "sub": "Gas cookers",
+  "detail": "Table-top 2 burner gas cooker with multi-jet brass burners for a strong, hot flame. Heavy pan supports and a copper-brown top. For big sufurias, catering and busy kitchens. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "glass-cooker-eurochef-infrared",
+  "name": "🔥 Eurochef 2 infrared burner glass top gas cooker",
+  "price": 2990,
+  "sub": "Gas cookers",
+  "detail": "Tempered black glass table-top gas cooker with 2 infrared burners that heat evenly and save gas. Auto ignition, easy to wipe clean. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
   "id": "cooker-ramtons-d220",
   "name": "🔥 Ramtons 55 x 60 full gas standing cooker with oven (D220)",
   "price": 24990,
@@ -15776,11 +15874,14 @@
   "id": "cooker-euroken-65-3g1e",
   "cat": "cookers",
   "name": "🔥 Euroken 3 gas + 1 electric standing cooker, electric oven (EURO 65-3G-1E)",
-  "detail": "3 gas burners plus 1 electric hot plate, electric oven, glass top lid, blue body, 60 x 65cm. Cook with gas or power. 1 year warranty. Delivery charged by distance",
+  "detail": "3 gas burners plus a rapid electric hot plate, 80 litre electric oven with oven light, top and bottom heating elements, rotisserie, mechanical timer, temperature control and overheat protection sensor. Toughened glass lid, stainless steel panel, blue body, bottom storage, 60 x 65cm. 24 months warranty with door-to-door after-sale service. Delivery charged by distance",
   "price": 25990,
   "unit": "1 pc",
   "added": "2026-11-27",
-  "sub": "Standing cookers"
+  "sub": "Standing cookers",
+  "imgs": [
+   "cooker-euroken-65-3g1e-g1"
+  ]
  },
  {
   "id": "ws-halo-26001",
