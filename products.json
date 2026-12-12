@@ -1,5 +1,129 @@
 [
  {
+  "id": "cooker-ramtons-d220",
+  "name": "🔥 Ramtons 55 x 60 full gas standing cooker with oven (D220)",
+  "price": 24990,
+  "sub": "Standing cookers",
+  "detail": "4 gas burners on top and a full gas oven below, 55 x 60cm. Self ignition, oven lamp, rotating grill (rotisserie), 60-minute timer and a closed-door oven system. Glass lid and brown/black finish with a gold handle. Gas pipe and regulator not included. Delivery charged by distance",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "cooker-ramtons-rg547",
+  "name": "🔥 Ramtons RG/547 4 burner gas cooker with stand",
+  "price": 10990,
+  "sub": "Standing cookers",
+  "detail": "4 gas burner stainless steel top on a sturdy stand with 2 storage shelves underneath and a lift-up lid. 1 year Ramtons warranty. Easy to assemble. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "cooker-eurochef-ec6015",
+  "name": "🔥 Eurochef EC-6015 5 burner standing gas cooker with shelves",
+  "price": 8490,
+  "sub": "Standing cookers",
+  "detail": "Wide stainless steel top with 5 burners: 4 standard and a big centre burner for large sufurias. Strong pan supports, lift-up lid and 2 shelves underneath for pots and gas cylinder. For big families, hotels and small food businesses. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "cooker-globalstar-gs850",
+  "name": "🔥 Globalstar standing gas cooker with shelves (GS-850)",
+  "price": 7490,
+  "sub": "Standing cookers",
+  "opts": [
+   {
+    "n": "Burners",
+    "v": [
+     [
+      "4 gas",
+      7490
+     ],
+     [
+      "3 gas + 1 electric",
+      7990
+     ]
+    ]
+   }
+  ],
+  "detail": "Vertical stand stove with a lid and 2 storage shelves underneath. Choose 4 gas burners, or 3 gas burners plus 1 electric hot plate (model GS-850) to cook with gas or power. Box size 56 x 49.5 x 20.8cm, about 8kg. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "cooker-eurochef-ec6073",
+  "name": "🔥 Eurochef EC-6073 2 gas + 1 electric cooker with stand",
+  "price": 5990,
+  "sub": "Standing cookers",
+  "detail": "2 gas burners plus a 1500W electric hot plate on a stainless and blue top, on a stand with 2 shelves. Use gas or electricity, whichever is cheaper. 1 year warranty. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "cooker-eurochef-ec6025",
+  "name": "🔥 Eurochef EC-6025 deluxe table-top cooker, 4 gas or 3 gas + 1 electric",
+  "price": 5790,
+  "sub": "Gas cookers",
+  "opts": [
+   {
+    "n": "Burners",
+    "v": [
+     [
+      "4 gas",
+      5790
+     ],
+     [
+      "3 gas + 1 electric",
+      6490
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "4 gas": "cooker-eurochef-ec6025-4g",
+   "3 gas + 1 electric": "cooker-eurochef-ec6025-3g1e"
+  },
+  "detail": "Thick, heavy-duty table-top cooker with a blue enamel top, ribbed lift-up lid and pulse ignition. Choose 4 gas burners, or 3 gas burners plus a 1000W electric hot plate. 1 year warranty. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "cooker-eurochef-heavy2",
+  "name": "🔥 Eurochef heavy-duty commercial 2 burner gas cooker",
+  "price": 3690,
+  "sub": "Gas cookers",
+  "detail": "Big heavy-duty table-top cooker with 2 large cast iron burners for big sufurias. Speckled black body. For hotels, schools, food kiosks and busy home kitchens. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "glass-cooker-eurochef",
+  "name": "🔥 Eurochef 2 burner glass top gas cooker, red flower",
+  "price": 2290,
+  "sub": "Gas cookers",
+  "detail": "Tempered black glass table-top gas cooker with 2 burners, auto ignition and a red flower print. Easy to wipe clean, saves gas. Gas pipe and regulator not included",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
+  "id": "hotplate-eurochef-ec5703",
+  "name": "⚡ Eurochef double electric hot plate EC-5703, 2000W",
+  "price": 1790,
+  "sub": "Electric hot plates",
+  "detail": "2 coil hot plates, 2000W, with separate temperature knobs and indicator lights. Stainless steel body with overheat protection. 1 year warranty. For cooking without gas, in bedsitters, hostels and offices",
+  "unit": "1 pc",
+  "added": "2026-12-12",
+  "cat": "cookers"
+ },
+ {
   "id": "clip-pot-ladle",
   "cat": "kitchen",
   "name": "🥄 Pot clip spoon & ladle holder",
@@ -15646,7 +15770,7 @@
   "price": 18990,
   "unit": "1 pc",
   "added": "2026-11-27",
-  "sub": "Gas cookers"
+  "sub": "Standing cookers"
  },
  {
   "id": "cooker-euroken-65-3g1e",
@@ -15656,7 +15780,7 @@
   "price": 25990,
   "unit": "1 pc",
   "added": "2026-11-27",
-  "sub": "Gas cookers"
+  "sub": "Standing cookers"
  },
  {
   "id": "ws-halo-26001",
@@ -19230,7 +19354,7 @@
   "unit": "1 pc",
   "detail": "Starworth 90cm-wide standing cooker in stainless steel: 4 gas burners plus 1 electric hotplate, and a large electric oven with racks. For big families, homes and small restaurants. Delivery charged by distance",
   "added": "2026-12-04",
-  "sub": "Gas cookers"
+  "sub": "Standing cookers"
  },
  {
   "id": "zip-freezer-bags",
@@ -23318,7 +23442,7 @@
   "unit": "1 pc",
   "detail": "Freestanding 60 x 90cm stainless steel cooker with 5 gas burners, glass top cover, gas oven and storage drawer. For big families and serious cooks. Gas pipe and regulator not included",
   "added": "2026-12-07",
-  "sub": "Gas cookers"
+  "sub": "Standing cookers"
  },
  {
   "id": "wd-roch-rwd20c",
