@@ -4606,7 +4606,14 @@
   "price": 850,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Water bottles"
+  "sub": "Water bottles",
+  "imgs": [
+   "bottle-0660-g1",
+   "bottle-0660-g2",
+   "bottle-0660-g3",
+   "bottle-0660-g4",
+   "bottle-0660-g5"
+  ]
  },
  {
   "id": "bottle-b123",
@@ -11865,7 +11872,10 @@
   "price": 550,
   "unit": "1 bottle",
   "added": "2026-11-23",
-  "sub": "Water bottles"
+  "sub": "Water bottles",
+  "imgs": [
+   "bottle-milk-carton-g1"
+  ]
  },
  {
   "id": "jug-juice-ribbed-13",
