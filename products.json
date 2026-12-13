@@ -16636,7 +16636,10 @@
     ]
    }
   ],
-  "sub": "Storage jars & containers"
+  "sub": "Storage jars & containers",
+  "imgs": [
+   "storage-foodmate-1000-g1"
+  ]
  },
  {
   "id": "gl-kig-ln11w",
@@ -17483,7 +17486,11 @@
    "No.6, 15L": "garden-kenpoly-square-5",
    "No.7, 29L": "garden-kenpoly-square-6"
   },
-  "sub": "Garden & outdoor"
+  "sub": "Garden & outdoor",
+  "imgs": [
+   "garden-kenpoly-square-g1",
+   "garden-kenpoly-square-g2"
+  ]
  },
  {
   "id": "chafing-triple-9l",
@@ -23804,7 +23811,10 @@
   "detail": "TCL front loader P1109FLG 9kg wash & spin, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
   "added": "2026-12-07",
   "of": "washer-tcl-front",
-  "sub": "Washing machines"
+  "sub": "Washing machines",
+  "imgs": [
+   "washer-tcl-front-p1109flg-g1"
+  ]
  },
  {
   "id": "washer-tcl-front-p2110flg",
@@ -23815,7 +23825,17 @@
   "detail": "TCL front loader P2110FLG 10kg wash & spin, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
   "added": "2026-12-07",
   "of": "washer-tcl-front",
-  "sub": "Washing machines"
+  "sub": "Washing machines",
+  "imgs": [
+   "washer-tcl-front-p2110flg-g2",
+   "washer-tcl-front-p2110flg-g3",
+   "washer-tcl-front-p2110flg-g4",
+   "washer-tcl-front-p2110flg-g5",
+   "washer-tcl-front-p2110flg-g6",
+   "washer-tcl-front-p2110flg-g7",
+   "washer-tcl-front-p2110flg-g8",
+   "washer-tcl-front-p2110flg-g1"
+  ]
  },
  {
   "id": "washer-tcl-front-c7110flg",
@@ -23837,7 +23857,17 @@
   "detail": "TCL front loader C2110 10/6kg wash & dry, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
   "added": "2026-12-07",
   "of": "washer-tcl-front",
-  "sub": "Washing machines"
+  "sub": "Washing machines",
+  "imgs": [
+   "washer-tcl-front-c2110-wd-g2",
+   "washer-tcl-front-c2110-wd-g3",
+   "washer-tcl-front-c2110-wd-g4",
+   "washer-tcl-front-c2110-wd-g5",
+   "washer-tcl-front-c2110-wd-g6",
+   "washer-tcl-front-c2110-wd-g7",
+   "washer-tcl-front-c2110-wd-g8",
+   "washer-tcl-front-c2110-wd-g1"
+  ]
  },
  {
   "id": "washer-tcl-front-c510-wifi",
@@ -23881,7 +23911,15 @@
   "detail": "TCL front loader C512WDG 12kg wash & dry, with a Direct Drive inverter motor (20 year motor warranty), steam wash and stain wash. Delivery quoted per item",
   "added": "2026-12-07",
   "of": "washer-tcl-front",
-  "sub": "Washing machines"
+  "sub": "Washing machines",
+  "imgs": [
+   "washer-tcl-front-c512wdg-wd-g2",
+   "washer-tcl-front-c512wdg-wd-g3",
+   "washer-tcl-front-c512wdg-wd-g4",
+   "washer-tcl-front-c512wdg-wd-g5",
+   "washer-tcl-front-c512wdg-wd-g6",
+   "washer-tcl-front-c512wdg-wd-g1"
+  ]
  },
  {
   "id": "fridge-lg-519",
@@ -24587,7 +24625,16 @@
   "detail": "Samsung 23L digital microwave with a black glass front and 10 year warranty on the ceramic enamel cavity",
   "added": "2026-12-07",
   "of": "microwave-samsung",
-  "sub": "Digital & manual microwaves"
+  "sub": "Digital & manual microwaves",
+  "imgs": [
+   "microwave-samsung-23d-g2",
+   "microwave-samsung-23d-g3",
+   "microwave-samsung-23d-g4",
+   "microwave-samsung-23d-g5",
+   "microwave-samsung-23d-g6",
+   "microwave-samsung-23d-g7",
+   "microwave-samsung-23d-g1"
+  ]
  },
  {
   "id": "microwave-samsung-23g",
@@ -24598,7 +24645,11 @@
   "detail": "Samsung 23L microwave with grill (MW4000D), black glass front, 10 year warranty on the ceramic enamel cavity",
   "added": "2026-12-07",
   "of": "microwave-samsung",
-  "sub": "Microwaves with grill"
+  "sub": "Microwaves with grill",
+  "imgs": [
+   "microwave-samsung-23g-g2",
+   "microwave-samsung-23g-g1"
+  ]
  },
  {
   "id": "microwave-samsung-32g",
@@ -26233,7 +26284,10 @@
   "unit": "1 pc",
   "price": 21990,
   "added": "2026-12-10",
-  "sub": "Chafing dishes & food warmers"
+  "sub": "Chafing dishes & food warmers",
+  "imgs": [
+   "chafe-9l-gold-rolltop-g1"
+  ]
  },
  {
   "id": "chafe-6l-rolltop",
@@ -26243,7 +26297,10 @@
   "unit": "1 pc",
   "price": 13490,
   "added": "2026-12-10",
-  "sub": "Chafing dishes & food warmers"
+  "sub": "Chafing dishes & food warmers",
+  "imgs": [
+   "chafe-6l-rolltop-g1"
+  ]
  },
  {
   "id": "chafe-6l-gold-rolltop",
