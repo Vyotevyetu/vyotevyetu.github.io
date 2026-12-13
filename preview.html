@@ -1531,15 +1531,15 @@ fromHash(); addEventListener("hashchange", fromHash);
 .vhero{aspect-ratio:auto!important;height:auto;border-radius:20px;touch-action:pan-y;user-select:none;-webkit-user-select:none;box-shadow:0 6px 18px rgba(20,35,28,.14)}
 .vhero .tr{transition:transform .45s cubic-bezier(.22,.8,.3,1);will-change:transform}
 .vhero .tr.drag{transition:none}
-.v5s{flex:0 0 100%;position:relative;display:flex;align-items:stretch;min-height:188px;padding:16px 12px 26px 16px;text-decoration:none;overflow:hidden;color:#fff}
+.v5s{flex:0 0 100%;position:relative;display:flex;align-items:stretch;aspect-ratio:1200/630;padding:12px 10px 22px 14px;text-decoration:none;overflow:hidden;color:#fff}
 .v5s::before{content:"";position:absolute;right:-60px;top:-50px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.13)}
 .v5s::after{content:"";position:absolute;left:-40px;bottom:-70px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.08)}
 .v5s .tx{position:relative;z-index:1;flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;padding-right:8px}
 .v5s small{align-self:flex-start;font:800 .6rem var(--body);letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.22)}
-.v5s h3{margin:8px 0 4px;font:900 1.28rem/1.08 var(--display);letter-spacing:-.01em}
-.v5s .pn{margin:0 0 10px;font-size:.74rem;opacity:.92;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.3em}
+.v5s h3{margin:6px 0 3px;font:900 1.12rem/1.08 var(--display);letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.v5s .pn{margin:0 0 8px;font-size:.7rem;opacity:.92;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
 .v5s .go{align-self:flex-start;font:800 .74rem var(--body);padding:7px 13px;border-radius:999px;background:#fff;color:#14231c;box-shadow:0 2px 6px rgba(0,0,0,.15)}
-.v5s .pic{position:relative;z-index:1;flex:0 0 46%;max-width:190px;align-self:center;aspect-ratio:1;border-radius:18px;background:#fff;box-shadow:0 10px 22px rgba(0,0,0,.25);overflow:hidden}
+.v5s .pic{position:relative;z-index:1;flex:0 0 42%;max-width:220px;max-height:100%;align-self:center;aspect-ratio:1;border-radius:18px;background:#fff;box-shadow:0 10px 22px rgba(0,0,0,.25);overflow:hidden}
 .v5s .pic img{position:absolute;inset:6px 6px 26px;width:calc(100% - 12px);height:calc(100% - 32px);object-fit:contain;opacity:0;transform:scale(1.06);transition:opacity .7s ease,transform 3.2s ease}
 .v5s .pic img.on{opacity:1;transform:scale(1)}
 .v5s .pic b{position:absolute;left:6px;bottom:6px;z-index:2;background:#14231c;color:#fff;font:800 .7rem var(--body);padding:4px 8px;border-radius:999px;font-variant-numeric:tabular-nums;transition:opacity .3s}
@@ -1553,6 +1553,7 @@ fromHash(); addEventListener("hashchange", fromHash);
 @keyframes v5bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .vhero .arr{display:none}
 @media (hover:hover){.vhero .arr{display:grid;position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.9);place-items:center;cursor:pointer;font-size:18px;box-shadow:0 2px 8px rgba(0,0,0,.2)}.vhero .arr.l{left:8px}.vhero .arr.r{right:8px}}
+.v5b{padding:0!important;background:#f6f1e6}.v5b::before,.v5b::after{display:none}.v5b img{width:100%;height:100%;object-fit:cover;display:block}
 /* swipe rows: snap + soft edges + hint */
 .hb-row{scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scroll-padding-left:2px}
 .hb-row>.hc{scroll-snap-align:start}
@@ -1588,17 +1589,19 @@ const THEMES=[
  {k:"🆕 Just landed",h:"New arrivals this week",href:"#c=new",bg:"linear-gradient(120deg,#0b5d43,#1c8a63)",f:p=>isNew(p)},
  {k:"🔥 Cook with gas",h:"Cookers for every kitchen",href:"#c=cookers",bg:"linear-gradient(120deg,#1d3557,#3b6ea5)",f:p=>p.cat==="cookers"&&p.price>=2000},
  {k:"🎄 Christmas shop",h:"Trees, lights & festive décor",href:"#c=decor",bg:"linear-gradient(120deg,#0f5132,#2f8f5b)",f:p=>p.cat==="decor"},
- {k:"🍲 Cook like a pro",h:"Sufurias, hotpots & pressure cookers",href:"#c=cookware",bg:"linear-gradient(120deg,#7a3e14,#b8692d)",f:p=>["cookware","hotpots","pressure"].includes(p.cat)},
+ {k:"🍲 Cook like a pro",h:"Sufurias, hotpots & more",href:"#c=cookware",bg:"linear-gradient(120deg,#7a3e14,#b8692d)",f:p=>["cookware","hotpots","pressure"].includes(p.cat)},
  {k:"🏡 Home upgrades",h:"Fridges, washers & furniture",href:"#c=furniture",bg:"linear-gradient(120deg,#3d2c5c,#6c4ea3)",f:p=>["furniture","microwaves"].includes(p.cat)&&p.price>=3000},
  {k:"💸 Under KES 500",h:"Small things, big smiles",href:"#c=all&b=u500",bg:"linear-gradient(120deg,#f5a524,#ffd27a)",dark:1,f:p=>p.price<500},
  {k:"🛏️ Sleep better",h:"Duvets, sheets & carpets",href:"#c=bedding",bg:"linear-gradient(120deg,#22577a,#38a3a5)",f:p=>["bedding","mats"].includes(p.cat)},
- {k:"🍿 Start a business",h:"Machines that pay for themselves",href:"#c=business",bg:"linear-gradient(120deg,#5c2a0d,#a0522d)",f:p=>p.cat==="business"},
+ {k:"🍿 Start a business",h:"Machines that earn for you",href:"#c=business",bg:"linear-gradient(120deg,#5c2a0d,#a0522d)",f:p=>p.cat==="business"},
  {k:"👗 Fashion & more",h:"Hats, bras & everyday wear",href:"#c=clothing",bg:"linear-gradient(120deg,#9d174d,#db2777)",f:p=>p.cat==="clothing"}];
 let S=THEMES.map(t=>({...t,L:pickN(pool(t.f),4)})).filter(t=>t.L.length>=2);
 const first=S.filter(t=>t.first),rest=shuf(S.filter(t=>!t.first)).slice(0,6);S=[...first,...rest];
+const BN=[];if(SALE_ON)BN.push({img:"img/banner/festive-sale.jpg",href:"#c=deals",alt:"Festive Sale: up to 20% off kitchen and home, ends 31 Dec"});BN.push({img:"img/banner/trust.jpg",href:"https://wa.me/254114308114",alt:"Pay by M-Pesa 0114 308 114, delivery in Nairobi and worldwide, order on WhatsApp"});
+if(BN[0]&&SALE_ON)S.unshift(BN.shift());if(BN.length)S.splice(Math.min(3,S.length),0,BN[0]);
 if(!S.length)return;
 const H=$("vhero"),DUR=5200;
-H.innerHTML=`<div class="tr">${S.map((t,i)=>`<a class="v5s${t.dark?" dark":""}" href="${t.href}" style="background:${t.bg}" data-i="${i}"><div class="tx"><small>${esc(t.k)}</small><h3>${esc(t.h)}</h3><p class="pn">${esc(name(t.L[0]))}</p><span class="go">Shop now →</span></div><div class="pic" data-view="${t.L[0].id}">${t.L.map((p,j)=>`<img ${j?'loading="lazy" ':''}src="img/${p.id}.jpg" alt="${esc(name(p))}" class="${j?"":"on"}" data-id="${p.id}">`).join("")}<b>${(typeof hasFrom==="function"&&hasFrom(t.L[0])?"From ":"")+fmt(t.L[0].price)}</b>${pct(t.L[0].price,t.L[0].was)?`<em>-${pct(t.L[0].price,t.L[0].was)}%</em>`:""}</div></a>`).join("")}</div><div class="dots" style="--dur:${DUR}ms">${S.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div><button class="arr l" type="button" aria-label="Previous">‹</button><button class="arr r" type="button" aria-label="Next">›</button>`;
+H.innerHTML=`<div class="tr">${S.map((t,i)=>t.img?`<a class="v5s v5b" href="${t.href}"${/^http/.test(t.href)?' target="_blank" rel="noopener"':""} data-i="${i}"><img src="${t.img}" alt="${esc(t.alt)}" ${i?'loading="lazy"':""} draggable="false"></a>`:`<a class="v5s${t.dark?" dark":""}" href="${t.href}" style="background:${t.bg}" data-i="${i}"><div class="tx"><small>${esc(t.k)}</small><h3>${esc(t.h)}</h3><p class="pn">${esc(name(t.L[0]))}</p><span class="go">Shop now →</span></div><div class="pic" data-view="${t.L[0].id}">${t.L.map((p,j)=>`<img ${j?'loading="lazy" ':''}src="img/${p.id}.jpg" alt="${esc(name(p))}" class="${j?"":"on"}" data-id="${p.id}">`).join("")}<b>${(typeof hasFrom==="function"&&hasFrom(t.L[0])?"From ":"")+fmt(t.L[0].price)}</b>${pct(t.L[0].price,t.L[0].was)?`<em>-${pct(t.L[0].price,t.L[0].was)}%</em>`:""}</div></a>`).join("")}</div><div class="dots" style="--dur:${DUR}ms">${S.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div><button class="arr l" type="button" aria-label="Previous">‹</button><button class="arr r" type="button" aria-label="Next">›</button>`;
 const tr=H.querySelector(".tr"),dots=[...H.querySelectorAll(".dots i")];let hi=0,tm=null,inner=null;
 function setPic(sl,k){const imgs=[...sl.querySelectorAll(".pic img")];if(!imgs.length)return;k%=imgs.length;imgs.forEach((im,j)=>im.classList.toggle("on",j===k));const p=byId[imgs[k].dataset.id];if(!p)return;const pic=sl.querySelector(".pic");pic.dataset.view=p.id;pic.querySelector("b").textContent=(typeof hasFrom==="function"&&hasFrom(p)?"From ":"")+fmt(p.price);let em=pic.querySelector("em");const d=pct(p.price,p.was);if(d){if(!em){em=document.createElement("em");pic.appendChild(em);}em.textContent="-"+d+"%";}else if(em)em.remove();sl.querySelector(".pn").textContent=name(p);sl.dataset.k=k;}
 function go(i,anim=true){hi=(i+S.length)%S.length;tr.classList.toggle("drag",!anim);tr.style.transform=`translateX(${-hi*100}%)`;dots.forEach((d,j)=>{d.classList.remove("on");if(j===hi){void d.offsetWidth;d.classList.add("on");}});restart();}
