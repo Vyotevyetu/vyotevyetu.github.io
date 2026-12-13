@@ -194,7 +194,10 @@
   },
   "detail": "Made-in-Turkey 58 x 58cm free-standing cooker with 3 gas burners, 1 rapid electric hot plate and a 58 litre electric oven. Button ignition and glass lid. The MST58UF31E4DG (dark silver) and MST58UF31E4BX (matte black) add flame failure safety that cuts the gas if the flame goes out. Mika warranty. Delivery charged by distance",
   "unit": "1 pc",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "imgs": [
+   "cooker-mika-58-3g1e-g1"
+  ]
  },
  {
   "id": "cooker-oryx-50-4g",
@@ -390,7 +393,10 @@
   "detail": "4 gas burners on top and a full gas oven below, 55 x 60cm. Self ignition, oven lamp, rotating grill (rotisserie), 60-minute timer and a closed-door oven system. Glass lid and brown/black finish with a gold handle. Gas pipe and regulator not included. Delivery charged by distance",
   "unit": "1 pc",
   "added": "2026-12-12",
-  "cat": "cookers"
+  "cat": "cookers",
+  "imgs": [
+   "cooker-ramtons-d220-g1"
+  ]
  },
  {
   "id": "cooker-ramtons-rg547",
@@ -400,7 +406,12 @@
   "detail": "4 gas burner stainless steel top on a sturdy stand with 2 storage shelves underneath and a lift-up lid. 1 year Ramtons warranty. Easy to assemble. Gas pipe and regulator not included",
   "unit": "1 pc",
   "added": "2026-12-12",
-  "cat": "cookers"
+  "cat": "cookers",
+  "imgs": [
+   "cooker-ramtons-rg547-g2",
+   "cooker-ramtons-rg547-g3",
+   "cooker-ramtons-rg547-g1"
+  ]
  },
  {
   "id": "cooker-eurochef-ec6015",
@@ -720,7 +731,10 @@
   "price": 4990,
   "unit": "1 set",
   "added": "2026-12-11",
-  "sub": "Toasters & sandwich makers"
+  "sub": "Toasters & sandwich makers",
+  "imgs": [
+   "sandwich-sokany-908-g1"
+  ]
  },
  {
   "id": "sandwich-sokany-grill2",
@@ -1259,7 +1273,10 @@
     ]
    }
   ],
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks & kitchen racks",
+  "imgs": [
+   "dish-rack-kenpoly-dd1-g1"
+  ]
  },
  {
   "id": "dish-rack-kenstar-tray",
@@ -1443,7 +1460,10 @@
     ]
    }
   ],
-  "sub": "Washing machines"
+  "sub": "Washing machines",
+  "imgs": [
+   "washer-lg-front-wd-g1"
+  ]
  },
  {
   "id": "washer-lg-dryer-8",
@@ -1463,7 +1483,11 @@
   "price": 16990,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Digital & manual microwaves"
+  "sub": "Digital & manual microwaves",
+  "imgs": [
+   "microwave-lg-ms2032gas-g2",
+   "microwave-lg-ms2032gas-g1"
+  ]
  },
  {
   "id": "bedside-joyside",
@@ -20175,10 +20199,14 @@
   "name": "🔊 Ailyons ELP2401K 2.1 subwoofer speaker system",
   "price": 3290,
   "unit": "1 set",
-  "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. 1 year warranty",
+  "detail": "2.1 subwoofer with 2 satellite speakers. 18000W PMPO, output 20W + 10W×2, bass and treble knobs, LED display. Bluetooth, USB, SD card, FM radio and remote. Works on mains or 12V DC (AC/DC). 1 year warranty",
   "added": "2026-12-09",
   "of": "sound-ailyons-21",
-  "sub": "Home theatre & speakers"
+  "sub": "Home theatre & speakers",
+  "imgs": [
+   "sound-ailyons-21-elp2401k-g2",
+   "sound-ailyons-21-elp2401k-g1"
+  ]
  },
  {
   "id": "sound-ailyons-21-bluetouch",
@@ -20200,7 +20228,11 @@
   "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. 1 year warranty",
   "added": "2026-12-09",
   "of": "sound-ailyons-21",
-  "sub": "Home theatre & speakers"
+  "sub": "Home theatre & speakers",
+  "imgs": [
+   "sound-ailyons-21-elp2403k-g2",
+   "sound-ailyons-21-elp2403k-g1"
+  ]
  },
  {
   "id": "sound-ailyons-21-elp2402k",
@@ -20211,7 +20243,11 @@
   "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. 1 year warranty",
   "added": "2026-12-09",
   "of": "sound-ailyons-21",
-  "sub": "Home theatre & speakers"
+  "sub": "Home theatre & speakers",
+  "imgs": [
+   "sound-ailyons-21-elp2402k-g2",
+   "sound-ailyons-21-elp2402k-g1"
+  ]
  },
  {
   "id": "sound-ailyons-21-elp2406k",
@@ -20222,7 +20258,10 @@
   "detail": "Subwoofer with 2 satellite speakers, Bluetooth, USB, SD card, FM radio and remote. Strong bass for TV, music and parties. 1 year warranty",
   "added": "2026-12-09",
   "of": "sound-ailyons-21",
-  "sub": "Home theatre & speakers"
+  "sub": "Home theatre & speakers",
+  "imgs": [
+   "sound-ailyons-21-elp2406k-g1"
+  ]
  },
  {
   "id": "sound-soundbar-sb401k",
@@ -20230,9 +20269,13 @@
   "name": "🔊 Ailyons 2.1 soundbar with subwoofer (SB401K)",
   "price": 4290,
   "unit": "1 set",
-  "detail": "Slim soundbar with a separate subwoofer for fuller TV sound. Bluetooth, USB, AUX and optical input, remote included. 1 year warranty",
+  "detail": "Slim soundbar with a separate subwoofer for fuller TV sound. Output 20W + 10W×2. Bluetooth, USB, AUX, optical and coaxial input, remote included. 1 year warranty",
   "added": "2026-12-09",
-  "sub": "Home theatre & speakers"
+  "sub": "Home theatre & speakers",
+  "imgs": [
+   "sound-soundbar-sb401k-g2",
+   "sound-soundbar-sb401k-g1"
+  ]
  },
  {
   "id": "sound-soundbar-sb601k",
@@ -20242,7 +20285,11 @@
   "unit": "1 set",
   "detail": "Premium 2.1 soundbar with a big wooden subwoofer, 18000W PMPO. Bluetooth, HDMI ARC, optical, USB and remote. Deep cinema sound for big TVs. 1 year warranty",
   "added": "2026-12-09",
-  "sub": "Home theatre & speakers"
+  "sub": "Home theatre & speakers",
+  "imgs": [
+   "sound-soundbar-sb601k-g2",
+   "sound-soundbar-sb601k-g1"
+  ]
  },
  {
   "id": "wardrobe-srl-hw01",
