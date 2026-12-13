@@ -3731,7 +3731,10 @@
   "price": 9490,
   "unit": "1 pc",
   "added": "2026-11-18",
-  "sub": "Electric pressure cookers"
+  "sub": "Electric pressure cookers",
+  "imgs": [
+   "pc-ramtons582-g1"
+  ]
  },
  {
   "id": "pc-signature",
@@ -3862,7 +3865,7 @@
   "name": "🔥 Ailyons GS014 2 burner glass top gas cooker, flower print",
   "price": 2290,
   "unit": "1 pc",
-  "detail": "Tempered glass table-top gas cooker with 2 burners and auto ignition. Easy to wipe clean, saves gas. Red, blue or yellow flower print. Gas pipe and regulator not included",
+  "detail": "Tempered glass table-top gas cooker with 2 brass honeycomb burners, sturdy porcelain enamel pan supports and auto ignition (Japanese piezo). Easy to wipe clean, low gas use. Red, blue or yellow flower print. Gas pipe and regulator not included",
   "added": "2026-11-01",
   "of": "glass-cooker",
   "opts": [
@@ -3886,7 +3889,11 @@
    "Blue flower (GS014-4)": "glass-cooker-2",
    "Yellow flower (GS014-5)": "glass-cooker-3"
   },
-  "sub": "Gas cookers"
+  "sub": "Gas cookers",
+  "imgs": [
+   "glass-cooker-gs014-g1",
+   "glass-cooker-gs014-g2"
+  ]
  },
  {
   "id": "glass-cooker-gs015",
@@ -5002,7 +5009,10 @@
   "price": 2690,
   "unit": "1 pc",
   "added": "2026-11-18",
-  "sub": "Standing & table top dispensers"
+  "sub": "Standing & table top dispensers",
+  "imgs": [
+   "wd-afk103-g1"
+  ]
  },
  {
   "id": "wd-b3",
@@ -5068,11 +5078,15 @@
   "id": "wd-afk112",
   "cat": "dispensers",
   "name": "❄️ Ailyons AFK-112 3-tap, glass door",
-  "detail": "Hot, normal & cold, silver with glass door, storage cabinet.",
+  "detail": "Hot, normal & cold, silver with glass door, storage cabinet. Automatic temperature control, stainless steel hot water tank and dry-burning protection.",
   "price": 6990,
   "unit": "1 pc",
   "added": "2026-11-18",
-  "sub": "Standing & table top dispensers"
+  "sub": "Standing & table top dispensers",
+  "imgs": [
+   "wd-afk112-g2",
+   "wd-afk112-g1"
+  ]
  },
  {
   "id": "wd-afk114",
@@ -5273,7 +5287,10 @@
   "price": 1050,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Electric kettles"
+  "sub": "Electric kettles",
+  "imgs": [
+   "kettle-0306-g1"
+  ]
  },
  {
   "id": "kettle-sonar",
@@ -5303,7 +5320,10 @@
   "price": 790,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Electric kettles"
+  "sub": "Electric kettles",
+  "imgs": [
+   "kettle-0301-g1"
+  ]
  },
  {
   "id": "toaster-bh002",
