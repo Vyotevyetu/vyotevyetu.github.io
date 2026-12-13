@@ -1,5 +1,65 @@
 [
  {
+  "id": "bags-garbage-120x140",
+  "cat": "home",
+  "sub": "Dustbins",
+  "name": "🗑️ Extra-large black garbage bags 120 x 140cm, 50pcs",
+  "price": 2190,
+  "unit": "50 bags",
+  "detail": "Big black bin liners, 120 x 140cm, sized for large outdoor and wheelie bins, compound waste and clear-outs. 50 bags per pack. Any 2 packs KES 4,190",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "cable-winder-10",
+  "cat": "home",
+  "sub": "Office & desk",
+  "name": "🔌 Silicone cable winders, 10pcs",
+  "price": 350,
+  "unit": "10 pcs",
+  "detail": "Soft silicone straps that wrap and clip phone chargers, earphones and USB cables so they don't tangle in a bag or drawer. 10 straps in mixed colours. Any 3 packs KES 890",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "grinder-nima-mini",
+  "cat": "blenders",
+  "sub": "Blenders & grinders",
+  "name": "☕ Nima mini electric dry grinder, stainless steel",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Small electric grinder for dry food: coffee beans, spices, dry pepper, groundnuts, cereals and grains. Stainless steel bowl and blades, one push-button. Dry ingredients only. Any 2 grinders KES 2,790",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "toilet-squat-stool",
+  "cat": "bathroom",
+  "sub": "Bathroom accessories",
+  "name": "🚽 Toilet squat stool, white or black",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Footstool that raises your feet about 17cm at the toilet, so you sit in a natural squat position. Curved middle tucks around the toilet base when not in use. About 41.5 x 26.5 x 17cm, strong plastic, wipes clean. 2 colours: A White, B Black. Any 2 squat stools KES 1,590",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A White"
+     ],
+     [
+      "B Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-13",
+  "vi": {
+   "A White": "toilet-squat-stool-a-white",
+   "B Black": "toilet-squat-stool-b-black"
+  },
+  "imgs": [
+   "toilet-squat-stool-g1"
+  ]
+ },
+ {
   "id": "base-appliance-roller",
   "cat": "home",
   "sub": "Appliance accessories",
