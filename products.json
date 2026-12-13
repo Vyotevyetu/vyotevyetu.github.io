@@ -12109,11 +12109,15 @@
   "id": "iron-dry-hd199a",
   "cat": "irons",
   "name": "🔥 Ailyons heavy dry iron box (HD199A)",
-  "detail": "Classic heavy steel dry iron box with non-stick soleplate and temperature dial. Fast and long lasting, presses school uniforms and suits perfectly. 1 year warranty. Boxed",
+  "detail": "Classic heavy steel dry iron box with non-stick soleplate and temperature dial. Fast and long lasting, presses school uniforms and suits perfectly. 1 year warranty. Boxed. 1000W with overheating protection and adjustable thermostat.",
   "price": 1290,
   "unit": "1 iron",
   "added": "2026-11-23",
-  "sub": "Dry irons"
+  "sub": "Dry irons",
+  "imgs": [
+   "iron-dry-hd199a-g2",
+   "iron-dry-hd199a-g1"
+  ]
  },
  {
   "id": "mug-3407",
@@ -24034,9 +24038,12 @@
   "name": "🧊 LG 234L no frost double door fridge, silver",
   "price": 58990,
   "unit": "1 pc",
-  "detail": "LG 234 litre no frost refrigerator with top mounted freezer, silver finish. Right size for a family kitchen. No defrosting needed. Delivery quoted per item",
+  "detail": "LG 234 litre no frost refrigerator with top mounted freezer, silver finish. Right size for a family kitchen. No defrosting needed. Delivery quoted per item. Model GL-C252SLBB with Smart Inverter compressor (10 year compressor warranty) and Multi Air Flow cooling.",
   "added": "2026-12-07",
-  "sub": "Fridges"
+  "sub": "Fridges",
+  "imgs": [
+   "fridge-lg-234-g1"
+  ]
  },
  {
   "id": "microwave-midea-builtin",
