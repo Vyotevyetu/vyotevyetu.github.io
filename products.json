@@ -2464,7 +2464,14 @@
    "White": "hp-smartpot-2",
    "Grey": "hp-smartpot-3"
   },
-  "sub": "Insulated hotpots"
+  "sub": "Insulated hotpots",
+  "imgs": [
+   "hp-smartpot-g1",
+   "hp-smartpot-g2",
+   "hp-smartpot-g3",
+   "hp-smartpot-g4",
+   "hp-smartpot-g5"
+  ]
  },
  {
   "id": "hp-matrix6",
@@ -2558,7 +2565,15 @@
    "Beige": "hp-camry-2",
    "White": "hp-camry-3"
   },
-  "sub": "Insulated hotpots"
+  "sub": "Insulated hotpots",
+  "imgs": [
+   "hp-camry-g1",
+   "hp-camry-g2",
+   "hp-camry-g3",
+   "hp-camry-g4",
+   "hp-camry-g5",
+   "hp-camry-g6"
+  ]
  },
  {
   "id": "hp-happyhome6",
@@ -2813,7 +2828,13 @@
   "vi": {
    "Black": "hp-milton-pearl-1"
   },
-  "sub": "Insulated hotpots"
+  "sub": "Insulated hotpots",
+  "imgs": [
+   "hp-milton-pearl-g1",
+   "hp-milton-pearl-g2",
+   "hp-milton-pearl-g3",
+   "hp-milton-pearl-g4"
+  ]
  },
  {
   "id": "hp-turkish-glass",
