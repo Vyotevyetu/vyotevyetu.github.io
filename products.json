@@ -271,12 +271,18 @@
   "sub": "Bulbs & lighting",
   "name": "💡 50cm magnetic motion sensor LED light, USB rechargeable",
   "price": 790,
-  "detail": "Slim 50cm LED bar that switches on when you walk past and off when you leave. USB rechargeable, sticks on with a magnetic strip. Cold white or warm white, dimmable. For wardrobes, kitchen cabinets, stairs, corridors and bedside",
+  "detail": "Slim 50cm white LED bar that switches on when you walk past (up to about 5m, 120° angle) and turns off about 15 seconds after you leave. USB rechargeable, sticks on with a magnetic strip, no drilling. Cold white or warm white, dimmable. For wardrobes, kitchen cabinets, stairs, corridors and under the bed",
   "vids": [
    "light-motion-50-1"
   ],
   "unit": "1 pc",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "imgs": [
+   "light-motion-50-g1",
+   "light-motion-50-g2",
+   "light-motion-50-g3",
+   "light-motion-50-g4"
+  ]
  },
  {
   "id": "cooker-eurochef-oven-3g1e",
