@@ -456,7 +456,10 @@
   "detail": "2 gas burners plus a 1500W electric hot plate on a stainless and blue top, on a stand with 2 shelves. Use gas or electricity, whichever is cheaper. 1 year warranty. Gas pipe and regulator not included",
   "unit": "1 pc",
   "added": "2026-12-12",
-  "cat": "cookers"
+  "cat": "cookers",
+  "imgs": [
+   "cooker-eurochef-ec6073-g1"
+  ]
  },
  {
   "id": "cooker-eurochef-ec6025",
@@ -3711,7 +3714,10 @@
   "price": 5990,
   "unit": "1 pc",
   "added": "2026-11-18",
-  "sub": "Electric pressure cookers"
+  "sub": "Electric pressure cookers",
+  "imgs": [
+   "pc-globalstar-g1"
+  ]
  },
  {
   "id": "pc-redberry",
@@ -3727,7 +3733,7 @@
   "id": "pc-ramtons582",
   "cat": "pressure",
   "name": "⚡ Ramtons RM/582 6L Instant Cook",
-  "detail": "6 litres, 12 cooking settings, 1-year Ramtons warranty.",
+  "detail": "6 litres, 12 cooking settings (rice, porridge, beans, soup, meat, stew, poultry, steam, vegetables, curry, sauté and more), delay timer, keep warm and low/medium/high taste settings. 1-year Ramtons warranty.",
   "price": 9490,
   "unit": "1 pc",
   "added": "2026-11-18",
@@ -5132,21 +5138,27 @@
   "id": "ramtons-310",
   "cat": "microwaves",
   "name": "Ramtons microwave with grill",
-  "detail": "RM/310, 20L digital, silver. 700W microwave, 1000W grill. 1 year warranty",
+  "detail": "RM/310, 20L digital, silver. 700W microwave, 1000W grill. 11 power levels, 99:99 minute timer, speed defrost, 7 auto menus and an end-of-cooking signal. 1 year warranty",
   "price": 11490,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Microwaves with grill"
+  "sub": "Microwaves with grill",
+  "imgs": [
+   "ramtons-310-g1"
+  ]
  },
  {
   "id": "ramtons-762",
   "cat": "microwaves",
   "name": "Ramtons digital microwave",
-  "detail": "RM/762, 20L, black, 700W. 1 year warranty",
+  "detail": "RM/762, 20L, black, 700W. 5 power levels, defrost function and easy-clean cavity. 1 year warranty",
   "price": 9990,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Digital & manual microwaves"
+  "sub": "Digital & manual microwaves",
+  "imgs": [
+   "ramtons-762-g1"
+  ]
  },
  {
   "id": "hisense-20",
