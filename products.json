@@ -1,5 +1,82 @@
 [
  {
+  "id": "hp-florenza",
+  "cat": "hotpots",
+  "sub": "Marble & designer hotpots",
+  "name": "✨ Florenza insulated hotpots, 4pcs (2.3L to 3L)",
+  "price": 6990,
+  "unit": "4pc set",
+  "nosale": true,
+  "detail": "Signature Florenza insulated casseroles with gold ring handles, gold feet and a patterned lid on a smooth body. Big family sizes: 2300, 2300, 2650 and 3000ml, so the set holds about 10.25 litres in total. PU insulated with a stainless steel inner, food grade and BPA free. Keeps food hot or cold for longer. 3 colours: A Brown marble, B Cream floral, C Teal",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Brown marble"
+     ],
+     [
+      "B Cream floral"
+     ],
+     [
+      "C Teal"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-13",
+  "vi": {
+   "A Brown marble": "hp-florenza-a-brown-marble",
+   "B Cream floral": "hp-florenza-b-cream-floral",
+   "C Teal": "hp-florenza-c-teal"
+  }
+ },
+ {
+  "id": "lamp-wineglass-cage",
+  "cat": "home",
+  "sub": "Bulbs & lighting",
+  "name": "🍷 Wine-glass cage LED table lamp, battery powered",
+  "price": 2190,
+  "unit": "1 pc",
+  "detail": "Black iron cage shaped like a wine glass, with a warm fairy-light bulb inside. Battery powered, so no socket or wiring: set it on a bedside table, shelf, dining table, desk or counter. About 28cm tall, 10cm base and 9cm across the top, about 0.25kg. Batteries not included. Any 2 wine-glass lamps KES 4,190",
+  "added": "2026-12-13",
+  "imgs": [
+   "lamp-wineglass-cage-g1",
+   "lamp-wineglass-cage-g2",
+   "lamp-wineglass-cage-g3"
+  ]
+ },
+ {
+  "id": "oximeter-fingertip",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🩺 Fingertip pulse oximeter with colour screen",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Clip it on a finger to read blood oxygen (SpO2) and pulse rate in seconds on a bright colour OLED screen. One button, switches off by itself. Pocket size, about 6 x 3.5 x 3.6cm. Runs on 2 AAA batteries. For home spot checks only, not a medical diagnosis: see a doctor about worrying readings. Any 2 oximeters KES 1,090",
+  "added": "2026-12-13",
+  "imgs": [
+   "oximeter-fingertip-g1",
+   "oximeter-fingertip-g2",
+   "oximeter-fingertip-g3",
+   "oximeter-fingertip-g4",
+   "oximeter-fingertip-g5"
+  ]
+ },
+ {
+  "id": "rack-microwave-2tier",
+  "cat": "kitchen",
+  "sub": "Dish racks & kitchen racks",
+  "name": "🍳 2-tier microwave storage rack, black",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Two-layer countertop stand: microwave underneath, and an oven, toaster, spices or bottles on top. Frees up counter space. Nail-free, no drilling, fits together by hand. Strong frame that carries a full microwave. Black. Any 2 microwave racks KES 3,790",
+  "added": "2026-12-13",
+  "imgs": [
+   "rack-microwave-2tier-g1"
+  ]
+ },
+ {
   "id": "cooker-von-60-3g1e",
   "cat": "cookers",
   "sub": "Standing cookers",
