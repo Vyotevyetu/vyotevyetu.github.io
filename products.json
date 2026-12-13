@@ -12100,7 +12100,10 @@
   "price": 1690,
   "unit": "1 iron",
   "added": "2026-11-23",
-  "sub": "Steam irons"
+  "sub": "Steam irons",
+  "imgs": [
+   "iron-steam-hd200a-g1"
+  ]
  },
  {
   "id": "iron-dry-hd199a",
@@ -13819,7 +13822,11 @@
    "White": "blender-ailyons-tyb201-1",
    "Black": "blender-ailyons-tyb201-2"
   },
-  "sub": "Blenders & grinders"
+  "sub": "Blenders & grinders",
+  "imgs": [
+   "blender-ailyons-tyb201-g1",
+   "blender-ailyons-tyb201-g2"
+  ]
  },
  {
   "id": "gl-cognac-24705",
@@ -23087,7 +23094,10 @@
    "Blue": "cooker-steel-gs017-2"
   },
   "added": "2026-12-07",
-  "sub": "Gas cookers"
+  "sub": "Gas cookers",
+  "imgs": [
+   "cooker-steel-gs017-g1"
+  ]
  },
  {
   "id": "hotplate-electric-single",
@@ -24592,7 +24602,10 @@
   "detail": "Big Samsung 32L microwave with grill, black glass front, 10 year warranty on the ceramic enamel cavity",
   "added": "2026-12-07",
   "of": "microwave-samsung",
-  "sub": "Microwaves with grill"
+  "sub": "Microwaves with grill",
+  "imgs": [
+   "microwave-samsung-32g-g1"
+  ]
  },
  {
   "id": "tv-stand-trolley-mobile-1500",
