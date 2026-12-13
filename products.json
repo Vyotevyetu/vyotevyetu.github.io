@@ -1,5 +1,110 @@
 [
  {
+  "id": "base-appliance-roller",
+  "cat": "home",
+  "sub": "Appliance accessories",
+  "name": "🛞 Adjustable appliance roller base, 4 wheels & 4 feet",
+  "price": 1790,
+  "unit": "1 pc",
+  "detail": "Movable stand for a washing machine, fridge, cooker or dishwasher. Stretches to fit appliances up to about 56 x 56cm and carries up to 138kg. 4 swivel wheels roll it out for cleaning behind, and 4 screw-down feet hold it still and level. Black corner pads on steel tubes. Any 2 roller bases KES 3,390",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "org-desktop-paw",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "🐾 White desktop organiser cabinet with drawer, paw cut-outs",
+  "price": 1890,
+  "unit": "1 pc",
+  "detail": "Desk or dressing-table organiser with a top shelf, an open compartment and a pull-out drawer, finished with paw-print cut-outs and side handles. About 26.5cm wide, 16cm deep and 26cm tall. For makeup, skincare, perfume, stationery and small items. White board, fits together by hand. Any 2 organisers KES 3,590",
+  "added": "2026-12-13",
+  "imgs": [
+   "org-desktop-paw-g1",
+   "org-desktop-paw-g2"
+  ]
+ },
+ {
+  "id": "shoe-cabinet-6layer-flip",
+  "cat": "storage",
+  "sub": "Shoe racks",
+  "name": "👟 6-layer dust-proof shoe cabinet with clear flip doors",
+  "price": 2790,
+  "unit": "1 pc",
+  "detail": "Steel-frame shoe tower with 6 tiers behind frosted see-through flip-up doors that keep out dust and moisture. Holds about 21 to 24 pairs of shoes. Flat top for a bag, speaker or keys, with a handle rail on each side. Silver frame, white doors",
+  "added": "2026-12-13",
+  "imgs": [
+   "shoe-cabinet-6layer-flip-g1"
+  ]
+ },
+ {
+  "id": "stool-fold-camping",
+  "cat": "furniture",
+  "sub": "Outdoor & camping",
+  "name": "🪑 Foldable camping stool with carry handle",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Strong PP plastic stool that folds flat and carries by its built-in handle. Open: seat about 29 x 20cm, base 31 x 27cm, 23.5cm high. Folded: about 31 x 33cm. Holds an adult's weight, with non-slip feet and rounded edges. For camping, fishing, the kitchen, laundry day or kids. 4 colours: grey, black, green, brown. Any 2 stools KES 4,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Brown"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-13",
+  "vi": {
+   "Green": "stool-fold-camping-green",
+   "Brown": "stool-fold-camping-brown"
+  },
+  "imgs": [
+   "stool-fold-camping-g1",
+   "stool-fold-camping-g2"
+  ]
+ },
+ {
+  "id": "dish-rack-2tier-x",
+  "cat": "kitchen",
+  "sub": "Dish racks & kitchen racks",
+  "name": "🍽️ 2-layer X dish rack with spoon cup & drip tray",
+  "price": 1890,
+  "unit": "1 pc",
+  "detail": "Compact 2-tier plastic dish rack with stainless steel rods: plates on top, bowls and glasses below. Spoon and chopstick cup on the side, hooks on both sides for spatulas and whisks, and a removable water tray. 3 colours: A Blue, B Beige, C Black. Any 2 dish racks KES 3,590",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Blue"
+     ],
+     [
+      "B Beige"
+     ],
+     [
+      "C Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-13",
+  "vi": {
+   "A Blue": "dish-rack-2tier-x-a-blue",
+   "B Beige": "dish-rack-2tier-x-b-beige",
+   "C Black": "dish-rack-2tier-x-c-black"
+  }
+ },
+ {
   "id": "hp-florenza",
   "cat": "hotpots",
   "sub": "Marble & designer hotpots",
