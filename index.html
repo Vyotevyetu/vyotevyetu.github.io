@@ -466,7 +466,7 @@ body{padding-bottom:70px}
 .vstage:not(.zoom){height:58vh;height:58dvh;min-height:300px}
 .vstage:not(.zoom) img{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain}
 </style>
-</head>
+<script>try{history.scrollRestoration="manual"}catch(e){};window.addEventListener("load",function(){if(!/[#&]p=/.test(location.hash))window.scrollTo(0,0)});window.addEventListener("pageshow",function(e){if(e.persisted&&!/[#&]p=/.test(location.hash))window.scrollTo(0,0)});</script></head>
 <body>
 <header class="top" id="top"><div class="wrap">
   <a class="logo" href="#" aria-label="Vyetu Vyote home"><span class="mark"><svg viewBox="84 96 344 346" aria-hidden="true"><path d="M214 152a42 42 0 0 1 84 0" fill="none" stroke="#0b5d43" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/><rect x="96" y="152" width="320" height="278" rx="88" fill="#0b5d43"/><rect x="118" y="174" width="276" height="234" rx="68" fill="none" stroke="#fff7ea" stroke-width="9"/><path d="M166 232 L226 356 L286 232" fill="none" stroke="#fff7ea" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/><path d="M226 232 L286 356 L346 232" fill="none" stroke="#0b5d43" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/><path d="M226 232 L286 356 L346 232" fill="none" stroke="#f5a524" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Vyetu <span>Vyote</span></b></a>
@@ -805,12 +805,12 @@ function renderGrid(scroll) {
       </div>
     </article>`).join("")
     : `<div class="empty"><b>Nothing found</b>Try another word, like “mug”, “cooker” or “set”.<br><button type="button" id="reset">Show all products</button></div>`;
-  if (scroll) { const t = document.querySelector(".tools"); window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 62 + 1, behavior: "smooth" }); }
+  if (scroll) { requestAnimationFrame(() => requestAnimationFrame(() => { const t = $("catwrap"), h = document.getElementById("top"); const y = Math.max(0, t.getBoundingClientRect().top + scrollY - (h ? h.offsetHeight : 62) - 50); if (Math.abs(y - scrollY) > 40) window.scrollTo({ top: y, behavior: Math.abs(y - scrollY) > 3000 ? "auto" : "smooth" }); })); }
 }
 $("grid").addEventListener("click", e => { if (e.target.id === "reset") { query = ""; bud = ""; $("q").value = ""; $("searchbox").classList.remove("has"); cat = "all"; renderCats(); renderGrid(); } });
-let qt; $("q").addEventListener("input", e => { clearTimeout(qt); $("searchbox").classList.toggle("has", !!e.target.value); qt = setTimeout(() => { query = e.target.value; const t = document.querySelector(".tools"); renderGrid(t.getBoundingClientRect().top > 70 || t.getBoundingClientRect().top < 0); }, 220); });
+let qt; $("q").addEventListener("input", e => { clearTimeout(qt); $("searchbox").classList.toggle("has", !!e.target.value); qt = setTimeout(() => { query = e.target.value; renderGrid(true); }, 220); });
 $("q").addEventListener("keydown", e => { if (e.key === "Enter") { e.target.blur(); renderGrid(true); } });
-$("qclr").addEventListener("click", () => { $("q").value = ""; query = ""; $("searchbox").classList.remove("has"); renderGrid(); $("q").focus(); });
+$("qclr").addEventListener("click", () => { $("q").value = ""; query = ""; $("searchbox").classList.remove("has"); renderGrid(false); requestAnimationFrame(() => window.scrollTo(0, 0)); $("q").focus(); });
 $("sort").addEventListener("change", e => { sort = e.target.value; renderGrid(); });
 addEventListener("scroll", () => $("top").classList.toggle("scrolled", scrollY > 8), { passive: true });
 
