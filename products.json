@@ -1,5 +1,198 @@
 [
  {
+  "id": "shelf-sweet-home-hooks",
+  "cat": "home",
+  "sub": "Wallpaper & wall décor",
+  "name": "🏠 Sweet Home wall shelf with key & coat hooks",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Decorative wall shelf with cut-out \"Sweet Home\" letters and metal double hooks underneath. Hang keys, bags, scarves, caps and dog leads on the hooks and keep phones, small plants or ornaments on the shelf. Good by the door or in the hallway. Screws to the wall. A White, B Brown. Any 2 for KES 2,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A White"
+     ],
+     [
+      "B Brown"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A White": "shelf-sweet-home-hooks-a-white",
+   "B Brown": "shelf-sweet-home-hooks-b-brown"
+  },
+  "imgs": [
+   "shelf-sweet-home-hooks-g1",
+   "shelf-sweet-home-hooks-g2",
+   "shelf-sweet-home-hooks-g3",
+   "shelf-sweet-home-hooks-g4"
+  ]
+ },
+ {
+  "id": "moka-pot-9cup-450",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "☕ Moka coffee pot, 9 cups (450ml)",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Classic stovetop moka pot for strong espresso-style coffee at home. Makes 9 small cups (about 450ml) per brew. Silver aluminium body with a heat-safe black handle. Fill the bottom with water, the funnel with ground coffee, screw it shut and heat. Works on gas, coil and induction cookers. Any 2 for KES 4,690",
+  "added": "2026-12-14",
+  "imgs": [
+   "moka-pot-9cup-450-g1",
+   "moka-pot-9cup-450-g2"
+  ]
+ },
+ {
+  "id": "cover-washing-machine-front-xl",
+  "cat": "home",
+  "sub": "Cleaning supplies",
+  "name": "🧺 Front load washing machine cover, large (up to 18kg)",
+  "price": 1790,
+  "unit": "1 pc",
+  "detail": "Large waterproof, sun-proof cover for front-load washing machines up to 18kg. About 87 x 67 x 60cm. No zip: the front flap rolls up so you can open the door and use the controls without taking the cover off. Keeps dust, water and sun off the machine, inside or outside. A Silver, B Black. For smaller machines up to 12kg see our zip-front cover. Any 2 for KES 3,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Silver"
+     ],
+     [
+      "B Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Silver": "cover-washing-machine-front-xl-a-silver",
+   "B Black": "cover-washing-machine-front-xl-b-black"
+  },
+  "imgs": [
+   "cover-washing-machine-front-xl-g1",
+   "cover-washing-machine-front-xl-g2"
+  ]
+ },
+ {
+  "id": "mat-kitchen-rubber-2pc-c",
+  "cat": "mats",
+  "sub": "Door, floor & kitchen mats",
+  "name": "🧡 Printed kitchen mat set, 2pc, collection 3",
+  "price": 1490,
+  "unit": "1 set (2 pcs)",
+  "detail": "Set of 2 anti-slip kitchen floor mats: a 40 x 120cm runner for the sink and cooker plus a 40 x 60cm mat. Rubber non-slip underside, wipe clean, does not curl. 12 designs: A Utensils, beige, B KITCHEN gold frame, black, C Kitchen is the Heart of the Home, script, D Coffee mugs, black & beige, E Gold cutlery, black, F Heart of the Home, pots & ladles, G Feathers, navy & gold, H Coffee beans, wood, I Gold frame, black, J Vintage spoons, brown, K Copper plate, rust, L Coffee cup set, beige. Any 2 kitchen mat sets KES 2,590 (mix with all printed sets)",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Utensils, beige"
+     ],
+     [
+      "B KITCHEN gold frame, black"
+     ],
+     [
+      "C Kitchen is the Heart of the Home, script"
+     ],
+     [
+      "D Coffee mugs, black & beige"
+     ],
+     [
+      "E Gold cutlery, black"
+     ],
+     [
+      "F Heart of the Home, pots & ladles"
+     ],
+     [
+      "G Feathers, navy & gold"
+     ],
+     [
+      "H Coffee beans, wood"
+     ],
+     [
+      "I Gold frame, black"
+     ],
+     [
+      "J Vintage spoons, brown"
+     ],
+     [
+      "K Copper plate, rust"
+     ],
+     [
+      "L Coffee cup set, beige"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Utensils, beige": "mat-kitchen-rubber-2pc-c-a-utensils-beige",
+   "B KITCHEN gold frame, black": "mat-kitchen-rubber-2pc-c-b-kitchen-gold-frame-black",
+   "C Kitchen is the Heart of the Home, script": "mat-kitchen-rubber-2pc-c-c-kitchen-is-the-heart-of-the-home-script",
+   "D Coffee mugs, black & beige": "mat-kitchen-rubber-2pc-c-d-coffee-mugs-black-beige",
+   "E Gold cutlery, black": "mat-kitchen-rubber-2pc-c-e-gold-cutlery-black",
+   "F Heart of the Home, pots & ladles": "mat-kitchen-rubber-2pc-c-f-heart-of-the-home-pots-ladles",
+   "G Feathers, navy & gold": "mat-kitchen-rubber-2pc-c-g-feathers-navy-gold",
+   "H Coffee beans, wood": "mat-kitchen-rubber-2pc-c-h-coffee-beans-wood",
+   "I Gold frame, black": "mat-kitchen-rubber-2pc-c-i-gold-frame-black",
+   "J Vintage spoons, brown": "mat-kitchen-rubber-2pc-c-j-vintage-spoons-brown",
+   "K Copper plate, rust": "mat-kitchen-rubber-2pc-c-k-copper-plate-rust",
+   "L Coffee cup set, beige": "mat-kitchen-rubber-2pc-c-l-coffee-cup-set-beige"
+  },
+  "imgs": [
+   "mat-kitchen-rubber-2pc-c-g1",
+   "mat-kitchen-rubber-2pc-c-g2",
+   "mat-kitchen-rubber-2pc-c-g3"
+  ]
+ },
+ {
+  "id": "cup-coffee-400-2in1",
+  "cat": "flasks",
+  "sub": "Tumblers & travel cups",
+  "name": "☕ 400ml coffee thermo cup, 2-in-1 sip or straw lid",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Double-wall stainless steel coffee cup that keeps tea or coffee hot for 6 to 8 hours. 2-in-1 lid: sip straight from the cup, or flip up the spout and use the straw for cold drinks. Leak-proof lock, fits car cup holders. Holds 400ml, about 17.5cm tall. Straw included. A Black, B White, C Blue, D Red, E Green. Any 2 for KES 2,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Black"
+     ],
+     [
+      "B White"
+     ],
+     [
+      "C Blue"
+     ],
+     [
+      "D Red"
+     ],
+     [
+      "E Green"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Black": "cup-coffee-400-2in1-a-black",
+   "B White": "cup-coffee-400-2in1-b-white",
+   "C Blue": "cup-coffee-400-2in1-c-blue",
+   "D Red": "cup-coffee-400-2in1-d-red",
+   "E Green": "cup-coffee-400-2in1-e-green"
+  },
+  "imgs": [
+   "cup-coffee-400-2in1-g1",
+   "cup-coffee-400-2in1-g2"
+  ]
+ },
+ {
   "id": "tumbler-flipstraw-900",
   "cat": "flasks",
   "sub": "Tumblers & travel cups",
