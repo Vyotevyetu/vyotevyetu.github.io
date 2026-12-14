@@ -1,5 +1,100 @@
 [
  {
+  "id": "table-nesting-metal-2",
+  "cat": "furniture",
+  "sub": "Coffee tables",
+  "name": "🖤 Black metal nesting side tables, set of 2",
+  "price": 4990,
+  "unit": "1 set (2 tables)",
+  "detail": "Pair of square black metal side tables with an open cube frame. The small one (34 x 34 x 37cm) slides under the big one (38 x 38 x 41cm) to save space, or pull them apart as two side tables by the sofa or bed, or as plant and lamp stands. Sturdy steel frame, flat black top, boxed. Any 2 sets KES 9,490",
+  "added": "2026-12-14",
+  "imgs": [
+   "table-nesting-metal-2-g1",
+   "table-nesting-metal-2-g2",
+   "table-nesting-metal-2-g3"
+  ]
+ },
+ {
+  "id": "table-side-c-metal",
+  "cat": "furniture",
+  "sub": "Coffee tables",
+  "name": "🖤 C-shaped metal side table, slides under the sofa",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Black metal C-shaped side table whose base slides under the sofa or bed, so the top sits right over your lap for tea, a laptop, a book or the remote. Also works as a bedside or desk-side table. About 35 x 34.5cm top, 58cm tall. Black. Any 2 for KES 7,590",
+  "added": "2026-12-14",
+  "imgs": [
+   "table-side-c-metal-g1"
+  ]
+ },
+ {
+  "id": "cap-hair-bow-stripe",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🎀 Striped bow hair drying cap, coral fleece",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Soft coral fleece hair cap with a bow front and elastic band. Pull it over wet hair after washing and it soaks up the water so hair dries faster without rubbing. Light, stays on while you move around. About 28 x 33cm. A Blue, B Grey, C Green stripes. Any 3 for KES 1,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Blue"
+     ],
+     [
+      "B Grey"
+     ],
+     [
+      "C Green"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Blue": "cap-hair-bow-stripe-a-blue",
+   "B Grey": "cap-hair-bow-stripe-b-grey",
+   "C Green": "cap-hair-bow-stripe-c-green"
+  },
+  "imgs": [
+   "cap-hair-bow-stripe-g1",
+   "cap-hair-bow-stripe-g2",
+   "cap-hair-bow-stripe-g3"
+  ]
+ },
+ {
+  "id": "cap-baby-shower-frog",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🐸 Baby shower cap with ear covers, adjustable",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Soft waterproof shampoo cap for babies and toddlers. The wide brim keeps water and soap out of the eyes and face, and two round flaps cover the ears. Press-stud band adjusts as your child grows. Cute frog face design. A Green, B Pink, C Yellow. Any 2 for KES 890",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Green"
+     ],
+     [
+      "B Pink"
+     ],
+     [
+      "C Yellow"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Green": "cap-baby-shower-frog-a-green",
+   "B Pink": "cap-baby-shower-frog-b-pink",
+   "C Yellow": "cap-baby-shower-frog-c-yellow"
+  }
+ },
+ {
   "id": "shelf-sweet-home-hooks",
   "cat": "home",
   "sub": "Wallpaper & wall décor",
