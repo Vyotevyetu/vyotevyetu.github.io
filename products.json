@@ -1,5 +1,173 @@
 [
  {
+  "id": "bags-vacuum-5-pump",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "🧳 Vacuum storage bags, 5pcs + free hand pump",
+  "price": 2490,
+  "unit": "1 pack (5 bags + pump)",
+  "detail": "Space-saving vacuum bags that shrink duvets, blankets, jackets and clothes to a fraction of their size. Fill, seal the zip, then pump the air out through the valve with the hand pump included. Pack of 5: two 50 x 70cm, two 60 x 80cm and one 80 x 100cm. How-to steps printed on the back. Great for wardrobes, under the bed and travel. Any 2 packs KES 4,790",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "toothpaste-acrylic-2cup",
+  "cat": "bathroom",
+  "sub": "Toothbrush & toothpaste holders",
+  "name": "🪥 Clear ribbed toothpaste dispenser & toothbrush holder with 2 cups",
+  "price": 1990,
+  "unit": "1 set",
+  "detail": "Stylish clear ribbed acrylic bathroom organiser: an automatic toothpaste squeezer, toothbrush slots with chrome holders, a storage compartment and 2 matching ribbed rinsing cups. Sticks to the wall, no drilling. Keeps the sink tidy and looks great in any bathroom. Any 2 for KES 3,790",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "sizzler-oval-2516",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🔥 Cast iron sizzling plate with wooden base, 25 x 16cm",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Oval ridged cast iron sizzling plate with a matching dark wood serving board. Heat the plate on the cooker and serve steak, nyama choma, chicken or fajitas hot and sizzling at the table. Plate 25 x 16cm, single-portion size. For homes, restaurants and hotels. For a bigger sizzler see our TC-132. Any 2 for KES 2,790",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "toothbrush-case-travel",
+  "cat": "bathroom",
+  "sub": "Toothbrush & toothpaste holders",
+  "name": "🪥 Travel toothbrush case with cup",
+  "price": 590,
+  "unit": "1 case",
+  "detail": "Ribbed plastic travel case that holds a toothbrush and small toothpaste. The cap doubles as a rinsing cup. Light, strong and keeps brushes clean in a bag for school, boarding, travel, gym and work. Teal, yellow, grey-blue or orange. Any 3 for KES 1,490",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Teal"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Grey-blue"
+     ],
+     [
+      "Orange"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "hooks-adhesive-5",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "🪝 Adhesive wall hooks, strip of 5",
+  "price": 390,
+  "unit": "1 strip (5 hooks)",
+  "detail": "Clear traceless stick-on strip with 5 metal hooks. Peel, stick and press on a smooth clean wall or tile, no drilling. For towels, keys, bags, utensils and caps in the kitchen, bathroom or entrance. Comes off without leaving marks. Any 3 strips KES 950",
+  "added": "2026-12-14",
+  "imgs": [
+   "hooks-adhesive-5-g1"
+  ]
+ },
+ {
+  "id": "glue-dots-balloon",
+  "cat": "decor",
+  "sub": "Table runners, banners & party",
+  "name": "🎈 Glue dots for balloons and decor",
+  "price": 290,
+  "unit": "1 roll",
+  "detail": "Roll of double-sided clear glue dots. Press one on, peel the backing and stick balloons together or onto walls, wood, glass and metal for birthday, wedding and baby shower decor. Also seals cards and envelopes and holds light craft items. No mess, no drying. Any 3 rolls KES 690",
+  "vids": [
+   "glue-dots-balloon-1"
+  ],
+  "added": "2026-12-14",
+  "imgs": [
+   "glue-dots-balloon-g1"
+  ]
+ },
+ {
+  "id": "bag-lunch-tote-insulated",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "👜 Insulated lunch tote bag with side pockets",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Roomy insulated lunch bag with a zip top, foil lining that keeps food warm or cold, two side pockets for a bottle or umbrella, and sturdy carry handles. Fits a lunch box and snacks. For work, school and outings. Grey, pink, blue or black. Any 2 for KES 1,850",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "Grey": "bag-lunch-tote-insulated-grey"
+  },
+  "imgs": [
+   "bag-lunch-tote-insulated-g1"
+  ]
+ },
+ {
+  "id": "sponge-cellulose-3",
+  "cat": "home",
+  "sub": "Cleaning supplies",
+  "name": "🧽 Cellulose sponge cloths, 3pcs",
+  "price": 390,
+  "unit": "1 pack (3 pcs)",
+  "detail": "Super absorbent reusable cleaning cloths made of natural wood pulp and cotton. Wipe kitchen counters, cookers, glass tops, appliances, marble, steel and ceramic without streaks. Rinse, wring and reuse. Pack of 3: blue, pink and yellow. Any 3 packs KES 990",
+  "added": "2026-12-14",
+  "imgs": [
+   "sponge-cellulose-3-g1",
+   "sponge-cellulose-3-g2"
+  ]
+ },
+ {
+  "id": "snackset-tutu-bottle",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🎒 Kids lunch box & water bottle set, cartoon print",
+  "price": 990,
+  "unit": "1 set (box + bottle)",
+  "detail": "Cute kids school set: a lunch box with a compartment inside, 4 snap locks, fork and spoon, plus a matching flip-top water bottle with carry loop. Colourful cartoon kids print. A Purple, B Blue, C Pink. Any 2 sets KES 1,850",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Purple"
+     ],
+     [
+      "B Blue"
+     ],
+     [
+      "C Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Purple": "snackset-tutu-bottle-a-purple",
+   "B Blue": "snackset-tutu-bottle-b-blue",
+   "C Pink": "snackset-tutu-bottle-c-pink"
+  }
+ },
+ {
   "id": "lunchbox-electric-1500",
   "cat": "storage",
   "sub": "Lunch boxes",
