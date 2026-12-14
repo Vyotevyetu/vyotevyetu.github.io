@@ -1,5 +1,174 @@
 [
  {
+  "id": "mug-stir-glass",
+  "cat": "mugs",
+  "sub": "Printed & coloured mugs",
+  "name": "🌀 Rechargeable self-stirring glass mug, 400ml",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Glass mug with a stirring lid: press the button and the whisk inside mixes your coffee, tea, milo, milk or protein shake in seconds. USB rechargeable, with a Type-C charging cable included, so no batteries needed. Clear glass with 100 to 400ml markings. The lid and whisk come off for washing; wipe the lid, don't soak it. Holds 400ml, about 10cm tall and 14.5cm wide with the handle. Brown or white. Any 2 mugs KES 2,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Brown"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "mug-stir-glass-1"
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "Brown": "mug-stir-glass-brown",
+   "White": "mug-stir-glass-white"
+  },
+  "imgs": [
+   "mug-stir-glass-g1",
+   "mug-stir-glass-g2",
+   "mug-stir-glass-g3",
+   "mug-stir-glass-g4",
+   "mug-stir-glass-g5",
+   "mug-stir-glass-g6",
+   "mug-stir-glass-g7",
+   "mug-stir-glass-g8",
+   "mug-stir-glass-g9",
+   "mug-stir-glass-g10"
+  ]
+ },
+ {
+  "id": "scale-platform-hastra",
+  "cat": "business",
+  "sub": "Shop scales",
+  "name": "⚖️ High Astra digital platform scale with guard rail, 100kg to 600kg",
+  "price": 4990,
+  "unit": "1 pc",
+  "detail": "Heavy-duty floor scale with a steel checker-plate platform, a guard rail and a raised display. Shows weight, unit price and total price on three green screens, with 7 price memory keys plus tare, zero and add. Mains plug included. Pick your capacity: 100kg, 150kg, 200kg, 300kg, 500kg or 600kg; the 300kg model (HA-S300) reads in 100g steps. For cereals and produce stores, hardware shops, poultry, feeds and warehouses. Delivery charged by distance",
+  "opts": [
+   {
+    "n": "Capacity",
+    "v": [
+     [
+      "100kg",
+      4990
+     ],
+     [
+      "150kg",
+      5290
+     ],
+     [
+      "200kg",
+      5790
+     ],
+     [
+      "300kg",
+      6490
+     ],
+     [
+      "500kg",
+      8790
+     ],
+     [
+      "600kg",
+      14490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "iron-board-metal",
+  "cat": "irons",
+  "sub": "Ironing boards",
+  "name": "👔 Metal ironing board with iron rest, 6 prints",
+  "price": 3290,
+  "unit": "1 pc",
+  "detail": "Foldable metal-frame ironing board with a padded printed cover and a plastic iron rest at the end. Lever height adjustment, and it folds flat to store behind a door. Prints: A Black, B Grey floral, C Plain grey, D Teal floral, E Blue check, F Purple stars. Any 2 boards KES 6,290. Delivery charged by distance",
+  "opts": [
+   {
+    "n": "Print",
+    "v": [
+     [
+      "A Black"
+     ],
+     [
+      "B Grey floral"
+     ],
+     [
+      "C Plain grey"
+     ],
+     [
+      "D Teal floral"
+     ],
+     [
+      "E Blue check"
+     ],
+     [
+      "F Purple stars"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Black": "iron-board-metal-a-black",
+   "B Grey floral": "iron-board-metal-b-grey-floral",
+   "C Plain grey": "iron-board-metal-c-plain-grey",
+   "D Teal floral": "iron-board-metal-d-teal-floral",
+   "E Blue check": "iron-board-metal-e-blue-check",
+   "F Purple stars": "iron-board-metal-f-purple-stars"
+  },
+  "imgs": [
+   "iron-board-metal-g1"
+  ]
+ },
+ {
+  "id": "car-jump-starter-kit",
+  "cat": "umbrellas",
+  "sub": "Car accessories",
+  "name": "🚗 Car jump starter kit with air compressor, power bank & torch",
+  "price": 5490,
+  "unit": "1 kit",
+  "detail": "Emergency car kit in a hard carry case. A portable jump starter with red and black clamps starts a car with a flat battery, no second car needed. A separate 12V air compressor with a pressure gauge pumps up tyres from the car socket. The jump starter doubles as a power bank with USB ports for phones, and has a built-in LED torch. Comes with a wall charger, car charger cable and manual. Ask us before ordering for big diesel engines",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "seat-posture-support",
+  "cat": "fitness",
+  "sub": "Massagers & body supports",
+  "name": "🪑 Ergonomic posture seat with back support",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Curved one-piece seat that sits on an office chair, sofa, stool, bed or the floor and holds your lower back and hips upright while you sit. Soft black seat pad, light enough to carry between home and office. Place it about 5 inches (13cm) from the chair's backrest, hold it with both hands and sit down as usual. Grey or blue. Any 2 for KES 4,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "Grey": "seat-posture-support-grey"
+  },
+  "imgs": [
+   "seat-posture-support-g1",
+   "seat-posture-support-g2"
+  ]
+ },
+ {
   "id": "bags-garbage-120x140",
   "cat": "home",
   "sub": "Dustbins",
