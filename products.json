@@ -1,5 +1,121 @@
 [
  {
+  "id": "tumbler-flipstraw-900",
+  "cat": "flasks",
+  "sub": "Tumblers & travel cups",
+  "name": "🥤 900ml flip-straw tumbler with 3-way lid and handle",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Double-wall stainless steel tumbler that keeps drinks cold or hot for hours. The 3-way lid lets you drink straight from the cup, sip through the flip-up straw, or close it for the bag. Carry handle folds down, straw included, stainless steel inside. Holds 900ml. A Green, B Pink, C Black, D Blue, E White. Any 2 for KES 2,690",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Green"
+     ],
+     [
+      "B Pink"
+     ],
+     [
+      "C Black"
+     ],
+     [
+      "D Blue"
+     ],
+     [
+      "E White"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Green": "tumbler-flipstraw-900-a-green",
+   "B Pink": "tumbler-flipstraw-900-b-pink",
+   "C Black": "tumbler-flipstraw-900-c-black",
+   "D Blue": "tumbler-flipstraw-900-d-blue",
+   "E White": "tumbler-flipstraw-900-e-white"
+  },
+  "imgs": [
+   "tumbler-flipstraw-900-g1"
+  ]
+ },
+ {
+  "id": "massage-gun-jy760",
+  "cat": "fitness",
+  "sub": "Massagers & body supports",
+  "name": "💆 Mini massage gun, 6 speeds, 4 heads (JY-760)",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Compact rechargeable massage gun for tired, stiff muscles in the neck, shoulders, back and legs after work or the gym. 6 speeds and 4 heads that click on and off: ball, fork, flat and bullet. 1500mAh battery with USB-C charging, 20W motor, weighs only 395g so it fits in a handbag. Comes boxed with charging cable. Any 2 for KES 3,790",
+  "added": "2026-12-14",
+  "imgs": [
+   "massage-gun-jy760-g1",
+   "massage-gun-jy760-g2",
+   "massage-gun-jy760-g3",
+   "massage-gun-jy760-g4"
+  ]
+ },
+ {
+  "id": "brush-cleaner-makeup",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💄 Electric makeup brush cleaner",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Hands-free makeup brush cleaner: add water and a little cleanser, push your brushes through the silicone lid and press the button. It spins them clean in seconds, several brushes at a time, with an extra cleaning mode and a silicone scrub pad for stubborn brushes. Brushes not included. Any 2 for KES 2,390",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "face-massager-neck",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "✨ Electric face & neck massager (MGE-009-1)",
+  "price": 1390,
+  "unit": "1 pc",
+  "detail": "Rechargeable face and neck massager with a curved gold-tone head that follows your jaw and neck. Gentle sonic vibration for a relaxing massage while you apply your cream or serum. USB charging cable included, gift box. Black or white. Any 2 for KES 2,590",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "face-massager-neck-1"
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "Black": "face-massager-neck-black",
+   "White": "face-massager-neck-white"
+  },
+  "imgs": [
+   "face-massager-neck-g1",
+   "face-massager-neck-g2",
+   "face-massager-neck-g3"
+  ]
+ },
+ {
+  "id": "tape-butyl-10x5",
+  "cat": "home",
+  "sub": "Garden & outdoor",
+  "name": "🧰 Waterproof butyl repair tape, 10cm x 5m",
+  "price": 990,
+  "unit": "1 roll",
+  "detail": "Thick aluminium-faced butyl rubber tape that seals leaks on contact. For leaking roofs and iron sheets, gutters, pipes, water tanks, buckets, window frames and wall cracks. Peel the backing and press it down on a clean, dry surface. Works in heat and cold. 10cm wide, 5m long. Any 2 rolls KES 1,790",
+  "added": "2026-12-14",
+  "imgs": [
+   "tape-butyl-10x5-g1"
+  ]
+ },
+ {
   "id": "knife-changfeng-k705",
   "cat": "cutlery",
   "sub": "Kitchen & butcher knives",
