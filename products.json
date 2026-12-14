@@ -1,5 +1,210 @@
 [
  {
+  "id": "mirror-gold-60x80",
+  "cat": "bathroom",
+  "sub": "Mirrors",
+  "name": "🪞 Unbreakable wall mirror with gold frame, 60 x 80cm",
+  "price": 3490,
+  "unit": "1 pc",
+  "detail": "Rounded-corner rectangle mirror in a slim gold metal frame. Unbreakable, so it's safe in a bathroom, children's room or hallway, and light enough to hang easily. Hang it upright or sideways. 60 x 80cm",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "shoe-hanging-12",
+  "cat": "home",
+  "sub": "Wardrobe organisers",
+  "name": "👟 12-pocket hanging shoe organiser, black",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Double-sided hanging organiser with 12 pockets that holds 6 pairs of shoes on a hook that turns all the way round. Hangs from the wardrobe rail or behind a door and frees up floor space. Also holds slippers, socks, scarves and small items. Black (the other colours in the photo are for display). Any 3 for KES 990",
+  "added": "2026-12-14",
+  "imgs": [
+   "shoe-hanging-12-g1"
+  ]
+ },
+ {
+  "id": "patch-adhesive-black",
+  "cat": "clothing",
+  "sub": "Hats & accessories",
+  "name": "🧵 Self-adhesive black embroidered clothes patch",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Embroidered black patch with a sticky back: peel off the paper and press it on to cover a hole, burn or stain on a down jacket, trousers, bag or cap. It can also be sewn on for extra hold. Designs: A Triangle, B Rose, C Oval \"ok\", D \"BLACK\" label. Any 4 patches KES 790",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Triangle"
+     ],
+     [
+      "B Rose"
+     ],
+     [
+      "C Oval \"ok\""
+     ],
+     [
+      "D \"BLACK\" label"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Triangle": "patch-adhesive-black-a-triangle",
+   "B Rose": "patch-adhesive-black-b-rose",
+   "C Oval \"ok\"": "patch-adhesive-black-c-oval-ok",
+   "D \"BLACK\" label": "patch-adhesive-black-d-black-label"
+  },
+  "imgs": [
+   "patch-adhesive-black-g1",
+   "patch-adhesive-black-g2"
+  ]
+ },
+ {
+  "id": "leg-warmers-cable",
+  "cat": "clothing",
+  "sub": "Hats & accessories",
+  "name": "🧦 Thick cable-knit leg warmers with pom-poms, pair",
+  "price": 1290,
+  "unit": "1 pair",
+  "detail": "Long, thick cable-knit leg warmers that run from the ankle to above the knee, with a drawstring tie and pom-poms at the top. Footless, so they go with any shoes. Stretchy one size. A Black, B Beige, C Cream, D Charcoal, E Grey. Any 2 pairs KES 2,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Black"
+     ],
+     [
+      "B Beige"
+     ],
+     [
+      "C Cream"
+     ],
+     [
+      "D Charcoal"
+     ],
+     [
+      "E Grey"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Black": "leg-warmers-cable-a-black",
+   "B Beige": "leg-warmers-cable-b-beige",
+   "C Cream": "leg-warmers-cable-c-cream",
+   "D Charcoal": "leg-warmers-cable-d-charcoal",
+   "E Grey": "leg-warmers-cable-e-grey"
+  }
+ },
+ {
+  "id": "gloves-touch-knit",
+  "cat": "clothing",
+  "sub": "Hats & accessories",
+  "name": "🧤 Touch-screen knitted winter gloves, pair",
+  "price": 1090,
+  "unit": "1 pair",
+  "detail": "Warm waffle-knit gloves with a fold-over ribbed cuff and touch-screen fingertips on the thumb and first finger, so you can use your phone without taking them off. Stretchy, fits men and women. For cold mornings, boda and bike rides, driving and travel. A White, B Mustard, C Black, D Grey. Any 2 pairs KES 1,990",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A White"
+     ],
+     [
+      "B Mustard"
+     ],
+     [
+      "C Black"
+     ],
+     [
+      "D Grey"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A White": "gloves-touch-knit-a-white",
+   "B Mustard": "gloves-touch-knit-b-mustard",
+   "C Black": "gloves-touch-knit-c-black",
+   "D Grey": "gloves-touch-knit-d-grey"
+  },
+  "imgs": [
+   "gloves-touch-knit-g1"
+  ]
+ },
+ {
+  "id": "knife-sticking-feng",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Feng & Feng wooden handle sticking knife, 6 to 9 inch (TM7149, TM8149)",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Strong, very sharp butcher and kitchen knife with a riveted wooden handle and a card blade guard. For meat, chicken, fish and vegetables. Sizes: 6 inch KES 390, 7 inch KES 450, 8 inch KES 490, 9 inch KES 550. Any 3 knives KES 1,190",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "6 inch",
+      390
+     ],
+     [
+      "7 inch",
+      450
+     ],
+     [
+      "8 inch",
+      490
+     ],
+     [
+      "9 inch",
+      550
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "imgs": [
+   "knife-sticking-feng-g1"
+  ]
+ },
+ {
+  "id": "cleaver-hammered-lion",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Hammered cleaver with lion head handle",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Sharp, heavy chopping cleaver (shoka) with a hammered blade that stops food sticking, a bronze-look lion head bolster and a striped wood-look handle. For chopping meat, bones, chicken and vegetables. A striking gift for anyone who cooks or does nyama choma",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "cleaver-butcher-heavy",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Extra heavy stainless butcher cleaver (shoka)",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Extra heavy stainless steel butcher cleaver with a wide blade and a riveted light wood handle. Cuts through meat, ribs and bones and chops vegetables. For butcheries, hotels and home kitchens",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "cleaver-gj-wood",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 G&J stainless cleaver with wooden handle",
+  "price": 1090,
+  "unit": "1 pc",
+  "detail": "G&J stainless steel kitchen cleaver (panga or shoka knife) with a very sharp blade, a hanging hole and a riveted wooden handle. For chopping meat, chicken and vegetables. Comes in its retail pack",
+  "added": "2026-12-14"
+ },
+ {
   "id": "mackintosh-fitted-4x6",
   "cat": "bedding",
   "sub": "Mattresses & protectors",
