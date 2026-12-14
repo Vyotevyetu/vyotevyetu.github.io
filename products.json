@@ -1,5 +1,249 @@
 [
  {
+  "id": "mackintosh-fitted-4x6",
+  "cat": "bedding",
+  "sub": "Mattresses & protectors",
+  "name": "🛏️ Waterproof fitted mackintosh sheet with elastic edge, 4x6",
+  "price": 1390,
+  "unit": "1 pc",
+  "detail": "Special mackintosh fitted sheet that keeps spills, sweat and bedwetting off your mattress, in a soft plain colour so it looks like a normal bedsheet. Elastic all round grips the mattress for a smooth, wrinkle-free top. Fits a 4 x 6 ft mattress. Cream, peach or brown. Pillowcases in the photos are not included. Any 2 for KES 2,690",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Cream"
+     ],
+     [
+      "Peach"
+     ],
+     [
+      "Brown"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "Peach": "mackintosh-fitted-4x6-peach"
+  },
+  "imgs": [
+   "mackintosh-fitted-4x6-g1",
+   "mackintosh-fitted-4x6-g2"
+  ]
+ },
+ {
+  "id": "mackintosh-topside",
+  "cat": "bedding",
+  "sub": "Mattresses & protectors",
+  "name": "🛏️ Mackintosh top-side mattress cover, waterproof, 3½x6 to 5x6",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Waterproof mackintosh cover that fits over the top of the mattress with elastic sides, keeping spills, sweat and bedwetting out of the foam. Wipe clean. Sizes: 3½x6 ft KES 1,290, 4x6 ft KES 1,390, 5x6 ft KES 1,990. Navy blue or black",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "3½x6 ft",
+      1290
+     ],
+     [
+      "4x6 ft",
+      1390
+     ],
+     [
+      "5x6 ft",
+      1990
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Navy blue"
+     ],
+     [
+      "B Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Navy blue": "mackintosh-topside-a-navy-blue",
+   "B Black": "mackintosh-topside-b-black"
+  },
+  "imgs": [
+   "mackintosh-topside-g1"
+  ]
+ },
+ {
+  "id": "stool-metal-cushion",
+  "cat": "furniture",
+  "sub": "Desks, chairs & dressing tables",
+  "name": "🪑 Chrome metal stool with padded fabric seat, stackable",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Round padded seat in printed fabric on slim chrome-plated steel legs, joined by a ring at the floor that keeps it steady. Stacks one inside another to save space. For the kitchen, dressing table, salon, shop counter or extra guests. Prints: A Brown & blue check, B Black pattern, C Red & gold, D Grey floral, E Houndstooth, F Blue & gold damask. Any 4 stools KES 9,390",
+  "opts": [
+   {
+    "n": "Print",
+    "v": [
+     [
+      "A Brown & blue check"
+     ],
+     [
+      "B Black pattern"
+     ],
+     [
+      "C Red & gold"
+     ],
+     [
+      "D Grey floral"
+     ],
+     [
+      "E Houndstooth"
+     ],
+     [
+      "F Blue & gold damask"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Brown & blue check": "stool-metal-cushion-a-brown-blue-check",
+   "B Black pattern": "stool-metal-cushion-b-black-pattern",
+   "C Red & gold": "stool-metal-cushion-c-red-gold",
+   "D Grey floral": "stool-metal-cushion-d-grey-floral",
+   "E Houndstooth": "stool-metal-cushion-e-houndstooth",
+   "F Blue & gold damask": "stool-metal-cushion-f-blue-gold-damask"
+  },
+  "imgs": [
+   "stool-metal-cushion-g1"
+  ]
+ },
+ {
+  "id": "bag-duvet-round",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "🧺 Round drawstring duvet & clothes storage bag, 85 x 45cm",
+  "price": 350,
+  "unit": "1 pc",
+  "detail": "Tall round storage bag with a drawstring top for duvets, blankets, pillows, clothes and soft toys. Waterproof PVC, wipes clean. 85cm tall and 45cm across, holds about 135L. Prints: A Cats, B Bottles, C Feathers, D Shapes, E Trees, F Leaves. Any 3 bags KES 890",
+  "opts": [
+   {
+    "n": "Print",
+    "v": [
+     [
+      "A Cats"
+     ],
+     [
+      "B Bottles"
+     ],
+     [
+      "C Feathers"
+     ],
+     [
+      "D Shapes"
+     ],
+     [
+      "E Trees"
+     ],
+     [
+      "F Leaves"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Cats": "bag-duvet-round-a-cats",
+   "B Bottles": "bag-duvet-round-b-bottles",
+   "C Feathers": "bag-duvet-round-c-feathers",
+   "D Shapes": "bag-duvet-round-d-shapes",
+   "E Trees": "bag-duvet-round-e-trees",
+   "F Leaves": "bag-duvet-round-f-leaves"
+  },
+  "imgs": [
+   "bag-duvet-round-g1",
+   "bag-duvet-round-g2",
+   "bag-duvet-round-g3"
+  ]
+ },
+ {
+  "id": "towel-hair-microfiber",
+  "cat": "bathroom",
+  "sub": "Bathroom accessories",
+  "name": "💆 Microfiber hair drying towel with button",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Soft, absorbent microfiber towel that wraps wet hair into a turban and fastens with a button, so hair dries faster without rubbing. Good after washing, braiding or a shower. Blue, brown, pink, purple or mint. Any 3 for KES 1,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Brown"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "Mint"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "Pink": "towel-hair-microfiber-pink"
+  },
+  "imgs": [
+   "towel-hair-microfiber-g1",
+   "towel-hair-microfiber-g2"
+  ]
+ },
+ {
+  "id": "bag-storage-cloud",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "🧺 Big quilt & clothes storage bag with window, 60 x 40 x 30cm",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Zip-top storage bag with a clear window so you can see what's inside, plus side handles. For duvets, blankets, sweaters and out-of-season clothes, under the bed or on top of the wardrobe. Keeps out dust and moisture. 60 x 40 x 30cm, holds about 72L. Cloud and heart print in beige or navy. Any 3 for KES 1,790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Beige"
+     ],
+     [
+      "Navy"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "Beige": "bag-storage-cloud-beige",
+   "Navy": "bag-storage-cloud-navy"
+  },
+  "imgs": [
+   "bag-storage-cloud-g1",
+   "bag-storage-cloud-g2"
+  ]
+ },
+ {
   "id": "mug-stir-glass",
   "cat": "mugs",
   "sub": "Printed & coloured mugs",
