@@ -1,5 +1,177 @@
 [
  {
+  "id": "knife-changfeng-k705",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🌈 Chang Feng colour handle kitchen knife, 5 or 6 inch (K705)",
+  "price": 250,
+  "unit": "1 pc",
+  "detail": "Sharp stainless steel kitchen knife with a hard, textured plastic handle in bright colours, in a card sheath. Handy for vegetables, fruit and meat. 5 or 6 inch. Pink, green or orange. Any 3 knives KES 590 (mix with other small knives)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "5 inch"
+     ],
+     [
+      "6 inch"
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Orange"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "knife-changfeng-fk7107",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Chang Feng curved wooden handle knife, 5 to 7 inch (FK7107)",
+  "price": 250,
+  "unit": "1 pc",
+  "detail": "Sharp stainless steel fruit and kitchen knife with a curved, riveted wooden handle, in a card sheath. For fruit, vegetables and meat. 5, 6 or 7 inch. Any 3 knives KES 590 (mix with other small knives)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "5 inch"
+     ],
+     [
+      "6 inch"
+     ],
+     [
+      "7 inch"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "knife-changtu-mg019",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Changtu wooden handle chef knife (MG019)",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Heavy-duty, very sharp stainless steel chef knife with a riveted wooden handle, in a sheath. For meat, chicken, fish and vegetables. Any 2 big knives KES 690 (mix with other big knives)",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "knife-jianlin-jl1005",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Jian Lin wooden handle knife, 5 to 7 inch (JL1005)",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Sharp stainless steel kitchen knife with a broad blade and a riveted wooden handle, in a card sheath. For meat, fruit and vegetables. Sizes: 5 inch KES 290, 6 inch KES 350, 7 inch KES 390. Any 2 big knives KES 690 (mix with other big knives)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "5 inch",
+      290
+     ],
+     [
+      "6 inch",
+      350
+     ],
+     [
+      "7 inch",
+      390
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "imgs": [
+   "knife-jianlin-jl1005-g1"
+  ]
+ },
+ {
+  "id": "knife-oubaili-rd9083",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Oubaili white handle panga knife, 8 to 10 inch (RD-9083)",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Heavy-duty butcher and panga knife with a wide stainless steel blade and a white plastic grip that's easy to clean. For meat, bones, fish and big vegetables. Sizes: 8 inch KES 290, 9 inch KES 350, 10 inch KES 390. Any 2 big knives KES 690 (mix with other big knives)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "8 inch",
+      290
+     ],
+     [
+      "9 inch",
+      350
+     ],
+     [
+      "10 inch",
+      390
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "knife-panga-hk10k",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 10 inch wooden handle panga knife (HK-10K)",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Long 10 inch stainless steel panga knife with a curved blade and a riveted wooden handle. For meat, nyama choma, sugarcane and big vegetables. Any 2 big knives KES 690 (mix with other big knives)",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "sharpener-steel-rod",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Knife sharpening steel, 10 or 12 inch",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Butcher's sharpening steel (kitchen file) with a black grip, finger guard and hanging ring. A few strokes before cooking keep your knives sharp. Sizes: 10 inch KES 490, 12 inch KES 550",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "10 inch",
+      490
+     ],
+     [
+      "12 inch",
+      550
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "imgs": [
+   "sharpener-steel-rod-g1"
+  ]
+ },
+ {
   "id": "mirror-gold-60x80",
   "cat": "bathroom",
   "sub": "Mirrors",
