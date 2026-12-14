@@ -1,5 +1,124 @@
 [
  {
+  "id": "ws-acrylic-18-3",
+  "cat": "glass",
+  "sub": "Water sets",
+  "name": "💧 Clear acrylic water set: 1.8L jug + 3 tumblers",
+  "price": 990,
+  "unit": "1 set (4 pcs)",
+  "detail": "Stylish unbreakable acrylic water set: a 1.8L jug with gold-tone handle and press-button lid, plus 3 matching 220ml tumblers with gold rims. Light, shatterproof and safe around kids, for juice, water and parties. 3 designs: A Ribbed, B Diamond cut, C Dimpled. Lid colours: blue-grey, pink or beige. Any 2 sets KES 1,850",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Ribbed"
+     ],
+     [
+      "B Diamond cut"
+     ],
+     [
+      "C Dimpled"
+     ]
+    ]
+   },
+   {
+    "n": "Lid",
+    "v": [
+     [
+      "Blue-grey"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Beige"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-15",
+  "vi": {
+   "A Ribbed": "ws-acrylic-18-3-a-ribbed",
+   "B Diamond cut": "ws-acrylic-18-3-b-diamond-cut",
+   "C Dimpled": "ws-acrylic-18-3-c-dimpled"
+  },
+  "imgs": [
+   "ws-acrylic-18-3-g1",
+   "ws-acrylic-18-3-g2",
+   "ws-acrylic-18-3-g3",
+   "ws-acrylic-18-3-g4",
+   "ws-acrylic-18-3-g5"
+  ]
+ },
+ {
+  "id": "organizer-travel-7",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "🧳 Travel suitcase organizer bags, 7pcs set",
+  "price": 1290,
+  "unit": "1 set (7 pcs)",
+  "detail": "Waterproof 7-piece packing set that keeps your suitcase neat: 3 mesh-top clothes cubes (large 40x30x12cm, medium 32x25x11cm, small 20x22.5x12cm), an underwear bag (28x20x11cm), a shoe bag (21x10x34cm), a drawstring laundry bag (36x27cm) and a flat zip pouch (27x16cm). Folds flat when not in use. Grey or black. Any 2 sets KES 2,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "organizer-travel-2",
+   "organizer-travel-1"
+  ],
+  "added": "2026-12-15",
+  "vi": {
+   "Grey": "organizer-travel-7-grey"
+  },
+  "imgs": [
+   "organizer-travel-7-g1",
+   "organizer-travel-7-g2",
+   "organizer-travel-7-g3"
+  ]
+ },
+ {
+  "id": "tray-sink-corner",
+  "cat": "kitchen",
+  "sub": "Dish soap pumps & caddies",
+  "name": "🧽 Sink corner tray for soap and sponge",
+  "price": 350,
+  "unit": "1 pc",
+  "detail": "Triangle tray that sits in the corner of the sink with a suction cup, holding dish soap, sponges and steel wool. Drain ridges and a hole let water run straight into the sink so the counter stays dry. 27 x 19 x 5.5cm. Blue, pink or green. Any 3 for KES 890",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "tray-sink-corner-1"
+  ],
+  "added": "2026-12-15",
+  "imgs": [
+   "tray-sink-corner-g1"
+  ]
+ },
+ {
   "id": "sizzler-oval-2516",
   "cat": "cookware",
   "sub": "Chapati pans, frying pans & sizzlers",
