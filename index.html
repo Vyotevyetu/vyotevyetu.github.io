@@ -1604,6 +1604,24 @@ fromHash(); addEventListener("hashchange", fromHash);
 .quads{grid-template-columns:repeat(3,1fr);gap:16px}
 .qd h3{font-size:1rem}
 }
+
+/* wide banner: big card + 2x2 changing cards */
+.vhero{container-type:inline-size}
+.v5s .strip{display:none}
+.v5s .mc{position:relative;border-radius:14px;background:#fff;box-shadow:0 8px 18px rgba(0,0,0,.22);overflow:hidden;aspect-ratio:1}
+.v5s .mc img{position:absolute;inset:5px 5px 22px;width:calc(100% - 10px);height:calc(100% - 27px);object-fit:contain;opacity:0;transform:scale(1.06);transition:opacity .7s ease,transform 3.2s ease}
+.v5s .mc img.on{opacity:1;transform:scale(1)}
+.v5s .mc b{position:absolute;left:5px;bottom:5px;z-index:2;background:#14231c;color:#fff;font:800 clamp(.6rem,1.1cqi,.8rem) var(--body);padding:3px 7px;border-radius:999px}
+@container (min-width:600px){
+.v5s{padding:3cqi 3.5cqi 5cqi 4cqi}
+.v5s .strip{display:grid;grid-template-columns:repeat(2,15cqi);gap:1.5cqi;position:relative;z-index:1;align-self:center;margin-right:1.8cqi}
+.v5s .pic{flex:0 0 32cqi;width:32cqi;max-width:none}
+.v5s small{font-size:clamp(.6rem,1.1cqi,.82rem)}
+.v5s h3{font-size:clamp(1.3rem,3.6cqi,2.4rem);margin:1cqi 0 .8cqi}
+.v5s .pn{font-size:clamp(.72rem,1.4cqi,1rem);margin-bottom:1.6cqi}
+.v5s .go{font-size:clamp(.74rem,1.4cqi,1rem);padding:.65em 1.3em}
+.v5s .pic b{font-size:clamp(.7rem,1.3cqi,.95rem)}
+}
 /* sale bar ticker */
 .salebar b{position:relative;display:block;overflow:hidden;height:1.3em}
 .salebar b{flex:1;min-width:0}
@@ -1641,21 +1659,24 @@ const THEMES=[
  {k:"👗 Fashion & more",h:"Hats, bras & everyday wear",href:"#c=clothing",bg:"linear-gradient(120deg,#9d174d,#db2777)",f:p=>p.cat==="clothing"}];
 let S=THEMES.map(t=>({...t,L:pickN(pool(t.f),4)})).filter(t=>t.L.length>=2);
 const first=S.filter(t=>t.first),rest=shuf(S.filter(t=>!t.first)).slice(0,6);S=[...first,...rest];
+S.forEach(t=>{const ids=new Set(t.L.map(p=>p.id));let M=shuf(pool(t.f,80).filter(p=>!ids.has(p.id))).slice(0,12);if(M.length<4)M=M.concat(shuf(t.L));t.MC=[0,1,2,3].map(i=>[M[i],M[i+4],M[i+8]].filter(Boolean)).filter(a=>a.length);});
+const ptx=p=>(typeof hasFrom==="function"&&hasFrom(p)?"From ":"")+fmt(p.price);
 const BN=[];if(SALE_ON)BN.push({img:"img/banner/festive-sale.jpg",href:"#c=deals",alt:"Festive Sale: up to 20% off kitchen and home, ends 31 Dec"});BN.push({img:"img/banner/trust.jpg",href:"https://wa.me/254114308114",alt:"Pay by M-Pesa 0114 308 114, delivery in Nairobi and worldwide, order on WhatsApp"});
 if(BN[0]&&SALE_ON)S.unshift(BN.shift());if(BN.length)S.splice(Math.min(3,S.length),0,BN[0]);
 if(!S.length)return;
 const H=$("vhero"),DUR=5200;
-H.innerHTML=`<div class="tr">${S.map((t,i)=>t.img?`<a class="v5s v5b" href="${t.href}"${/^http/.test(t.href)?' target="_blank" rel="noopener"':""} data-i="${i}"><img src="${t.img}" alt="${esc(t.alt)}" ${i?'loading="lazy"':""} draggable="false"></a>`:`<a class="v5s${t.dark?" dark":""}" href="${t.href}" style="background:${t.bg}" data-i="${i}"><div class="tx"><small>${esc(t.k)}</small><h3>${esc(t.h)}</h3><p class="pn">${esc(name(t.L[0]))}</p><span class="go">Shop now →</span></div><div class="pic" data-view="${t.L[0].id}">${t.L.map((p,j)=>`<img ${j?'loading="lazy" ':''}src="img/t/${p.id}.jpg" alt="${esc(name(p))}" class="${j?"":"on"}" data-id="${p.id}" decoding="async">`).join("")}<b>${(typeof hasFrom==="function"&&hasFrom(t.L[0])?"From ":"")+fmt(t.L[0].price)}</b>${pct(t.L[0].price,t.L[0].was)?`<em>-${pct(t.L[0].price,t.L[0].was)}%</em>`:""}</div></a>`).join("")}</div><div class="dots" style="--dur:${DUR}ms">${S.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div><button class="arr l" type="button" aria-label="Previous">‹</button><button class="arr r" type="button" aria-label="Next">›</button>`;
+H.innerHTML=`<div class="tr">${S.map((t,i)=>t.img?`<a class="v5s v5b" href="${t.href}"${/^http/.test(t.href)?' target="_blank" rel="noopener"':""} data-i="${i}"><img src="${t.img}" alt="${esc(t.alt)}" ${i?'loading="lazy"':""} draggable="false"></a>`:`<a class="v5s${t.dark?" dark":""}" href="${t.href}" style="background:${t.bg}" data-i="${i}"><div class="tx"><small>${esc(t.k)}</small><h3>${esc(t.h)}</h3><p class="pn">${esc(name(t.L[0]))}</p><span class="go">Shop now →</span></div><div class="strip">${(t.MC||[]).map(a=>`<div class="mc" data-view="${a[0].id}">${a.map((p,j)=>`<img loading="lazy" src="img/t/${p.id}.jpg" alt="${esc(name(p))}" class="${j?"":"on"}" data-id="${p.id}" decoding="async">`).join("")}<b>${ptx(a[0])}</b></div>`).join("")}</div><div class="pic" data-view="${t.L[0].id}">${t.L.map((p,j)=>`<img ${j?'loading="lazy" ':''}src="img/t/${p.id}.jpg" alt="${esc(name(p))}" class="${j?"":"on"}" data-id="${p.id}" decoding="async">`).join("")}<b>${(typeof hasFrom==="function"&&hasFrom(t.L[0])?"From ":"")+fmt(t.L[0].price)}</b>${pct(t.L[0].price,t.L[0].was)?`<em>-${pct(t.L[0].price,t.L[0].was)}%</em>`:""}</div></a>`).join("")}</div><div class="dots" style="--dur:${DUR}ms">${S.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div><button class="arr l" type="button" aria-label="Previous">‹</button><button class="arr r" type="button" aria-label="Next">›</button>`;
 const tr=H.querySelector(".tr"),dots=[...H.querySelectorAll(".dots i")];let hi=0,tm=null,inner=null;
 function setPic(sl,k){const imgs=[...sl.querySelectorAll(".pic img")];if(!imgs.length)return;k%=imgs.length;imgs.forEach((im,j)=>im.classList.toggle("on",j===k));const p=byId[imgs[k].dataset.id];if(!p)return;const pic=sl.querySelector(".pic");pic.dataset.view=p.id;pic.querySelector("b").textContent=(typeof hasFrom==="function"&&hasFrom(p)?"From ":"")+fmt(p.price);let em=pic.querySelector("em");const d=pct(p.price,p.was);if(d){if(!em){em=document.createElement("em");pic.appendChild(em);}em.textContent="-"+d+"%";}else if(em)em.remove();sl.querySelector(".pn").textContent=name(p);sl.dataset.k=k;}
+function stepMini(sl){const ms=[...sl.querySelectorAll(".mc")].filter(m=>m.offsetParent);if(!ms.length)return;sl._mi=((sl._mi||0)+1)%ms.length;const m=ms[sl._mi],imgs=[...m.querySelectorAll("img")];if(imgs.length<2)return;const k=((+m.dataset.k||0)+1)%imgs.length;imgs.forEach((im,j)=>im.classList.toggle("on",j===k));m.dataset.k=k;const p=byId[imgs[k].dataset.id];if(!p)return;m.dataset.view=p.id;m.querySelector("b").textContent=ptx(p);}
 function go(i,anim=true){hi=(i+S.length)%S.length;tr.classList.toggle("drag",!anim);tr.style.transform=`translateX(${-hi*100}%)`;dots.forEach((d,j)=>{d.classList.remove("on");if(j===hi){void d.offsetWidth;d.classList.add("on");}});restart();}
-function restart(){clearInterval(tm);clearInterval(inner);if(H.classList.contains("paused"))return;const sl=tr.children[hi];let k=+(sl.dataset.k||0);inner=setInterval(()=>setPic(sl,++k),1700);tm=setInterval(()=>go(hi+1),DUR);}
+function restart(){clearInterval(tm);clearInterval(inner);if(H.classList.contains("paused"))return;const sl=tr.children[hi];let k=+(sl.dataset.k||0);inner=setInterval(()=>{setPic(sl,++k);stepMini(sl);},1700);tm=setInterval(()=>go(hi+1),DUR);}
 let sx=null,sy=null,dx=0,drag=false,moved=false;
 H.addEventListener("pointerdown",e=>{if(e.target.closest(".arr"))return;sx=e.clientX;sy=e.clientY;dx=0;drag=false;moved=false;H.classList.add("paused");clearInterval(tm);clearInterval(inner);});
 H.addEventListener("pointermove",e=>{if(sx==null)return;dx=e.clientX-sx;const dy=e.clientY-sy;if(!drag&&Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){drag=true;tr.classList.add("drag");}if(drag){moved=true;const w=H.clientWidth;let off=-hi*w+dx;if((hi===0&&dx>0)||(hi===S.length-1&&dx<0))off=-hi*w+dx*.35;tr.style.transform=`translateX(${off}px)`;}});
 const end=()=>{if(sx==null)return;const w=H.clientWidth;H.classList.remove("paused");if(drag&&Math.abs(dx)>w*.15)go(hi+(dx<0?1:-1));else go(hi);sx=null;drag=false;};
 H.addEventListener("pointerup",end);H.addEventListener("pointercancel",end);H.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse")end();});
-H.addEventListener("click",e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}const a=e.target.closest(".arr");if(a){e.preventDefault();go(hi+(a.classList.contains("l")?-1:1));return;}const pic=e.target.closest(".pic");if(pic&&byId[pic.dataset.view]){e.preventDefault();e.stopPropagation();openV(pic.dataset.view);}},true);
+H.addEventListener("click",e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false;return;}const a=e.target.closest(".arr");if(a){e.preventDefault();go(hi+(a.classList.contains("l")?-1:1));return;}const pic=e.target.closest(".pic,.mc");if(pic&&byId[pic.dataset.view]){e.preventDefault();e.stopPropagation();openV(pic.dataset.view);}},true);
 H.addEventListener("dragstart",e=>e.preventDefault());
 document.addEventListener("visibilitychange",()=>{if(document.hidden){clearInterval(tm);clearInterval(inner);}else restart();});
 go(0);
@@ -1675,11 +1696,18 @@ let ly=scrollY,idle;window.addEventListener("scroll",()=>{const y=scrollY;docume
 })();
 
 (function(){try{if(localStorage.getItem("dshint"))return}catch(e){}
-var coarse=matchMedia("(pointer:coarse)").matches,small=Math.min(screen.width,screen.height)<=600;
-if(!(coarse&&small&&innerWidth>=900))return;
+var touch=matchMedia("(hover:none)").matches||matchMedia("(pointer:coarse)").matches,vv=window.visualViewport,zoomedOut=vv&&vv.scale<0.8,small=Math.min(screen.width,screen.height)<=600;
+if(!(touch&&innerWidth>=800&&(zoomedOut||small)))return;
 var d=document.createElement("div");d.className="dshint";d.innerHTML='📱 <span>You are seeing the <b>desktop version</b>. In Chrome tap <b>⋮</b> and untick <b>Desktop site</b> for the easier phone layout.</span><button type="button" aria-label="Close">✕</button>';
 d.querySelector("button").onclick=function(){d.remove();try{localStorage.setItem("dshint","1")}catch(e){}};
 var m=document.querySelector("main.wrap");if(m)m.insertBefore(d,m.firstChild);})();
+
+(function(){
+document.addEventListener("pointerdown",function(e){var r=e.target.closest&&e.target.closest(".hb-row");if(r)r._hold=Date.now()+8000;},true);
+document.addEventListener("touchstart",function(e){var r=e.target.closest&&e.target.closest(".hb-row");if(r)r._hold=Date.now()+8000;},{passive:true,capture:true});
+document.addEventListener("wheel",function(e){var r=e.target.closest&&e.target.closest(".hb-row");if(r)r._hold=Date.now()+8000;},{passive:true,capture:true});
+var n=0;setInterval(function(){if(document.hidden)return;n++;document.querySelectorAll(".hsec .hb-row").forEach(function(r,i){if((r._hold||0)>Date.now())return;if(r.matches(":hover"))return;var b=r.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)return;if((n+i)%2)return;var c=r.querySelector(".hc");if(!c)return;var step=c.offsetWidth+12;if(r.scrollLeft+r.clientWidth>=r.scrollWidth-6)r.scrollTo({left:0,behavior:"smooth"});else r.scrollBy({left:step,behavior:"smooth"});});},1600);
+})();
 </script>
 <!--/v5-->
 
