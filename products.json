@@ -1,5 +1,166 @@
 [
  {
+  "id": "lunchbox-electric-1500",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🔌 Electric heating lunch box 1.5L, steel inner",
+  "price": 2990,
+  "unit": "1 pc",
+  "detail": "Plug-in lunch box that warms your food at the office, on site or in the car, no microwave needed. Removable 304 stainless steel tray with 3 compartments, holds about 1.5L. Comes with a wall plug cable and a car charger cable, power light, 4 side clips, fold-down carry handle and a lid cutlery slot. Steel fork and spoon included. Any 2 for KES 5,690",
+  "added": "2026-12-14",
+  "imgs": [
+   "lunchbox-electric-1500-g1",
+   "lunchbox-electric-1500-g2",
+   "lunchbox-electric-1500-g3",
+   "lunchbox-electric-1500-g4",
+   "lunchbox-electric-1500-g5"
+  ]
+ },
+ {
+  "id": "lunchbox-oval-1000",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🍱 Microwaveable snack box 1000ml with spoon",
+  "price": 850,
+  "unit": "1 pc",
+  "detail": "Oval 1000ml lunch box with a clear ribbed lid, air vent button and 4 snap locks. The spoon-fork clips inside the lid. Microwave safe, BPA-free plastic. Good for school, work and leftovers. A Navy, B Pink, C Yellow. Any 2 for KES 1,590",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Navy"
+     ],
+     [
+      "B Pink"
+     ],
+     [
+      "C Yellow"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Navy": "lunchbox-oval-1000-a-navy",
+   "B Pink": "lunchbox-oval-1000-b-pink",
+   "C Yellow": "lunchbox-oval-1000-c-yellow"
+  }
+ },
+ {
+  "id": "tape-glow-dark",
+  "cat": "home",
+  "sub": "Bulbs & lighting",
+  "name": "🌙 Glow in the dark tape",
+  "price": 390,
+  "unit": "1 roll",
+  "detail": "Self-adhesive glow tape that soaks up daylight or lamp light and glows green in the dark, no batteries or electricity. Mark stairs, light switches, door frames and plugs, or decorate kids' rooms, shelves and ceilings. Sticks to most clean surfaces and peels off. Put it back in the light to recharge. Any 3 for KES 990",
+  "vids": [
+   "tape-glow-1"
+  ],
+  "added": "2026-12-14",
+  "imgs": [
+   "tape-glow-dark-g1",
+   "tape-glow-dark-g2"
+  ]
+ },
+ {
+  "id": "mat-door-rubber-4060",
+  "cat": "mats",
+  "sub": "Door, floor & kitchen mats",
+  "name": "🚪 Anti-slip door mat with rubber border, 40 x 60cm",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Strong patterned door mat with a raised textured top that scrapes dirt off shoes and a black rubber border and non-slip back. For the front door, kitchen, back door or office. 40 x 60cm. 11 designs: 1 Grey & brown stripes, 2 Brown Welcome, scroll border, 3 Brown Welcome, grid, 4 Brown Welcome, scroll (darker), 5 Brown Greek key & scales, 6 Brown leaf stripes, 7 Brown Welcome, wide scroll, 8 Grey diamonds, 9 Grey medallion, 10 Red Welcome, 11 Navy footprints. Any 2 for KES 1,690",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "1 Grey & brown stripes"
+     ],
+     [
+      "2 Brown Welcome, scroll border"
+     ],
+     [
+      "3 Brown Welcome, grid"
+     ],
+     [
+      "4 Brown Welcome, scroll (darker)"
+     ],
+     [
+      "5 Brown Greek key & scales"
+     ],
+     [
+      "6 Brown leaf stripes"
+     ],
+     [
+      "7 Brown Welcome, wide scroll"
+     ],
+     [
+      "8 Grey diamonds"
+     ],
+     [
+      "9 Grey medallion"
+     ],
+     [
+      "10 Red Welcome"
+     ],
+     [
+      "11 Navy footprints"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "1 Grey & brown stripes": "mat-door-rubber-4060-1-grey-brown-stripes",
+   "2 Brown Welcome, scroll border": "mat-door-rubber-4060-2-brown-welcome-scroll-border",
+   "3 Brown Welcome, grid": "mat-door-rubber-4060-3-brown-welcome-grid",
+   "4 Brown Welcome, scroll (darker)": "mat-door-rubber-4060-4-brown-welcome-scroll-darker",
+   "5 Brown Greek key & scales": "mat-door-rubber-4060-5-brown-greek-key-scales",
+   "6 Brown leaf stripes": "mat-door-rubber-4060-6-brown-leaf-stripes",
+   "7 Brown Welcome, wide scroll": "mat-door-rubber-4060-7-brown-welcome-wide-scroll",
+   "8 Grey diamonds": "mat-door-rubber-4060-8-grey-diamonds",
+   "9 Grey medallion": "mat-door-rubber-4060-9-grey-medallion",
+   "10 Red Welcome": "mat-door-rubber-4060-10-red-welcome",
+   "11 Navy footprints": "mat-door-rubber-4060-11-navy-footprints"
+  },
+  "imgs": [
+   "mat-door-rubber-4060-g1"
+  ]
+ },
+ {
+  "id": "toothbrush-uv-holder",
+  "cat": "bathroom",
+  "sub": "Toothbrush & toothpaste holders",
+  "name": "🪥 UV toothbrush holder with toothpaste dispenser",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Wall-mounted toothbrush holder with 4 brush slots, a built-in UV light that shines on the brush heads to help keep them clean, and an automatic toothpaste squeezer. Sticks to tiles with no drilling. Fits manual and electric toothbrushes. White or pink. Any 2 for KES 4,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "White": "toothbrush-uv-holder-white",
+   "Pink": "toothbrush-uv-holder-pink"
+  },
+  "imgs": [
+   "toothbrush-uv-holder-g1"
+  ]
+ },
+ {
   "id": "lunchbox-3grid-850",
   "cat": "storage",
   "sub": "Lunch boxes",
