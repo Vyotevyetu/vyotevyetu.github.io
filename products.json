@@ -1,5 +1,80 @@
 [
  {
+  "id": "sizzler-oval-2516",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🔥 Cast iron sizzling plate with wooden base, 2 sizes",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Oval ridged cast iron sizzling plate with a matching dark red wooden serving board. Heat the plate on the cooker and serve steak, nyama choma, chicken or fajitas hot and sizzling at the table. Ridges keep meat off the juices. 2 sizes: 25 x 16cm KES 1,490 or 28 x 17.5cm KES 1,590. For homes, restaurants and hotels. For a bigger round-edge sizzler see our TC-132. Any 2 for KES 2,790 (mix sizes)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "25 x 16cm",
+      1490
+     ],
+     [
+      "28 x 17.5cm",
+      1590
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "25 x 16cm": "sizzler-oval-2516-25-x-16cm",
+   "28 x 17.5cm": "sizzler-oval-2516-28-x-17-5cm"
+  },
+  "imgs": [
+   "sizzler-oval-2516-g1"
+  ]
+ },
+ {
+  "id": "dispenser-juice-2x4l",
+  "cat": "jugs",
+  "sub": "Glass jugs",
+  "name": "🍹 Double glass juice dispenser on stand, 2 x 4L",
+  "price": 4490,
+  "unit": "1 set (2 jars + stand)",
+  "detail": "Two 4-litre glass mason-jar drink dispensers (8L in all) with screw-on metal lids and chrome taps, sitting in a black metal stand with wooden carry handles. Serve juice, water, iced tea or punch at parties, weddings, events and at home. Any 2 sets KES 8,690",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "projector-bunny-carousel",
+  "cat": "home",
+  "sub": "Bulbs & lighting",
+  "name": "🐰 Bunny carousel night light projector, 6 themes",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Rotating bunny carousel night light that also projects onto the ceiling and walls. Take off the shade and slide in a film: 6 themes including ocean and mermaid, starry sky, castle and fireworks, unicorns, space and happy birthday. Light colour, brightness and rotation buttons plus remote control. Rechargeable through USB-C. A lovely bedtime light and gift for kids. Any 2 for KES 4,390",
+  "vids": [
+   "projector-bunny-1",
+   "projector-bunny-2",
+   "projector-bunny-3"
+  ],
+  "added": "2026-12-14",
+  "imgs": [
+   "projector-bunny-carousel-g1",
+   "projector-bunny-carousel-g2",
+   "projector-bunny-carousel-g3",
+   "projector-bunny-carousel-g4",
+   "projector-bunny-carousel-g5",
+   "projector-bunny-carousel-g6"
+  ]
+ },
+ {
+  "id": "knife-half-moon",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Half moon rocking knife with 2 handles",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Curved stainless steel mezzaluna blade with a handle on each end. Rock it side to side to slice pizza, chop sukuma, onions, herbs, nuts and vegetables fast on a board. Multipurpose for home and restaurant kitchens. Any 2 for KES 1,850",
+  "added": "2026-12-14"
+ },
+ {
   "id": "bags-vacuum-5-pump",
   "cat": "home",
   "sub": "Storage & organisers",
@@ -17,16 +92,6 @@
   "price": 1990,
   "unit": "1 set",
   "detail": "Stylish clear ribbed acrylic bathroom organiser: an automatic toothpaste squeezer, toothbrush slots with chrome holders, a storage compartment and 2 matching ribbed rinsing cups. Sticks to the wall, no drilling. Keeps the sink tidy and looks great in any bathroom. Any 2 for KES 3,790",
-  "added": "2026-12-14"
- },
- {
-  "id": "sizzler-oval-2516",
-  "cat": "cookware",
-  "sub": "Chapati pans, frying pans & sizzlers",
-  "name": "🔥 Cast iron sizzling plate with wooden base, 25 x 16cm",
-  "price": 1490,
-  "unit": "1 pc",
-  "detail": "Oval ridged cast iron sizzling plate with a matching dark wood serving board. Heat the plate on the cooker and serve steak, nyama choma, chicken or fajitas hot and sizzling at the table. Plate 25 x 16cm, single-portion size. For homes, restaurants and hotels. For a bigger sizzler see our TC-132. Any 2 for KES 2,790",
   "added": "2026-12-14"
  },
  {
