@@ -196,7 +196,10 @@
   "price": 1490,
   "unit": "1 pc",
   "detail": "Small electric grinder for dry food: coffee beans, spices, dry pepper, groundnuts, cereals and grains. Stainless steel bowl and blades, one push-button. Dry ingredients only. Any 2 grinders KES 2,790",
-  "added": "2026-12-13"
+  "added": "2026-12-13",
+  "vids": [
+   "grinder-nima-mini-1"
+  ]
  },
  {
   "id": "toilet-squat-stool",
@@ -226,6 +229,9 @@
   },
   "imgs": [
    "toilet-squat-stool-g1"
+  ],
+  "vids": [
+   "toilet-squat-stool-1"
   ]
  },
  {
