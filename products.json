@@ -1,5 +1,173 @@
 [
  {
+  "id": "lunchbox-3grid-850",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🍱 3-compartment bento lunch box 850ml",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Bento-style lunch box with one big and two small compartments so rice, stew and fruit stay apart. Clear lid with an air-release button, 4 snap locks and a spoon-fork included. BPA-free plastic, holds 850ml. Good for school, work and meal prep. Blue or pink. Any 2 for KES 1,850",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "Blue": "lunchbox-3grid-850-blue",
+   "Pink": "lunchbox-3grid-850-pink"
+  },
+  "imgs": [
+   "lunchbox-3grid-850-g1",
+   "lunchbox-3grid-850-g2"
+  ]
+ },
+ {
+  "id": "snackbox-plumber-print",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🧢 Kids snack box, plumber hero print, 1000ml",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Fun kids snack box with a cartoon plumber cap-and-overalls print on the lid and two cloud-shaped clips. Divided inside into two sections, with a fork and spoon that clip onto the side. BPA-free plastic, holds 1000ml. A Red & blue, B Yellow & red. Any 2 kids snack boxes KES 1,450 (mix designs)",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Red & blue"
+     ],
+     [
+      "B Yellow & red"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Red & blue": "snackbox-plumber-print-a-red-blue",
+   "B Yellow & red": "snackbox-plumber-print-b-yellow-red"
+  },
+  "imgs": [
+   "snackbox-plumber-print-g1"
+  ]
+ },
+ {
+  "id": "snackbox-building-block",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🧱 Kids building-block snack box, 1000ml",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Kids snack box shaped like a toy building block, with a studded lid and yellow clip handles. Removable divider splits it into two sections, spoon included. Boxes stack neatly. BPA-free plastic, holds 1000ml. A Blue box with red lid, B Red box with blue lid. Any 2 kids snack boxes KES 1,450 (mix designs)",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Blue box, red lid"
+     ],
+     [
+      "B Red box, blue lid"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Blue box, red lid": "snackbox-building-block-a-blue-box-red-lid",
+   "B Red box, blue lid": "snackbox-building-block-b-red-box-blue-lid"
+  },
+  "imgs": [
+   "snackbox-building-block-g1"
+  ]
+ },
+ {
+  "id": "snackset-anime-bottle",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🎁 Kids snack box & water bottle gift set, anime print",
+  "price": 1290,
+  "unit": "1 set (box + bottle)",
+  "detail": "2-in-1 school set: a 1000ml snack box with a divider, a small lidded side tub, fork and spoon, plus a matching 500ml water bottle. Anime warrior prints. BPA-free plastic, side clip locks. A Pink, B Blue, C Purple. Any 2 snack & bottle sets KES 2,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Pink"
+     ],
+     [
+      "B Blue"
+     ],
+     [
+      "C Purple"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14",
+  "vi": {
+   "A Pink": "snackset-anime-bottle-a-pink",
+   "B Blue": "snackset-anime-bottle-b-blue",
+   "C Purple": "snackset-anime-bottle-c-purple"
+  },
+  "imgs": [
+   "snackset-anime-bottle-g1",
+   "snackset-anime-bottle-g2"
+  ]
+ },
+ {
+  "id": "snackset-oval-bottle",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🎁 Kids 3-section lunch box & bottle set, cartoon print",
+  "price": 1290,
+  "unit": "1 set (box + bottle)",
+  "detail": "Oval 3-section lunch box with clear lid, fork and spoon clipped inside, plus a matching flip-top water bottle with cartoon print. BPA-free plastic, 4 snap locks. Green dinosaur, pink bunny, blue space or purple mermaid. Any 2 snack & bottle sets KES 2,390",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Green dinosaur"
+     ],
+     [
+      "Pink bunny"
+     ],
+     [
+      "Blue space"
+     ],
+     [
+      "Purple mermaid"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "lunchbox-steel-3-bag",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🍲 Stainless steel lunch box set, 3 bowls + insulated bag",
+  "price": 2990,
+  "unit": "1 set (4 pcs)",
+  "detail": "4-piece lunch set: 3 round stainless steel food bowls in cream plastic outer cases with screw-on red lids and carry grips, plus a zip-up insulated bag that holds all three upright. Steel inside keeps food fresh and easy to wash. For school, office and travel. Any 2 sets KES 5,690",
+  "added": "2026-12-14",
+  "imgs": [
+   "lunchbox-steel-3-bag-g1"
+  ]
+ },
+ {
   "id": "table-nesting-metal-2",
   "cat": "furniture",
   "sub": "Coffee tables",
