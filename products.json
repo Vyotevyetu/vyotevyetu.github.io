@@ -1,5 +1,173 @@
 [
  {
+  "id": "rice-cooker-icook-18",
+  "cat": "pressure",
+  "sub": "Electric pressure cookers",
+  "name": "🍚 iCook automatic rice cooker 1.8L, 700W",
+  "price": 2890,
+  "unit": "1 pc",
+  "detail": "iCook 1.8 litre rice cooker with a non-stick inner pot, one-touch cooking and automatic keep-warm. 700W. Cooks rice for about 8 to 10 people, and also steams vegetables and porridge. Measuring cup and rice spoon included.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "dumbbell-vinyl",
+  "cat": "fitness",
+  "sub": "Dumbbells & weights",
+  "name": "🏋️ Vinyl coated dumbbells, 2kg or 3kg (per piece)",
+  "price": 790,
+  "unit": "1 piece",
+  "detail": "Smooth coated aerobic dumbbells for toning, home workouts, jogging and aerobics. Comfortable grip, won't scratch the floor. Sold per piece: 2kg KES 790, 3kg KES 1,090. Buy 2 for a pair. Colour currently red.",
+  "opts": [
+   {
+    "n": "Weight",
+    "v": [
+     [
+      "2kg",
+      790
+     ],
+     [
+      "3kg",
+      1090
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "kettle-reki-6l",
+  "cat": "kettles",
+  "sub": "Electric kettles",
+  "name": "🫖 Reki 6 litre electric kettle, stainless steel",
+  "price": 2390,
+  "unit": "1 pc",
+  "detail": "Big 6L stainless steel electric kettle for large families, offices, churches and events. Boils enough for a whole flask round of tea. Auto switch-off when boiling, boil-dry protection and 360° cordless base.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "chopper-green-2l",
+  "cat": "blenders",
+  "sub": "Blenders & grinders",
+  "name": "🥩 Electric food chopper 2L, glass bowl, green",
+  "price": 1690,
+  "unit": "1 pc",
+  "detail": "One-button electric chopper with a 2L glass bowl and stainless blades. Minces meat and chops onions, garlic, vegetables, nuts and pepper in seconds. For the stainless steel bowl version see our 2L steel chopper.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "chopper-sokany-2l-steel",
+  "cat": "blenders",
+  "sub": "Blenders & grinders",
+  "name": "🥩 Sokany 2L stainless steel electric chopper",
+  "price": 2790,
+  "unit": "1 pc",
+  "detail": "Sokany electric meat chopper with a 2L food-grade stainless steel bowl, sharp stainless blades and press-top switch. Minces meat for samosas and burgers, chops onions, vegetables and nuts.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "massager-neck-kneading",
+  "cat": "fitness",
+  "sub": "Massagers & body supports",
+  "name": "💆 Shoulder & neck kneading massager with heat",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Wrap-around massager with rotating kneading nodes and gentle heat for the neck, shoulders, back and legs. Hand loops to control pressure, 3 speeds. Home charger and car charger included, so you can use it while driving.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "clipper-balding-red",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💈 Red balding clipper, 5-star style, corded",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Corded single-blade clipper for bald fades and a clean close shave on the head. Sharp zero-gap blades and strong motor. Barber favourite.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "tumbler-40oz-swirl",
+  "cat": "flasks",
+  "sub": "Tumblers & travel cups",
+  "name": "🥤 40oz 1.18L quencher tumbler with handle & straw, pastel swirl prints, boxed",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "40oz (1.18 litre) stainless steel vacuum tumbler with handle, lid and straw. Keeps drinks cold for hours and fits car cup holders. Comes in a gift box. 4 pastel swirl prints: 1 rainbow, 2 pink-white, 3 sky blue, 4 grey marble. Any 2 for KES 3,690",
+  "opts": [
+   {
+    "n": "Print",
+    "v": [
+     [
+      "1 Rainbow swirl"
+     ],
+     [
+      "2 Pink & white swirl"
+     ],
+     [
+      "3 Sky blue swirl"
+     ],
+     [
+      "4 Grey marble swirl"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "clipper-geemy-6008",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💈 Geemy GM-6008 rechargeable hair clipper with LCD",
+  "price": 2190,
+  "unit": "1 set",
+  "detail": "Geemy GM-6008 cordless professional clipper with LCD battery display, metal blade and adjustable taper. Charge and cut anywhere, about 90 minutes per charge. Guide combs included. UK 3-pin plug.",
+  "added": "2026-12-15",
+  "imgs": [
+   "clipper-geemy-6008-g1",
+   "clipper-geemy-6008-g2"
+  ]
+ },
+ {
+  "id": "shaver-geemy-595-3in1",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🪒 Geemy GM-595 3-in-1 rechargeable shaver, clipper & nose trimmer",
+  "price": 1290,
+  "unit": "1 set",
+  "detail": "Geemy 3-in-1 grooming kit: hair clipper, foil shaver and nose trimmer heads on rechargeable handles in black and rose gold. UK 3-pin plug.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "trimmer-gemei-647",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "✂️ Gemei GM-647 small rechargeable trimmer",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Slim gold and white rechargeable trimmer for beard lines, edges and touch-ups. Light and easy to carry. UK 3-pin plug.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "clipper-wahl-supertaper-orig",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💈 Wahl Professional Super Taper corded clipper, original",
+  "price": 8490,
+  "unit": "1 set",
+  "detail": "Original Wahl Professional Super Taper: powerful heavy-duty corded clipper for bulk hair removal and tapering without changing blades. Comes with 4 guide combs, comb, red blade guard, oil and brush in the Wahl tray. For budget clippers see our classic and #1 clippers.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "clipper-wahl-balding-orig",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💈 Wahl Professional 5 Star Balding clipper, original",
+  "price": 9490,
+  "unit": "1 set",
+  "detail": "Original Wahl Professional 5 Star Series Balding clipper: single-cut corded clipper for full head balding, razor close at 0.4mm, adjusts to zero-gap. Cutting guides included. UK plug.",
+  "added": "2026-12-15"
+ },
+ {
   "id": "plate-black-matte-105",
   "cat": "plates",
   "sub": "Ceramic & opal plates",
