@@ -1,5 +1,209 @@
 [
  {
+  "id": "plate-black-matte-105",
+  "cat": "plates",
+  "sub": "Ceramic & opal plates",
+  "name": "🖤 Matte black ceramic dinner plates with raised edge, 10.5 inch, 6pcs",
+  "price": 1990,
+  "unit": "1 set (6 pcs)",
+  "detail": "Modern matte black ceramic dinner plates, 10.5 inch (about 26.5cm), with a flat base and neat raised edge that keeps stew and sauce on the plate. Stack well. Pairs with our white raised-edge plates for a black and white table. Stand not included.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "plate-landscape-blue",
+  "cat": "plates",
+  "sub": "Ceramic & opal plates",
+  "name": "💙 Blue mountain landscape ceramic dinner plates, 6pcs",
+  "price": 1890,
+  "unit": "1 set (6 pcs)",
+  "detail": "White ceramic dinner plates hand-painted style with blue misty mountains, a lake, a small boat and black tree branches, finished with a dark rim. A talking point on any table. Stand not included.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "hot-water-bottle-fur-2l",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🔥 Hot water bottle 2L with fluffy faux fur cover",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "2 litre rubber hot water bottle in a soft, thick faux fur cover with pom-pom drawstring. Keeps you warm in bed on cold nights and soothes a sore back, tummy or feet. Cover slips off for washing. 9 colours: A white, B camel, C plum, D navy, E peach pink, F chocolate brown, G charcoal grey, H wine red, I silver grey. Any 2 for KES 2,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A White"
+     ],
+     [
+      "B Camel"
+     ],
+     [
+      "C Plum"
+     ],
+     [
+      "D Navy"
+     ],
+     [
+      "E Peach pink"
+     ],
+     [
+      "F Chocolate brown"
+     ],
+     [
+      "G Charcoal grey"
+     ],
+     [
+      "H Wine red"
+     ],
+     [
+      "I Silver grey"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-15",
+  "vi": {
+   "A White": "hot-water-bottle-fur-2l-a-white",
+   "B Camel": "hot-water-bottle-fur-2l-b-camel",
+   "C Plum": "hot-water-bottle-fur-2l-c-plum",
+   "D Navy": "hot-water-bottle-fur-2l-d-navy",
+   "E Peach pink": "hot-water-bottle-fur-2l-e-peach-pink",
+   "F Chocolate brown": "hot-water-bottle-fur-2l-f-chocolate-brown",
+   "G Charcoal grey": "hot-water-bottle-fur-2l-g-charcoal-grey",
+   "H Wine red": "hot-water-bottle-fur-2l-h-wine-red",
+   "I Silver grey": "hot-water-bottle-fur-2l-i-silver-grey"
+  }
+ },
+ {
+  "id": "led-face-mask-7",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "✨ Wireless 7-colour LED face mask, rechargeable",
+  "price": 3490,
+  "unit": "1 pc",
+  "detail": "Cordless LED light face mask with 7 light colours and a touch button on the forehead. Rechargeable, light and adjustable strap, for an at-home skin care routine in about 10 minutes. Popular beauty gift.",
+  "added": "2026-12-15",
+  "imgs": [
+   "led-face-mask-7-g1",
+   "led-face-mask-7-g2"
+  ]
+ },
+ {
+  "id": "wine-rack-fold-10",
+  "cat": "glass",
+  "sub": "Wine, whisky & party glasses",
+  "name": "🍷 Foldable wooden wine rack, 10 bottles",
+  "price": 2790,
+  "unit": "1 pc",
+  "detail": "Rustic burnt-wood accordion wine rack that holds 10 bottles. Folds flat when not in use, no assembly. For the kitchen counter, bar, restaurant or as a gift.",
+  "added": "2026-12-15",
+  "imgs": [
+   "wine-rack-fold-10-g1",
+   "wine-rack-fold-10-g2"
+  ]
+ },
+ {
+  "id": "socks-silicone-moist",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🦶 Silicone moisturising socks for cracked heels, 1 pair",
+  "price": 890,
+  "unit": "1 pair",
+  "detail": "Soft stretchy silicone gel socks. Rub lotion or Vaseline on your feet, wear the socks for 30 minutes or overnight, and they lock in moisture to soften dry, cracked heels. Non-slip honeycomb sole, washable and reusable. Any 2 pairs KES 1,590",
+  "added": "2026-12-15",
+  "imgs": [
+   "socks-silicone-moist-g1",
+   "socks-silicone-moist-g2"
+  ]
+ },
+ {
+  "id": "waist-bag-running",
+  "cat": "bags",
+  "sub": "Handbags & sling bags",
+  "name": "🏃 Running waist bag, phone pouch with reflective strip",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Slim stretchy waist pouch for jogging, gym, walking and travel. Holds your phone, keys, cards and cash, with an earphone hole, reflective strip for night runs and adjustable buckle belt. Orange, black, blue or pink. Any 2 for KES 1,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Orange"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-15"
+ },
+ {
+  "id": "jerrican-metal",
+  "cat": "umbrellas",
+  "sub": "Car accessories",
+  "name": "⛽ Heavy duty metal fuel jerrican with spout, 10L or 20L",
+  "price": 6290,
+  "unit": "1 pc",
+  "detail": "Army-green steel jerry can for petrol or diesel backup. Tight lever-lock lid and a pouring spout included. Strong for cars, generators, boats and safari trips.",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "10 litres",
+      6290
+     ],
+     [
+      "20 litres",
+      8490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-15",
+  "imgs": [
+   "jerrican-metal-g1"
+  ]
+ },
+ {
+  "id": "dish-rack-bamboo-fold",
+  "cat": "kitchen",
+  "sub": "Dish racks & kitchen racks",
+  "name": "🎋 Foldable bamboo dish rack, 2 tier",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Natural bamboo X-shaped dish drying rack: plates stand on the top tier, cups and bowls on the bottom. Folds flat to store. Eco-friendly and looks good on any counter.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "clipper-classic-taper",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💈 Classic corded hair clipper set, white & gold",
+  "price": 1990,
+  "unit": "1 set",
+  "detail": "Corded hair clipper for home and barbers, with adjustable taper lever and sharp steel blades. Comes with 4 guide combs, a comb, cleaning brush, oil and blade guard. For the heavier commercial version see our professional #1 clipper.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "clipper-pro-1-flag",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💈 Professional corded hair clipper, #1 flag design, commercial",
+  "price": 2490,
+  "unit": "1 set",
+  "detail": "Heavy commercial corded clipper for barbershops: powerful motor, chrome-plated precision blades and taper lever. Comes with guide combs, comb and cleaning brush.",
+  "added": "2026-12-15"
+ },
+ {
   "id": "mat-kitchen-rubber-2pc-d",
   "cat": "mats",
   "sub": "Door, floor & kitchen mats",
