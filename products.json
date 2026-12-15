@@ -1,5 +1,111 @@
 [
  {
+  "id": "cooker-skywood-60-3g1e",
+  "cat": "cookers",
+  "sub": "Standing cookers",
+  "name": "🔥 Skywood 60x60 standing cooker, 3 gas + 1 electric, electric oven",
+  "price": 22990,
+  "unit": "1 pc",
+  "detail": "Skywood 60 x 60cm free-standing cooker with 3 gas burners and 1 electric hotplate, auto ignition, cast iron pan supports and a tall glass lid. Big electric oven with light and timer, stainless steel control panel and black glass door. 1 year warranty. Delivery charged by distance.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "cooker-nobel-nb505",
+  "cat": "cookers",
+  "sub": "Standing cookers",
+  "name": "🔥 Nobel NB505 50x55 standing cooker, 3 gas + 1 electric, black",
+  "price": 18990,
+  "unit": "1 pc",
+  "detail": "Nobel NB505 compact 50 x 55cm standing cooker in black with 3 gas burners and 1 electric hotplate, auto ignition, cast iron pan supports and glass lid. Electric oven with light and timer. Fits small kitchens. 1 year warranty. Delivery charged by distance. For a bigger 60 x 60 with gas sensor see our Nobel NB606.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "cooker-sarahtech-5055",
+  "cat": "cookers",
+  "sub": "Standing cookers",
+  "name": "🔥 Sarahtech 50x55 standing cooker, 3 gas + 1 electric, rotisserie",
+  "price": 18990,
+  "unit": "1 pc",
+  "detail": "Sarahtech 50 x 55cm standing cooker with a stainless steel top, 3 gas burners and 1 electric hotplate, black body and glass lid. Electric oven with rotisserie (chicken turnspit), 2 racks and a glass door. Delivery charged by distance.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "cooker-von-60-ffd-turbo",
+  "cat": "cookers",
+  "sub": "Standing cookers",
+  "name": "🔥 Von 60x60 cooker, 3 gas + 1 rapid plate, gas safety sensor, turbo fan oven",
+  "price": 39990,
+  "unit": "1 pc",
+  "detail": "Von 60 x 60cm free-standing cooker with a stainless steel top: 3 gas burners with jet valves plus 1 rapid electric hotplate. Flame failure safety sensor cuts the gas if the flame goes out. 5-function electric oven with turbo fan for even baking, glass door and storage drawer. Von warranty. Delivery charged by distance. For the Von with black enamel top see our other Von 60 x 60.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "sound-seapiano-sp928",
+  "cat": "furniture",
+  "sub": "Home theatre & speakers",
+  "name": "🔊 Sea Piano SP-928 2.1 subwoofer system, RGB lights, Bluetooth",
+  "price": 12990,
+  "unit": "1 set",
+  "detail": "Sea Piano SP-928 2.1 multimedia speaker system: an 8 inch subwoofer with a rainbow RGB light ring and display, plus 2 satellite speakers with RGB light strips. Bluetooth, USB, TF card and FM radio, remote control included.",
+  "added": "2026-12-15",
+  "imgs": [
+   "sound-seapiano-sp928-g1"
+  ]
+ },
+ {
+  "id": "sound-nobel-nb2060",
+  "cat": "furniture",
+  "sub": "Home theatre & speakers",
+  "name": "🔊 Nobel NB-2060 5.1 tall boy sound system, 55000W PMPO",
+  "price": 14490,
+  "unit": "1 set",
+  "detail": "Nobel+ NB-2060 5.1 channel sound system: subwoofer with a blue light ring and LED display, a centre bar and 2 tall boy speakers. 55000W PMPO, Bluetooth, USB, SD card, FM radio and AUX, remote control.",
+  "added": "2026-12-15",
+  "imgs": [
+   "sound-nobel-nb2060-g1"
+  ]
+ },
+ {
+  "id": "sound-nobel-nb15-soundbar",
+  "cat": "furniture",
+  "sub": "Home theatre & speakers",
+  "name": "🔊 Nobel NB15 5.1 wireless soundbar with subwoofer & 2 rear speakers",
+  "price": 14490,
+  "unit": "1 set",
+  "detail": "Nobel+ NB15 5.1 channel home theatre soundbar: a long soundbar with LED display, a glossy black wireless subwoofer and 2 rear surround speakers for cinema sound. Bluetooth, USB, FM radio and AUX, remote control.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pump-foot-gauge",
+  "cat": "umbrellas",
+  "sub": "Car accessories",
+  "name": "🛞 High pressure foot pump with gauge, for car, bike & balls",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Portable foot air pump with a pressure gauge on the base (up to about 160 PSI). Step on the pedal to pump up car, motorbike and bicycle tyres, footballs and inflatables. Long hose with tyre valve head plus ball and inflatable needles. Light enough to keep in the boot. Any 2 for KES 2,790",
+  "vids": [
+   "foot-pump-1"
+  ],
+  "added": "2026-12-15",
+  "imgs": [
+   "pump-foot-gauge-g1",
+   "pump-foot-gauge-g2"
+  ]
+ },
+ {
+  "id": "bands-resistance-11",
+  "cat": "fitness",
+  "sub": "Resistance bands & gym ropes",
+  "name": "💪 Resistance bands set, 11pcs: 5 bands, handles, ankle straps & door anchor",
+  "price": 1890,
+  "unit": "1 set (11 pcs)",
+  "detail": "Full home gym in a bag: 5 stackable latex tube bands (yellow, red, blue, green, black, light to heavy), 2 foam handles, 2 ankle straps, 1 door anchor and a carry pouch. Clip bands together for more resistance. For strength, toning, stretching and physio at home or travelling. Any 2 sets KES 3,590",
+  "added": "2026-12-15",
+  "imgs": [
+   "bands-resistance-11-g1"
+  ]
+ },
+ {
   "id": "bike-crossroad-basket",
   "cat": "bikes",
   "sub": "Kids bicycles",
