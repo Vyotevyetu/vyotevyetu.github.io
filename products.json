@@ -1,5 +1,79 @@
 [
  {
+  "id": "mat-kitchen-rubber-2pc-d",
+  "cat": "mats",
+  "sub": "Door, floor & kitchen mats",
+  "name": "🧡 Printed kitchen mat set, 2pc, collection 4",
+  "price": 1390,
+  "unit": "1 set (2 pcs)",
+  "detail": "Set of 2 printed kitchen floor mats: a 40 x 120cm runner for the sink and cooker plus a 40 x 60cm mat. 4mm thick with a heavy rubber non-slip underside, wipe clean, does not curl. 8 designs: A Greek key, black marble; B KITCHEN, black & white marble; C Cooking Time cutlery, blue; D Kitchen Mat marbling, black & gold; E KITCHEN silver letters, green pine; F Black marble, silver border; G Charred wood; H Black & gold stripes. More designs in our collections 1 to 3. Any 2 kitchen mat sets KES 2,590",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Greek key, black marble"
+     ],
+     [
+      "B KITCHEN, black & white marble"
+     ],
+     [
+      "C Cooking Time cutlery, blue"
+     ],
+     [
+      "D Kitchen Mat marbling, black & gold"
+     ],
+     [
+      "E KITCHEN silver letters, green pine"
+     ],
+     [
+      "F Black marble, silver border"
+     ],
+     [
+      "G Charred wood"
+     ],
+     [
+      "H Black & gold stripes"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-15",
+  "vi": {
+   "A Greek key, black marble": "mat-kitchen-rubber-2pc-d-a-greek-key-black-marble",
+   "B KITCHEN, black & white marble": "mat-kitchen-rubber-2pc-d-b-kitchen-black-white-marble",
+   "C Cooking Time cutlery, blue": "mat-kitchen-rubber-2pc-d-c-cooking-time-cutlery-blue",
+   "D Kitchen Mat marbling, black & gold": "mat-kitchen-rubber-2pc-d-d-kitchen-mat-marbling-black-gold",
+   "E KITCHEN silver letters, green pine": "mat-kitchen-rubber-2pc-d-e-kitchen-silver-letters-green-pine",
+   "F Black marble, silver border": "mat-kitchen-rubber-2pc-d-f-black-marble-silver-border",
+   "G Charred wood": "mat-kitchen-rubber-2pc-d-g-charred-wood",
+   "H Black & gold stripes": "mat-kitchen-rubber-2pc-d-h-black-gold-stripes"
+  },
+  "imgs": [
+   "mat-kitchen-rubber-2pc-d-g1"
+  ]
+ },
+ {
+  "id": "plate-white-coupe-105",
+  "cat": "plates",
+  "sub": "Ceramic & opal plates",
+  "name": "⚪ Plain white ceramic dinner plates with raised edge, 10.5 inch, 6pcs",
+  "price": 1990,
+  "unit": "1 set (6 pcs)",
+  "detail": "Modern all-white ceramic dinner plates, 10.5 inch (about 26.5cm), with a flat base and a neat raised edge that keeps stew and sauce on the plate. Glossy, stack well and easy to clean. For everyday meals, hotels and events. Stand not included. For a wide-rim style see our CJ white plates.",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "plate-marble-blue-goldrim-105",
+  "cat": "plates",
+  "sub": "Ceramic & opal plates",
+  "name": "💙 Blue marble ceramic dinner plates with gold rim, 10.5 inch, 6pcs",
+  "price": 2290,
+  "unit": "1 set (6 pcs)",
+  "detail": "Elegant white ceramic dinner plates, 10.5 inch (about 26.5cm), with a soft blue-grey marble swirl and a shiny gold rim. Raised edge keeps food in. Beautiful for Christmas, visitors and events. Stand not included.",
+  "added": "2026-12-15"
+ },
+ {
   "id": "screwdriver-115",
   "cat": "home",
   "sub": "Tools & repair kits",
