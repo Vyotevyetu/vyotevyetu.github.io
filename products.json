@@ -1,5 +1,69 @@
 [
  {
+  "id": "screwdriver-115",
+  "cat": "home",
+  "sub": "Tools & repair kits",
+  "name": "🔧 115-in-1 precision screwdriver set with magnetic handle",
+  "price": 1290,
+  "unit": "1 set",
+  "detail": "Complete repair kit for phones, laptops, watches, glasses, remotes and small electronics: 98 precision bits (Phillips, flat, star, Torx, hex, Y, triangle and more), magnetic handle, flexible extension, extension rod, tweezers, pry tools, opening picks, suction cup, SIM pin and magnetiser, all in a hard case. Case about 16 x 9.5 x 5.3cm. Any 2 for KES 2,390",
+  "vids": [
+   "screwdriver-115-1"
+  ],
+  "added": "2026-12-15",
+  "imgs": [
+   "screwdriver-115-g1",
+   "screwdriver-115-g2",
+   "screwdriver-115-g3"
+  ]
+ },
+ {
+  "id": "ice-tray-honeycomb-37",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🧊 Honeycomb silicone ice cube tray with lid, 37 cubes",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Flexible food-grade silicone tray that makes 37 small honeycomb ice cubes at once. Push them out easily, no cracking. Comes with a clear lid so trays stack in the freezer and nothing spills or picks up smells. Also for juice cubes, chocolate and jelly. About 20 x 12cm. Green, yellow, pink or blue. Any 2 for KES 690",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-15",
+  "imgs": [
+   "ice-tray-honeycomb-37-g1",
+   "ice-tray-honeycomb-37-g2"
+  ]
+ },
+ {
+  "id": "hanger-trouser-s5",
+  "cat": "home",
+  "sub": "Wardrobe organisers",
+  "name": "👖 Stainless steel S-shape trouser hanger, 5 layers",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Space-saving S-shape hanger that holds 5 trousers, jeans, scarves or towels on one hook. Open-ended bars let you slide each pair on and off without lifting the others. Strong stainless steel with non-slip black bars. Any 3 for KES 1,490",
+  "added": "2026-12-15",
+  "imgs": [
+   "hanger-trouser-s5-g1"
+  ]
+ },
+ {
   "id": "cooker-skywood-60-3g1e",
   "cat": "cookers",
   "sub": "Standing cookers",
