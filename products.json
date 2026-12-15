@@ -1,5 +1,90 @@
 [
  {
+  "id": "tape-nano-grip",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "🔗 Double-sided nano grip tape, 3cm wide, 1m to 5m",
+  "price": 350,
+  "unit": "1 roll",
+  "detail": "Clear double-sided nano tape that holds without nails or drilling. Stick photo frames, phone and remote holders, wall organisers, rugs and mats in place, or fix pens, keys and cables. Washable: if it gets dusty, rinse it, let it dry and it sticks again. Peels off cleanly. 3cm wide, 2mm thick. 1m KES 350, 2m KES 450, 3m KES 590, 5m KES 690",
+  "opts": [
+   {
+    "n": "Length",
+    "v": [
+     [
+      "1m",
+      350
+     ],
+     [
+      "2m",
+      450
+     ],
+     [
+      "3m",
+      590
+     ],
+     [
+      "5m",
+      690
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-15",
+  "vi": {
+   "5m": "tape-nano-grip-5m"
+  },
+  "imgs": [
+   "tape-nano-grip-g1"
+  ]
+ },
+ {
+  "id": "pancake-mould-7",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🥞 Silicone pancake mould, 7 rounds with flip handles",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Red silicone ring mould for 7 perfectly round pancakes, eggs or mini omelettes at once. Set it in the hot pan, pour in the batter, then lift the handles to flip all 7 together. Non-stick, heat resistant and easy to wash. Any 2 for KES 990",
+  "added": "2026-12-15",
+  "imgs": [
+   "pancake-mould-7-g1"
+  ]
+ },
+ {
+  "id": "knives-butter-6",
+  "cat": "cutlery",
+  "sub": "Spoons & forks",
+  "name": "🍽️ Heavy stainless steel table knives, set of 6",
+  "price": 690,
+  "unit": "1 set (6 pcs)",
+  "detail": "Set of 6 heavy-gauge stainless steel table knives with a serrated edge for butter, bread, chapati and meat. Polished one-piece design, rust resistant and dishwasher safe. For home, hotels and restaurants. Any 2 sets KES 1,250",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pan-pancake-4hole",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🍳 4-hole non-stick pancake & egg pan",
+  "price": 1590,
+  "unit": "1 pc",
+  "detail": "Square non-stick granite pan with 4 round cups to fry eggs, pancakes, mandazi-size burgers and small omelettes all at once, each the same neat size. Wood-look cool handle. Works on gas and electric cookers. Any 2 for KES 2,990",
+  "added": "2026-12-15",
+  "imgs": [
+   "pan-pancake-4hole-g1"
+  ]
+ },
+ {
+  "id": "scooter-kids-3wheel",
+  "cat": "bikes",
+  "sub": "Kids bicycles",
+  "name": "🛴 Kids 3-wheel scooter with light-up wheels",
+  "price": 2990,
+  "unit": "1 pc",
+  "detail": "Sturdy kick scooter for kids with 2 front wheels for balance, light-up PU wheels, an adjustable-height steel handlebar and a rear foot brake. Colourful graffiti print deck. Designs vary. Any 2 for KES 5,690",
+  "added": "2026-12-15"
+ },
+ {
   "id": "ws-acrylic-18-3",
   "cat": "glass",
   "sub": "Water sets",
