@@ -1,5 +1,117 @@
 [
  {
+  "id": "abs-generator",
+  "cat": "fitness",
+  "sub": "Home gym machines",
+  "name": "💪 Abs generator workout machine with LCD counter",
+  "price": 4990,
+  "unit": "1 pc",
+  "detail": "Kneeling abs trainer for a flat tummy, obliques and arms at home. Foam knee and arm pads, LCD counter for reps, time and calories, and adjustable height. Folds for storage. Delivery charged by distance.",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "dryer-ceriotti-gek3000",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💨 Ceriotti Super Gek 3000 professional blow dryer",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Salon-strength Ceriotti Super Gek 3000 hair dryer for blow-drying and stretching natural hair. Powerful AC motor, hot and cool settings, concentrator nozzle and wide-tooth comb attachment. Black or silver.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Silver"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-16",
+  "imgs": [
+   "dryer-ceriotti-gek3000-g1"
+  ]
+ },
+ {
+  "id": "dryer-ceriotti-gek3800",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💨 Ceriotti Gek 3800 professional blow dryer",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Ceriotti Gek 3800 salon hair dryer, a step up from the 3000: strong long-life AC motor, hot and cool settings, nozzle and comb attachment for blow-dry and stretching.",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "trimmer-vintage-dragon",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "✂️ Vintage dragon T-blade rechargeable trimmer",
+  "price": 790,
+  "unit": "1 set",
+  "detail": "Metal-body trimmer with engraved dragon design and a sharp T-blade for line-ups, beards and outlines. USB rechargeable. Comes with 4 guide combs, USB cable, cleaning brush and oil. Any 2 for KES 1,390",
+  "added": "2026-12-16",
+  "imgs": [
+   "trimmer-vintage-dragon-g1"
+  ]
+ },
+ {
+  "id": "trolley-salon-chrome-5",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "💇 Salon rolling trolley, chrome frame, 5 trays",
+  "price": 7490,
+  "unit": "1 pc",
+  "detail": "Barber and salon rolling cart with a chrome frame, top tray with holders for a blow dryer, scissors and bottles, plus 4 pull-out drawers. Smooth wheels to move around your station.",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "trolley-salon-black-pro",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "💈 Barber & salon storage trolley, black Professional print",
+  "price": 7990,
+  "unit": "1 pc",
+  "detail": "Closed-side salon trolley in black with a white barber tools print, top tray with dryer and scissor holders, 4 pull-out trays and wheels.",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "clipper-cordless-taper",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💈 Cordless taper clipper, white & yellow, rechargeable",
+  "price": 2190,
+  "unit": "1 set",
+  "detail": "Cord/cordless clipper: use it plugged in or on battery (about 90 minutes per charge). Adjustable taper blade for fades. Guide combs included.",
+  "added": "2026-12-16",
+  "imgs": [
+   "clipper-cordless-taper-g1"
+  ]
+ },
+ {
+  "id": "trimmer-nova-8870",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "✂️ Nova NHC-8870 rechargeable hair clipper",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Budget Nova rechargeable clipper with a guide comb, charging cable and cleaning brush. Good for home haircuts and beard trims.",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "chair-barber-hydraulic",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "💺 Executive hydraulic barber chair, reclining, imported",
+  "price": 39990,
+  "unit": "1 pc",
+  "detail": "Heavy-duty barber chair in black leather-look upholstery with chrome arms. Hydraulic pump lifts the seat about 10 inches, 360° swivel, reclining back, adjustable headrest and footrest. Round chrome base. Delivery charged by distance.",
+  "added": "2026-12-16"
+ },
+ {
   "id": "rice-cooker-icook-18",
   "cat": "pressure",
   "sub": "Electric pressure cookers",
