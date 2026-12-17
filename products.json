@@ -6506,7 +6506,10 @@
     ]
    }
   ],
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks & kitchen racks",
+  "imgs": [
+   "fruit-rack-kenstar-pickup-g1"
+  ]
  },
  {
   "id": "bowl-kenstar-2000",
@@ -7303,7 +7306,10 @@
   "price": 5590,
   "unit": "7pc set",
   "added": "2026-11-21",
-  "sub": "Aluminium sufuria sets"
+  "sub": "Aluminium sufuria sets",
+  "imgs": [
+   "suf-tornado7-g1"
+  ]
  },
  {
   "id": "suf-redberry",
@@ -8263,7 +8269,10 @@
   "price": 3890,
   "unit": "4pc set",
   "added": "2026-11-20",
-  "sub": "Stainless steel hotpots"
+  "sub": "Stainless steel hotpots",
+  "imgs": [
+   "hp-matrix-gold4-g1"
+  ]
  },
  {
   "id": "hp-silverlines",
@@ -15480,7 +15489,10 @@
   "price": 4290,
   "unit": "1 garland",
   "added": "2026-11-22",
-  "sub": "Garlands, wreaths & lights"
+  "sub": "Garlands, wreaths & lights",
+  "imgs": [
+   "garland-prelit-g1"
+  ]
  },
  {
   "id": "tree-mini-lit",
@@ -19734,7 +19746,10 @@
   },
   "added": "2026-11-26",
   "hero": 1390,
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Kitchen tools & gadgets",
+  "imgs": [
+   "utensils-silicone-12-g1"
+  ]
  },
  {
   "id": "kinu-marble",
@@ -21949,7 +21964,8 @@
   "unit": "6pc set",
   "added": "2026-11-27",
   "imgs": [
-   "gl-stallion-kumi-g1"
+   "gl-stallion-kumi-g1",
+   "gl-stallion-kumi-g2"
   ],
   "sub": "Unbreakable acrylic glasses"
  },
@@ -31537,7 +31553,10 @@
   "unit": "1 pc",
   "price": 14490,
   "added": "2026-12-10",
-  "sub": "Chafing dishes & food warmers"
+  "sub": "Chafing dishes & food warmers",
+  "imgs": [
+   "chafe-8l-gold-99051-g1"
+  ]
  },
  {
   "id": "chafe-8l-gold-99436",
