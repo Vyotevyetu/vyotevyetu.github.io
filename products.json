@@ -1,5 +1,74 @@
 [
  {
+  "id": "ice-tray-honeycomb-37",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🧊 Honeycomb silicone ice cube tray with lid, 37 cubes",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Flexible food-grade BPA-free silicone tray that makes 37 small honeycomb ice cubes at once. Twist or push them out easily, no cracking. Comes with a clear lid so trays stack in the freezer and nothing spills or picks up smells. Safe from -40°C to 240°C: also for juice cubes, chocolate, jelly and baby food portions. About 20 x 12cm, cubes about 2.5cm. Green, yellow, pink or blue. Any 2 for KES 690",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "ice-tray-honeycomb-1"
+  ],
+  "added": "2026-12-17",
+  "imgs": [
+   "ice-tray-honeycomb-37-g1",
+   "ice-tray-honeycomb-37-g2",
+   "ice-tray-honeycomb-37-g3",
+   "ice-tray-honeycomb-37-g4",
+   "ice-tray-honeycomb-37-g5",
+   "ice-tray-honeycomb-37-g6",
+   "ice-tray-honeycomb-37-g7",
+   "ice-tray-honeycomb-37-g8",
+   "ice-tray-honeycomb-37-g9",
+   "ice-tray-honeycomb-37-g10",
+   "ice-tray-honeycomb-37-g11"
+  ]
+ },
+ {
+  "id": "hourglass-metal-60min",
+  "cat": "decor",
+  "sub": "Gifts & desk décor",
+  "name": "⏳ Rotating metal hourglass sand timer, 60 minutes, brass",
+  "price": 3290,
+  "unit": "1 pc",
+  "detail": "Decorative 1-hour sand timer in a brushed brass metal frame on a round heavy base. The glass swivels in its frame, so you turn it over without lifting it. White sand runs for about 60 minutes. For office desks, study, meditation, living room shelves and as a gift.",
+  "added": "2026-12-17",
+  "imgs": [
+   "hourglass-metal-60min-g1",
+   "hourglass-metal-60min-g2"
+  ]
+ },
+ {
+  "id": "callus-remover-electric",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🦶 Electric rechargeable callus remover for feet",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Cordless USB-rechargeable foot file with a rotating roller that gently removes hard skin and cracked heels in minutes. Pink and rose gold handle. Use on dry feet; rinse the roller after use.",
+  "added": "2026-12-17"
+ },
+ {
   "id": "kalu-xh",
   "cat": "cookware",
   "sub": "Big catering sufurias",
@@ -1512,39 +1581,6 @@
    "screwdriver-115-g1",
    "screwdriver-115-g2",
    "screwdriver-115-g3"
-  ]
- },
- {
-  "id": "ice-tray-honeycomb-37",
-  "cat": "kitchen",
-  "sub": "Kitchen tools & gadgets",
-  "name": "🧊 Honeycomb silicone ice cube tray with lid, 37 cubes",
-  "price": 390,
-  "unit": "1 pc",
-  "detail": "Flexible food-grade silicone tray that makes 37 small honeycomb ice cubes at once. Push them out easily, no cracking. Comes with a clear lid so trays stack in the freezer and nothing spills or picks up smells. Also for juice cubes, chocolate and jelly. About 20 x 12cm. Green, yellow, pink or blue. Any 2 for KES 690",
-  "opts": [
-   {
-    "n": "Colour",
-    "v": [
-     [
-      "Green"
-     ],
-     [
-      "Yellow"
-     ],
-     [
-      "Pink"
-     ],
-     [
-      "Blue"
-     ]
-    ]
-   }
-  ],
-  "added": "2026-12-15",
-  "imgs": [
-   "ice-tray-honeycomb-37-g1",
-   "ice-tray-honeycomb-37-g2"
   ]
  },
  {
