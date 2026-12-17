@@ -781,7 +781,7 @@ function catLink() { if (query.trim()) return SITE; return SITE + "s/" + cat + (
 function catTitle() { return cat === "all" ? "All products" : cat === "new" ? "New arrivals" : cat === "deals" ? "🔥 Deals" : (sub || CATNAME[cat] || "Shop"); }
 $("csh").addEventListener("click", async () => {
   const L = visible(), lo = L.filter(p => !p.soldout).reduce((m, p) => Math.min(m, p.price), 1e9), url = catLink();
-  const text = `🛍️ ${catTitle()}${bud ? " · " + BUD.find(x => x[0] === bud)[1] : ""} at Vyetu Vyote: ${L.length} item${L.length === 1 ? "" : "s"}${lo < 1e9 ? " from KES " + lo.toLocaleString("en-US") : ""}\n🚚 Delivery in Nairobi & worldwide (at customer's cost)\n📲 WhatsApp 0114 308 114\n👉 ${url}`;
+  const text = `${catTitle()}${bud ? " · " + BUD.find(x => x[0] === bud)[1] : ""}: ${L.length} item${L.length === 1 ? "" : "s"} to choose from${lo < 1e9 ? ", starting at KES " + lo.toLocaleString("en-US") : ""} ✨\n${SALE_ON ? "🎄 Festive prices on now\n" : ""}🚚 Delivery in Nairobi & worldwide\n👉 ${url}`;
   gc("share/section/" + cat + (sub ? "/" + slug(sub) : ""), "Share section: " + catTitle());
   if (navigator.share) { try { await navigator.share({ text }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
   try { await navigator.clipboard.writeText(text); toast("Link copied: paste it in WhatsApp"); } catch (e) { prompt("Copy this link", url); }
