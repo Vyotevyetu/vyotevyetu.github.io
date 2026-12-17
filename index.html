@@ -366,7 +366,7 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
 .hc .hb .step output{font-weight:900;font-size:.85rem;color:#14231c!important;min-width:14px;text-align:center}
 .hc .hb .choose b{font-size:.85rem}
 .home-off #home{display:none}
-.tstrip{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 6px}.tstrip span{background:#e8f3ee;color:#0b5d43;border-radius:12px;padding:7px 9px;font-size:.7rem;line-height:1.25}.tstrip b{font-weight:800}
+.tstrip{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 6px}.tstrip span{background:#e8f3ee;color:#0b5d43;border-radius:12px;padding:7px 9px;font-size:.7rem;line-height:1.25}.tstrip b{font-weight:800}.tstrip span:last-child:nth-child(odd){grid-column:1/-1}
 
 .hall{display:flex;justify-content:space-between;align-items:center;margin:18px 0 0}
 .hall h2{margin:0;font-size:1.1rem}
@@ -486,7 +486,7 @@ body{padding-bottom:70px}
   <a class="salebar" id="salebar" href="#c=deals" hidden><b><span id="sbn"></span>: up to 20% off · hot deals inside</b><span>Ends in <i id="sbt"></i></span></a>
 
   <section id="home" aria-label="Shop highlights">
-  <div class="tstrip" id="tstrip"><span>🚚 <b>Same-day delivery</b> in Nairobi if you order by 12pm</span><span>📲 <b>M-Pesa</b>, or pay on delivery for selected items</span><span>🔍 <b>Check your items</b> on delivery, no returns after</span><span>🌍 <b>Countrywide</b> &amp; worldwide delivery</span></div>
+  <div class="tstrip" id="tstrip"><span>🚚 <b>Same-day delivery</b> in Nairobi if you order by 12pm</span><span>📲 <b>M-Pesa</b>, or pay on delivery for selected items</span><span>🌍 <b>Countrywide</b> &amp; worldwide delivery</span></div>
   <nav class="htabs" id="htabs"></nav>
   <div class="vhero" id="vhero"></div>
   <div class="hb-row hb-promos" id="hpromos"></div>
@@ -1504,7 +1504,7 @@ const pick=(L,n=14)=>{const seen=new Set(),out=[];for(const p of L){const k=p.of
 function rows(){
  const R=[];
  if(SALE_ON) R.push({c:"flash",t:SALE.emoji+" "+SALE.name+" | Live now",s:"Up to 20% off. Ends "+SALE.ends,cd:1,href:"#c=deals",L:pick(by(p=>pct(p.price,p.was)>0).sort((a,b)=>pct(b.price,b.was)-pct(a.price,a.was)||b.was-a.was))});
- R.push({c:"cream",t:"⭐ Popular picks",s:"Kenyan kitchen & home favourites",href:"#c=all",L:["hotpot-set", "kalu-xh", "japanese-18", "pc-olelon", "kettle-0338", "blender-ailyons-tyb201", "cutlery-gold-24", "dish-rack-2tier-x", "wd-afk103", "stainless-set", "cooker-eurochef-super2", "air-fryer", "gold-melamine", "duvet-set-floral", "mat-door-rubber-4060"].map(i=>byId[i]).filter(p=>p&&live(p))});
+ R.push({c:"cream",t:"🔥 Most viewed",s:"What shoppers are looking at most",href:"#c=all",L:["utensils-silicone-12", "gl-hex-3613", "carpet-3d-5x8", "stainless-set", "cookset-rosegold-12", "tree-pe-pine", "garland-prelit", "kalu-1619", "uken-big", "suf-signature-belly5", "srl-14", "marwa-30", "milkshake", "mat-door-rubber-4060", "chafe-lamp-e5070"].map(i=>byId[i]).filter(p=>p&&live(p))});
  R.push({t:"🆕 New this week",s:"Fresh stock from our suppliers",href:"#c=new",L:pick(by(isNew).sort(fresh))});
  R.push({c:"cream",t:"🎄 Christmas gifts & décor",s:"Trees, skirts, lights and gifts",href:"#c=decor",L:pick(by(p=>p.cat==="decor").sort(fresh))});
  R.push({t:"🍲 Cook like a pro",s:"Sufurias, hotpots and pressure cookers",href:"#c=cookware",L:pick(by(p=>["cookware","hotpots","pressure"].includes(p.cat)).sort(fresh))});
