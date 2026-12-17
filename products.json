@@ -1,5 +1,107 @@
 [
  {
+  "id": "picnic-basket-insulated",
+  "cat": "storage",
+  "sub": "Lunch boxes",
+  "name": "🧺 Foldable insulated picnic cooler basket, 48 x 28 x 22cm",
+  "price": 1890,
+  "unit": "1 pc",
+  "detail": "Big picnic and shopping basket with a silver insulated lining that keeps drinks, fruit and food cool, and a zip-open lid. Strong aluminium frame with 2 foam-grip carry handles. Folds flat (about 6cm) to store in the car boot or under the bed. 48 x 28 x 22cm, holds about 30 litres. For picnics, beach days, road trips, market shopping and parties. Black, blue, red, yellow or green.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Black"
+     ],
+     [
+      "B Blue"
+     ],
+     [
+      "C Red"
+     ],
+     [
+      "D Yellow"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "picnic-basket-insulated-1"
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A Black": "picnic-basket-insulated-a-black",
+   "B Blue": "picnic-basket-insulated-b-blue",
+   "C Red": "picnic-basket-insulated-c-red",
+   "D Yellow": "picnic-basket-insulated-d-yellow"
+  },
+  "imgs": [
+   "picnic-basket-insulated-g1"
+  ]
+ },
+ {
+  "id": "rattan-wall-caddy-3tier",
+  "cat": "bathroom",
+  "sub": "Shower caddies & organisers",
+  "name": "🧺 3-tier hand-woven rattan wall caddy",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Hanging organiser with 3 hand-woven rattan-style baskets on an arched frame. Water resistant, so it works in the bathroom for towels, soaps and lotions, and in the kitchen for spoons, onions, garlic and spices. Hangs on 1 or 2 wall hooks. Natural tan colour.",
+  "added": "2026-12-17",
+  "imgs": [
+   "rattan-wall-caddy-3tier-g1",
+   "rattan-wall-caddy-3tier-g2",
+   "rattan-wall-caddy-3tier-g3"
+  ]
+ },
+ {
+  "id": "rattan-basket-bread",
+  "cat": "storage",
+  "sub": "Storage boxes, bags & baskets",
+  "name": "🧺 Hand-woven rattan basket, rectangular or oval",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Hand-woven brown rattan-style basket for bread, fruit, snacks, napkins, keys or toiletries. Strong, light and easy to wipe clean. Rectangular or oval shape. Any 2 for KES 1,190",
+  "opts": [
+   {
+    "n": "Shape",
+    "v": [
+     [
+      "A Rectangular"
+     ],
+     [
+      "B Oval"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A Rectangular": "rattan-basket-bread-a-rectangular",
+   "B Oval": "rattan-basket-bread-b-oval"
+  },
+  "imgs": [
+   "rattan-basket-bread-g1"
+  ]
+ },
+ {
+  "id": "rattan-tray-set-3",
+  "cat": "trays",
+  "sub": "Tray sets",
+  "name": "🧺 Hand-woven rattan serving trays with handles, set of 3",
+  "price": 3290,
+  "unit": "1 set (3 pcs)",
+  "detail": "3 nesting rectangular rattan-style trays (small, medium, large) with cut-out handles. For serving tea, snacks and breakfast, as coffee-table and ottoman decor, or to organise fruit, vegetables, bathroom and dressing-table items. Natural golden colour.",
+  "added": "2026-12-17",
+  "imgs": [
+   "rattan-tray-set-3-g1"
+  ]
+ },
+ {
   "id": "car-fan-double-12v",
   "cat": "umbrellas",
   "sub": "Car accessories",
