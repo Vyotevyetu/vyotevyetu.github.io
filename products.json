@@ -1,45 +1,39 @@
 [
  {
-  "id": "hold-tissue-black-wood",
-  "cat": "kitchen",
-  "sub": "Kitchen towels & holders",
-  "name": "🧻 Heavy black kitchen towel holder with wooden base",
-  "price": 690,
-  "unit": "1 pc",
-  "detail": "Heavy black metal paper towel and tissue roll stand with a tall loop pole, a curved side guard that stops the roll unrolling, and a round natural wood base with feet. Stands firm on the counter. Any 2 black tissue holders KES 1,190",
-  "added": "2026-12-17"
- },
- {
   "id": "hold-tissue-black-spiral",
   "cat": "kitchen",
   "sub": "Kitchen towels & holders",
-  "name": "🧻 Heavy black spiral kitchen towel holder with crystal knob",
+  "name": "🧻 Heavy spiral kitchen towel holder with crystal knob, black or gold",
   "price": 690,
   "unit": "1 pc",
-  "detail": "Heavy black metal paper towel and tissue roll stand with a spiral coil pole, round ring base and a clear crystal-cut knob on top. Holds a full kitchen roll. Any 2 black tissue holders KES 1,190",
+  "detail": "Heavy metal paper towel and tissue roll stand with a crystal-cut knob on top. Black: spiral coil pole on a round ring base. Gold: straight pole on a gold ring base. Holds a full kitchen roll. Any 2 heavy tissue holders KES 1,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black spiral"
+     ],
+     [
+      "Gold"
+     ]
+    ]
+   }
+  ],
   "added": "2026-12-17",
-  "imgs": [
-   "hold-tissue-black-spiral-g1"
-  ]
- },
- {
-  "id": "egg-cooker-6-digital",
-  "cat": "kettles",
-  "sub": "Toasters & sandwich makers",
-  "name": "🥚 Rapid electric egg cooker, 6 eggs, digital timer, cream",
-  "price": 1690,
-  "unit": "1 pc",
-  "detail": "Cream electric egg boiler with a clear lid and touch display with countdown timer. Cooks up to 6 eggs soft, medium or hard boiled, and poached eggs, then shuts off by itself. Fast breakfast with no pot to watch.",
-  "added": "2026-12-17"
+  "vi": {
+   "Black spiral": "hold-tissue-black-spiral-black-spiral",
+   "Gold": "hold-tissue-black-spiral-gold"
+  }
  },
  {
   "id": "mug-askot-ribbed",
   "cat": "mugs",
   "sub": "Plastic & melamine mugs",
-  "name": "☕ Askot ribbed melamine mugs 330ml, set of 6",
+  "name": "☕ Askot ribbed melamine mugs, set of 6",
   "price": 890,
   "unit": "6pc set",
-  "detail": "Unbreakable Askot melamine mugs with a ribbed outside and square handle, about 330ml each. Light, strong and easy to wash, for home, office, kids and outdoor. Mixed colours: beige, lime green, white, ice blue, aqua blue (others on request: pink, grey, blue). 6 for KES 890 or 12 for KES 1,590.",
+  "detail": "Unbreakable Askot melamine mugs with a ribbed outside and square handle. Light, strong and easy to wash, for home, office, kids and outdoor. Mixed colours: beige, lime green, white, light blue and teal. 6 for KES 890 or 12 for KES 1,590.",
   "opts": [
    {
     "n": "Pack",
@@ -55,19 +49,93 @@
     ]
    }
   ],
-  "added": "2026-12-17",
-  "imgs": [
-   "mug-askot-ribbed-g1"
-  ]
+  "added": "2026-12-17"
+ },
+ {
+  "id": "mug-ascot-as12",
+  "cat": "mugs",
+  "sub": "Plastic & melamine mugs",
+  "name": "☕ Ascot AS12 coloured melamine mugs 330ml, set of 6",
+  "price": 1190,
+  "unit": "6pc set",
+  "detail": "Smooth glossy melamine Ascot mugs (AS12), about 330ml each. Break-resistant, light and stain-resistant, for hot and cold drinks at home, office, picnics and parties. 8 colours: pink, lime green, crystal white, beige, grey, blue, ice blue, aqua blue, or mixed. 6 for KES 1,190 or 12 for KES 2,190. For ribbed mugs see our Askot ribbed melamine mugs.",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 mugs",
+      1190
+     ],
+     [
+      "12 mugs",
+      2190
+     ]
+    ]
+   },
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Mixed"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Lime green"
+     ],
+     [
+      "Crystal white"
+     ],
+     [
+      "Beige"
+     ],
+     [
+      "Grey"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Ice blue"
+     ],
+     [
+      "Aqua blue"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17"
  },
  {
   "id": "ladle-soup-hook-180",
   "cat": "cutlery",
   "sub": "Serving spoons & ladles",
   "name": "🥄 Long-handle stainless soup ladle 180ml with hook end",
-  "price": 550,
+  "price": 590,
   "unit": "1 pc",
   "detail": "Deep stainless steel soup ladle, 180ml (about 3/4 cup) per scoop, with a long slim handle that hooks over the pot rim. For soup, stew, uji and serving at functions and hotels.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hold-tissue-black-wood",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "🧻 Heavy black kitchen towel holder with wooden base",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Heavy black metal paper towel and tissue roll stand with a tall loop pole, a curved side guard that stops the roll unrolling, and a round natural wood base with feet. Stands firm on the counter. Any 2 heavy tissue holders KES 1,190",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "egg-cooker-6-digital",
+  "cat": "kettles",
+  "sub": "Toasters & sandwich makers",
+  "name": "🥚 Rapid electric egg cooker, 6 eggs, digital timer, cream",
+  "price": 1690,
+  "unit": "1 pc",
+  "detail": "Cream electric egg boiler with a clear lid and touch display with countdown timer. Cooks up to 6 eggs soft, medium or hard boiled, and poached eggs, then shuts off by itself. Fast breakfast with no pot to watch.",
   "added": "2026-12-17"
  },
  {
