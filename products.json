@@ -1,5 +1,135 @@
 [
  {
+  "id": "hold-tissue-black-wood",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "🧻 Heavy black kitchen towel holder with wooden base",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Heavy black metal paper towel and tissue roll stand with a tall loop pole, a curved side guard that stops the roll unrolling, and a round natural wood base with feet. Stands firm on the counter. Any 2 black tissue holders KES 1,190",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hold-tissue-black-spiral",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "🧻 Heavy black spiral kitchen towel holder with crystal knob",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Heavy black metal paper towel and tissue roll stand with a spiral coil pole, round ring base and a clear crystal-cut knob on top. Holds a full kitchen roll. Any 2 black tissue holders KES 1,190",
+  "added": "2026-12-17",
+  "imgs": [
+   "hold-tissue-black-spiral-g1"
+  ]
+ },
+ {
+  "id": "egg-cooker-6-digital",
+  "cat": "kettles",
+  "sub": "Toasters & sandwich makers",
+  "name": "🥚 Rapid electric egg cooker, 6 eggs, digital timer, cream",
+  "price": 1690,
+  "unit": "1 pc",
+  "detail": "Cream electric egg boiler with a clear lid and touch display with countdown timer. Cooks up to 6 eggs soft, medium or hard boiled, and poached eggs, then shuts off by itself. Fast breakfast with no pot to watch.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "mug-askot-ribbed",
+  "cat": "mugs",
+  "sub": "Plastic & melamine mugs",
+  "name": "☕ Askot ribbed melamine mugs 330ml, set of 6",
+  "price": 890,
+  "unit": "6pc set",
+  "detail": "Unbreakable Askot melamine mugs with a ribbed outside and square handle, about 330ml each. Light, strong and easy to wash, for home, office, kids and outdoor. Mixed colours: beige, lime green, white, ice blue, aqua blue (others on request: pink, grey, blue). 6 for KES 890 or 12 for KES 1,590.",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 mugs",
+      890
+     ],
+     [
+      "12 mugs",
+      1590
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "imgs": [
+   "mug-askot-ribbed-g1"
+  ]
+ },
+ {
+  "id": "ladle-soup-hook-180",
+  "cat": "cutlery",
+  "sub": "Serving spoons & ladles",
+  "name": "🥄 Long-handle stainless soup ladle 180ml with hook end",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Deep stainless steel soup ladle, 180ml (about 3/4 cup) per scoop, with a long slim handle that hooks over the pot rim. For soup, stew, uji and serving at functions and hotels.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "bowl-handi-terracotta",
+  "cat": "plates",
+  "sub": "Bowls",
+  "name": "🏺 Servewell melamine handi bowl 5\", terracotta, 480ml",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Servewell matt melamine handi bowl (S-2630/T) with a clay-pot terracotta look, 5 inch, holds about 480ml. Unbreakable. For serving curry, stew, dengu, githeri, sides and snacks in style at home or in a restaurant. Any 4 handi bowls KES 2,690",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "mortar-wooden",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🧄 Wooden kinu (mortar & pestle)",
+  "price": 650,
+  "unit": "1 set",
+  "detail": "Natural mango wood kinu with pestle and dark band details (702225). Crush garlic, ginger, pepper, cumin and pilau masala, or grind herbs into paste. Light and easy to clean. For a heavy stone-look one see our black marbled kinu.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "scale-hanging-50kg",
+  "cat": "business",
+  "sub": "Shop scales",
+  "name": "⚖️ Portable digital hanging scale, up to 50kg",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Pocket hanging scale with LCD screen, ring handle and steel hook. Weighs up to 50kg: luggage before flying, parcels, gas cylinders, sacks, fish and shamba produce. Tare and unit (kg/lb) buttons. Black, yellow, white or sky blue.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "White"
+     ],
+     [
+      "Sky blue"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "mason-jar-straw-square",
+  "cat": "glass",
+  "sub": "Drinking glasses",
+  "name": "🍹 Square mason glass jar with handle, lid & straw",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Clear glass mason jar mug (RYGS007) with handle, gingham screw lid with straw hole and a reusable straw. For juice, smoothies, milkshakes and parties. Lid colours vary. Any 4 mason jars KES 2,290",
+  "added": "2026-12-17"
+ },
+ {
   "id": "nail-table-set-gold",
   "cat": "business",
   "sub": "Barber & salon equipment",
