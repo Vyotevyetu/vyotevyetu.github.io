@@ -1321,7 +1321,7 @@ $("vinfo").addEventListener("click", () => {
   });
   const ds = dealsOf(p); if (ds.length) h += `<h4>Deals</h4>${ds.map(d => `<div class="deal">🎁 ${esc(d.label)}: ${fmt(d.price)}</div>`).join("")}`;
   h += `<h4>Specifications</h4><table><tr><td class="k">Category</td><td>${esc(CATNAME[p.cat] || p.cat)}</td></tr>${p.sub ? `<tr><td class="k">Type</td><td>${esc(p.sub)}</td></tr>` : ""}<tr><td class="k">Condition</td><td>Brand new</td></tr><tr><td class="k">Availability</td><td>${p.soldout ? "Sold out" : "In stock"}</td></tr><tr><td class="k">Product code</td><td>${esc(p.id)}</td></tr></table>`;
-  h += `<h4>Delivery & payment</h4><ul><li>Delivery in Nairobi by rider, same or next day</li><li>Countrywide and worldwide delivery available</li><li>Delivery is at the customer's cost, quoted on WhatsApp</li><li>Pay by M-Pesa once your order is confirmed</li></ul>`;
+  h += `<h4>Delivery & payment</h4><ul><li>Same-day delivery in Nairobi when you order by 12pm, otherwise next day</li><li>Countrywide and worldwide delivery available</li><li>Delivery is at the customer's cost, quoted on WhatsApp</li><li>Pay by M-Pesa, or pay on delivery for selected items</li></ul>`;
   h += `<a class="wa" href="${$("vask").href}" target="_blank" rel="noopener">Ask about this on WhatsApp</a>`;
   openSheet(nameOf(p), h);
 });
@@ -1597,7 +1597,7 @@ const fixTop=()=>{tabs.style.top=top.offsetHeight+"px";};
 tabs.addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b)return;const t=b.dataset.t;
  if(t==="p"){V.scrollTo({top:0,behavior:"smooth"});setOn("p");}
  if(t==="d"){$("vinfo").click();}
- if(t==="v"){openSheet("Delivery & payment",`<ul><li>Delivery in Nairobi by rider, same or next day</li><li>Countrywide and worldwide delivery available</li><li>Delivery is at the customer's cost, quoted on WhatsApp</li><li>Pay by M-Pesa to 0114 308 114 once your order is confirmed</li><li>Questions? Tap Chat below</li></ul>`);}
+ if(t==="v"){openSheet("Delivery & payment",`<ul><li>Same-day delivery in Nairobi when you order by 12pm, otherwise next day</li><li>Countrywide and worldwide delivery available</li><li>Delivery is at the customer's cost, quoted on WhatsApp</li><li>Pay by M-Pesa to 0114 308 114, or pay on delivery for selected items</li><li>Questions? Tap Chat below</li></ul>`);}
  if(t==="r"){const r=$("vrel");V.scrollTo({top:r.offsetTop-top.offsetHeight-tabs.offsetHeight,behavior:"smooth"});setOn("r");}
 });
 V.addEventListener("scroll",()=>{const r=$("vrel");setOn(V.scrollTop+top.offsetHeight+tabs.offsetHeight+40>=r.offsetTop&&r.offsetHeight>40?"r":"p");},{passive:true});
