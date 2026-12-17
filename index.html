@@ -469,6 +469,33 @@ body{padding-bottom:70px}
 /* product photo takes over half the screen */
 .vstage:not(.zoom){height:58vh;height:58dvh;min-height:300px}
 .vstage:not(.zoom) img{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain}
+
+/* clean product cards */
+.grid{gap:8px!important}
+.card{border-radius:10px;box-shadow:none;animation:none}
+.phw{position:relative}
+.ph{cursor:pointer}
+.ph .zoom,.ph .tag{display:none}
+.ph .off{top:6px;left:6px;bottom:auto;font:800 .7rem var(--body);padding:2px 6px;border-radius:4px;box-shadow:none;background:#fde8e5;color:#c2341f}
+.ph .new{top:6px;left:6px;right:auto;font-size:.6rem;padding:2px 6px;border-radius:4px}
+.cb{position:absolute;right:6px;bottom:6px;z-index:2}
+.cb .add,.cb .choose{width:34px;height:34px;border-radius:50%;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.body{padding:7px 8px 9px!important;gap:1px!important}
+.body .name{font:500 .8rem/1.25 var(--body)!important;min-height:2.5em;color:var(--ink,#14231c)}
+.body .detail,.body .bf,.body .price small{display:none}
+.body .price{font:800 .95rem/1.2 var(--display);margin-top:3px}
+.body .price.sale{color:inherit}
+.body .price .from{display:inline;font:500 .7rem var(--body);color:var(--muted)}
+.body .was{display:block;font:500 .72rem var(--body);color:var(--muted)}
+.body .dealtag{font-size:.64rem;padding:2px 6px;margin-top:4px;border-radius:4px}
+.body .sold{font-size:.7rem}
+.season{display:none!important}
+
+/* clean viewer */
+#vcount,.vhint,.vmore,#vdetail,#vinfo{display:none!important}
+.vbot h3{font:600 1rem/1.3 var(--body)!important;margin-top:6px!important}
+.vbot .vrow{margin-top:6px}
+.vbot .vacts{margin-top:8px}
 </style>
 <script>try{history.scrollRestoration="manual"}catch(e){};window.addEventListener("load",function(){if(!/[#&]p=/.test(location.hash))window.scrollTo(0,0)});window.addEventListener("pageshow",function(e){if(e.persisted&&!/[#&]p=/.test(location.hash))window.scrollTo(0,0)});</script></head>
 <body>
@@ -564,7 +591,7 @@ body{padding-bottom:70px}
   <div id="fsv" hidden><img id="fsimg" alt=""><div class="fsbar"><button type="button" id="fsdl">⬇ Download</button><button type="button" id="fsx" aria-label="Close full screen">✕</button></div></div><div class="vstage" id="vstage"><img id="vimg" alt="" style="transition:opacity .2s"><video id="vvid" playsinline controls loop preload="none" hidden style="position:absolute;inset:0;margin:auto;width:100%;height:100%;max-height:100%;object-fit:contain;background:#000"></video><button type="button" id="vall" class="vall" hidden>◀ Main photo</button></div>
   <button class="vnav prev" id="vprev" type="button" aria-label="Previous product">‹</button>
   <button class="vnav next" id="vnext" type="button" aria-label="Next product">›</button>
-  <div class="vbot"><div class="vthumbs" id="vthumbs" hidden></div><h3 id="vname"></h3><p id="vdetail"></p><button type="button" id="vinfo" class="vinfo">📋 Full details, sizes &amp; prices <b>›</b></button><div class="vopts" id="vopts"></div><div class="vacts"><a id="vask" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>Ask about this</a><button type="button" id="vshare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button></div><div class="vrow"><div class="price" id="vprice"></div><div id="vbuy"></div></div><div class="vdel" id="vdel"></div><div class="vhint">Swipe for next · double-tap or pinch to zoom</div><div class="vmore" id="vmore">▼ Scroll down for related items</div></div><section class="vrel" id="vrel"></section>
+  <div class="vbot"><div class="vthumbs" id="vthumbs" hidden></div><h3 id="vname"></h3><div class="vrow"><div class="price" id="vprice"></div><div id="vbuy"></div></div><div class="vdel" id="vdel"></div><div class="vopts" id="vopts"></div><div class="vacts"><a id="vask" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>Ask about this</a><button type="button" id="vshare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button></div><p id="vdetail"></p><button type="button" id="vinfo" class="vinfo">📋 Full details, sizes &amp; prices <b>›</b></button><div class="vhint">Swipe for next · double-tap or pinch to zoom</div><div class="vmore" id="vmore">▼ Scroll down for related items</div></div><section class="vrel" id="vrel"></section>
   <div class="vsheet" id="vsheet" hidden><div class="vsh" role="dialog" aria-modal="true" aria-labelledby="vsht"><div class="vshd"><b id="vsht"></b><button type="button" id="vshx" aria-label="Close">✕</button></div><div class="vshb" id="vshb"></div></div></div>
 </div>
 
@@ -797,16 +824,15 @@ function renderGrid(scroll) {
   $("season").textContent = sort === "rec" && !query.trim() ? "Sorted for now: " + SEASON.label : "";
   $("count").innerHTML = `<small class="cn">${list.length}</small>${query.trim() ? "Results for “" + esc(query.trim()) + "”" : cat === "all" ? "All products" : cat === "new" ? "New arrivals" : cat === "deals" ? "🔥 Deals" : esc(sub || CATNAME[cat].split(":")[0])}${bud ? " · " + BUD.find(x => x[0] === bud)[1] : ""}`;
   $("grid").innerHTML = list.length ? list.map((p, i) => `
-    <article class="card${p.soldout ? " out" : ""}" style="animation-delay:${Math.min(i, 12) * 30}ms">
-      <button class="ph" type="button" data-view="${p.id}" aria-label="View photo of ${esc(p.name)}">
+    <article class="card${p.soldout ? " out" : ""}">
+      <div class="phw"><button class="ph" type="button" data-view="${p.id}" aria-label="${esc(p.name)}">
         <img src="${TH(p.id)}" alt="${esc(p.name)}" loading="lazy" decoding="async" width="520" height="520" onload="this.parentNode.classList.add('ok')" onerror="this.parentNode.classList.add('ok')">
-        ${(cat === "all" || cat === "new" || cat === "deals" || query.trim()) ? `<span class="tag">${esc(CATNAME[p.cat])}</span>` : ""}
-        ${p.soldout ? '<span class="soldtag">SOLD OUT</span>' : p.few ? '<span class="new few">FEW LEFT</span>' : p.best ? '<span class="new best">★ BESTSELLER</span>' : isNew(p) ? '<span class="new">NEW</span>' : ""}<span class="zoom">${ZOOM}</span>${pct(p.price, p.was) ? `<span class="off${p.hero ? " hot" : ""}">${p.hero ? "🔥 " + pct(p.price, p.was) + "% OFF" : "SAVE " + fmt(p.was - p.price)}</span>` : ""}
-      </button>
+        ${p.soldout ? '<span class="soldtag">SOLD OUT</span>' : pct(p.price, p.was) ? `<span class="off">-${pct(p.price, p.was)}%</span>` : isNew(p) ? '<span class="new">NEW</span>' : ""}
+      </button>${p.soldout ? "" : `<div class="cb" id="b-${p.id}">${buyHTML(p)}</div>`}</div>
       <div class="body">
-        <h3 class="name">${esc(p.name)}</h3>
-        <p class="detail">${esc(p.detail)}</p>
-        ${dealsOf(p).length ? `<div class="dealtag">🔥 ${esc(dealsOf(p)[0].label.replace(/^Any (\d+).*/, "Any $1"))} for ${fmt(dealsOf(p)[0].price)}</div>` : ""}<div class="buy"><div class="price${p.was ? " sale" : ""}">${p.was ? `<span class="bf">${SALE.name}</span>` : ""}${hasFrom(p) ? '<span class="from">From</span>' : ""}${fmt(p.price)}${wasHTML(p.price, p.was)}<small>${esc(p.unit)}</small></div><div id="b-${p.id}">${buyHTML(p)}</div></div>
+        <h3 class="name">${esc(p.name.replace(/^[^\p{L}\p{N}]+/u, ""))}</h3>
+        <div class="price${p.was ? " sale" : ""}">${hasFrom(p) ? '<span class="from">From </span>' : ""}${fmt(p.price)}</div>${wasHTML(p.price, p.was)}
+        ${dealsOf(p).length ? `<div class="dealtag">${esc(dealsOf(p)[0].label.replace(/^Any (\d+).*/, "Any $1"))} for ${fmt(dealsOf(p)[0].price)}</div>` : ""}${p.soldout ? `<div id="b-${p.id}">${buyHTML(p)}</div>` : ""}
       </div>
     </article>`).join("")
     : `<div class="empty"><b>Nothing found</b>Try another word, like “mug”, “cooker” or “set”.<br><button type="button" id="reset">Show all products</button></div>`;
@@ -1539,7 +1565,7 @@ addEventListener("pageshow",()=>{try{renderHome()}catch(e){}});
 (function(){
 const ALL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg>';
 function picFor(c,s){const L=PRODUCTS.filter(p=>p.cat===c&&(!s||p.sub===s)&&!p.soldout);const p=L.find(x=>x.best)||L.sort((a,b)=>(b.added||"").localeCompare(a.added||""))[0];return p?TH(p.id):"";}
-function railOn(){const L=SUBS[cat];return !DMAP[cat]&&L&&L.length>=2&&!query.trim();}
+function railOn(){return false;const L=SUBS[cat];return !DMAP[cat]&&L&&L.length>=2&&!query.trim();}
 function renderRail(){
  const on=railOn();document.body.classList.toggle("rail-on",!!on);if(!on){$("rail").innerHTML="";return;}
  $("rail").innerHTML=[["","All"],...[...new Set(SUBS[cat])].map(x=>[x,x])].map(([v,t])=>`<button type="button" data-rs="${esc(v)}" aria-pressed="${v===sub}"><span class="ic">${v?`<img src="${picFor(cat,v)}" alt="" loading="lazy">`:ALL}</span>${esc(t)}</button>`).join("");
