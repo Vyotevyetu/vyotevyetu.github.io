@@ -8623,7 +8623,12 @@
   "price": 5490,
   "unit": "1 pc",
   "added": "2026-11-18",
-  "sub": "Electric pressure cookers"
+  "sub": "Electric pressure cookers",
+  "imgs": [
+   "pc-epc03-g2",
+   "pc-epc03-g3",
+   "pc-epc03-g1"
+  ]
  },
  {
   "id": "pc-dessini",
@@ -13099,7 +13104,10 @@
    "Teal": "jug-adix947-1",
    "Blue": "jug-adix947-2"
   },
-  "sub": "Plastic & acrylic jugs"
+  "sub": "Plastic & acrylic jugs",
+  "imgs": [
+   "jug-adix947-g1"
+  ]
  },
  {
   "id": "jug-premier3",
@@ -22116,7 +22124,11 @@
   "price": 7990,
   "unit": "10pc set",
   "added": "2026-11-27",
-  "sub": "Non-stick & granite sets"
+  "sub": "Non-stick & granite sets",
+  "imgs": [
+   "bosch-10-maroon-g2",
+   "bosch-10-maroon-g1"
+  ]
  },
  {
   "id": "bosch-12-granite",
