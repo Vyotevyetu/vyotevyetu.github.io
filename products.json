@@ -1,5 +1,48 @@
 [
  {
+  "id": "foil-cover-10",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "♨️ Reusable aluminium foil bowl covers, 10pcs",
+  "price": 390,
+  "unit": "10 pcs",
+  "detail": "Stretchy aluminium foil covers with an elastic edge that fit over bowls, plates and food boxes to keep food hot (or cold in the fridge) and stop flies and splashes. Thick, insulated and washable, so you can rinse and reuse them many times. Stretch about 3 times to fit small and large plates. Pack of 10. Any 3 packs for KES 990",
+  "vids": [
+   "foil-cover-10-1",
+   "foil-cover-10-2"
+  ],
+  "added": "2026-12-17",
+  "imgs": [
+   "foil-cover-10-g1",
+   "foil-cover-10-g2",
+   "foil-cover-10-g3",
+   "foil-cover-10-g4"
+  ]
+ },
+ {
+  "id": "pillow-latex-contour",
+  "cat": "bedding",
+  "sub": "Pillows",
+  "name": "😴 Contour memory latex pillow, 50 x 30cm",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Ergonomic wave-shaped pillow with a slow-rebound natural latex / memory foam core and a soft knit zip cover. The higher 10cm edge supports the neck and the lower 7cm edge cradles the head, keeping the spine aligned for side and back sleepers. Springs back to shape, anti-mite and breathable. Removable, washable cover. White. Size 50 x 30cm. Any 2 for KES 3,690",
+  "vids": [
+   "pillow-latex-contour-1",
+   "pillow-latex-contour-2",
+   "pillow-latex-contour-3"
+  ],
+  "added": "2026-12-17",
+  "imgs": [
+   "pillow-latex-contour-g1",
+   "pillow-latex-contour-g2",
+   "pillow-latex-contour-g3",
+   "pillow-latex-contour-g4",
+   "pillow-latex-contour-g5",
+   "pillow-latex-contour-g6"
+  ]
+ },
+ {
   "id": "rack-water-bottle",
   "cat": "dispensers",
   "sub": "Bottle pumps, stands & taps",
