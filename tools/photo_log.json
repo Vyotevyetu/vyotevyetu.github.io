@@ -1,1 +1,122 @@
-[]
+[
+ {
+  "id": "utensils-silicone-12",
+  "date": "2026-12-18",
+  "action": "crop",
+  "source": "cropped to the main real photo of the collage; collage kept in gallery"
+ },
+ {
+  "id": "mat-door-rubber-4060",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "numbered design-picker collage (1-6); numbers needed for ordering, no single exact photo"
+ },
+ {
+  "id": "garland-prelit",
+  "date": "2026-12-18",
+  "action": "crop",
+  "source": "removed black bars top and bottom"
+ },
+ {
+  "id": "mat-kitchen-rubber-2pc",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "design-picker collage A-R; letters needed for ordering"
+ },
+ {
+  "id": "tv-stand-gobby",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "already a clean real product photo, nothing to fix"
+ },
+ {
+  "id": "mug-5891",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "code 5891 printed over the middle of the mugs, cannot crop; no exact match online"
+ },
+ {
+  "id": "hp-matrix-gold4",
+  "date": "2026-12-18",
+  "action": "hd",
+  "source": "https://www.jumia.co.ke/matrix-stainless-steel-hot-pot-set-4-pieces-329806855.html (white background; Canva upscale rejected: it garbled the label text)"
+ },
+ {
+  "id": "chapati-juakali",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "already a clean real product photo, nothing to fix"
+ },
+ {
+  "id": "runner-xmas",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "design-picker collage A-H; letters needed for ordering"
+ },
+ {
+  "id": "stallion-jug",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "already a clean real photo (720px); online copies are posters with text"
+ },
+ {
+  "id": "mat-xmas-door",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "numbered design-picker collage 1-5; numbers needed for ordering"
+ },
+ {
+  "id": "freedom-big",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "already clean; text is the brand label printed on the pots"
+ },
+ {
+  "id": "blanket-fleece-check",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "already a clean real product photo, nothing to fix"
+ },
+ {
+  "id": "garden-watering-can",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "size-picker collage A-C; letters needed for ordering"
+ },
+ {
+  "id": "suf-tornado7",
+  "date": "2026-12-18",
+  "action": "upscale",
+  "source": "cropped pots away from box and 2826 badge, then Canva AI upscale; online Tornado photos not an exact match"
+ },
+ {
+  "id": "spare-gasket",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "poster + one Prestige 34cm photo; no clean photo of the actual gasket range; own photo needed"
+ },
+ {
+  "id": "desk-mousepad-excel",
+  "date": "2026-12-18",
+  "action": "skip",
+  "source": "text is the product print itself; photo is fine"
+ },
+ {
+  "id": "gl-stallion-kumi",
+  "date": "2026-12-18",
+  "action": "upscale",
+  "source": "cropped the actual-product tumblers from the poster, then Canva AI upscale; online single-tumbler image not confirmed as exact"
+ },
+ {
+  "id": "fruit-rack-kenstar-pickup",
+  "date": "2026-12-18",
+  "action": "crop",
+  "source": "cropped rack from poster (higher-res copy of the same poster: lorenzofinest.co.ke)"
+ },
+ {
+  "id": "chafe-8l-gold-99051",
+  "date": "2026-12-18",
+  "action": "upscale",
+  "source": "cropped dish from Signature poster, then Canva AI upscale"
+ }
+]
