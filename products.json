@@ -1,5 +1,20 @@
 [
  {
+  "id": "vac-ramtons-rm553",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🧹 Ramtons wet & dry vacuum cleaner, 21L (RM/553)",
+  "price": 10990,
+  "unit": "1 pc",
+  "detail": "Ramtons RM/553 wet and dry vacuum: 1400W motor, 21 litre stainless steel tank on wheels. Picks up dust and spills on floors, carpets and car interiors. 1-year Ramtons warranty.",
+  "nosale": true,
+  "added": "2026-12-17",
+  "imgs": [
+   "vac-ramtons-rm553-g1",
+   "vac-ramtons-rm553-g2"
+  ]
+ },
+ {
   "id": "af-silverlove-10l",
   "cat": "pressure",
   "sub": "Air fryers & rice cookers",
@@ -114,20 +129,6 @@
   "added": "2026-12-17",
   "imgs": [
    "vac-mattress-uv-g1"
-  ]
- },
- {
-  "id": "vac-ramtons-rm553",
-  "cat": "home",
-  "sub": "Vacuum & steam cleaners",
-  "name": "🧹 Ramtons wet & dry vacuum cleaner, 21L (RM/553)",
-  "price": 10990,
-  "unit": "1 pc",
-  "detail": "Ramtons RM/553 wet and dry vacuum: 1400W motor, 21 litre stainless steel tank on wheels. Picks up dust and spills on floors, carpets and car interiors. 1-year Ramtons warranty.",
-  "added": "2026-12-17",
-  "imgs": [
-   "vac-ramtons-rm553-g1",
-   "vac-ramtons-rm553-g2"
   ]
  },
  {
