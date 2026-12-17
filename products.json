@@ -1,5 +1,231 @@
 [
  {
+  "id": "af-silverlove-10l",
+  "cat": "pressure",
+  "sub": "Air fryers & rice cookers",
+  "name": "🍟 Silver Love 10L air fryer with viewing window (MK-12L)",
+  "price": 6490,
+  "unit": "1 pc",
+  "detail": "Big 10 litre family air fryer with a see-through window so you can watch food cook. 1500W, two simple dials for temperature and timer, non-stick basket. Fits a whole small chicken. Model MK-12L. Cream and black.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "af-nunix-05gl",
+  "cat": "pressure",
+  "sub": "Air fryers & rice cookers",
+  "name": "🍟 Nunix 5L digital air fryer with glass window (AF-05GL)",
+  "price": 4690,
+  "unit": "1 pc",
+  "detail": "Nunix AF-05GL digital air fryer: 5 litres, 1400W, touch panel with preset menus (fries, chicken, steak, pizza, fish) and a glass window on the basket to watch food cook. Black with rose-gold top. 1-year warranty.",
+  "added": "2026-12-17",
+  "imgs": [
+   "af-nunix-05gl-g1"
+  ]
+ },
+ {
+  "id": "af-ailyons-389",
+  "cat": "pressure",
+  "sub": "Air fryers & rice cookers",
+  "name": "🍟 Ailyons 5L digital air fryer (AF-389)",
+  "price": 4390,
+  "unit": "1 pc",
+  "detail": "Ailyons AF-389 air fryer: 5 litres, 1400W, digital touch screen with preset modes, adjustable time and temperature up to 200°C, non-stick pull-out basket, auto shut-off. Black with gold handle. 1-year warranty.",
+  "added": "2026-12-17",
+  "imgs": [
+   "af-ailyons-389-g1",
+   "af-ailyons-389-g2"
+  ]
+ },
+ {
+  "id": "af-reki-12l",
+  "cat": "pressure",
+  "sub": "Air fryers & rice cookers",
+  "name": "🍟 Reki 12L digital air fryer with window (ZG-881)",
+  "price": 8990,
+  "unit": "1 pc",
+  "detail": "Extra-large 12 litre Reki air fryer, 1800W adjustable in 100W steps, touch display with 8 presets, timing reservation and a see-through window. Air fry, roast, grill, bake and reheat. Stainless steel finish with square basket and rack. Model ZG-881.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "af-oven-redberry-16l",
+  "cat": "pressure",
+  "sub": "Air fryers & rice cookers",
+  "name": "🍗 Redberry 16L air fryer oven (ATS-16K)",
+  "price": 6990,
+  "unit": "1 pc",
+  "detail": "16 litre air fryer and oven in one: 1200W, 60-minute timer with bell, inner light and glass door to watch food cook. Comes with baking tray, wire basket, crumb tray and tray handle. Roasts a whole chicken. Model ATS-16K.",
+  "added": "2026-12-17",
+  "imgs": [
+   "af-oven-redberry-16l-g1"
+  ]
+ },
+ {
+  "id": "af-reki-6l",
+  "cat": "pressure",
+  "sub": "Air fryers & rice cookers",
+  "name": "🍟 Reki 6L digital air fryer (ZI-1060)",
+  "price": 4690,
+  "unit": "1 pc",
+  "detail": "Reki 6 litre air fryer with digital touch panel, 1400W, adjustable time and temperature, non-stick basket and auto shut-off. Black with gold handle. Model ZI-1060.",
+  "added": "2026-12-17",
+  "imgs": [
+   "af-reki-6l-g1",
+   "af-reki-6l-g2",
+   "af-reki-6l-g3"
+  ]
+ },
+ {
+  "id": "af-silvercrest-s18",
+  "cat": "pressure",
+  "sub": "Air fryers & rice cookers",
+  "name": "🍟 Silver Crest 6L air fryer, 2400W (S-18)",
+  "price": 4990,
+  "unit": "1 pc",
+  "detail": "Extra-large 6 litre Silver Crest air fryer, 2400W, LCD touch control with presets for chips, meat, fish and more, adjustable time and temperature, removable non-stick basket. Black with rose-gold top. Model S-18.",
+  "added": "2026-12-17",
+  "imgs": [
+   "af-silvercrest-s18-g1",
+   "af-silvercrest-s18-g2",
+   "af-silvercrest-s18-g3"
+  ]
+ },
+ {
+  "id": "vac-hand-3800pa",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🔌 Rechargeable 2-in-1 handheld vacuum, 3800Pa with LED",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Pocket-size cordless vacuum for the car, sofa, desk and keyboard. 3800Pa suction, USB rechargeable, LED light, washable filter, with crevice nozzle and brush heads. Black. Any 2 for KES 1,790",
+  "added": "2026-12-17",
+  "imgs": [
+   "vac-hand-3800pa-g1",
+   "vac-hand-3800pa-g2"
+  ]
+ },
+ {
+  "id": "vac-mattress-uv",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🛏️ Handheld mattress vacuum with UV-C light, mite remover",
+  "price": 2990,
+  "unit": "1 pc",
+  "detail": "Cordless bed and sofa vacuum that pats and sucks out dust mites, hair and dead skin. UV-C light, 10000Pa suction and a HEPA filter. Rechargeable. Use on mattresses, pillows, sofas, curtains and car seats. Grey with magenta trim.",
+  "added": "2026-12-17",
+  "imgs": [
+   "vac-mattress-uv-g1"
+  ]
+ },
+ {
+  "id": "vac-ramtons-rm553",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🧹 Ramtons wet & dry vacuum cleaner, 21L (RM/553)",
+  "price": 10990,
+  "unit": "1 pc",
+  "detail": "Ramtons RM/553 wet and dry vacuum: 1400W motor, 21 litre stainless steel tank on wheels. Picks up dust and spills on floors, carpets and car interiors. 1-year Ramtons warranty.",
+  "added": "2026-12-17",
+  "imgs": [
+   "vac-ramtons-rm553-g1",
+   "vac-ramtons-rm553-g2"
+  ]
+ },
+ {
+  "id": "vac-wetdry-20l",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🧹 Wet & dry vacuum cleaner, 20L steel tank",
+  "price": 7490,
+  "unit": "1 pc",
+  "detail": "20 litre wet and dry vacuum with a blue stainless steel tank, hose, tubes and floor nozzle. Sucks up dust, dirt and water spills in homes, offices, shops and cars.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "vac-wetdry-12l",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🧹 Wet & dry vacuum cleaner, 12L",
+  "price": 6290,
+  "unit": "1 pc",
+  "detail": "Compact 12 litre wet and dry vacuum, orange and black, with hose and nozzles. Good for homes, small offices, salons and car cleaning: dust, crumbs and water spills.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "vac-bosch-2l",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🧹 Bosch dry vacuum cleaner, 2L",
+  "price": 5690,
+  "unit": "1 pc",
+  "detail": "Bagless dry vacuum cleaner with a 2 litre see-through dust cup, long flexible hose, tube and floor brush. Light and easy to carry room to room. Red and black.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "vac-nunix-50l",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🧹 Nunix 50L wet & dry industrial vacuum, 1800W (NUVC-50L)",
+  "price": 13490,
+  "unit": "1 pc",
+  "detail": "Heavy duty 3-in-1 wet, dry and blow vacuum with a 50 litre stainless steel tank, 1800W motor, wheels and full accessory kit. For offices, schools, hotels, workshops and car wash. 1-year warranty.",
+  "added": "2026-12-17",
+  "imgs": [
+   "vac-nunix-50l-g1"
+  ]
+ },
+ {
+  "id": "vac-premier-25l",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🧹 Premier 25L wet & dry vacuum with blower, 1200W",
+  "price": 8490,
+  "unit": "1 pc",
+  "detail": "Premier 25 litre wet and dry vacuum with blower function, 1200W, stainless steel tank on wheels. Comes with 1.5m hose, 2 tubes, floor brush, 2-in-1 crevice nozzle, cloth and sponge filters.",
+  "added": "2026-12-17",
+  "imgs": [
+   "vac-premier-25l-g1"
+  ]
+ },
+ {
+  "id": "vac-premier-100l",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🏭 Premier 100L industrial wet & dry vacuum, 3000W",
+  "price": 34990,
+  "unit": "1 pc",
+  "detail": "Industrial wet and dry vacuum with blower, 100 litre stainless steel drum, 3000W twin motors, wheels and push handle. Includes crevice nozzle, 1.5m hose, brush nozzle, floor brush, cloth filter, filter basket and 2 metal tubes. For car wash, factories, hotels and big offices.",
+  "added": "2026-12-17",
+  "imgs": [
+   "vac-premier-100l-g1"
+  ]
+ },
+ {
+  "id": "vac-sokany-3372",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "🧹 Sokany cyclonic vacuum cleaner, 2500W (SK-3372)",
+  "price": 6990,
+  "unit": "1 pc",
+  "detail": "Sokany SK-3372 bagless cyclonic vacuum: 2500W strong suction, 1.5 litre washable dust container, washable filter, 5m auto-rewind cord and foot pedal switch. With floor brush and crevice tool. Blue and silver.",
+  "added": "2026-12-17",
+  "imgs": [
+   "vac-sokany-3372-g1",
+   "vac-sokany-3372-g2",
+   "vac-sokany-3372-g3",
+   "vac-sokany-3372-g4"
+  ]
+ },
+ {
+  "id": "steam-cleaner-yellow",
+  "cat": "home",
+  "sub": "Vacuum & steam cleaners",
+  "name": "♨️ Electric steam cleaner on wheels, with accessory kit",
+  "price": 11990,
+  "unit": "1 pc",
+  "detail": "Chemical-free high-temperature steam cleaner on wheels for kitchens, tiles and grout, cookers, bathrooms, sofas and car interiors. Comes with steam hose, 2 extension tubes, floor head with cloth, window squeegee, small brushes, nozzles and measuring cup. Yellow.",
+  "added": "2026-12-17"
+ },
+ {
   "id": "foil-cover-10",
   "cat": "kitchen",
   "sub": "Kitchen tools & gadgets",
@@ -22117,7 +22343,7 @@
   "price": 1290,
   "unit": "1 pc",
   "added": "2026-11-27",
-  "sub": "Cleaning supplies"
+  "sub": "Vacuum & steam cleaners"
  },
  {
   "id": "shaver-philips-1000",
