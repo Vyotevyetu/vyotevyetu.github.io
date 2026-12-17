@@ -1,12 +1,96 @@
 [
  {
+  "id": "tissue-holder-vent",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "🧻 Round tissue & serviette holder with vented lid & wooden legs",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Stylish round holder that hides the tissue or serviette pack and lets you pull one sheet at a time from the side slot. Vented top lid keeps tissues dry and fresh, and lifts off to refill. Stands on 4 wooden legs, for the dining table, office desk, bedside or dressing table. White with blue trim or white with pink trim.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A White & blue"
+     ],
+     [
+      "B White & pink"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "tissue-holder-vent-1"
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A White & blue": "tissue-holder-vent-a-white-blue",
+   "B White & pink": "tissue-holder-vent-b-white-pink"
+  },
+  "imgs": [
+   "tissue-holder-vent-g1",
+   "tissue-holder-vent-g2"
+  ]
+ },
+ {
+  "id": "butter-dish-bamboo",
+  "cat": "storage",
+  "sub": "Storage jars & containers",
+  "name": "🧈 Ceramic butter dish with bamboo lid & spreader knife",
+  "price": 1490,
+  "unit": "1 set",
+  "detail": "Glazed ceramic butter dish with an airtight bamboo lid (silicone seal) and a matching spreader knife that rests in the lid slot. Keeps butter or margarine fresh and spreadable, also great for cheese, fruit, salad or snacks. 16.5 x 10 x 7.8cm, holds a standard 250g to 500g block. White or black.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A White"
+     ],
+     [
+      "B Black"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "butter-dish-bamboo-1",
+   "butter-dish-bamboo-2"
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A White": "butter-dish-bamboo-a-white",
+   "B Black": "butter-dish-bamboo-b-black"
+  },
+  "imgs": [
+   "butter-dish-bamboo-g1",
+   "butter-dish-bamboo-g2",
+   "butter-dish-bamboo-g3",
+   "butter-dish-bamboo-g4"
+  ]
+ },
+ {
+  "id": "fruit-rack-rattan-3tier",
+  "cat": "kitchen",
+  "sub": "Dish racks & kitchen racks",
+  "name": "🧺 3-tier handmade rattan fruit rack, brown",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Hand-woven rattan-style fruit stand with 3 round baskets (30cm, 25cm and 17cm across) on a curved frame with a carry handle, 44cm tall. Holds fruit, vegetables, bread, snacks or sweets on the counter or dining table and looks like natural decor. Brown.",
+  "added": "2026-12-17",
+  "imgs": [
+   "fruit-rack-rattan-3tier-g1"
+  ]
+ },
+ {
   "id": "microwave-steam-cleaner",
   "cat": "kitchen",
   "sub": "Kitchen tools & gadgets",
   "name": "🧽 Microwave steam cleaner, angry lady design",
   "price": 690,
   "unit": "1 pc",
-  "detail": "Fill with water and a little vinegar or lemon, microwave for about 7 minutes and steam pours out of the vents in her head, softening dried food and grease. Then just wipe the microwave clean, no scrubbing and no chemicals. Also freshens smells. Food-safe plastic, works in any microwave. 4 colours: green & purple, purple & yellow, blue & red, yellow & maroon.",
+  "detail": "Fill with water and a little vinegar or lemon, microwave for about 7 minutes and steam pours out of the vents in her head, softening dried food and grease. Then just wipe the microwave clean, no scrubbing and no chemicals. Also freshens smells. Food-safe plastic, works in any microwave. 4 colours: green & purple, purple & yellow, blue & red, yellow & maroon. Any 2 for KES 1,190",
   "opts": [
    {
     "n": "Colour",
