@@ -366,6 +366,8 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
 .hc .hb .step output{font-weight:900;font-size:.85rem;color:#14231c!important;min-width:14px;text-align:center}
 .hc .hb .choose b{font-size:.85rem}
 .home-off #home{display:none}
+.vdel{margin:6px 0 2px;font-size:.8rem;color:#bfe6d3;line-height:1.35}.vdel b{color:#ffd27a}
+
 .tstrip{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 6px}.tstrip span{background:#e8f3ee;color:#0b5d43;border-radius:12px;padding:7px 9px;font-size:.7rem;line-height:1.25}.tstrip b{font-weight:800}.tstrip span:last-child:nth-child(odd){grid-column:1/-1}
 
 .hall{display:flex;justify-content:space-between;align-items:center;margin:18px 0 0}
@@ -562,7 +564,7 @@ body{padding-bottom:70px}
   <div id="fsv" hidden><img id="fsimg" alt=""><div class="fsbar"><button type="button" id="fsdl">⬇ Download</button><button type="button" id="fsx" aria-label="Close full screen">✕</button></div></div><div class="vstage" id="vstage"><img id="vimg" alt="" style="transition:opacity .2s"><video id="vvid" playsinline controls loop preload="none" hidden style="position:absolute;inset:0;margin:auto;width:100%;height:100%;max-height:100%;object-fit:contain;background:#000"></video><button type="button" id="vall" class="vall" hidden>◀ Main photo</button></div>
   <button class="vnav prev" id="vprev" type="button" aria-label="Previous product">‹</button>
   <button class="vnav next" id="vnext" type="button" aria-label="Next product">›</button>
-  <div class="vbot"><div class="vthumbs" id="vthumbs" hidden></div><h3 id="vname"></h3><p id="vdetail"></p><button type="button" id="vinfo" class="vinfo">📋 Full details, sizes &amp; prices <b>›</b></button><div class="vopts" id="vopts"></div><div class="vacts"><a id="vask" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>Ask about this</a><button type="button" id="vshare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button></div><div class="vrow"><div class="price" id="vprice"></div><div id="vbuy"></div></div><div class="vhint">Swipe for next · double-tap or pinch to zoom</div><div class="vmore" id="vmore">▼ Scroll down for related items</div></div><section class="vrel" id="vrel"></section>
+  <div class="vbot"><div class="vthumbs" id="vthumbs" hidden></div><h3 id="vname"></h3><p id="vdetail"></p><button type="button" id="vinfo" class="vinfo">📋 Full details, sizes &amp; prices <b>›</b></button><div class="vopts" id="vopts"></div><div class="vacts"><a id="vask" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>Ask about this</a><button type="button" id="vshare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button></div><div class="vrow"><div class="price" id="vprice"></div><div id="vbuy"></div></div><div class="vdel" id="vdel"></div><div class="vhint">Swipe for next · double-tap or pinch to zoom</div><div class="vmore" id="vmore">▼ Scroll down for related items</div></div><section class="vrel" id="vrel"></section>
   <div class="vsheet" id="vsheet" hidden><div class="vsh" role="dialog" aria-modal="true" aria-labelledby="vsht"><div class="vshd"><b id="vsht"></b><button type="button" id="vshx" aria-label="Close">✕</button></div><div class="vshb" id="vshb"></div></div></div>
 </div>
 
@@ -1782,6 +1784,25 @@ document.addEventListener("pointerdown",function(e){var r=e.target.closest&&e.ta
 document.addEventListener("touchstart",function(e){var r=e.target.closest&&e.target.closest(".hb-row");if(r)r._hold=Date.now()+8000;},{passive:true,capture:true});
 document.addEventListener("wheel",function(e){var r=e.target.closest&&e.target.closest(".hb-row");if(r)r._hold=Date.now()+8000;},{passive:true,capture:true});
 var n=0;setInterval(function(){if(document.hidden)return;n++;document.querySelectorAll(".hsec .hb-row").forEach(function(r,i){if((r._hold||0)>Date.now())return;if(r.matches(":hover"))return;var b=r.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)return;if((n+i)%2)return;var c=r.querySelector(".hc");if(!c)return;var step=c.offsetWidth+12;if(r.scrollLeft+r.clientWidth>=r.scrollWidth-6)r.scrollTo({left:0,behavior:"smooth"});else r.scrollBy({left:step,behavior:"smooth"});});},1600);
+})();
+
+/* delivery countdown in viewer */
+(function(){
+const HOL=["01-01","05-01","06-01","10-10","10-20","12-12","12-25","12-26","2026-04-03","2026-04-06","2027-03-26","2027-03-29","2028-04-14","2028-04-17"];
+const DN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const nbo=t=>new Date(t+3*3600e3); // Nairobi clock via UTC getters
+const off=d=>{const y=d.getUTCFullYear(),m=String(d.getUTCMonth()+1).padStart(2,"0"),dd=String(d.getUTCDate()).padStart(2,"0");return d.getUTCDay()===0||HOL.includes(m+"-"+dd)||HOL.includes(y+"-"+m+"-"+dd);};
+function txt(){
+ const now=Date.now(),d=nbo(now),left=(12*3600-(d.getUTCHours()*3600+d.getUTCMinutes()*60+d.getUTCSeconds()));
+ const today=off(d)?"today on selected items":"today";
+ if(left>0){const h=Math.floor(left/3600),m=Math.floor(left%3600/60);return `🚚 Order within <b>${h?h+"h ":""}${m}m</b> for delivery ${today} in Nairobi`;}
+ const t=nbo(now+86400e3);
+ if(!off(t)) return "🚚 Order now for delivery <b>tomorrow</b> in Nairobi";
+ let n=t;for(let i=0;i<7&&off(n);i++) n=new Date(n.getTime()+86400e3);
+ return `🚚 Order now for delivery <b>tomorrow</b> on selected items, or <b>${DN[n.getUTCDay()]}</b> in Nairobi`;
+}
+function upd(){const e=document.getElementById("vdel");if(e)e.innerHTML=txt();}
+window.vDelText=txt; upd(); setInterval(upd,30000);
 })();
 </script>
 <!--/v5-->
