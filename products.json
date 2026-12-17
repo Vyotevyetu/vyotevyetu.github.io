@@ -1,5 +1,125 @@
 [
  {
+  "id": "tissue-box-luxe-ornament",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "👑 Luxe Ornament tissue & serviette box, gold or silver",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Ornate tissue and serviette holder with raised rose patterns, curved sides and claw feet. 17 x 12 x 8.5cm, boxed. A gold on white (566629), B silver (852791). For dining tables, living rooms, offices, hotels and as a gift.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Gold"
+     ],
+     [
+      "B Silver"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A Gold": "tissue-box-luxe-ornament-a-gold",
+   "B Silver": "tissue-box-luxe-ornament-b-silver"
+  }
+ },
+ {
+  "id": "storage-box-storewell-27",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "📦 Star Storewell 27 storage box with wheels & clip lid",
+  "price": 1890,
+  "unit": "1 pc",
+  "detail": "Kenyan-made Star Storewell 27 coloured storage box with 4 wheels underneath and a lid that clips shut. 45 x 33 x 24.5cm outside, holds about 27 litres. For clothes, shoes, toys, school items and dorm storage; slides under the bed.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "trimmer-cordless-kit-wheels",
+  "cat": "home",
+  "sub": "Garden & outdoor",
+  "name": "🌿 Cordless grass trimmer & brush cutter kit, 2 batteries & wheels",
+  "price": 5490,
+  "unit": "1 kit",
+  "detail": "Battery grass cutter for lawns, edges and bushes, no petrol and no cable. Full kit in the box: trimmer with telescopic pole and handle, 2 lithium batteries and charger, 2 saw blades, 3 metal blades, plastic blades, guard, 2 push wheels to use it like a mower, gloves, safety glasses and manual.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hooks-adhesive-clear-10",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "🪝 Clear adhesive steel hooks, pack of 10",
+  "price": 350,
+  "unit": "10 pcs",
+  "detail": "Transparent self-adhesive wall hooks with a stainless steel hook. Stick on tiles, doors, glass and smooth walls, no drilling. For keys, towels, kitchen tools, bags and cables. Any 3 packs KES 890",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "brush-crevice-2",
+  "cat": "home",
+  "sub": "Cleaning supplies",
+  "name": "🧽 Hard-bristle crevice cleaning brush, 2pcs",
+  "price": 450,
+  "unit": "2 pcs",
+  "detail": "Thin L-shaped brushes with stiff bristles that reach into window tracks, tile grout, sink edges, stove gaps and bathroom corners. 23cm long with a hanging hole. Any 2 packs KES 790",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "belt-maternity-support",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🤰 Maternity belly support belt with shoulder straps",
+  "price": 1690,
+  "unit": "1 pc",
+  "detail": "Breathable black belly band that lifts and supports the bump and lower back during pregnancy, with adjustable Velcro and removable shoulder straps. Also worn as a back support belt. One size, adjustable.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "router-holder-wall",
+  "cat": "home",
+  "sub": "Storage & organisers",
+  "name": "📶 Wall-mounted Wi-Fi router & extension shelf, no drilling",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Metal mesh shelf that sticks to the wall with strong adhesive pads, no drilling. Holds a Wi-Fi router, decoder, extension socket, remotes and chargers, and keeps cables tidy. Black or white.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "drill-set-36v-l3939",
+  "cat": "home",
+  "sub": "Tools & repair kits",
+  "name": "🔧 Cordless drill & hand tool set 2 x 36V (L-3939)",
+  "price": 4490,
+  "unit": "1 set",
+  "detail": "All-in-one home toolkit in a carry case: cordless drill driver with 2 x 36V batteries and charger, drill bits, socket bits, 2 screwdrivers, tester screwdriver, utility knife, 3m and 5m tapes, spirit level, pliers and hammer. For home repairs, DIY and fundis.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "drill-set-48v-lac-l3737",
+  "cat": "home",
+  "sub": "Tools & repair kits",
+  "name": "🔧 LAC cordless drill tool kit 2 x 48V, 21pcs (L-3737)",
+  "price": 5490,
+  "unit": "1 set",
+  "detail": "LAC 21pc kit in a carry case: cordless drill driver 0-1500rpm, 25N.m, with 2 x 48V lithium batteries and charger, drill bits, screwdriver bits, sockets, pliers, screwdrivers, utility knife, 3m tape, PVC tape, flexible extension and bit holder.",
+  "added": "2026-12-17"
+ },
+ {
   "id": "hold-tissue-black-spiral",
   "cat": "kitchen",
   "sub": "Kitchen towels & holders",
