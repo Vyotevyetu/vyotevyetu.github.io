@@ -1,5 +1,104 @@
 [
  {
+  "id": "microwave-steam-cleaner",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🧽 Microwave steam cleaner, angry lady design",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Fill with water and a little vinegar or lemon, microwave for about 7 minutes and steam pours out of the vents in her head, softening dried food and grease. Then just wipe the microwave clean, no scrubbing and no chemicals. Also freshens smells. Food-safe plastic, works in any microwave. 4 colours: green & purple, purple & yellow, blue & red, yellow & maroon.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Green & purple"
+     ],
+     [
+      "B Purple & yellow"
+     ],
+     [
+      "C Blue & red"
+     ],
+     [
+      "D Yellow & maroon"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "microwave-steam-cleaner-1"
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A Green & purple": "microwave-steam-cleaner-a-green-purple",
+   "B Purple & yellow": "microwave-steam-cleaner-b-purple-yellow",
+   "C Blue & red": "microwave-steam-cleaner-c-blue-red",
+   "D Yellow & maroon": "microwave-steam-cleaner-d-yellow-maroon"
+  },
+  "imgs": [
+   "microwave-steam-cleaner-g1"
+  ]
+ },
+ {
+  "id": "bed-sheet-tucker",
+  "cat": "bedding",
+  "sub": "Mattresses & protectors",
+  "name": "🛏️ Acrylic mattress lifter & bed sheet tucker tool",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Slide it under the mattress to lift the edge and push bedsheets, covers and bed skirts deep in, so making the bed is quick and your back and nails are spared. Strong clear acrylic with a comfortable loop handle, 28 x 9.3 x 5.5cm. Yellow, green, purple or brown. Any 2 for KES 990",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Yellow"
+     ],
+     [
+      "B Green"
+     ],
+     [
+      "C Purple"
+     ],
+     [
+      "D Brown"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "bed-sheet-tucker-1"
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A Yellow": "bed-sheet-tucker-a-yellow",
+   "B Green": "bed-sheet-tucker-b-green",
+   "C Purple": "bed-sheet-tucker-c-purple",
+   "D Brown": "bed-sheet-tucker-d-brown"
+  },
+  "imgs": [
+   "bed-sheet-tucker-g1",
+   "bed-sheet-tucker-g2",
+   "bed-sheet-tucker-g3",
+   "bed-sheet-tucker-g4"
+  ]
+ },
+ {
+  "id": "bulb-usb-diamond-s14",
+  "cat": "home",
+  "sub": "Bulbs & lighting",
+  "name": "💡 S14 USB LED bulb with flexible neck, diamond shape",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Warm filament-style LED in a clear diamond-shaped shade on a bendable 18.5cm neck. Plugs into any USB port: power bank, phone charger, laptop or socket adapter, so it works during blackouts, on bookshelves, as a reading or bedside night light. 28.8cm long, bulb 10.3 x 4.6cm. Any 2 for KES 790",
+  "added": "2026-12-17",
+  "imgs": [
+   "bulb-usb-diamond-s14-g1",
+   "bulb-usb-diamond-s14-g2"
+  ]
+ },
+ {
   "id": "milk-bottle-acrylic-1l",
   "cat": "flasks",
   "sub": "Water bottles",
