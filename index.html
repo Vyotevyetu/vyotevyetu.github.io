@@ -496,6 +496,40 @@ body{padding-bottom:70px}
 .vbot h3{font:600 1rem/1.3 var(--body)!important;margin-top:6px!important}
 .vbot .vrow{margin-top:6px}
 .vbot .vacts{margin-top:8px}
+
+/* light product view (Kilimall-style) */
+.viewer{background:#f3f3f3!important;color:#1b1b1b!important}
+.viewer .vtop{background:#fff!important;border-bottom:1px solid #eee}
+.viewer .vbtn{background:#f2f2f2;color:#1b1b1b}
+.viewer .vcat{background:#f6f6f6;border-color:#e3e3e3;color:#1b1b1b}
+.viewer .vcat b{color:#c2341f}
+.viewer .vtabs{background:#fff!important;border-bottom:1px solid #eee}
+.viewer .vtabs button{color:#777}.viewer .vtabs button.on{color:#c2341f}.viewer .vtabs button.on::after{background:#c2341f}
+.viewer .vstage{background:#fff}
+.viewer .vnav{background:rgba(0,0,0,.06);color:#333}
+.viewer .vbot{background:#fff!important;margin-bottom:8px}
+.viewer .vrow .price{color:#c2341f}
+.viewer .vrow .price small{color:#888}
+.viewer .vbot s,.viewer .vbot .was{color:#999!important}
+.viewer .vdel{color:#2a6b4f}.viewer .vdel b{color:#c2341f}
+.viewer .vdeal{color:#b8460f}.viewer .vdeal s{color:#999}
+.viewer .vog>span{color:#555;opacity:1}
+.viewer .vog button{border-color:#ddd;background:#fff;color:#1b1b1b}
+.viewer .vog button[aria-pressed=true]{background:#fff1ec;border-color:#c2341f;color:#c2341f}
+.viewer .vacts a,.viewer .vacts button{border-color:#e3e3e3;background:#fff;color:#1b1b1b}
+.viewer .vthumbs button{border-color:#e6e6e6;background:#fff}
+.viewer .vthumbs button.on{border-color:#c2341f;box-shadow:none}
+.viewer .vrow .add,.viewer .vrow .step{background:#c2341f;color:#fff}.viewer .vrow .step button{color:#fff}
+.viewer .vall{background:rgba(0,0,0,.55)}
+.vrel{background:#f3f3f3!important;padding:4px 8px 90px!important}
+.vrel h4{color:#1b1b1b;text-align:center;font-size:.9rem}
+.vrel .rg{gap:8px!important}
+.vrel .rc{background:#fff!important;color:#1b1b1b!important;border-radius:8px!important;position:relative}
+.vrel .rc img{background:#fff!important}
+.vrel .rc i{position:absolute;left:6px;top:6px;background:#fde8e5;color:#c2341f;font:800 .68rem var(--body);font-style:normal;padding:2px 6px;border-radius:4px}
+.vrel .rc b{font-weight:500!important;font-size:.78rem!important;min-height:2.6em}
+.vrel .rc span{color:#c2341f!important;font-size:.9rem!important}
+.vrel .rc s{display:block;color:#999!important}
 </style>
 <script>try{history.scrollRestoration="manual"}catch(e){};window.addEventListener("load",function(){if(!/[#&]p=/.test(location.hash))window.scrollTo(0,0)});window.addEventListener("pageshow",function(e){if(e.persisted&&!/[#&]p=/.test(location.hash))window.scrollTo(0,0)});</script></head>
 <body>
@@ -515,7 +549,6 @@ body{padding-bottom:70px}
   <a class="salebar" id="salebar" href="#c=deals" hidden><b><span id="sbn"></span>: up to 20% off · hot deals inside</b><span>Ends in <i id="sbt"></i></span></a>
 
   <section id="home" aria-label="Shop highlights">
-  <div class="tstrip" id="tstrip"><span>🚚 <b>Same-day delivery</b> in Nairobi if you order by 12pm</span><span>📲 <b>M-Pesa</b>, or pay on delivery for selected items</span><span>🌍 <b>Countrywide</b> &amp; worldwide delivery</span></div>
   <nav class="htabs" id="htabs"></nav>
   <div class="vhero" id="vhero"></div>
   <div class="hb-row hb-promos" id="hpromos"></div>
@@ -541,7 +574,6 @@ body{padding-bottom:70px}
 </main>
 
 <footer><div class="wrap">
-  <div><img src="img/logo.png" alt="Vyetu Vyote logo" width="96" height="96" style="border-radius:20px;margin-bottom:10px"><h4>Vyetu Vyote</h4><p style="margin:-4px 0 8px;color:var(--soft);font-size:.85rem">Also known as Vyote Vyetu</p><p>Vyote Vyetu means "everything of ours": kitchenware, home, appliances, furniture, fashion and much more from Nairobi. Prices in KES. We deliver in Nairobi and worldwide; delivery is at the customer’s cost and quoted on WhatsApp. A set means 6 pieces unless stated. Plate and cup stands are not included in any set.</p></div>
   <div class="cats"><h4>Shop by category</h4><a href="c/cookware.html">Sufurias & cookware sets</a><a href="c/hotpots.html">Hotpots</a><a href="c/sets.html">Dinner sets & breakfast sets</a><a href="c/cutlery.html">Cutlery, serving spoons & knives</a><a href="c/pressure.html">Pressure cookers & air fryers</a><a href="c/blenders.html">Blenders</a><a href="c/business.html">Business machines: popcorn, food warmers, milk ATMs & more</a><a href="c/cookers.html">Gas cookers & grills</a><a href="c/flasks.html">Flasks, tea urns & bottles</a><a href="c/dispensers.html">Water dispensers (drinking water)</a><a href="c/microwaves.html">Microwaves, fridges, washing machines, fans & sound systems</a><a href="c/kettles.html">Electric kettles & toasters</a><a href="c/irons.html">Iron boxes</a><a href="c/luggage.html">Suitcases & travel bags</a><a href="c/mugs.html">Mugs & cups</a><a href="c/glass.html">Glasses & water sets</a><a href="c/plates.html">Plates, bowls & melamine</a><a href="c/trays.html">Serving trays & platters</a><a href="c/jugs.html">Water jugs</a><a href="c/storage.html">Storage, organisers & shoe racks</a><a href="c/kitchen.html">Dish racks & kitchen accessories</a><a href="c/home.html">Cleaning, garden, lighting & home tools</a><a href="c/bathroom.html">Toilet mat sets & bathroom</a><a href="c/beauty.html">Beauty, hair & personal care</a><a href="c/mats.html">Carpets, door, kitchen & table mats</a><a href="c/bedding.html">Duvets, bedsheets & mattresses</a><a href="c/decor.html">Christmas trees, decor, gifts & pajamas</a><a href="c/bags.html">School bags & backpacks</a><a href="c/umbrellas.html">Umbrellas, rain gear & car</a><a href="c/furniture.html">Furniture: beds, TV stands, tables & wardrobes</a><a href="c/fitness.html">Fitness: dumbbells & yoga mats</a><a href="c/bikes.html">Bicycles, tricycles & hoverboards</a><a href="c/clothing.html">Clothing, lingerie & fashion</a><a href="sufuria-prices-kenya.html">Sufuria prices in Kenya</a><a href="hotpot-prices-kenya.html">Hotpot prices in Kenya</a><a href="c/sets.html">Dinner sets & breakfast sets</a><a href="c/cutlery.html">Cutlery, serving spoons &amp; knives</a><a href="c/pressure.html">Pressure cookers & air fryers</a><a href="c/blenders.html">Blenders</a><a href="c/business.html">Business machines: popcorn & sugarcane</a><a href="c/cookers.html">Gas cookers & grills</a><a href="c/flasks.html">Flasks, tea urns & bottles</a><a href="c/dispensers.html">Water dispensers</a><a href="c/microwaves.html">Microwaves</a><a href="c/kettles.html">Electric kettles</a><a href="c/luggage.html">Suitcases & travel bags</a><a href="c/mugs.html">Mugs & cups</a><a href="c/glass.html">Glasses & water sets</a><a href="c/plates.html">Plates, bowls & melamine</a><a href="c/trays.html">Serving trays & platters</a><a href="c/jugs.html">Water jugs</a><a href="c/storage.html">Storage jars, freezer bags & sugar dishes</a><a href="c/kitchen.html">Dish racks & kitchen accessories</a><a href="c/home.html">Home, storage & garden</a><a href="c/bathroom.html">Toilet mat sets & bathroom</a><a href="c/mats.html">Carpets, door, kitchen & table mats</a><a href="c/bedding.html">Duvets, bedsheets & mattresses</a><a href="c/decor.html">Christmas trees, decor & pajamas</a><a href="c/bags.html">School bags & backpacks</a></div>
 <div><h4>Order</h4><a href="https://wa.me/254114308114" target="_blank" rel="noopener">WhatsApp 0114 308 114</a><a href="tel:+254114308114">Call 0114 308 114</a><a href="returns.html">Returns, delivery &amp; payment</a></div>
   <div><h4>Follow</h4><a href="https://wa.me/c/254114308114" target="_blank" rel="noopener">WhatsApp catalogue</a><a href="https://whatsapp.com/channel/0029Vb7b4x2K5cDA0J3oNU3e" target="_blank" rel="noopener">WhatsApp channel</a></div>
@@ -1281,13 +1313,23 @@ function markThumb(src) { $("vthumbs").querySelectorAll("button").forEach(b => b
 function renderThumbs() { stopVid(); const p0 = byId[vid], vs = p0.vids || [], g = gallery(p0), b = $("vthumbs"); if (g.length + vs.length < 2) { b.innerHTML = ""; b.hidden = true; return; } b.hidden = false; b.innerHTML = g.map((u, i) => `<button type="button" data-g="${u}" aria-label="Photo ${i + 1} of ${g.length}"><img src="${u}" loading="lazy" alt=""></button>`).join("") + vs.map((v, i) => `<button type="button" class="vv" data-vv="vid/${v}.mp4" aria-label="Video ${i + 1}"><img src="vid/${v}.jpg" loading="lazy" alt=""></button>`).join(""); b.scrollLeft = 0; markThumb("img/" + vid + ".jpg"); }
 $("vthumbs").addEventListener("click", e => { const vb = e.target.closest("[data-vv]"); if (vb) { e.stopPropagation(); const v = $("vvid"); vstage.classList.remove("zoom"); vimg.style.display = "none"; v.hidden = false; v.src = vb.dataset.vv; v.play().catch(() => {}); $("vthumbs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === vb)); $("vall").hidden = false; return; } const b = e.target.closest("[data-g]"); if (!b) return; e.stopPropagation(); setVImg(b.dataset.g, byId[vid].name + " – photo"); b.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); });
 function varPic(k) { const [id, o] = String(k).split(SEP); const p = byId[id]; if (!p || !p.vi || !o) return null; const hit = o.split("|").map(c => p.vi[c]).filter(Boolean); return hit.length ? "v/" + hit[hit.length - 1] : null; }
-function relOf(p) { const pool = PRODUCTS.filter(x => x.id !== p.id && !x.soldout), out = [], add = x => { if (out.length < 12 && !out.includes(x)) out.push(x); };
+function relOf(p) { const pool = PRODUCTS.filter(x => x.id !== p.id && !x.soldout), out = [], seen = new Set(), add = x => { if (!seen.has(x.id)) { seen.add(x.id); out.push(x); } };
   pool.filter(x => x.cat === p.cat && x.sub && x.sub === p.sub).forEach(add);
   pool.filter(x => x.cat === p.cat).forEach(add);
-  if (out.length < 6) pool.filter(x => dealsOf(x).length).forEach(add);
+  const dp = DMAP && Object.keys(DMAP).find(d => (DMAP[d] || []).includes && DMAP[d].includes(p.cat));
+  if (dp) pool.filter(x => DMAP[dp].includes(x.cat)).forEach(add);
+  pool.filter(x => dealsOf(x).length || pct(x.price, x.was) >= 10).forEach(add);
+  let h = 0; for (const c of p.id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  pool.map(x => { let k = h; for (const c of x.id) k = (k * 33 + c.charCodeAt(0)) >>> 0; return [k, x]; }).sort((a, b) => a[0] - b[0]).forEach(e => add(e[1]));
   return out; }
-function renderRel(p) { const r = relOf(p), box = $("vrel"); $("vmore").hidden = !r.length;
-  box.innerHTML = r.length ? `<h4>You may also like</h4><div class="rg">${r.map(x => `<button type="button" class="rc" data-rel="${x.id}"><img src="${TH(x.id)}" alt="" loading="lazy"><b>${esc(x.name)}</b><span>${hasFrom(x) ? "From " : ""}${fmt(x.price)}${x.was ? ` <s>${fmt(x.was)}</s>` : ""}</span></button>`).join("")}</div>` : ""; }
+let relList = [], relShown = 0, relObs = null;
+const relCard = x => `<button type="button" class="rc" data-rel="${x.id}"><img src="${TH(x.id)}" alt="" loading="lazy">${pct(x.price, x.was) ? `<i>-${pct(x.price, x.was)}%</i>` : ""}<b>${esc(x.name.replace(/^[^\p{L}\p{N}]+/u, ""))}</b><span>${hasFrom(x) ? "From " : ""}${fmt(x.price)}${x.was ? ` <s>${fmt(x.was)}</s>` : ""}</span></button>`;
+function moreRel() { const g = $("vrelg"); if (!g || relShown >= relList.length) return; const next = relList.slice(relShown, relShown + 20); relShown += next.length; g.insertAdjacentHTML("beforeend", next.map(relCard).join("")); }
+function renderRel(p) { relList = relOf(p); relShown = 0; const box = $("vrel"); $("vmore").hidden = !relList.length;
+  box.innerHTML = relList.length ? `<h4>Recommended for you</h4><div class="rg" id="vrelg"></div><div id="vrels" style="height:1px"></div>` : "";
+  moreRel(); moreRel();
+  if (relObs) relObs.disconnect();
+  const s = $("vrels"); if (s && "IntersectionObserver" in window) { relObs = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) moreRel(); }, { root: viewer, rootMargin: "900px 0px" }); relObs.observe(s); } }
 function fitStage() { const h = viewer.clientHeight - document.querySelector(".viewer .vtop").offsetHeight - document.querySelector(".viewer .vbot").offsetHeight; vstage.style.height = Math.max(300, Math.round(viewer.clientHeight * 0.58)) + "px"; }
 $("vrel").addEventListener("click", e => { const b = e.target.closest("[data-rel]"); if (!b) return; const id = b.dataset.rel; gc("related/" + id, "Related tapped: " + byId[id].name);
   if (!vlist.includes(id)) { const i = vlist.indexOf(vid); vlist = vlist.slice(0, i + 1).concat([id], vlist.slice(i + 1)); } showV(id); });
