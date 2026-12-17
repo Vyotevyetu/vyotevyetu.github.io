@@ -1,5 +1,106 @@
 [
  {
+  "id": "rattan-picnic-basket-40",
+  "cat": "storage",
+  "sub": "Storage boxes, bags & baskets",
+  "name": "🧺 40cm hand-woven rattan picnic & shopping basket",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Large rectangular rattan-style basket with 2 strong fold-down handles. 40 x 30 x 18cm (16 x 12 x 7 inch), holds about 20 litres. For picnics, market and grocery shopping, gift hampers, fruit, bread and blankets. Brown. For the version with a red gingham cloth lining see our lined rattan picnic basket.",
+  "added": "2026-12-17",
+  "imgs": [
+   "rattan-picnic-basket-40-g1"
+  ]
+ },
+ {
+  "id": "rattan-picnic-basket-lined",
+  "cat": "storage",
+  "sub": "Storage boxes, bags & baskets",
+  "name": "🧺 Rattan picnic basket with red gingham cloth lining",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Hand-woven rattan-style picnic basket lined with a removable red and white gingham cloth with lace trim. A round with one arched handle, B rectangular with 2 handles. For picnics, Christmas and gift hampers, bread, fruit and market shopping. Brown.",
+  "opts": [
+   {
+    "n": "Shape",
+    "v": [
+     [
+      "A Round, 1 handle"
+     ],
+     [
+      "B Rectangular, 2 handles"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A Round, 1 handle": "rattan-picnic-basket-lined-a-round-1-handle",
+   "B Rectangular, 2 handles": "rattan-picnic-basket-lined-b-rectangular-2-handles"
+  }
+ },
+ {
+  "id": "rattan-cutlery-caddy-3",
+  "cat": "cutlery",
+  "sub": "Spoon & cutlery holders",
+  "name": "🍴 Rattan 3-slot cutlery & organiser caddy",
+  "price": 1590,
+  "unit": "1 pc",
+  "detail": "Hand-woven rattan-style caddy with 3 compartments. Holds spoons, forks and knives on the dining table, or makeup brushes, cosmetics, pens and stationery. Light, strong and easy to wipe. Natural tan.",
+  "added": "2026-12-17",
+  "imgs": [
+   "rattan-cutlery-caddy-3-g1"
+  ]
+ },
+ {
+  "id": "rattan-tote-basket-22",
+  "cat": "storage",
+  "sub": "Storage boxes, bags & baskets",
+  "name": "🧺 Rattan tote basket with 2 handles, 22cm",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Hand-woven rattan-style tote basket with 2 tall loop handles, 22cm. For vegetables, groceries, flowers, coffee and tea station items, or as a deco storage basket on shelves. Natural tan.",
+  "added": "2026-12-17",
+  "imgs": [
+   "rattan-tote-basket-22-g1"
+  ]
+ },
+ {
+  "id": "mesh-basket-bamboo-handles",
+  "cat": "storage",
+  "sub": "Storage boxes, bags & baskets",
+  "name": "🧺 Metal mesh storage basket with bamboo handles",
+  "price": 1690,
+  "unit": "1 pc",
+  "detail": "Sturdy powder-coated steel mesh basket with 2 bent bamboo-wood handles. For fruit and vegetables, bathroom toiletries, pantry, toys or picnics. Grey, white, pink or black.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Grey"
+     ],
+     [
+      "B White"
+     ],
+     [
+      "C Pink"
+     ],
+     [
+      "D Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A Grey": "mesh-basket-bamboo-handles-a-grey",
+   "B White": "mesh-basket-bamboo-handles-b-white",
+   "C Pink": "mesh-basket-bamboo-handles-c-pink",
+   "D Black": "mesh-basket-bamboo-handles-d-black"
+  }
+ },
+ {
   "id": "picnic-basket-insulated",
   "cat": "storage",
   "sub": "Lunch boxes",
