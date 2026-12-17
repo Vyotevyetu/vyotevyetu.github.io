@@ -1,5 +1,195 @@
 [
  {
+  "id": "switch-reki-screwless",
+  "cat": "home",
+  "sub": "Switches & sockets",
+  "name": "💡 Reki Infinit screwless 2-way light switch, 1, 2 or 3 gang",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Modern Reki Infinit range wall switch in white with a flat screwless plate and wide rocker buttons. 2-way, so it also works for stairs and corridors with two switches. BS EN 60669-1. A 1 gang (I302) KES 290, B 2 gang (I304) KES 350, C 3 gang (I306) KES 390. Match with our Reki screwless sockets. Any 4 Reki switches KES 1,190",
+  "opts": [
+   {
+    "n": "Gang",
+    "v": [
+     [
+      "A 1 gang",
+      290
+     ],
+     [
+      "B 2 gang",
+      350
+     ],
+     [
+      "C 3 gang",
+      390
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A 1 gang": "switch-reki-screwless-a-1-gang",
+   "B 2 gang": "switch-reki-screwless-b-2-gang",
+   "C 3 gang": "switch-reki-screwless-c-3-gang"
+  }
+ },
+ {
+  "id": "socket-reki-single",
+  "cat": "home",
+  "sub": "Switches & sockets",
+  "name": "🔌 Reki Infinit screwless single switched socket 13A with neon",
+  "price": 290,
+  "unit": "1 pc",
+  "detail": "Reki Infinit range 13A single switched socket with a red neon light that shows when it is on. Clean flat screwless white plate. A UK 3-pin (I407) KES 290; B universal multi-plug, takes 3-pin, 2-pin and round plugs (I407U) KES 320. Any 4 single sockets KES 990",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "A UK 3-pin",
+      290
+     ],
+     [
+      "B Universal",
+      320
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A UK 3-pin": "socket-reki-single-a-uk-3-pin",
+   "B Universal": "socket-reki-single-b-universal"
+  }
+ },
+ {
+  "id": "socket-reki-twin",
+  "cat": "home",
+  "sub": "Switches & sockets",
+  "name": "🔌 Reki Infinit screwless twin switched socket 13A with neons",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Reki Infinit range 13A double (twin) switched socket with 2 switches and 2 neon lights. Flat screwless white plate. A UK 3-pin (I408) KES 450; B universal multi-plug, takes 3-pin, 2-pin and round plugs (I408U) KES 490. Any 2 twin sockets KES 850",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "A UK 3-pin",
+      450
+     ],
+     [
+      "B Universal",
+      490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A UK 3-pin": "socket-reki-twin-a-uk-3-pin",
+   "B Universal": "socket-reki-twin-b-universal"
+  }
+ },
+ {
+  "id": "switch-obk-royalty",
+  "cat": "home",
+  "sub": "Switches & sockets",
+  "name": "💡 OBK Royalty 2-way light switch, 2 or 3 gang",
+  "price": 190,
+  "unit": "1 pc",
+  "detail": "Popular OBK Royalty white wall switch with red screw caps, 2-way switching. A 2 gang KES 190, B 3 gang KES 220. Budget pick for rentals, plots and rewiring. Any 6 OBK switches KES 990",
+  "opts": [
+   {
+    "n": "Gang",
+    "v": [
+     [
+      "A 2 gang",
+      190
+     ],
+     [
+      "B 3 gang",
+      220
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A 2 gang": "switch-obk-royalty-a-2-gang",
+   "B 3 gang": "switch-obk-royalty-b-3-gang"
+  }
+ },
+ {
+  "id": "switch-dp-neon",
+  "cat": "home",
+  "sub": "Switches & sockets",
+  "name": "⚡ Double pole switch with neon, 20A or 45A",
+  "price": 350,
+  "unit": "1 pc",
+  "detail": "Double pole (DP) isolator switch with a red neon light. A 20A for water heaters, instant showers and geysers KES 350; B 45A OBK Royalty for electric cookers and ovens KES 450. Use a qualified electrician. Any 2 DP switches KES 690",
+  "opts": [
+   {
+    "n": "Rating",
+    "v": [
+     [
+      "A 20A",
+      350
+     ],
+     [
+      "B 45A",
+      450
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A 20A": "switch-dp-neon-a-20a",
+   "B 45A": "switch-dp-neon-b-45a"
+  }
+ },
+ {
+  "id": "dryer-hood-equator",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "💇 Equator professional standing hood dryer for salons",
+  "price": 13990,
+  "unit": "1 pc",
+  "detail": "Salon hood dryer on a wheeled stand: white hood with 2 control knobs for heat and timer, clear visor that lifts up, chrome height-adjustable pole and 4-leg rolling base. For setting, drying and treatments in salons and at home. Delivery charged by distance.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "chair-barber-red",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "💺 Barber chair, black & red, steel frame with footrest",
+  "price": 8490,
+  "unit": "1 pc",
+  "detail": "Locally made barber and salon chair with thick black and red leather-look cushions, padded red armrests and a strong black steel frame with footrest. Fixed height. Budget chair for starting a barbershop. For a hydraulic reclining chair see our executive hydraulic barber chair. Delivery charged by distance.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "chair-sink-red",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "🚿 Shampoo chair with sink, black & red",
+  "price": 12490,
+  "unit": "1 pc",
+  "detail": "Salon and barbershop hair-wash chair: reclining black and red cushioned seat with padded armrests, black basin fixed at the head end and a curved steel frame. Fit a tap and drain pipe at the salon. Delivery charged by distance.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "chair-sink-silver",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "🚿 Modern executive shampoo chair with sink, silver body",
+  "price": 15990,
+  "unit": "1 pc",
+  "detail": "Executive hair-wash unit with a solid silver metal body, black leather-look reclining seat, padded armrests on curved chrome-look arms and a basin at the head end. Heavier and more modern than our black & red shampoo chair. Delivery charged by distance.",
+  "added": "2026-12-17"
+ },
+ {
   "id": "kalu-xh",
   "cat": "cookware",
   "sub": "Big catering sufurias",
