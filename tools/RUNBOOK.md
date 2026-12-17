@@ -28,7 +28,7 @@ Look at `img/<id>.jpg` and the product name/detail in `products.json`. Then, in 
 3. **Blurry/low-res (under 700px) and nothing better online.** Canva AI upscale:
    `upload-asset-from-url` with `https://vyotevyetu.github.io/img/<id>.jpg` → `upscale-image` → `get-upscale-image-job`
    → curl the download link → `prep()` into `img/<id>.jpg` and save a 390px-wide thumb to `img/t/<id>.jpg`
-   (direct replace, no gallery move). Canva Pro ends 3 Jan 2027; after that skip this step.
+   (direct replace, no gallery move). (Vyote is keeping Canva Pro, so keep using this.)
    Crop first (step 2) if needed, publish, then upscale the published crop.
 
 Always check results visually (contact sheet via `sheet.py out.jpg files...`). If unsure a match is exact, skip it and log "no exact match".
