@@ -57,7 +57,10 @@
     ]
    }
   ],
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "imgs": [
+   "car-visor-tissue-holder-g1"
+  ]
  },
  {
   "id": "insoles-orthopedic-arch",
@@ -1009,7 +1012,8 @@
   "imgs": [
    "kalu-xh-g1",
    "kalu-xh-g2",
-   "kalu-xh-g3"
+   "kalu-xh-g3",
+   "kalu-xh-g4"
   ]
  },
  {
@@ -1038,7 +1042,8 @@
   ],
   "added": "2026-12-17",
   "imgs": [
-   "kalu-55-g1"
+   "kalu-55-g1",
+   "kalu-55-g2"
   ]
  },
  {
@@ -1109,7 +1114,10 @@
     ]
    }
   ],
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "imgs": [
+   "kalu-xh-lid-g1"
+  ]
  },
  {
   "id": "tissue-box-luxe-ornament",
@@ -1417,7 +1425,10 @@
     ]
    }
   ],
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "imgs": [
+   "scale-hanging-50kg-g1"
+  ]
  },
  {
   "id": "mason-jar-straw-square",
@@ -1944,7 +1955,10 @@
   "price": 2890,
   "unit": "1 pc",
   "detail": "iCook 1.8 litre rice cooker with a non-stick inner pot, one-touch cooking and automatic keep-warm. 700W. Cooks rice for about 8 to 10 people, and also steams vegetables and porridge. Measuring cup and rice spoon included.",
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "imgs": [
+   "rice-cooker-icook-18-g1"
+  ]
  },
  {
   "id": "dumbbell-vinyl",
@@ -3021,7 +3035,8 @@
   ],
   "added": "2026-12-14",
   "imgs": [
-   "glue-dots-balloon-g1"
+   "glue-dots-balloon-g1",
+   "glue-dots-balloon-g2"
   ]
  },
  {
@@ -5096,7 +5111,10 @@
   "price": 5990,
   "unit": "4pc set",
   "detail": "100% cast iron skillets in 4 sizes: 16cm, 20cm, 20cm and 26cm. Heavy, durable and naturally non-stick once seasoned. For eggs, steak, chapati, frying and baking. Works on gas, electric, induction and halogen cookers",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "imgs": [
+   "pan-castiron-4-g1"
+  ]
  },
  {
   "id": "laundry-bra-mesh",
@@ -6686,7 +6704,10 @@
   "unit": "30pc set",
   "added": "2026-11-20",
   "nosale": true,
-  "sub": "Stainless steel cookware"
+  "sub": "Stainless steel cookware",
+  "imgs": [
+   "marwa-30-g1"
+  ]
  },
  {
   "id": "marwa-72",
@@ -6721,7 +6742,10 @@
     ]
    }
   ],
-  "sub": "Aluminium sufuria sets"
+  "sub": "Aluminium sufuria sets",
+  "imgs": [
+   "kalu-12-g1"
+  ]
  },
  {
   "id": "kalu-1619",
@@ -6746,7 +6770,10 @@
     ]
    }
   ],
-  "sub": "Aluminium sufuria sets"
+  "sub": "Aluminium sufuria sets",
+  "imgs": [
+   "kalu-1619-g1"
+  ]
  },
  {
   "id": "kalu-90",
@@ -6766,7 +6793,10 @@
   "price": 9490,
   "unit": "5pc set",
   "added": "2026-11-22",
-  "sub": "Aluminium sufuria sets"
+  "sub": "Aluminium sufuria sets",
+  "imgs": [
+   "premium-5-g1"
+  ]
  },
  {
   "id": "freedom-big",
@@ -6895,7 +6925,10 @@
    "11.5L (28cm)": "pardini-28-s2"
   },
   "dupmain": "pardini-28-s2",
-  "sub": "Casseroles & stew pots"
+  "sub": "Casseroles & stew pots",
+  "imgs": [
+   "pardini-28-g1"
+  ]
  },
  {
   "id": "freedom-belly4",
@@ -6905,7 +6938,10 @@
   "price": 3890,
   "unit": "4pc set",
   "added": "2026-11-20",
-  "sub": "Stainless steel cookware"
+  "sub": "Stainless steel cookware",
+  "imgs": [
+   "freedom-belly4-g1"
+  ]
  },
  {
   "id": "uken-big",
@@ -7058,7 +7094,10 @@
     ]
    }
   ],
-  "sub": "Aluminium sufuria sets"
+  "sub": "Aluminium sufuria sets",
+  "imgs": [
+   "suf-signature8-g1"
+  ]
  },
  {
   "id": "suf-uken12",
@@ -14198,7 +14237,10 @@
   "price": 1290,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Door, floor & kitchen mats"
+  "sub": "Door, floor & kitchen mats",
+  "imgs": [
+   "mat-mesh-3d-g1"
+  ]
  },
  {
   "id": "mat-welcome-rubber",
@@ -16781,7 +16823,10 @@
    "Black gold": "mug-stallion-6-1",
    "White silver": "mug-stallion-6-2"
   },
-  "sub": "Gold mugs"
+  "sub": "Gold mugs",
+  "imgs": [
+   "mug-stallion-6-g1"
+  ]
  },
  {
   "id": "gl-adix-g005",
@@ -16801,7 +16846,10 @@
   "price": 790,
   "unit": "6pc set",
   "added": "2026-11-23",
-  "sub": "Unbreakable acrylic glasses"
+  "sub": "Unbreakable acrylic glasses",
+  "imgs": [
+   "gl-adix-g006-g1"
+  ]
  },
  {
   "id": "gl-rok-ws2",
@@ -16821,7 +16869,10 @@
   "price": 890,
   "unit": "6pc set",
   "added": "2026-11-23",
-  "sub": "Unbreakable acrylic glasses"
+  "sub": "Unbreakable acrylic glasses",
+  "imgs": [
+   "gl-kenstar-500-g1"
+  ]
  },
  {
   "id": "storage-kenstar-box",
@@ -21167,7 +21218,10 @@
   "unit": "7pc set",
   "added": "2026-11-27",
   "hero": 1690,
-  "sub": "Water sets"
+  "sub": "Water sets",
+  "imgs": [
+   "ws-hammered-40003-g1"
+  ]
  },
  {
   "id": "ws-delisoga-5",
@@ -28349,7 +28403,10 @@
   "detail": "6 belly pots with tempered glass lids, 16, 18, 20, 22 and 24cm, plus a 24cm frying pan, 12 pieces in all. Durable rust-resistant stainless steel, even heat, works on all cooktops including induction",
   "cat": "cookware",
   "added": "2026-12-07",
-  "sub": "Stainless steel cookware"
+  "sub": "Stainless steel cookware",
+  "imgs": [
+   "eb-2423-12-g1"
+  ]
  },
  {
   "id": "eb-2421-10",
@@ -31099,7 +31156,10 @@
   "unit": "1 pc",
   "price": 36990,
   "added": "2026-12-10",
-  "sub": "Chafing dishes & food warmers"
+  "sub": "Chafing dishes & food warmers",
+  "imgs": [
+   "chafe-lamp-e5070-g1"
+  ]
  },
  {
   "id": "chafe-round5-gold",
