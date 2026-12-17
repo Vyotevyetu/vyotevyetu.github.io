@@ -1,5 +1,140 @@
 [
  {
+  "id": "hob-amaze-2-glass",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Amaze 2 burner built-in glass gas hob",
+  "price": 6990,
+  "unit": "1 pc",
+  "detail": "Black tempered glass 2 burner gas hob with brass burner caps and sturdy square pan supports. Fits into a kitchen worktop as a built-in hob, or use on the table top. Gas pipe and regulator not included.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-amaze-2-ss",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Amaze 2 burner built-in stainless steel gas hob",
+  "price": 4990,
+  "unit": "1 pc",
+  "detail": "Budget stainless steel 2 burner gas hob with round pan supports, for built-in kitchen worktops or table-top use. Easy to wipe clean. Gas pipe and regulator not included. For the glass version see our Amaze 2 burner glass hob.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-bolesi-2-glass",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Bolesi 2 burner built-in tempered glass gas hob",
+  "price": 10990,
+  "unit": "1 pc",
+  "detail": "Bolesi black tempered glass built-in hob with 2 gas burners, round cast iron pan supports and side control knobs. Compact size for small kitchens and apartments. Gas pipe and regulator not included.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-bolesi-2-wok-sensor",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Bolesi 2 burner glass hob with wok burner & flame sensor",
+  "price": 12490,
+  "unit": "1 pc",
+  "detail": "Bolesi black tempered glass built-in hob with a big multi-jet wok burner and a standard burner. Flame failure sensor cuts the gas if the flame goes out. Front knobs, sleek modern look. Gas pipe and regulator not included.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-bolesi-4-glass",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Bolesi 4 burner built-in tempered glass gas hob, 60cm",
+  "price": 15990,
+  "unit": "1 pc",
+  "detail": "Bolesi 60cm black tempered glass built-in hob with 4 gas burners of different sizes, cast iron pan supports and front knobs. Gas pipe and regulator not included.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-bolesi-3g1e",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Bolesi 3 gas + 1 infrared electric glass hob with wok burner",
+  "price": 22990,
+  "unit": "1 pc",
+  "detail": "Bolesi tempered glass built-in hob with 3 gas burners including a wok burner, plus 1 infrared electric plate for cooking during gas shortages. Flame failure gas sensor for safety. Gas pipe and regulator not included.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-bolesi-4g1e",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Bolesi 4 gas + 1 infrared electric glass hob with wok burner, 90cm",
+  "price": 28990,
+  "unit": "1 pc",
+  "detail": "Large Bolesi black tempered glass built-in hob: 4 gas burners including a wok burner around a centre infrared electric plate. Flame failure gas sensor, cast iron pan supports. For big family kitchens. Gas pipe and regulator not included.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-roch-ar9050-fie",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Roch AR 9050-FIE 5 burner stainless steel built-in hob, 90cm",
+  "price": 19990,
+  "unit": "1 pc",
+  "detail": "Roch 90cm stainless steel built-in gas hob with 5 burners including a centre wok burner, heavy-duty cast iron pan supports and ergonomic knobs. Easy to clean. Gas pipe and regulator not included.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-roch-rbh9050-glb",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Roch RBH 9050 GLB 5 burner black glass built-in hob, 90cm",
+  "price": 26490,
+  "unit": "1 pc",
+  "detail": "Roch 90cm black tempered glass built-in hob with 5 gas burners including a centre wok burner, square cast iron pan supports, auto ignition and flame failure safety. Gas pipe and regulator not included.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-roch-ae640-vc",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "⚡ Roch AE 640-VC 4 zone electric ceramic hob, 60cm",
+  "price": 21990,
+  "unit": "1 pc",
+  "detail": "Roch 60cm black ceramic glass electric hob with 4 cooking zones, touch controls, child lock and overheat protection. Fast heating and easy to wipe clean. Needs a proper cooker power point.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-roch-ae320-vc",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "⚡ Roch AE320-VC 2 zone electric ceramic hob",
+  "price": 12990,
+  "unit": "1 pc",
+  "detail": "Roch black ceramic glass electric hob with 2 cooking zones, touch controls, timer with auto shut-off and child lock. Compact for small kitchens. Needs a proper cooker power point.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "hob-hisense-5g-90-ss",
+  "cat": "cookers",
+  "sub": "Built-in hobs & hoods",
+  "name": "🔥 Hisense 5 gas burner built-in hob, 90cm stainless steel",
+  "price": 25990,
+  "unit": "1 pc",
+  "detail": "Hisense 90cm stainless steel built-in hob with 5 gas burners including a big centre wok burner and full-width cast iron pan supports. Gas pipe and regulator not included.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "basket-plastic-wood-handles",
+  "cat": "storage",
+  "sub": "Storage boxes, bags & baskets",
+  "name": "🧺 White plastic storage basket with wooden handles, 30cm",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Light vented plastic basket with 2 wood-look handles, 30 x 15 x 12cm, holds about 5 litres. Fits fridge shelves, pantry, bathroom and wardrobes, so things are easy to pull out. White. Any 4 for KES 1,990",
+  "added": "2026-12-17",
+  "imgs": [
+   "basket-plastic-wood-handles-g1",
+   "basket-plastic-wood-handles-g2",
+   "basket-plastic-wood-handles-g3"
+  ]
+ },
+ {
   "id": "rattan-picnic-basket-40",
   "cat": "storage",
   "sub": "Storage boxes, bags & baskets",
