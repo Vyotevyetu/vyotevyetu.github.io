@@ -1,5 +1,210 @@
 [
  {
+  "id": "nail-table-set-gold",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "💅 Salon nail table set with 2 green velvet chairs, gold frame",
+  "price": 22990,
+  "unit": "1 set (3 pcs)",
+  "detail": "Complete manicure station: white nail table with 2 drawers and a lower shelf on a gold metal frame, a green velvet heart-back stool for the nail tech and a big green velvet tub chair for the client. Table alone KES 10,990, big chair alone KES 8,990. Delivery charged by distance.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "nail-table-gold",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "💅 Salon nail table with 2 drawers, white & gold",
+  "price": 10990,
+  "unit": "1 pc",
+  "detail": "White manicure table with 2 drawers and an open bottom shelf on a gold metal frame. Part of our nail table set with 2 green velvet chairs. Delivery charged by distance.",
+  "added": "2026-12-17",
+  "imgs": [
+   "nail-table-gold-g1"
+  ]
+ },
+ {
+  "id": "chair-tub-velvet-green",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "🛋️ Green velvet tub chair with gold frame",
+  "price": 8990,
+  "unit": "1 pc",
+  "detail": "Big round-back tub chair in emerald green velvet on a gold metal sled frame. Client chair for nail bars, salons and waiting areas, or an accent chair at home. Part of our nail table set. Delivery charged by distance.",
+  "added": "2026-12-17",
+  "imgs": [
+   "chair-tub-velvet-green-g1"
+  ]
+ },
+ {
+  "id": "massage-bed-steel",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "💆 Massage bed with adjustable backrest & face pillow, black",
+  "price": 14990,
+  "unit": "1 pc",
+  "detail": "Strong black steel massage and treatment bed with a padded leather-look top, adjustable head section, small pillow and a slatted storage shelf below. For spas, salons, physio and lash and waxing rooms. Delivery charged by distance.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "dryer-hood-equator-wall",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "💇 Equator wall-mounted hood dryer with swing arm",
+  "price": 20990,
+  "unit": "1 pc",
+  "detail": "Professional salon hood dryer that mounts on the wall with a folding swing arm, saving floor space. White hood with heat and timer knobs, smoky visor that lifts and a hanging remote switch. For the stand version see our Equator standing hood dryer. Delivery charged by distance.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "salon-sink-tank",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "🚿 Portable salon wash sink with water tank, black",
+  "price": 8490,
+  "unit": "1 pc",
+  "detail": "Black hair-wash basin on a height-adjustable stand with its own waste water tank, so no plumbing is needed. Neck rest cut-out, 5-star base. Good for home salons, mobile stylists and rentals without a drain. Delivery charged by distance.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "salon-sink-stand",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "🚿 Salon wash sink on adjustable stand, grey",
+  "price": 4690,
+  "unit": "1 pc",
+  "detail": "Budget hair-wash basin on a chrome height-adjustable pole and cross base, with a drain hose. Connect the hose to a drain or bucket. For the version with a built-in water tank see our portable salon sink with tank. Delivery charged by distance.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "uv-sterilizer-209b",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "🟦 UV-209B UV sterilizer cabinet for salon tools",
+  "price": 6990,
+  "unit": "1 pc",
+  "detail": "UV-C sterilizer box with a blue acrylic door for clippers, scissors, combs, nail tools and tweezers. Kills germs on tools between clients in barbershops, salons, nail bars and spas.",
+  "added": "2026-12-17",
+  "imgs": [
+   "uv-sterilizer-209b-g1"
+  ]
+ },
+ {
+  "id": "uv-sterilizer-box",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "🟦 UV-C sterilizer box with blue lid, white",
+  "price": 6290,
+  "unit": "1 pc",
+  "detail": "Compact white UV-C sterilizer tray with a flip-up blue lid. Lay nail tools, combs, scissors and clipper blades inside to disinfect them between clients.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "uv-sterilizer-9006",
+  "cat": "business",
+  "sub": "Barber & salon equipment",
+  "name": "🟦 UV-9006 UV sterilizer cabinet with steel grill",
+  "price": 10990,
+  "unit": "1 pc",
+  "detail": "Bigger open-front UV-C sterilizer with a black striped lid and a stainless steel rack inside. Holds clippers, trimmers, scissors, combs and nail tools for barbershops and salons.",
+  "added": "2026-12-17",
+  "imgs": [
+   "uv-sterilizer-9006-g1"
+  ]
+ },
+ {
+  "id": "razor-cavallix-pure2-48",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🪒 Cavallix Pure 2 disposable razors, card of 48",
+  "price": 2190,
+  "unit": "1 card (48 pcs)",
+  "detail": "Twin-blade Cavallix Pure 2 disposable razors, each in its own blister, 48 on a hanging display card. For barbershops (one fresh razor per client), shops to resell, or home stock. German brand.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "nail-drill-cordless-gold",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💅 Cordless rechargeable nail drill pen with light, gold",
+  "price": 2990,
+  "unit": "1 set",
+  "detail": "Slim USB-rechargeable electric nail file in gold with a built-in LED light. For shaping, buffing and removing gel at home or in a nail bar. Comes boxed with a sanding bit, spare bits, USB cable and manual.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "dryer-nunix-hd01",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💨 Nunix HD-01 blow dryer 2200W, red",
+  "price": 1290,
+  "unit": "1 set",
+  "detail": "Nunix HD-01 2200W hair dryer with a concentrator nozzle and comb attachment for blow-drying and stretching. 1 year warranty. For the version with diffuser, combs and manicure kit see Nunix HD-01C.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "dryer-nunix-hd01c",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💨 Nunix HD-01C blow dryer 2200W with diffuser & accessories, red",
+  "price": 1590,
+  "unit": "1 set",
+  "detail": "Nunix HD-01C 2200W hair dryer kit: dryer, diffuser for curls, concentrator nozzle, comb attachment, 2 combs and a small manicure set. 1 year warranty.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "dryer-nunix-hd03c",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💨 Nunix HD-03C commercial blow dryer 2200W with accessories, black",
+  "price": 1690,
+  "unit": "1 set",
+  "detail": "Nunix HD-03C commercial 2200W hair dryer for salons: diffuser, concentrator nozzle, comb attachment, 2 combs and a manicure set. 1 year warranty.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "dryer-electromate",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💨 ElectroMate 2200W hair dryer with combs, black",
+  "price": 1290,
+  "unit": "1 set",
+  "detail": "ElectroMate 2200W blow dryer with concentrator nozzle, comb attachment and 2 combs, boxed. Budget dryer for home blow-drys.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "dryer-sayona-sy1000",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "💨 Sayona SY-1000 Gold professional blow dryer 2000W",
+  "price": 4990,
+  "unit": "1 set",
+  "detail": "Sayona SY-1000 Gold 2000W professional dryer for salons: strong motor, 2 speeds and 3 heat settings, soft-grip handle, hanging loop, 2 nozzles and a comb attachment. 1 year warranty.",
+  "added": "2026-12-17",
+  "imgs": [
+   "dryer-sayona-sy1000-g1"
+  ]
+ },
+ {
+  "id": "iron-nunix-6505",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🔥 Nunix 6505 ceramic flat iron hair straightener",
+  "price": 1390,
+  "unit": "1 pc",
+  "detail": "Nunix 6505 wide-plate ceramic straightener, heats up to 750°F (about 400°C) for silk presses and straightening. UK 3-pin plug. 1 year warranty.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "brush-straightener-artifact",
+  "cat": "home",
+  "sub": "Health & personal care",
+  "name": "🪮 Straight Artifact ceramic hair straightening brush with LCD",
+  "price": 1890,
+  "unit": "1 pc",
+  "detail": "Electric straightening brush with 3D ceramic bristles: brush through to straighten and smooth in minutes. LCD screen, adjustable heat up to 450°F (about 230°C), heats up fast, 60-minute auto shut-off and 6ft swivel cord. Boxed.",
+  "added": "2026-12-17"
+ },
+ {
   "id": "switch-reki-screwless",
   "cat": "home",
   "sub": "Switches & sockets",
