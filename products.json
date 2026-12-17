@@ -1,5 +1,74 @@
 [
  {
+  "id": "milk-bottle-acrylic-1l",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🥛 1L acrylic milk carton bottle with duo lid, fridge door size",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Clear BPA-free acrylic bottle shaped like a milk carton, about 1 litre, 26cm tall and 8 x 7cm, so it stands neatly in the fridge door. Tight duo lid: screw cap plus a removable top for easy filling and washing. For milk, juice, smoothies, yoghurt, detox water and cereals. Clear, milk print or strawberry print. Any 2 for KES 1,390",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Clear"
+     ],
+     [
+      "Milk print"
+     ],
+     [
+      "Strawberry print"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "milk-bottle-acrylic-1"
+  ],
+  "added": "2026-12-17",
+  "imgs": [
+   "milk-bottle-acrylic-1l-g1",
+   "milk-bottle-acrylic-1l-g2",
+   "milk-bottle-acrylic-1l-g3",
+   "milk-bottle-acrylic-1l-g4"
+  ]
+ },
+ {
+  "id": "fridge-beauty-mirror-4l",
+  "cat": "microwaves",
+  "sub": "Fridges",
+  "name": "💄 4L portable beauty mini fridge with LED mirror door, white or pink",
+  "price": 6490,
+  "unit": "1 pc",
+  "detail": "Small 4 litre fridge (about 6 cans) for skincare, makeup, serums, face masks, drinks and baby milk. Door is a touch-control LED lit mirror for doing makeup. Cools and also warms. Works on home power (AC) and in the car (12V cigarette socket), cables included. Removable shelf, carry handle, about 28 x 26 x 19cm. White or pink.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "fridge-beauty-mirror-1"
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "White": "fridge-beauty-mirror-4l-white",
+   "Pink": "fridge-beauty-mirror-4l-pink"
+  },
+  "imgs": [
+   "fridge-beauty-mirror-4l-g1",
+   "fridge-beauty-mirror-4l-g2"
+  ]
+ },
+ {
   "id": "ice-tray-honeycomb-37",
   "cat": "kitchen",
   "sub": "Kitchen tools & gadgets",
