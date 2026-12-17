@@ -1,5 +1,161 @@
 [
  {
+  "id": "kalu-xh",
+  "cat": "cookware",
+  "sub": "Big catering sufurias",
+  "nosale": true,
+  "name": "🍲 Kaluworks Lion Deluxe extra heavy sufuria, 15L to 55L",
+  "price": 2050,
+  "unit": "1 pc",
+  "detail": "Original Kaluworks Lion Brand Deluxe extra heavy aluminium sufuria, made in Kenya since 1929. Thick, strong and heats evenly for ugali, rice, stews and soups. For big families, schools, churches, hotels, caterers and events. Buy the sufuria alone or with its matching lid: 15L (size 24) KES 2,050, with lid KES 2,600; 17L (size 25) KES 2,150, with lid KES 2,750; 19L (size 26) KES 2,350, with lid KES 3,000; 21L (size 27) KES 2,450, with lid KES 3,150; 24L (size 28) KES 2,550, with lid KES 3,300; 26L (size 29) KES 2,650, with lid KES 3,450; 30L (size 30) KES 2,850, with lid KES 3,700; 32L (size 31) KES 3,400, with lid KES 4,400; 36L (size 32) KES 3,500, with lid KES 4,550; 40L (size 33) KES 3,800, with lid KES 4,900; 43L (size 34) KES 4,100, with lid KES 5,300; 48L (size 35) KES 4,400, with lid KES 5,650; 55L standard with lid KES 4,500; 55L heavy with side handles and lid handle KES 4,800. Lid alone: 15L KES 550, 17L KES 600, 19L KES 650, 21L KES 700, 24L KES 750, 26L KES 800, 30L KES 850, 32L KES 1,000, 36L KES 1,050, 40L KES 1,100, 43L KES 1,200, 48L KES 1,250.",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "15L · sufuria only",
+      2050
+     ],
+     [
+      "15L · with lid",
+      2600
+     ],
+     [
+      "17L · sufuria only",
+      2150
+     ],
+     [
+      "17L · with lid",
+      2750
+     ],
+     [
+      "19L · sufuria only",
+      2350
+     ],
+     [
+      "19L · with lid",
+      3000
+     ],
+     [
+      "21L · sufuria only",
+      2450
+     ],
+     [
+      "21L · with lid",
+      3150
+     ],
+     [
+      "24L · sufuria only",
+      2550
+     ],
+     [
+      "24L · with lid",
+      3300
+     ],
+     [
+      "26L · sufuria only",
+      2650
+     ],
+     [
+      "26L · with lid",
+      3450
+     ],
+     [
+      "30L · sufuria only",
+      2850
+     ],
+     [
+      "30L · with lid",
+      3700
+     ],
+     [
+      "32L · sufuria only",
+      3400
+     ],
+     [
+      "32L · with lid",
+      4400
+     ],
+     [
+      "36L · sufuria only",
+      3500
+     ],
+     [
+      "36L · with lid",
+      4550
+     ],
+     [
+      "40L · sufuria only",
+      3800
+     ],
+     [
+      "40L · with lid",
+      4900
+     ],
+     [
+      "43L · sufuria only",
+      4100
+     ],
+     [
+      "43L · with lid",
+      5300
+     ],
+     [
+      "48L · sufuria only",
+      4400
+     ],
+     [
+      "48L · with lid",
+      5650
+     ],
+     [
+      "55L · standard, lid included",
+      4500
+     ],
+     [
+      "55L · heavy, side handles + lid",
+      4800
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "imgs": [
+   "kalu-xh-g1",
+   "kalu-xh-g2",
+   "kalu-xh-g3"
+  ]
+ },
+ {
+  "id": "kalu-55",
+  "cat": "cookware",
+  "sub": "Big catering sufurias",
+  "nosale": true,
+  "name": "🍲 Kaluworks Deluxe sufuria 55L (size 36) with lid",
+  "price": 4500,
+  "unit": "1 pc",
+  "detail": "Original Kaluworks Lion Brand 36 Deluxe aluminium sufuria, made in Kenya. 55 litres, about 55cm wide and 27cm tall, lid included. Standard KES 4,500; heavy version with sturdy side handles and lid handle KES 4,800. For schools, hotels, catering, events and big family functions. Smaller sizes 15L to 48L in our Kaluworks extra heavy sufuria listing.",
+  "opts": [
+   {
+    "n": "Type",
+    "v": [
+     [
+      "Standard, lid included",
+      4500
+     ],
+     [
+      "Heavy, side handles + lid",
+      4800
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "imgs": [
+   "kalu-55-g1"
+  ]
+ },
+ {
   "id": "abs-generator",
   "cat": "fitness",
   "sub": "Home gym machines",
@@ -4955,16 +5111,6 @@
    }
   ],
   "sub": "Aluminium sufuria sets"
- },
- {
-  "id": "kalu-55",
-  "cat": "cookware",
-  "name": "🍲 Kaluworks Deluxe sufuria 55L (size 36) with lid",
-  "detail": "Lion Brand 36 Deluxe heavy aluminium sufuria, made in Kenya. 55 litres, 55cm wide, 27cm tall. Sturdy side handles and tight-fitting lid. For schools, hotels, catering, events and big family functions",
-  "price": 5990,
-  "unit": "1 pc",
-  "added": "2026-11-22",
-  "sub": "Big catering sufurias"
  },
  {
   "id": "kalu-90",
@@ -23262,51 +23408,6 @@
   "unit": "12pc set",
   "added": "2026-12-02",
   "sub": "Stainless steel cookware"
- },
- {
-  "id": "kalu-xh",
-  "cat": "cookware",
-  "name": "🍲 Kaluworks Lion Deluxe extra heavy sufuria, sizes 24 to 30 (15–30L)",
-  "price": 2490,
-  "unit": "1 pc",
-  "detail": "Kaluworks Lion Brand Deluxe extra heavy aluminium sufuria, made in Kenya. Heats evenly, strong and long lasting. For homes, catering, events, schools and restaurants. Size 24 (15L) KES 2,490, 25 (17L) KES 2,590, 26 (19L) KES 2,790, 27 (21L) KES 2,890, 28 (24L) KES 2,990, 29 (26L) KES 3,190, 30 (30L) KES 3,290",
-  "opts": [
-   {
-    "n": "Size",
-    "v": [
-     [
-      "Size 24 · 15L",
-      2490
-     ],
-     [
-      "Size 25 · 17L",
-      2590
-     ],
-     [
-      "Size 26 · 19L",
-      2790
-     ],
-     [
-      "Size 27 · 21L",
-      2890
-     ],
-     [
-      "Size 28 · 24L",
-      2990
-     ],
-     [
-      "Size 29 · 26L",
-      3190
-     ],
-     [
-      "Size 30 · 30L",
-      3290
-     ]
-    ]
-   }
-  ],
-  "added": "2026-12-04",
-  "sub": "Big catering sufurias"
  },
  {
   "id": "karai-iron",
