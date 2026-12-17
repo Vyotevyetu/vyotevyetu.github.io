@@ -1,5 +1,44 @@
 [
  {
+  "id": "car-fan-double-12v",
+  "cat": "umbrellas",
+  "sub": "Car accessories",
+  "name": "🚗 Double-head car fan, 12V cigarette lighter plug, 2 speeds",
+  "price": 1690,
+  "unit": "1 pc",
+  "detail": "Twin 360° rotating fan heads on a stable dashboard base, each head tilts and turns on its own to cool the driver and passengers. Plugs into the car cigarette lighter socket (12V cars, also 24V lorries and matatus), with a 2-speed switch on the base. Strong quiet motor, sticky pads hold it firmly on the dashboard. About 22 x 11 x 16cm, fan heads 10.5cm.",
+  "vids": [
+   "car-fan-double-1"
+  ],
+  "added": "2026-12-17",
+  "imgs": [
+   "car-fan-double-12v-g1",
+   "car-fan-double-12v-g2"
+  ]
+ },
+ {
+  "id": "sprinkler-3arm",
+  "cat": "home",
+  "sub": "Garden & outdoor",
+  "name": "💦 3-arm 360° rotating garden sprinkler",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Water spins out of 3 rotating arms to cover the whole lawn or garden evenly. Arms tilt to change the spray angle, from a wide low spray to tall jets, and the quick connector fits a normal garden hose. Heavy ring base keeps it steady. About 20.5cm wide and 9cm tall. Hose not included. For lawns, flower beds, kitchen gardens and kids' water play. Any 2 for KES 1,590",
+  "vids": [
+   "sprinkler-3arm-1"
+  ],
+  "added": "2026-12-17",
+  "imgs": [
+   "sprinkler-3arm-g1",
+   "sprinkler-3arm-g2",
+   "sprinkler-3arm-g3",
+   "sprinkler-3arm-g4",
+   "sprinkler-3arm-g5",
+   "sprinkler-3arm-g6",
+   "sprinkler-3arm-g7"
+  ]
+ },
+ {
   "id": "tissue-holder-vent",
   "cat": "kitchen",
   "sub": "Kitchen towels & holders",
