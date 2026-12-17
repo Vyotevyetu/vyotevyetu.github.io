@@ -1,5 +1,193 @@
 [
  {
+  "id": "rack-water-bottle",
+  "cat": "dispensers",
+  "sub": "Bottle pumps, stands & taps",
+  "name": "💧 Water bottle storage rack for 18–20L bottles, 4, 6 or 8 bottles",
+  "price": 5990,
+  "unit": "1 pc",
+  "detail": "Heavy duty black carbon steel rack that stores big 18–20 litre dispenser bottles on their side, neatly next to the water dispenser. Rust proof, stable and easy to assemble. A 4 bottles (1 column) KES 5,990, B 6 bottles (3 rows of 2) KES 6,990, C 8 bottles (4 rows of 2) KES 7,990.",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "A 4 bottles",
+      5990
+     ],
+     [
+      "B 6 bottles",
+      6990
+     ],
+     [
+      "C 8 bottles",
+      7990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "A 4 bottles": "rack-water-bottle-a-4-bottles",
+   "B 6 bottles": "rack-water-bottle-b-6-bottles",
+   "C 8 bottles": "rack-water-bottle-c-8-bottles"
+  }
+ },
+ {
+  "id": "car-visor-tissue-holder",
+  "cat": "umbrellas",
+  "sub": "Car accessories",
+  "name": "🚗 Car sun visor tissue holder, leather look",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Slim leather-look tissue pouch that straps onto the car sun visor with elastic bands, so tissues are always at hand. Refill with any soft tissue pack. Black, pink or light blue. Any 2 for KES 1,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Light blue"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "insoles-orthopedic-arch",
+  "cat": "beauty",
+  "sub": "Skin, nail & foot care",
+  "name": "🦶 Orthopedic arch support insoles, pair",
+  "price": 790,
+  "unit": "1 pair",
+  "detail": "Arch support insoles for flat feet, heel pain and long hours standing or running. Raised arch, cushioned heel pad and breathable top fabric ease pressure on the soles. Cut to fit your shoe. S fits size 35–40 (25cm), L fits size 40–46 (28cm). Any 2 pairs for KES 1,390",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "S (shoe 35–40)"
+     ],
+     [
+      "L (shoe 40–46)"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "teapot-cast-iron-900",
+  "cat": "glass",
+  "sub": "Cast iron teapots",
+  "name": "🫖 Japanese-style cast iron teapot 900ml with strainer",
+  "price": 3490,
+  "unit": "1 pc",
+  "detail": "Heavy black hobnail cast iron tetsubin-style teapot, 900ml, with a rope-wrapped handle, enamel-coated inside and a removable stainless strainer for loose tea leaves. Keeps tea hot for long. Hand wash and dry well.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "gloves-gym-wrist",
+  "cat": "fitness",
+  "sub": "Massagers & body supports",
+  "name": "💪 Gym training gloves with wrist wrap, pair",
+  "price": 1490,
+  "unit": "1 pair",
+  "detail": "Half-finger workout gloves with a padded non-slip palm and long wrist support strap. Protect hands from blisters and steady the wrist for weightlifting, pull-ups, cross training and cycling. For men and women, one size with adjustable strap. Black.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "gloves-winter-waterproof",
+  "cat": "clothing",
+  "sub": "Hats & accessories",
+  "name": "🧤 Waterproof windproof winter sports gloves, touch screen, pair",
+  "price": 1090,
+  "unit": "1 pair",
+  "detail": "Warm fleece-lined gloves with a water and wind resistant shell, touch-screen fingertips, non-slip palm dots and snug knit cuffs. For boda and bike riding, cold mornings, travel and outdoor sports. Pink, black & pink, grey, black & green or black & grey.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Black & pink"
+     ],
+     [
+      "Grey"
+     ],
+     [
+      "Black & green"
+     ],
+     [
+      "Black & grey"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "mirror-round-60-silver",
+  "cat": "bathroom",
+  "sub": "Mirrors",
+  "name": "🪞 Big round unbreakable wall mirror 60cm, silver frame",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Large 60 x 60cm round decor mirror with a slim silver frame and shatterproof unbreakable surface, safe for homes with children. For the bathroom vanity, entrance, bedroom or living room. Ready to hang.",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "samosa-maker-2",
+  "cat": "kitchen",
+  "sub": "Baking & pastry tools",
+  "name": "🥟 Samosa & dumpling press, 2 pieces",
+  "price": 490,
+  "unit": "2pc set",
+  "detail": "2 plastic press moulds that fold and seal samosas, dumplings and small pies with a neat crimped edge in seconds. Easy to wash. For a 4-size set see our dumpling & samosa pie maker. Any 3 sets for KES 1,190",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "veg-cutter-16",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🥕 16-piece vegetable cutter, dicer & slicer with container",
+  "price": 1590,
+  "unit": "1 set",
+  "detail": "Mandoline-style vegetable chopper: press-down dicing lid plus 7 interchangeable blades for dicing, slicing, julienne, grating and spiralling. Cuts onions, tomatoes, carrots, potatoes, cucumber and cabbage fast into the clear catch container. Comes with hand guard and cleaning fork.",
+  "vids": [
+   "veg-cutter-16-1"
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "thermometer-food-digital",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🌡️ Digital food & cooking thermometer probe",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Battery-operated probe thermometer with an LCD screen, °C and °F, hold button and auto power-off after 10 minutes. Measures -50°C to 300°C for meat, baking, deep frying, milk, brewing and baby food. Comes with a protective sleeve. Any 2 for KES 990",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "board-bamboo-round",
+  "cat": "kitchen",
+  "sub": "Chopping boards",
+  "name": "🪵 Round bamboo chopping board with steel handle",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Thick round natural bamboo chopping and serving board with a steel carry handle for hanging. Double sided, kind to knives and easy to wash. Also great for serving nyama choma, bread and cheese. For rectangular boards see our bamboo chopping board 20 to 28cm.",
+  "added": "2026-12-17"
+ },
+ {
   "id": "hob-amaze-2-glass",
   "cat": "cookers",
   "sub": "Built-in hobs & hoods",
