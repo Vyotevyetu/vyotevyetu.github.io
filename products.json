@@ -1,5 +1,119 @@
 [
  {
+  "id": "ice-tray-honeycomb-37",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🧊 Honeycomb silicone ice cube tray with lid, 37 cubes",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Flexible food-grade BPA-free silicone tray that makes 37 small honeycomb ice cubes at once. Twist or push them out easily, no cracking. Comes with a clear lid so trays stack in the freezer and nothing spills or picks up smells. Safe from -40°C to 240°C: also for juice cubes, chocolate, jelly and baby food portions. About 20 x 12cm, cubes about 2.5cm. Green, yellow, pink, blue or purple. Any 2 for KES 690",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Purple"
+     ]
+    ]
+   }
+  ],
+  "vids": [
+   "ice-tray-honeycomb-1"
+  ],
+  "added": "2026-12-17",
+  "vi": {
+   "Purple": "ice-tray-honeycomb-37-purple"
+  },
+  "imgs": [
+   "ice-tray-honeycomb-37-g1",
+   "ice-tray-honeycomb-37-g2",
+   "ice-tray-honeycomb-37-g3",
+   "ice-tray-honeycomb-37-g4",
+   "ice-tray-honeycomb-37-g5",
+   "ice-tray-honeycomb-37-g6",
+   "ice-tray-honeycomb-37-g7",
+   "ice-tray-honeycomb-37-g8",
+   "ice-tray-honeycomb-37-g9",
+   "ice-tray-honeycomb-37-g10",
+   "ice-tray-honeycomb-37-g11",
+   "ice-tray-honeycomb-37-g12",
+   "ice-tray-honeycomb-37-g13"
+  ]
+ },
+ {
+  "id": "popsicle-mould-6",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🍭 Ice lolly & popsicle maker, 6 moulds",
+  "price": 490,
+  "unit": "1 set",
+  "detail": "Set of 6 clear BPA-free plastic popsicle moulds on a stand, with colourful stick-lids. Fill with juice, yoghurt, smoothie or blended fruit, freeze and pop out homemade ice lollies. Kids love them. Any 2 sets for KES 890",
+  "added": "2026-12-18",
+  "imgs": [
+   "popsicle-mould-6-g1"
+  ]
+ },
+ {
+  "id": "ice-bottle-36",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🧊 Portable silicone ice cube maker bottle, 36 cubes",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Leak-proof 2-in-1 ice maker that stands upright in the fridge door or lies flat in the freezer. Pour water through the top, close the cap, freeze 6 to 8 hours, then pull the sides apart to pop out 36 ice cubes. Carry handle, food-grade silicone. Teal blue.",
+  "vids": [
+   "ice-bottle-36-1"
+  ],
+  "added": "2026-12-18",
+  "imgs": [
+   "ice-bottle-36-g1",
+   "ice-bottle-36-g2"
+  ]
+ },
+ {
+  "id": "fan-mini-usb-stand",
+  "cat": "microwaves",
+  "sub": "Fans",
+  "name": "🌀 Rechargeable mini handheld fan with stand, USB",
+  "price": 790,
+  "unit": "1 pc",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Cream white"
+     ]
+    ]
+   }
+  ],
+  "detail": "Small rechargeable hand fan that clips into its round desk stand. Quiet blades, adjustable speeds and a USB Type-C charging cable included. For the office desk, matatu, travel, salon, kitchen and hot nights. Pink, blue or cream white (green in some photos is not available). Any 2 for KES 1,390",
+  "added": "2026-12-18",
+  "imgs": [
+   "fan-mini-usb-stand-g1",
+   "fan-mini-usb-stand-g2",
+   "fan-mini-usb-stand-g3"
+  ]
+ },
+ {
   "id": "box-acrylic-airtight-3",
   "cat": "kitchen",
   "sub": "Food containers & freezer bags",
@@ -1555,51 +1669,6 @@
   "imgs": [
    "fridge-beauty-mirror-4l-g1",
    "fridge-beauty-mirror-4l-g2"
-  ]
- },
- {
-  "id": "ice-tray-honeycomb-37",
-  "cat": "kitchen",
-  "sub": "Kitchen tools & gadgets",
-  "name": "🧊 Honeycomb silicone ice cube tray with lid, 37 cubes",
-  "price": 390,
-  "unit": "1 pc",
-  "detail": "Flexible food-grade BPA-free silicone tray that makes 37 small honeycomb ice cubes at once. Twist or push them out easily, no cracking. Comes with a clear lid so trays stack in the freezer and nothing spills or picks up smells. Safe from -40°C to 240°C: also for juice cubes, chocolate, jelly and baby food portions. About 20 x 12cm, cubes about 2.5cm. Green, yellow, pink or blue. Any 2 for KES 690",
-  "opts": [
-   {
-    "n": "Colour",
-    "v": [
-     [
-      "Green"
-     ],
-     [
-      "Yellow"
-     ],
-     [
-      "Pink"
-     ],
-     [
-      "Blue"
-     ]
-    ]
-   }
-  ],
-  "vids": [
-   "ice-tray-honeycomb-1"
-  ],
-  "added": "2026-12-17",
-  "imgs": [
-   "ice-tray-honeycomb-37-g1",
-   "ice-tray-honeycomb-37-g2",
-   "ice-tray-honeycomb-37-g3",
-   "ice-tray-honeycomb-37-g4",
-   "ice-tray-honeycomb-37-g5",
-   "ice-tray-honeycomb-37-g6",
-   "ice-tray-honeycomb-37-g7",
-   "ice-tray-honeycomb-37-g8",
-   "ice-tray-honeycomb-37-g9",
-   "ice-tray-honeycomb-37-g10",
-   "ice-tray-honeycomb-37-g11"
   ]
  },
  {
