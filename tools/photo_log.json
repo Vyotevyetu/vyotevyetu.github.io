@@ -118,5 +118,125 @@
   "date": "2026-12-18",
   "action": "upscale",
   "source": "cropped dish from Signature poster, then Canva AI upscale"
+ },
+ {
+  "id": "sugar-white",
+  "date": "2026-12-19",
+  "action": "crop",
+  "source": "cut off blurred side bars; AI upscale rejected: it garbled the box text"
+ },
+ {
+  "id": "sugar-steel",
+  "date": "2026-12-19",
+  "action": "skip",
+  "source": "already a clean real photo (720px); AI upscale rejected: it garbled the box text; small blurred patch top right, own photo would help"
+ },
+ {
+  "id": "sugar-bamboo",
+  "date": "2026-12-19",
+  "action": "skip",
+  "source": "already a clean real photo (720px); AI upscale rejected: it changed the bamboo grain"
+ },
+ {
+  "id": "duvet-bags",
+  "date": "2026-12-19",
+  "action": "skip",
+  "source": "size labels sit against the bags, cannot crop; no exact match online"
+ },
+ {
+  "id": "organizer",
+  "date": "2026-12-19",
+  "action": "upscale",
+  "source": "Canva AI upscale of the existing photo"
+ },
+ {
+  "id": "hanger-kenstar-kids",
+  "date": "2026-12-19",
+  "action": "hd",
+  "source": "https://ke.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/94/5036962/1.jpg (real KH02 pack, label readable; shows green and red, 520px, poster kept in gallery)"
+ },
+ {
+  "id": "storage-boro-1030",
+  "date": "2026-12-19",
+  "action": "skip",
+  "source": "text box overlaps the base of the container, cannot crop without cutting the product; no exact match online"
+ },
+ {
+  "id": "shoe-hanging-12",
+  "date": "2026-12-19",
+  "action": "hd",
+  "source": "https://sc04.alicdn.com/kf/H0837081f02844b0396b9d67706de1095s.jpg (same photo without text)"
+ },
+ {
+  "id": "hanger-8hook",
+  "date": "2026-12-19",
+  "action": "skip",
+  "source": "another shop's watermark (HomeDeco Pro) over the product, cannot crop; no exact match online"
+ },
+ {
+  "id": "dish-rack-sunda-1761",
+  "date": "2026-12-19",
+  "action": "hd",
+  "source": "https://elevation-store.co.za/products/stainless-steel-dish-rack-2-layer-1 (same photo as in the supplier 1761 collage; collage kept in gallery)"
+ },
+ {
+  "id": "soap-pump",
+  "date": "2026-12-19",
+  "action": "crop",
+  "source": "cut off frame edges; arrows remain; AI upscale rejected: it garbled the arrows; online matches were other shades"
+ },
+ {
+  "id": "hold-gold-set",
+  "date": "2026-12-19",
+  "action": "upscale",
+  "source": "cropped black bar and borders, then Canva AI upscale"
+ },
+ {
+  "id": "hold-double",
+  "date": "2026-12-19",
+  "action": "hd",
+  "source": "https://www.aliexpress.com/item/1005006471483915.html (same photo, larger, no blurred sides)"
+ },
+ {
+  "id": "hold-tissue-gold",
+  "date": "2026-12-19",
+  "action": "upscale",
+  "source": "cropped blurred sides, then Canva AI upscale"
+ },
+ {
+  "id": "hold-tissue-steel",
+  "date": "2026-12-19",
+  "action": "upscale",
+  "source": "cropped black edges, then Canva AI upscale"
+ },
+ {
+  "id": "boro-500",
+  "date": "2026-12-19",
+  "action": "upscale",
+  "source": "cropped blurred sides, then Canva AI upscale"
+ },
+ {
+  "id": "boro-jugs",
+  "date": "2026-12-19",
+  "action": "crop",
+  "source": "cut off size badge and blurred bars; AI upscale rejected: it changed the ml markings"
+ },
+ {
+  "id": "hold-tissue-black-wood",
+  "date": "2026-12-19",
+  "action": "upscale",
+  "source": "Canva AI upscale of the existing photo"
+ },
+ {
+  "id": "rack-microwave-2tier",
+  "date": "2026-12-19",
+  "action": "upscale",
+  "source": "cropped box edges, then Canva AI upscale; still a photo of the box print, own photo would help"
+ },
+ {
+  "id": "pot-coaster-cross",
+  "date": "2026-12-19",
+  "action": "hd",
+  "source": "https://img.ltwebstatic.com/images3_spmp/2024/12/29/31/17354054002d7c1def4305fcda7e31216f2e0b4604_thumbnail_750x999.jpg"
  }
 ]
