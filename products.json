@@ -38,7 +38,7 @@
  {
   "id": "apron-striped",
   "cat": "kitchen",
-  "sub": "Kitchen tools & gadgets",
+  "sub": "Aprons, gloves & sleeves",
   "name": "👩‍🍳 Striped cotton kitchen apron with big pocket",
   "price": 450,
   "unit": "1 pc",
@@ -68,7 +68,7 @@
  {
   "id": "apron-cooking",
   "cat": "kitchen",
-  "sub": "Kitchen tools & gadgets",
+  "sub": "Aprons, gloves & sleeves",
   "name": "👩‍🍳 Waterproof COOKING apron with hand-wipe towels",
   "price": 450,
   "unit": "1 pc",
@@ -333,7 +333,7 @@
  {
   "id": "foil-cover-10",
   "cat": "kitchen",
-  "sub": "Kitchen tools & gadgets",
+  "sub": "Food covers & foil",
   "name": "♨️ Reusable aluminium foil bowl covers, 10pcs",
   "price": 390,
   "unit": "10 pcs",
@@ -524,7 +524,7 @@
  {
   "id": "samosa-maker-2",
   "cat": "kitchen",
-  "sub": "Baking & pastry tools",
+  "sub": "Baking & measuring",
   "name": "🥟 Samosa & dumpling press, 2 pieces",
   "price": 490,
   "unit": "2pc set",
@@ -534,7 +534,7 @@
  {
   "id": "veg-cutter-16",
   "cat": "kitchen",
-  "sub": "Kitchen tools & gadgets",
+  "sub": "Cutters & choppers",
   "name": "🥕 16-piece vegetable cutter, dicer & slicer with container",
   "price": 1590,
   "unit": "1 set",
@@ -557,7 +557,7 @@
  {
   "id": "board-bamboo-round",
   "cat": "kitchen",
-  "sub": "Chopping boards",
+  "sub": "Kitchen tools & gadgets",
   "name": "🪵 Round bamboo chopping board with steel handle",
   "price": 890,
   "unit": "1 pc",
@@ -1015,7 +1015,7 @@
  {
   "id": "fruit-rack-rattan-3tier",
   "cat": "kitchen",
-  "sub": "Dish racks & kitchen racks",
+  "sub": "Fruit & vegetable racks",
   "name": "🧺 3-tier handmade rattan fruit rack, brown",
   "price": 3990,
   "unit": "1 pc",
@@ -1518,7 +1518,10 @@
   "vi": {
    "A Gold": "tissue-box-luxe-ornament-a-gold",
    "B Silver": "tissue-box-luxe-ornament-b-silver"
-  }
+  },
+  "imgs": [
+   "tissue-box-luxe-ornament-g1"
+  ]
  },
  {
   "id": "storage-box-storewell-27",
@@ -1765,12 +1768,15 @@
  {
   "id": "mortar-wooden",
   "cat": "kitchen",
-  "sub": "Kitchen tools & gadgets",
+  "sub": "Garlic, lemon & kinu tools",
   "name": "🧄 Wooden kinu (mortar & pestle)",
   "price": 650,
   "unit": "1 set",
   "detail": "Natural mango wood kinu with pestle and dark band details (702225). Crush garlic, ginger, pepper, cumin and pilau masala, or grind herbs into paste. Light and easy to clean. For a heavy stone-look one see our black marbled kinu.",
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "imgs": [
+   "mortar-wooden-g1"
+  ]
  },
  {
   "id": "scale-hanging-50kg",
@@ -2669,7 +2675,7 @@
  {
   "id": "dish-rack-bamboo-fold",
   "cat": "kitchen",
-  "sub": "Dish racks & kitchen racks",
+  "sub": "Dish racks",
   "name": "🎋 Foldable bamboo dish rack, 2 tier",
   "price": 2490,
   "unit": "1 pc",
@@ -3097,7 +3103,7 @@
  {
   "id": "pancake-mould-7",
   "cat": "kitchen",
-  "sub": "Kitchen tools & gadgets",
+  "sub": "Baking & measuring",
   "name": "🥞 Silicone pancake mould, 7 rounds with flip handles",
   "price": 590,
   "unit": "1 pc",
@@ -3230,7 +3236,7 @@
  {
   "id": "tray-sink-corner",
   "cat": "kitchen",
-  "sub": "Dish soap pumps & caddies",
+  "sub": "Sink accessories",
   "name": "🧽 Sink corner tray for soap and sponge",
   "price": 350,
   "unit": "1 pc",
@@ -5162,7 +5168,7 @@
  {
   "id": "dish-rack-2tier-x",
   "cat": "kitchen",
-  "sub": "Dish racks & kitchen racks",
+  "sub": "Dish racks",
   "name": "🍽️ 2-layer X dish rack with spoon cup & drip tray",
   "price": 1890,
   "unit": "1 pc",
@@ -5257,7 +5263,7 @@
  {
   "id": "rack-microwave-2tier",
   "cat": "kitchen",
-  "sub": "Dish racks & kitchen racks",
+  "sub": "Microwave & kitchen racks",
   "name": "🍳 2-tier microwave storage rack, black",
   "price": 1990,
   "unit": "1 pc",
@@ -6038,7 +6044,7 @@
   "vids": [
    "mwcover-vent-1"
   ],
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Food covers & foil"
  },
  {
   "id": "clean-mop-triangle",
@@ -6405,7 +6411,7 @@
   "vids": [
    "kit-cookie-press-1"
   ],
-  "sub": "Baking & pastry tools"
+  "sub": "Baking & measuring"
  },
  {
   "id": "rack-kenstar-bamboo4",
@@ -6443,7 +6449,7 @@
   "vids": [
    "rack-kenstar-bamboo4-1"
   ],
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Fruit & vegetable racks"
  },
  {
   "id": "shoe-rack-kenstar5",
@@ -6518,9 +6524,10 @@
     ]
    }
   ],
-  "sub": "Dish racks & kitchen racks",
+  "sub": "Dish racks",
   "imgs": [
-   "dish-rack-kenpoly-dd1-g1"
+   "dish-rack-kenpoly-dd1-g1",
+   "dish-rack-kenpoly-dd1-g2"
   ]
  },
  {
@@ -6552,7 +6559,10 @@
    "White": "dish-rack-kenstar-tray-white",
    "Green": "dish-rack-kenstar-tray-green"
   },
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks",
+  "imgs": [
+   "dish-rack-kenstar-tray-g1"
+  ]
  },
  {
   "id": "fruit-rack-kenstar-pickup",
@@ -6581,7 +6591,7 @@
     ]
    }
   ],
-  "sub": "Dish racks & kitchen racks",
+  "sub": "Fruit & vegetable racks",
   "imgs": [
    "fruit-rack-kenstar-pickup-g1"
   ]
@@ -6755,7 +6765,7 @@
   "price": 6490,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Fruit & vegetable racks"
  },
  {
   "id": "fruit-rack-square-5tier",
@@ -6765,7 +6775,7 @@
   "price": 6490,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Fruit & vegetable racks"
  },
  {
   "id": "shoe-rack-8",
@@ -6877,7 +6887,10 @@
    "Black": "fruit-rack-2tier-handle-black",
    "Gold & black": "fruit-rack-2tier-handle-gold"
   },
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Fruit & vegetable racks",
+  "imgs": [
+   "fruit-rack-2tier-handle-g1"
+  ]
  },
  {
   "id": "fruit-rack-4tier-wheels",
@@ -6915,7 +6928,7 @@
    "fruit-rack-4tier-wheels-g1",
    "fruit-rack-4tier-wheels-g2"
   ],
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Fruit & vegetable racks"
  },
  {
   "id": "bath-corner-pole-shelf",
@@ -6982,7 +6995,7 @@
   "price": 2290,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Microwave & kitchen racks"
  },
  {
   "id": "rack-microwave-3tier",
@@ -6992,7 +7005,7 @@
   "price": 2490,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Microwave & kitchen racks"
  },
  {
   "id": "dish-rack-black-countertop",
@@ -7021,7 +7034,10 @@
    "2-tier": "dish-rack-black-countertop-2",
    "3-tier": "dish-rack-black-countertop-3"
   },
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks",
+  "imgs": [
+   "dish-rack-black-countertop-g1"
+  ]
  },
  {
   "id": "granite-set",
@@ -12951,7 +12967,7 @@
    "12 dinner plates 111": "plate-kenstar-3"
   },
   "added": "2026-11-25",
-  "sub": "Plastic plates"
+  "sub": "Plastic & silicone plates"
  },
  {
   "id": "plate-ck",
@@ -12961,7 +12977,7 @@
   "unit": "12pc set",
   "detail": "Deep plastic plates, blue outside with a light blue inside and CK print. Light, strong, easy to wash. For kids, schools, picnics and outdoor. Pack of 12. Matches the Crown CK mugs. Any 2 CK sets KES 890",
   "added": "2026-11-25",
-  "sub": "Plastic plates"
+  "sub": "Plastic & silicone plates"
  },
  {
   "id": "bowl-w2210",
@@ -13889,22 +13905,22 @@
    "95cm (2470)": "dish-rack-s2"
   },
   "dupmain": "dish-rack-s1",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "boro-jugs",
   "cat": "kitchen",
-  "name": "Glass measuring jugs, both sizes",
+  "name": "🫙 Glass measuring jugs with bamboo lids, 350 + 500ml set",
   "detail": "350ml and 500ml borosilicate glass, bamboo lids",
   "price": 2390,
   "unit": "2pc set",
   "added": "2026-11-01",
-  "sub": "Measuring cups & jugs"
+  "sub": "Baking & measuring"
  },
  {
   "id": "boro-500",
   "cat": "kitchen",
-  "name": "Glass measuring jug with bamboo lid",
+  "name": "🫙 Glass measuring jug with bamboo lid, 350 or 500ml",
   "detail": "Borosilicate glass, bamboo lid, heat resistant. Sizes: 350ml KES 1,190, 500ml KES 1,350.",
   "price": 1190,
   "unit": "1 pc",
@@ -13929,17 +13945,17 @@
    "500ml": "boro-500-s2"
   },
   "dupmain": "boro-500-s2",
-  "sub": "Measuring cups & jugs"
+  "sub": "Baking & measuring"
  },
  {
   "id": "stallion-jug",
   "cat": "kitchen",
-  "name": "Stallion measuring jug 1.5L",
+  "name": "📏 Stallion plastic measuring jug, 1.5L",
   "detail": "Plastic, ml, oz, cups and pints. Made in Kenya. Add-on to any order",
   "price": 250,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Measuring cups & jugs"
+  "sub": "Baking & measuring"
  },
  {
   "id": "scoop-ice-small",
@@ -13969,7 +13985,7 @@
  {
   "id": "soap-acrylic",
   "cat": "kitchen",
-  "name": "Acrylic soap pump and sponge caddy",
+  "name": "🧽 White acrylic soap pump with sponge caddy",
   "detail": "Press the sponge, soap comes up. White with clear base. 2 for KES 1,390",
   "price": 790,
   "unit": "1 pc",
@@ -13977,12 +13993,12 @@
    "soap-acrylic-g1"
   ],
   "added": "2026-11-01",
-  "sub": "Dish soap pumps & caddies"
+  "sub": "Sink accessories"
  },
  {
   "id": "soap-pump",
   "cat": "kitchen",
-  "name": "Soap pump with sponge",
+  "name": "🧽 Press-down soap pump with sponge, clear & grey",
   "detail": "Press the sponge down and dish soap comes up. Clear tank, grey top, sponge included. Saves soap at the sink. 2 for KES 890",
   "price": 490,
   "unit": "1 pc",
@@ -13992,12 +14008,12 @@
    "soap-pump-g1"
   ],
   "added": "2026-11-01",
-  "sub": "Dish soap pumps & caddies"
+  "sub": "Sink accessories"
  },
  {
   "id": "towel-cotton",
   "cat": "kitchen",
-  "name": "Cotton kitchen towels, pack of 3",
+  "name": "🧺 Cotton checked kitchen towels, pack of 3",
   "detail": "100% cotton, 40 x 60 cm, checked. 6 for KES 1,790",
   "price": 990,
   "unit": "3 pcs",
@@ -14007,7 +14023,7 @@
  {
   "id": "towel-hanging",
   "cat": "kitchen",
-  "name": "Hanging kitchen towels, pack of 4",
+  "name": "🧺 Hanging hand towels with loop, pack of 4",
   "detail": "Soft striped hand towels with loop, assorted colours. 6 for KES 790",
   "price": 590,
   "unit": "4 pcs",
@@ -14017,7 +14033,7 @@
  {
   "id": "towel-combo",
   "cat": "kitchen",
-  "name": "Kitchen towel combo",
+  "name": "🧺 Kitchen towel combo: 3 cotton + 3 hanging towels",
   "detail": "3 cotton towels + 3 hanging towels",
   "price": 1290,
   "unit": "6pc set",
@@ -14027,7 +14043,7 @@
  {
   "id": "hold-gold-set",
   "cat": "kitchen",
-  "name": "Gold kitchen pair",
+  "name": "✨ Gold mug tree & kitchen towel holder set",
   "detail": "Gold mug tree and gold tissue holder together",
   "price": 1490,
   "unit": "2pc set",
@@ -14036,18 +14052,21 @@
  },
  {
   "id": "hold-mug-gold",
-  "cat": "kitchen",
-  "name": "Gold mug tree",
+  "cat": "mugs",
+  "name": "☕ Gold mug tree, holds 6 mugs",
   "detail": "Holds 6 mugs. Tall gold stand",
   "price": 990,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Kitchen towels & holders"
+  "sub": "Gold mugs",
+  "imgs": [
+   "hold-mug-gold-g1"
+  ]
  },
  {
   "id": "hold-double",
   "cat": "kitchen",
-  "name": "Under-shelf double roll holder",
+  "name": "🧻 Under-shelf double roll holder, no drilling",
   "detail": "Hangs under a cabinet shelf, no drilling. White",
   "price": 690,
   "unit": "1 pc",
@@ -14057,7 +14076,7 @@
  {
   "id": "hold-tissue-gold",
   "cat": "kitchen",
-  "name": "Gold kitchen towel holder",
+  "name": "🧻 Gold kitchen towel holder with ring base",
   "detail": "Standing roll holder, gold ring base",
   "price": 590,
   "unit": "1 pc",
@@ -14067,7 +14086,7 @@
  {
   "id": "hold-tissue-steel",
   "cat": "kitchen",
-  "name": "Steel kitchen towel holder",
+  "name": "🧻 Steel kitchen towel holder, S-scroll",
   "detail": "Standing roll holder, S-scroll design",
   "price": 490,
   "unit": "1 pc",
@@ -14092,7 +14111,7 @@
   "price": 390,
   "unit": "1 pc",
   "added": "2026-11-22",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Cutters & choppers"
  },
  {
   "id": "squeezer-767-classic",
@@ -14103,7 +14122,7 @@
   "detail": "Hand press for lemons and limes: all the juice, no seeds. Stainless steel, easy to wash. Great add-on to any order",
   "added": "2026-11-22",
   "of": "squeezer-767",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Garlic, lemon & kinu tools"
  },
  {
   "id": "squeezer-767-heavy",
@@ -14114,7 +14133,7 @@
   "detail": "Big heavy-duty stainless lemon and lime press for hotels, juice bars and busy kitchens. All the juice, no seeds",
   "added": "2026-11-22",
   "of": "squeezer-767",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Garlic, lemon & kinu tools"
  },
  {
   "id": "squeezer-767-coloured",
@@ -14125,7 +14144,7 @@
   "detail": "Strong aluminium hand press for lemons and limes in yellow or green. All the juice, no seeds",
   "added": "2026-11-22",
   "of": "squeezer-767",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Garlic, lemon & kinu tools"
  },
  {
   "id": "organizer",
@@ -17413,7 +17432,7 @@
   "price": 2790,
   "unit": "1 rack",
   "added": "2026-11-23",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "iron-steam-hd200a",
@@ -18221,7 +18240,7 @@
   "price": 450,
   "unit": "6pc set",
   "added": "2026-11-23",
-  "sub": "Measuring cups & jugs"
+  "sub": "Baking & measuring"
  },
  {
   "id": "ladle-table-mirror-spoon",
@@ -18337,7 +18356,7 @@
    "Pink": "cake-piping-8-2",
    "White": "cake-piping-8-3"
   },
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Baking & measuring"
  },
  {
   "id": "ladle-ornate-short",
@@ -19198,7 +19217,7 @@
     ]
    }
   ],
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Food covers & foil"
  },
  {
   "id": "caddy-hand-dish",
@@ -19208,7 +19227,7 @@
   "detail": "Black caddy with two refillable pump bottles marked HANDS and DISHES, plus slots for a sponge and scrubber. Keeps the sink tidy. Plastic, easy to clean",
   "added": "2026-11-26",
   "cat": "kitchen",
-  "sub": "Dish soap pumps & caddies"
+  "sub": "Sink accessories"
  },
  {
   "id": "disp-pair-dishes-hands",
@@ -19246,7 +19265,7 @@
    "disp-pair-dishes-hands-g1",
    "disp-pair-dishes-hands-g2"
   ],
-  "sub": "Dish soap pumps & caddies"
+  "sub": "Sink accessories"
  },
  {
   "id": "disp-sponge-ceramic",
@@ -19273,7 +19292,7 @@
    "Black": "disp-sponge-ceramic-2"
   },
   "cat": "kitchen",
-  "sub": "Dish soap pumps & caddies"
+  "sub": "Sink accessories"
  },
  {
   "id": "sweeper-carpet",
@@ -19841,7 +19860,7 @@
   "price": 590,
   "unit": "1 pc",
   "added": "2026-11-26",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Garlic, lemon & kinu tools"
  },
  {
   "id": "lunchbox-qq",
@@ -20377,7 +20396,7 @@
  },
  {
   "id": "kit-shelf-raiser",
-  "cat": "kitchen",
+  "cat": "storage",
   "name": "🗄️ Expandable shelf raiser, 32 to 57cm",
   "detail": "Carbon steel wire shelf that doubles cupboard space for plates, bowls, spices and containers. Expands from 32cm to 57cm, 14.5cm high, 24.3cm deep. White or black",
   "price": 1190,
@@ -20396,7 +20415,7 @@
    }
   ],
   "added": "2026-11-26",
-  "sub": "Cupboard organisers"
+  "sub": "Drawer & shelf organisers"
  },
  {
   "id": "kit-dumpling-4",
@@ -20406,7 +20425,7 @@
   "price": 590,
   "unit": "4pc set",
   "added": "2026-11-26",
-  "sub": "Baking & pastry tools"
+  "sub": "Baking & measuring"
  },
  {
   "id": "clean-gloves-100",
@@ -20494,7 +20513,7 @@
   "price": 1190,
   "unit": "1 pair",
   "added": "2026-11-26",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Aprons, gloves & sleeves"
  },
  {
   "id": "bath-caddy-5",
@@ -20902,7 +20921,8 @@
   },
   "imgs": [
    "oil-bottle-marble-g1",
-   "oil-bottle-marble-g2"
+   "oil-bottle-marble-g2",
+   "oil-bottle-marble-g3"
   ],
   "sub": "Oil bottles & sprayers"
  },
@@ -20928,17 +20948,17 @@
   "price": 2690,
   "unit": "1 pc",
   "added": "2026-11-26",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "kit-drawer-organizer",
-  "cat": "kitchen",
+  "cat": "storage",
   "name": "🗄️ Expandable drawer & cutlery organiser",
   "detail": "Cream tray with grey sliding tray that pulls out to fit wider drawers. Long slots for spoons, forks and knives plus small boxes for peelers, openers, pens or makeup. Kitchen, office or dressing table",
   "price": 1390,
   "unit": "1 pc",
   "added": "2026-11-26",
-  "sub": "Cupboard organisers"
+  "sub": "Drawer & shelf organisers"
  },
  {
   "id": "mixer-scarlett-7",
@@ -21205,7 +21225,10 @@
    "Pink": "kit-cake-turntable-1",
    "Blue": "kit-cake-turntable-2"
   },
-  "sub": "Baking & pastry tools"
+  "sub": "Baking & measuring",
+  "imgs": [
+   "kit-cake-turntable-g1"
+  ]
  },
  {
   "id": "mug-colour-6stand-straight",
@@ -21381,7 +21404,7 @@
   "price": 450,
   "unit": "1 pc",
   "added": "2026-11-27",
-  "sub": "Baking & pastry tools"
+  "sub": "Baking & measuring"
  },
  {
   "id": "bottle-motion-800",
@@ -21857,7 +21880,7 @@
   "detail": "Rock it over the cloves to crush garlic and ginger in seconds, no smelly fingers. Assorted colour handles. Any 2 garlic tools KES 790",
   "added": "2026-11-27",
   "of": "garlic-tools",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Garlic, lemon & kinu tools"
  },
  {
   "id": "garlic-tools-chopper",
@@ -21868,7 +21891,7 @@
   "detail": "Chop garlic, ginger and onion in seconds with 2 changeable blades and a catch cup, no smelly fingers. Any 2 garlic tools KES 790",
   "added": "2026-11-27",
   "of": "garlic-tools",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Garlic, lemon & kinu tools"
  },
  {
   "id": "garlic-tools-press",
@@ -21879,7 +21902,7 @@
   "detail": "Stainless steel squeeze press: crush garlic and ginger in seconds, no smelly fingers. Any 2 garlic tools KES 790",
   "added": "2026-11-27",
   "of": "garlic-tools",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Garlic, lemon & kinu tools"
  },
  {
   "id": "garlic-tools-ring",
@@ -21890,7 +21913,7 @@
   "detail": "Curved stainless garlic grater: just rock it over the cloves. Easy to wash. Any 2 garlic tools KES 790",
   "added": "2026-11-27",
   "of": "garlic-tools",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Garlic, lemon & kinu tools"
  },
  {
   "id": "grater-cone",
@@ -21915,7 +21938,7 @@
     ]
    }
   ],
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Cutters & choppers"
  },
  {
   "id": "mug-glass-9001",
@@ -22462,7 +22485,7 @@
   "price": 5990,
   "unit": "1 pc",
   "added": "2026-11-27",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Microwave & kitchen racks"
  },
  {
   "id": "marwa-yemetel-12",
@@ -23162,7 +23185,7 @@
   "price": 5990,
   "unit": "1 pc",
   "added": "2026-11-28",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Microwave & kitchen racks"
  },
  {
   "id": "solar-tntorch",
@@ -24527,7 +24550,10 @@
   "price": 590,
   "unit": "1 pc",
   "added": "2026-11-30",
-  "sub": "Kitchen towels & holders"
+  "sub": "Kitchen towels & holders",
+  "imgs": [
+   "hold-tissue-bamboo-g1"
+  ]
  },
  {
   "id": "bath-caddy-rect5",
@@ -24584,7 +24610,7 @@
   "price": 2490,
   "unit": "1 rack",
   "added": "2026-11-30",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "dish-rack-wooden-3",
@@ -24594,7 +24620,7 @@
   "price": 2890,
   "unit": "1 rack",
   "added": "2026-11-30",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "dish-rack-alu-2",
@@ -24621,7 +24647,10 @@
    "Black": "dish-rack-alu-2-2"
   },
   "added": "2026-11-30",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks",
+  "imgs": [
+   "dish-rack-alu-2-g1"
+  ]
  },
  {
   "id": "bath-caddy-corner5",
@@ -24651,7 +24680,7 @@
   "price": 1690,
   "unit": "1 rack",
   "added": "2026-11-30",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "dish-rack-2tier-gold",
@@ -24661,7 +24690,7 @@
   "price": 2490,
   "unit": "1 rack",
   "added": "2026-11-30",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "dish-rack-3tier-goldblack",
@@ -24671,7 +24700,7 @@
   "price": 3690,
   "unit": "1 rack",
   "added": "2026-11-30",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "dish-rack-3tier-green",
@@ -24681,7 +24710,7 @@
   "price": 3690,
   "unit": "1 rack",
   "added": "2026-11-30",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "dish-rack-alu-3",
@@ -24720,7 +24749,10 @@
    "Silver & black": "dish-rack-alu-3-5"
   },
   "added": "2026-11-30",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks",
+  "imgs": [
+   "dish-rack-alu-3-g1"
+  ]
  },
  {
   "id": "dish-rack-alu-2tier-cream",
@@ -24730,7 +24762,7 @@
   "price": 4290,
   "unit": "1 rack",
   "added": "2026-11-30",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks"
  },
  {
   "id": "walking-stick-exec",
@@ -26122,7 +26154,7 @@
    "Red": "arm-sleeves-2",
    "Brown": "arm-sleeves-3"
   },
-  "sub": "Kitchen towels & holders"
+  "sub": "Aprons, gloves & sleeves"
  },
  {
   "id": "teapot-5in1",
@@ -26552,7 +26584,7 @@
  },
  {
   "id": "baby-feeding-silicone",
-  "cat": "kitchen",
+  "cat": "plates",
   "name": "👶 6pc silicone baby feeding set",
   "detail": "Soft food-grade silicone: bib with crumb pocket, suction divided plate, suction bowl, sippy cup with straw, spoon and fork. BPA free, unbreakable, easy to wash. For babies starting solids. Pink, green or purple",
   "price": 1490,
@@ -26580,9 +26612,10 @@
    "Purple": "baby-feeding-silicone-3"
   },
   "imgs": [
-   "baby-feeding-silicone-g1"
+   "baby-feeding-silicone-g1",
+   "baby-feeding-silicone-g2"
   ],
-  "sub": "Baby feeding"
+  "sub": "Plastic & silicone plates"
  },
  {
   "id": "pillow-neck-u",
@@ -27717,7 +27750,7 @@
   "imgs": [
    "sink-drain-pad-g1"
   ],
-  "sub": "Dish soap pumps & caddies"
+  "sub": "Sink accessories"
  },
  {
   "id": "sink-soap-pump",
@@ -27732,7 +27765,7 @@
    "sink-soap-pump-g2",
    "sink-soap-pump-g3"
   ],
-  "sub": "Dish soap pumps & caddies"
+  "sub": "Sink accessories"
  },
  {
   "id": "runner-santa-lace",
@@ -28011,7 +28044,7 @@
    "tape-sink-seam-g3",
    "tape-sink-seam-g4"
   ],
-  "sub": "Dish soap pumps & caddies"
+  "sub": "Sink accessories"
  },
  {
   "id": "foodcover-umbrella",
@@ -28021,7 +28054,7 @@
   "unit": "1 pc",
   "detail": "Fold-up blue mesh food cover with a lace edge. Opens like an umbrella over plates and bowls to keep off flies, dust and insects while air flows through. Folds flat to store. Home, picnics and parties. Any 3 cooking spoons, skimmers or food covers KES 1,050",
   "added": "2026-12-04",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Food covers & foil"
  },
  {
   "id": "board-bamboo",
@@ -28058,7 +28091,7 @@
    }
   ],
   "added": "2026-12-04",
-  "sub": "Chopping boards"
+  "sub": "Kitchen tools & gadgets"
  },
  {
   "id": "fruit-rack-fr03",
@@ -28068,7 +28101,7 @@
   "detail": "Strong dark grey metal basket rack with 3 tiers and a wooden carry handle, 47.5 x 33 x 17.5cm. For fruit, vegetables, onions and potatoes on the counter",
   "added": "2026-12-05",
   "unit": "1 pc",
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Fruit & vegetable racks"
  },
  {
   "id": "lug-pilot-cabin",
@@ -28290,7 +28323,10 @@
    "Black": "dish-rack-3tier-detach-1",
    "Gold": "dish-rack-3tier-detach-2"
   },
-  "sub": "Dish racks & kitchen racks"
+  "sub": "Dish racks",
+  "imgs": [
+   "dish-rack-3tier-detach-g1"
+  ]
  },
  {
   "id": "jar-honey-400",
@@ -30794,7 +30830,7 @@
   "vids": [
    "foodcover-elastic-100-1"
   ],
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Food covers & foil"
  },
  {
   "id": "scale-bmi-okok",
@@ -31413,7 +31449,7 @@
     ]
    }
   ],
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Fruit & vegetable racks"
  },
  {
   "id": "uken-tray-hammered",
@@ -31864,7 +31900,7 @@
   "vids": [
    "chopper-push-dice-1"
   ],
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Cutters & choppers"
  },
  {
   "id": "grinder-meat-3l",
@@ -31894,7 +31930,7 @@
   "vids": [
    "chopper-pull-mini-1"
   ],
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Cutters & choppers"
  },
  {
   "id": "toothpaste-2cup",
