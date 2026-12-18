@@ -1,5 +1,97 @@
 [
  {
+  "id": "mug-pot-marble-6",
+  "cat": "mugs",
+  "sub": "Printed & coloured mugs",
+  "name": "☕ Marble pot belly ceramic mugs, set of 6",
+  "price": 2290,
+  "unit": "6pc set",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey marble"
+     ],
+     [
+      "Beige marble"
+     ]
+    ]
+   }
+  ],
+  "detail": "Set of 6 glossy ceramic pot belly mugs with a swirled marble glaze, wide handle and textured base. Big enough for tea, coffee, cocoa and porridge. Microwave safe. Grey marble or beige marble.",
+  "added": "2026-12-18",
+  "vi": {
+   "Grey marble": "mug-pot-marble-6-grey-marble",
+   "Beige marble": "mug-pot-marble-6-beige-marble"
+  }
+ },
+ {
+  "id": "oven-mitt-potpad",
+  "cat": "kitchen",
+  "sub": "Aprons, gloves & sleeves",
+  "name": "🧤 Cotton oven mitt with matching pot holder pad",
+  "price": 490,
+  "unit": "1 set",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Grey chevron"
+     ],
+     [
+      "Black grid"
+     ],
+     [
+      "White grid"
+     ],
+     [
+      "Black triangles"
+     ]
+    ]
+   }
+  ],
+  "detail": "Thick quilted cotton oven mitt (27.5 x 13.5cm) with a matching square pot holder pad, both heat-insulated and with a hanging loop. Lifts hot sufurias, baking trays and air fryer baskets safely. Grey chevron, black grid, white grid or black triangles. Any 2 sets for KES 890",
+  "added": "2026-12-18",
+  "vi": {
+   "Black grid": "oven-mitt-potpad-black-grid"
+  },
+  "imgs": [
+   "oven-mitt-potpad-g1"
+  ]
+ },
+ {
+  "id": "drawer-mat-roll-5m",
+  "cat": "kitchen",
+  "sub": "Kitchen racks & organisers",
+  "name": "🟩 Waterproof drawer & shelf liner mat roll, 5m",
+  "price": 990,
+  "unit": "1 roll",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Red"
+     ]
+    ]
+   }
+  ],
+  "detail": "5 metre roll of non-slip, oil-proof and waterproof EVA liner for kitchen drawers, cupboard shelves, fridge shelves and wardrobes. Keeps surfaces clean and dry, stops plates sliding. Cut to size with scissors, wipe or rinse clean. Blue, green or red.",
+  "added": "2026-12-18",
+  "imgs": [
+   "drawer-mat-roll-5m-g1",
+   "drawer-mat-roll-5m-g2"
+  ]
+ },
+ {
   "id": "ice-tray-honeycomb-37",
   "cat": "kitchen",
   "sub": "Kitchen tools & gadgets",
