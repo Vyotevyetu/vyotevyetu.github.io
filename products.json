@@ -4953,7 +4953,8 @@
   "detail": "Double-sided hanging organiser with 12 pockets that holds 6 pairs of shoes on a hook that turns all the way round. Hangs from the wardrobe rail or behind a door and frees up floor space. Also holds slippers, socks, scarves and small items. Black (the other colours in the photo are for display). Any 3 for KES 990",
   "added": "2026-12-14",
   "imgs": [
-   "shoe-hanging-12-g1"
+   "shoe-hanging-12-g1",
+   "shoe-hanging-12-g2"
   ]
  },
  {
@@ -5799,7 +5800,8 @@
   "detail": "Two-layer countertop stand: microwave underneath, and an oven, toaster, spices or bottles on top. Frees up counter space. Nail-free, no drilling, fits together by hand. Strong frame that carries a full microwave. Black. Any 2 microwave racks KES 3,790",
   "added": "2026-12-13",
   "imgs": [
-   "rack-microwave-2tier-g1"
+   "rack-microwave-2tier-g1",
+   "rack-microwave-2tier-g2"
   ]
  },
  {
@@ -6891,7 +6893,10 @@
     ]
    }
   ],
-  "sub": "Wardrobe organisers & hangers"
+  "sub": "Wardrobe organisers & hangers",
+  "imgs": [
+   "hanger-kenstar-kids-g1"
+  ]
  },
  {
   "id": "hp-casserole-black3",
@@ -14262,7 +14267,10 @@
   "price": 690,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Sugar dishes & seasoning pots"
+  "sub": "Sugar dishes & seasoning pots",
+  "imgs": [
+   "sugar-white-g1"
+  ]
  },
  {
   "id": "sugar-steel",
@@ -14457,7 +14465,10 @@
   "price": 2390,
   "unit": "2pc set",
   "added": "2026-11-01",
-  "sub": "Baking & measuring"
+  "sub": "Baking & measuring",
+  "imgs": [
+   "boro-jugs-g1"
+  ]
  },
  {
   "id": "boro-500",
@@ -14487,7 +14498,10 @@
    "500ml": "boro-500-s2"
   },
   "dupmain": "boro-500-s2",
-  "sub": "Baking & measuring"
+  "sub": "Baking & measuring",
+  "imgs": [
+   "boro-500-g1"
+  ]
  },
  {
   "id": "stallion-jug",
@@ -14547,7 +14561,8 @@
   "imgs": [
    "soap-pump-g1",
    "soap-pump-g2",
-   "soap-pump-g1"
+   "soap-pump-g1",
+   "soap-pump-g3"
   ],
   "added": "2026-11-01",
   "sub": "Sink accessories"
@@ -14590,7 +14605,10 @@
   "price": 1490,
   "unit": "2pc set",
   "added": "2026-11-01",
-  "sub": "Kitchen towels & holders"
+  "sub": "Kitchen towels & holders",
+  "imgs": [
+   "hold-gold-set-g1"
+  ]
  },
  {
   "id": "hold-mug-gold",
@@ -14613,7 +14631,10 @@
   "price": 690,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Kitchen towels & holders"
+  "sub": "Kitchen towels & holders",
+  "imgs": [
+   "hold-double-g1"
+  ]
  },
  {
   "id": "hold-tissue-gold",
@@ -14623,7 +14644,10 @@
   "price": 590,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Kitchen towels & holders"
+  "sub": "Kitchen towels & holders",
+  "imgs": [
+   "hold-tissue-gold-g1"
+  ]
  },
  {
   "id": "hold-tissue-steel",
@@ -14633,7 +14657,10 @@
   "price": 490,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Kitchen towels & holders"
+  "sub": "Kitchen towels & holders",
+  "imgs": [
+   "hold-tissue-steel-g1"
+  ]
  },
  {
   "id": "opener-8806",
@@ -25132,7 +25159,10 @@
   "price": 1690,
   "unit": "1 rack",
   "added": "2026-11-30",
-  "sub": "Dish racks"
+  "sub": "Dish racks",
+  "imgs": [
+   "dish-rack-sunda-1761-g1"
+  ]
  },
  {
   "id": "dish-rack-2tier-gold",
@@ -26629,7 +26659,10 @@
   "price": 290,
   "unit": "1 pc",
   "added": "2026-12-02",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Kitchen tools & gadgets",
+  "imgs": [
+   "pot-coaster-cross-g1"
+  ]
  },
  {
   "id": "net-baby-popup",
