@@ -366,7 +366,7 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
 .hc .hb .step output{font-weight:900;font-size:.85rem;color:#14231c!important;min-width:14px;text-align:center}
 .hc .hb .choose b{font-size:.85rem}
 .home-off #home{display:none}
-.vdel{margin:6px 0 2px;font-size:.8rem;color:#bfe6d3;line-height:1.35}.vdel b{color:#ffd27a}
+.vdel{margin:4px 0 0;font-size:.74rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#bfe6d3;line-height:1.35}.vdel b{color:#ffd27a}
 
 .tstrip{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 6px}.tstrip span{background:#e8f3ee;color:#0b5d43;border-radius:12px;padding:7px 9px;font-size:.7rem;line-height:1.25}.tstrip b{font-weight:800}.tstrip span:last-child:nth-child(odd){grid-column:1/-1}
 
@@ -1419,7 +1419,7 @@ $("vinfo").addEventListener("click", () => {
   });
   const ds = dealsOf(p); if (ds.length) h += `<h4>Deals</h4>${ds.map(d => `<div class="deal">🎁 ${esc(d.label)}: ${fmt(d.price)}</div>`).join("")}`;
   h += `<h4>Specifications</h4><table><tr><td class="k">Category</td><td>${esc(CATNAME[p.cat] || p.cat)}</td></tr>${p.sub ? `<tr><td class="k">Type</td><td>${esc(p.sub)}</td></tr>` : ""}<tr><td class="k">Condition</td><td>Brand new</td></tr><tr><td class="k">Availability</td><td>${p.soldout ? "Sold out" : "In stock"}</td></tr><tr><td class="k">Product code</td><td>${esc(p.id)}</td></tr></table>`;
-  h += `<h4>Delivery & payment</h4><ul><li>Same-day delivery in Nairobi when you order by 12pm, otherwise next day</li><li>Countrywide and worldwide delivery available</li><li>Delivery is at the customer's cost, quoted on WhatsApp</li><li>Pay by M-Pesa, or pay on delivery for selected items</li></ul>`;
+  h += `<h4>Delivery & payment</h4><ul><li>Same-day delivery in Nairobi and its environs when you order by 4pm, otherwise next day</li><li>Countrywide (upcountry) delivery: next day</li><li>Worldwide delivery available</li><li>Delivery is at the customer's cost, quoted on WhatsApp</li><li>Pay by M-Pesa, or pay on delivery for selected items</li></ul>`;
   h += `<a class="wa" href="${$("vask").href}" target="_blank" rel="noopener">Ask about this on WhatsApp</a>`;
   openSheet(nameOf(p), h);
 });
@@ -1695,7 +1695,7 @@ const fixTop=()=>{tabs.style.top=top.offsetHeight+"px";};
 tabs.addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b)return;const t=b.dataset.t;
  if(t==="p"){V.scrollTo({top:0,behavior:"smooth"});setOn("p");}
  if(t==="d"){$("vinfo").click();}
- if(t==="v"){openSheet("Delivery & payment",`<ul><li>Same-day delivery in Nairobi when you order by 12pm, otherwise next day</li><li>Countrywide and worldwide delivery available</li><li>Delivery is at the customer's cost, quoted on WhatsApp</li><li>Pay by M-Pesa to 0114 308 114, or pay on delivery for selected items</li><li>Questions? Tap Chat below</li></ul>`);}
+ if(t==="v"){openSheet("Delivery & payment",`<ul><li>Same-day delivery in Nairobi and its environs when you order by 4pm, otherwise next day</li><li>Countrywide (upcountry) delivery: next day</li><li>Worldwide delivery available</li><li>Delivery is at the customer's cost, quoted on WhatsApp</li><li>Pay by M-Pesa to 0114 308 114, or pay on delivery for selected items</li><li>Questions? Tap Chat below</li></ul>`);}
  if(t==="r"){const r=$("vrel");V.scrollTo({top:r.offsetTop-top.offsetHeight-tabs.offsetHeight,behavior:"smooth"});setOn("r");}
 });
 V.addEventListener("scroll",()=>{const r=$("vrel");setOn(V.scrollTop+top.offsetHeight+tabs.offsetHeight+40>=r.offsetTop&&r.offsetHeight>40?"r":"p");},{passive:true});
@@ -1889,13 +1889,13 @@ const DN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"
 const nbo=t=>new Date(t+3*3600e3); // Nairobi clock via UTC getters
 const off=d=>{const y=d.getUTCFullYear(),m=String(d.getUTCMonth()+1).padStart(2,"0"),dd=String(d.getUTCDate()).padStart(2,"0");return d.getUTCDay()===0||HOL.includes(m+"-"+dd)||HOL.includes(y+"-"+m+"-"+dd);};
 function txt(){
- const now=Date.now(),d=nbo(now),left=(12*3600-(d.getUTCHours()*3600+d.getUTCMinutes()*60+d.getUTCSeconds()));
- const today=off(d)?"today on selected items":"today";
- if(left>0){const h=Math.floor(left/3600),m=Math.floor(left%3600/60);return `🚚 Order within <b>${h?h+"h ":""}${m}m</b> for delivery ${today} in Nairobi`;}
+ const now=Date.now(),d=nbo(now),left=(16*3600-(d.getUTCHours()*3600+d.getUTCMinutes()*60+d.getUTCSeconds()));
+ const sel=off(d)?" (selected items)":"";
+ if(left>0){const h=Math.floor(left/3600),m=Math.floor(left%3600/60);return `🚚 Nairobi <b>today</b>${sel} if ordered in ${h?h+"h":""}${m?(h?" ":"")+m+"m":""} · upcountry tomorrow`;}
  const t=nbo(now+86400e3);
- if(!off(t)) return "🚚 Order now for delivery <b>tomorrow</b> in Nairobi";
+ if(!off(t)) return "🚚 Nairobi <b>tomorrow</b> · upcountry in 2 days";
  let n=t;for(let i=0;i<7&&off(n);i++) n=new Date(n.getTime()+86400e3);
- return `🚚 Order now for delivery <b>tomorrow</b> on selected items, or <b>${DN[n.getUTCDay()]}</b> in Nairobi`;
+ return `🚚 Nairobi <b>${DN[n.getUTCDay()]}</b> · tomorrow for selected items`;
 }
 function upd(){const e=document.getElementById("vdel");if(e)e.innerHTML=txt();}
 window.vDelText=txt; upd(); setInterval(upd,30000);
