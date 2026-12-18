@@ -1,5 +1,84 @@
 [
  {
+  "id": "hwb-knit-2l",
+  "cat": "beauty",
+  "sub": "Health & body care",
+  "name": "🧶 Hot water bottle 2L with knitted jumper cover",
+  "price": 890,
+  "unit": "1 pc",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Red Nordic snowflake"
+     ],
+     [
+      "Black cable knit"
+     ],
+     [
+      "Grey cable knit"
+     ],
+     [
+      "Cream diamond knit"
+     ],
+     [
+      "White cable knit"
+     ],
+     [
+      "Navy polar bears"
+     ],
+     [
+      "Sleepy owl"
+     ],
+     [
+      "Blue argyle"
+     ]
+    ]
+   }
+  ],
+  "detail": "Soft 2 litre silicone hot water bottle in a cosy knitted turtleneck cover that keeps the heat in and feels gentle on the skin. For cold nights, cramps, back and tummy aches, and warming the bed. Fill two-thirds with hot (not boiling) water and close the cap tightly. Designs: red Nordic snowflake, black, grey, cream or white cable knit, navy polar bears, sleepy owl or blue argyle. Any 2 for KES 1,590",
+  "added": "2026-12-18",
+  "vi": {
+   "Red Nordic snowflake": "hwb-knit-2l-red-nordic-snowflake",
+   "Black cable knit": "hwb-knit-2l-black-cable-knit",
+   "Grey cable knit": "hwb-knit-2l-grey-cable-knit",
+   "Cream diamond knit": "hwb-knit-2l-cream-diamond-knit",
+   "White cable knit": "hwb-knit-2l-white-cable-knit",
+   "Navy polar bears": "hwb-knit-2l-navy-polar-bears",
+   "Sleepy owl": "hwb-knit-2l-sleepy-owl",
+   "Blue argyle": "hwb-knit-2l-blue-argyle"
+  }
+ },
+ {
+  "id": "zip-waco-15",
+  "cat": "kitchen",
+  "sub": "Food containers & freezer bags",
+  "name": "🧊 Zipper freezer bags with write-on date label, 27 x 28cm, 15 bags",
+  "price": 490,
+  "unit": "1 box (15 bags)",
+  "detail": "Large clear zipper bags (27 x 28cm, holds about 2kg / 2L) with a double zip seal and a white panel to write the food and date. For the fridge and freezer: meat, vegetables, fruit, nuts and leftovers. Box of 15. Any 2 freezer bag packs for KES 890",
+  "added": "2026-12-18",
+  "imgs": [
+   "zip-waco-15-g1",
+   "zip-waco-15-g2"
+  ]
+ },
+ {
+  "id": "fridge-box-5in1-vent",
+  "cat": "kitchen",
+  "sub": "Food containers & freezer bags",
+  "name": "🥬 5-in-1 keep-fresh fridge containers with vent lids, 450ml to 2.9L",
+  "price": 1490,
+  "unit": "5pc set",
+  "detail": "Set of 5 stackable clear rectangular containers from 450ml up to 2.9 litres, with white lids, black seals and a vent button to keep vegetables, fruit, meat and leftovers fresh longer. Nest inside each other to save space. Microwave-friendly plastic (remove the lid). Freezer safe.",
+  "added": "2026-12-18",
+  "imgs": [
+   "fridge-box-5in1-vent-g1",
+   "fridge-box-5in1-vent-g2"
+  ]
+ },
+ {
   "id": "spare-vent-tube-saral",
   "cat": "pressure",
   "sub": "Pressure cooker spare parts",
