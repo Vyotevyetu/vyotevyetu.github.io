@@ -14717,7 +14717,13 @@
   "detail": "About 14cm: violet light draws mosquitoes and the grid zaps them silently. USB powered, with a hanging strap, for bedroom, kitchen, office or camping. Any 2 KES 1,750",
   "added": "2026-11-01",
   "of": "mosquito-lamp",
-  "sub": "Mosquito killers"
+  "sub": "Mosquito killers",
+  "imgs": [
+   "mosquito-lamp-shock-g1",
+   "mosquito-lamp-shock-g2",
+   "mosquito-lamp-shock-g3",
+   "mosquito-lamp-shock-g4"
+  ]
  },
  {
   "id": "mosquito-lamp-suction",
