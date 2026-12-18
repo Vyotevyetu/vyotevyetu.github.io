@@ -23943,7 +23943,10 @@
   "added": "2026-11-28",
   "of": "spare-plug-prestige",
   "nosale": true,
-  "sub": "Pressure cooker spare parts"
+  "sub": "Pressure cooker spare parts",
+  "imgs": [
+   "spare-plug-prestige-prestige-g1"
+  ]
  },
  {
   "id": "spare-plug-prestige-saral",
@@ -24025,7 +24028,10 @@
    "E5 Gold tree rings": "carpet-hd-6x9-11",
    "E7 Navy & gold tree rings": "carpet-hd-6x9-e7"
   },
-  "sub": "Carpets & rugs"
+  "sub": "Carpets & rugs",
+  "imgs": [
+   "carpet-hd-6x9-g1"
+  ]
  },
  {
   "id": "carpet-american-5x8",
