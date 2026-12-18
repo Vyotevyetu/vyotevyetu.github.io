@@ -1,5 +1,50 @@
 [
  {
+  "id": "sugar-white",
+  "px": 720,
+  "text_words": 9
+ },
+ {
+  "id": "sugar-steel",
+  "px": 540,
+  "text_words": 0
+ },
+ {
+  "id": "sugar-bamboo",
+  "px": 540,
+  "text_words": 0
+ },
+ {
+  "id": "duvet-bags",
+  "px": 720,
+  "text_words": 43
+ },
+ {
+  "id": "organizer",
+  "px": 540,
+  "text_words": 0
+ },
+ {
+  "id": "hanger-kenstar-kids",
+  "px": 1024,
+  "text_words": 21
+ },
+ {
+  "id": "storage-boro-1030",
+  "px": 1080,
+  "text_words": 61
+ },
+ {
+  "id": "shoe-hanging-12",
+  "px": 640,
+  "text_words": 3
+ },
+ {
+  "id": "hanger-8hook",
+  "px": 700,
+  "text_words": 0
+ },
+ {
   "id": "dish-rack-sunda-1761",
   "px": 715,
   "text_words": 0
@@ -450,11 +495,6 @@
   "text_words": 62
  },
  {
-  "id": "storage-boro-1030",
-  "px": 1080,
-  "text_words": 61
- },
- {
   "id": "bath-corner-adix4",
   "px": 1080,
   "text_words": 56
@@ -542,11 +582,6 @@
  {
   "id": "jug-wj4",
   "px": 1080,
-  "text_words": 43
- },
- {
-  "id": "duvet-bags",
-  "px": 720,
   "text_words": 43
  },
  {
@@ -870,11 +905,6 @@
   "text_words": 21
  },
  {
-  "id": "hanger-kenstar-kids",
-  "px": 1024,
-  "text_words": 21
- },
- {
   "id": "hp-riona",
   "px": 620,
   "text_words": 6
@@ -1013,11 +1043,6 @@
   "id": "rattan-wall-caddy-3tier",
   "px": 1080,
   "text_words": 18
- },
- {
-  "id": "shoe-hanging-12",
-  "px": 640,
-  "text_words": 3
  },
  {
   "id": "bath-corner-shelf",
@@ -1967,11 +1992,6 @@
  {
   "id": "tray-acr-rect",
   "px": 1080,
-  "text_words": 9
- },
- {
-  "id": "sugar-white",
-  "px": 720,
   "text_words": 9
  },
  {

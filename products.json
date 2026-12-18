@@ -894,7 +894,7 @@
  {
   "id": "basket-plastic-wood-handles",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Baskets & storage boxes",
   "name": "🧺 White plastic storage basket with wooden handles, 30cm",
   "price": 590,
   "unit": "1 pc",
@@ -909,7 +909,7 @@
  {
   "id": "rattan-picnic-basket-40",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Baskets & storage boxes",
   "name": "🧺 40cm hand-woven rattan picnic & shopping basket",
   "price": 1990,
   "unit": "1 pc",
@@ -922,7 +922,7 @@
  {
   "id": "rattan-picnic-basket-lined",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Baskets & storage boxes",
   "name": "🧺 Rattan picnic basket with red gingham cloth lining",
   "price": 2490,
   "unit": "1 pc",
@@ -962,7 +962,7 @@
  {
   "id": "rattan-tote-basket-22",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Baskets & storage boxes",
   "name": "🧺 Rattan tote basket with 2 handles, 22cm",
   "price": 2290,
   "unit": "1 pc",
@@ -975,7 +975,7 @@
  {
   "id": "mesh-basket-bamboo-handles",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Baskets & storage boxes",
   "name": "🧺 Metal mesh storage basket with bamboo handles",
   "price": 1690,
   "unit": "1 pc",
@@ -1010,7 +1010,7 @@
  {
   "id": "picnic-basket-insulated",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🧺 Foldable insulated picnic cooler basket, 48 x 28 x 22cm",
   "price": 1890,
   "unit": "1 pc",
@@ -1069,7 +1069,7 @@
  {
   "id": "rattan-basket-bread",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Baskets & storage boxes",
   "name": "🧺 Hand-woven rattan basket, rectangular or oval",
   "price": 690,
   "unit": "1 pc",
@@ -1184,8 +1184,8 @@
  },
  {
   "id": "butter-dish-bamboo",
-  "cat": "storage",
-  "sub": "Storage jars & containers",
+  "cat": "kitchen",
+  "sub": "Jars & canisters",
   "name": "🧈 Ceramic butter dish with bamboo lid & spreader knife",
   "price": 1490,
   "unit": "1 set",
@@ -1733,12 +1733,15 @@
  {
   "id": "storage-box-storewell-27",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Baskets & storage boxes",
   "name": "📦 Star Storewell 27 storage box with wheels & clip lid",
   "price": 1890,
   "unit": "1 pc",
   "detail": "Kenyan-made Star Storewell 27 coloured storage box with 4 wheels underneath and a lid that clips shut. 45 x 33 x 24.5cm outside, holds about 27 litres. For clothes, shoes, toys, school items and dorm storage; slides under the bed.",
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "imgs": [
+   "storage-box-storewell-27-g1"
+  ]
  },
  {
   "id": "trimmer-cordless-kit-wheels",
@@ -3550,7 +3553,7 @@
  {
   "id": "bags-vacuum-5-pump",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Clothes & duvet storage bags",
   "name": "🧳 Vacuum storage bags, 5pcs + free hand pump",
   "price": 2490,
   "unit": "1 pack (5 bags + pump)",
@@ -3606,7 +3609,8 @@
   "detail": "Clear traceless stick-on strip with 5 metal hooks. Peel, stick and press on a smooth clean wall or tile, no drilling. For towels, keys, bags, utensils and caps in the kitchen, bathroom or entrance. Comes off without leaving marks. Any 3 strips KES 950",
   "added": "2026-12-14",
   "imgs": [
-   "hooks-adhesive-5-g1"
+   "hooks-adhesive-5-g1",
+   "hooks-adhesive-5-g2"
   ]
  },
  {
@@ -3629,7 +3633,7 @@
  {
   "id": "bag-lunch-tote-insulated",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "👜 Insulated lunch tote bag with side pockets",
   "price": 990,
   "unit": "1 pc",
@@ -3678,7 +3682,7 @@
  {
   "id": "snackset-tutu-bottle",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🎒 Kids lunch box & water bottle set, cartoon print",
   "price": 990,
   "unit": "1 set (box + bottle)",
@@ -3709,7 +3713,7 @@
  {
   "id": "lunchbox-electric-1500",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🔌 Electric heating lunch box 1.5L, steel inner",
   "price": 2990,
   "unit": "1 pc",
@@ -3726,7 +3730,7 @@
  {
   "id": "lunchbox-oval-1000",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🍱 Microwaveable snack box 1000ml with spoon",
   "price": 850,
   "unit": "1 pc",
@@ -3870,7 +3874,7 @@
  {
   "id": "lunchbox-3grid-850",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🍱 3-compartment bento lunch box 850ml",
   "price": 990,
   "unit": "1 pc",
@@ -3901,7 +3905,7 @@
  {
   "id": "snackbox-plumber-print",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🧢 Kids snack box, plumber hero print, 1000ml",
   "price": 790,
   "unit": "1 pc",
@@ -3931,7 +3935,7 @@
  {
   "id": "snackbox-building-block",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🧱 Kids building-block snack box, 1000ml",
   "price": 790,
   "unit": "1 pc",
@@ -3961,7 +3965,7 @@
  {
   "id": "snackset-anime-bottle",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🎁 Kids snack box & water bottle gift set, anime print",
   "price": 1290,
   "unit": "1 set (box + bottle)",
@@ -3996,7 +4000,7 @@
  {
   "id": "snackset-oval-bottle",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🎁 Kids 3-section lunch box & bottle set, cartoon print",
   "price": 1290,
   "unit": "1 set (box + bottle)",
@@ -4025,7 +4029,7 @@
  {
   "id": "lunchbox-steel-3-bag",
   "cat": "storage",
-  "sub": "Lunch boxes",
+  "sub": "Lunch boxes & picnic",
   "name": "🍲 Stainless steel lunch box set, 3 bowls + insulated bag",
   "price": 2990,
   "unit": "1 set (4 pcs)",
@@ -4945,7 +4949,7 @@
  {
   "id": "bag-duvet-round",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Clothes & duvet storage bags",
   "name": "🧺 Round drawstring duvet & clothes storage bag, 85 x 45cm",
   "price": 350,
   "unit": "1 pc",
@@ -5032,7 +5036,7 @@
  {
   "id": "bag-storage-cloud",
   "cat": "storage",
-  "sub": "Storage boxes, bags & baskets",
+  "sub": "Clothes & duvet storage bags",
   "name": "🧺 Big quilt & clothes storage bag with window, 60 x 40 x 30cm",
   "price": 690,
   "unit": "1 pc",
@@ -5322,7 +5326,7 @@
  {
   "id": "shoe-cabinet-6layer-flip",
   "cat": "storage",
-  "sub": "Shoe racks",
+  "sub": "Shoe racks & cabinets",
   "name": "👟 6-layer dust-proof shoe cabinet with clear flip doors",
   "price": 2790,
   "unit": "1 pc",
@@ -5470,7 +5474,7 @@
  {
   "id": "rack-microwave-2tier",
   "cat": "kitchen",
-  "sub": "Microwave & kitchen racks",
+  "sub": "Kitchen racks & organisers",
   "name": "🍳 2-tier microwave storage rack, black",
   "price": 1990,
   "unit": "1 pc",
@@ -6288,7 +6292,7 @@
   "price": 18990,
   "unit": "1 pc",
   "added": "2026-12-11",
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "toaster-bh021",
@@ -6499,7 +6503,7 @@
  },
  {
   "id": "cereal-jar-adix",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🥣 Adix cereal jar with pour lid, 2L or 4L",
   "detail": "Made-in-Kenya clear food-grade cereal jar with an airtight coloured lid and a small flip-open pouring cap. For rice, beans, maize, green grams, lentils, flour, sugar and cereals. 2L slim jar (red, green or blue lid) or 4L wide jar (purple lid)",
   "price": 350,
@@ -6524,7 +6528,10 @@
    "2L": "cereal-jar-adix-2l",
    "4L": "cereal-jar-adix-4l"
   },
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters",
+  "imgs": [
+   "cereal-jar-adix-g1"
+  ]
  },
  {
   "id": "mug-kenstar-915",
@@ -6666,7 +6673,10 @@
   "price": 2590,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets",
+  "imgs": [
+   "shoe-rack-kenstar5-g1"
+  ]
  },
  {
   "id": "bath-corner-adix4",
@@ -6702,13 +6712,16 @@
  },
  {
   "id": "spice-rack-adix",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧂 Adix spice rack with 4 containers",
   "detail": "Brown stand with 4 clear spice containers with flip lids and easy-pour spouts. Food grade, BPA free; containers lift out for washing. Boxed",
   "price": 790,
   "unit": "1 set",
   "added": "2026-12-10",
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers",
+  "imgs": [
+   "spice-rack-adix-g1"
+  ]
  },
  {
   "id": "dish-rack-kenpoly-dd1",
@@ -6992,7 +7005,7 @@
   "price": 2190,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "tray-fold-fruit3",
@@ -7036,7 +7049,7 @@
  },
  {
   "id": "spice-rack-rotating3",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🔄 3-tier 360° rotating spice & organiser shelf",
   "detail": "Turntable shelf with 3 round trays on a steel pole, each tray spins 360° and the height adjusts. About 56–59cm tall, trays 24–30.5cm wide. Use all 3 tiers, or as a 2-tier plus a single tray. For spices, oils and sauces in the kitchen, toiletries in the bathroom, or the dressing table. 2 colours: black or green",
   "price": 2690,
@@ -7062,12 +7075,13 @@
   "imgs": [
    "spice-rack-rotating3-g1",
    "spice-rack-rotating3-g2",
-   "spice-rack-rotating3-g3"
+   "spice-rack-rotating3-g3",
+   "spice-rack-rotating3-g4"
   ],
   "vids": [
    "spice-rack-rotating3-1"
   ],
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "fruit-rack-2tier-handle",
@@ -7182,7 +7196,7 @@
    "White": "shoe-rack-coat-5-white",
    "Black": "shoe-rack-coat-5-black"
   },
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "bath-corner-shelf",
@@ -7202,7 +7216,7 @@
   "price": 2290,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Microwave & kitchen racks"
+  "sub": "Kitchen racks & organisers"
  },
  {
   "id": "rack-microwave-3tier",
@@ -7212,7 +7226,7 @@
   "price": 2490,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Microwave & kitchen racks"
+  "sub": "Kitchen racks & organisers"
  },
  {
   "id": "dish-rack-black-countertop",
@@ -13901,167 +13915,170 @@
  },
  {
   "id": "sugar-marble",
-  "cat": "storage",
-  "name": "White and gold marble sugar dish",
+  "cat": "kitchen",
+  "name": "🤍 White & gold marble sugar dish with glass lid & spoon",
   "detail": "Glass lid and spoon",
   "price": 790,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Sugar dishes"
+  "sub": "Sugar dishes & seasoning pots",
+  "imgs": [
+   "sugar-marble-g1"
+  ]
  },
  {
   "id": "sugar-bamboo",
-  "cat": "storage",
-  "name": "Bamboo sugar dish",
+  "cat": "kitchen",
+  "name": "🎋 Bamboo sugar dish with lid & spoon, 320ml",
   "detail": "320ml, bamboo lid and spoon. Unbreakable",
   "price": 790,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Sugar dishes"
+  "sub": "Sugar dishes & seasoning pots"
  },
  {
   "id": "sugar-white",
-  "cat": "storage",
-  "name": "White sugar pot",
+  "cat": "kitchen",
+  "name": "🤍 White sugar pot with glass lid & steel spoon",
   "detail": "Glass lid with steel knob, steel spoon",
   "price": 690,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Sugar dishes"
+  "sub": "Sugar dishes & seasoning pots"
  },
  {
   "id": "sugar-steel",
-  "cat": "storage",
-  "name": "Steel sugar dish",
+  "cat": "kitchen",
+  "name": "🥄 Steel sugar dish with glass lid & spoon",
   "detail": "Stainless steel, glass lid and spoon",
   "price": 690,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Sugar dishes"
+  "sub": "Sugar dishes & seasoning pots"
  },
  {
   "id": "jar-acrylic-ribbed",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🍪 Acrylic airtight jar",
   "detail": "Ribbed clear jar with lid, for sugar, spices or biscuits.",
   "price": 890,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters"
  },
  {
   "id": "jar-acrylic-gold",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🎁 Gold acrylic jar",
   "detail": "Gold cut-out sleeve, gold handle lid, gift box. Nuts, dates, sweets.",
   "price": 1190,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters"
  },
  {
   "id": "jar-square-crystal",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "💎 Square crystal storage jar",
   "detail": "Crystal-cut acrylic, airtight lid. Rice, pasta, sugar, snacks.",
   "price": 1090,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters"
  },
  {
   "id": "jar-bamboo-canister",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🎋 Bamboo glass canister",
   "detail": "Glass jar, bamboo-look band, airtight lid. Tea, coffee, sugar, spices.",
   "price": 690,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters"
  },
  {
   "id": "jar-bamboo-spice4",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧂 Bamboo spice jars, set of 4",
   "detail": "Glass with bamboo-look lid and gold ring. Salt, pepper, sugar, tea.",
   "price": 1290,
   "unit": "4pc set",
   "added": "2026-11-19",
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "cereal-dispenser",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🥣 Cereal dispenser 1.5L",
   "detail": "Airtight with pour spout and measuring cup. 2L KES 1,590 · 2.5L KES 1,890.",
   "price": 1390,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters"
  },
  {
   "id": "salt-shaker-acrylic",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧂 Acrylic salt shakers, set of 4",
   "detail": "Clear, small size. Large set of 4 KES 850.",
   "price": 690,
   "unit": "4pc set",
   "added": "2026-11-19",
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "sugar-steel-polished",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🥄 Polished steel sugar dish",
   "detail": "Stainless steel, 8.5cm, lid with knob and spoon.",
   "price": 890,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Sugar dishes"
+  "sub": "Sugar dishes & seasoning pots"
  },
  {
   "id": "sugar-steel-brushed",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🥄 Brushed steel sugar dish",
   "detail": "Stainless steel, 8.5cm, slotted lid and spoon.",
   "price": 790,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Sugar dishes"
+  "sub": "Sugar dishes & seasoning pots"
  },
  {
   "id": "jam-jar-acrylic",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🍯 Acrylic jam & sugar jar",
   "detail": "Heavy clear acrylic with lid and spoon, boxed.",
   "price": 650,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters"
  },
  {
   "id": "shakers-ribbed-pair",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧂 Ribbed salt & pepper shakers, pair",
   "detail": "Heavy clear acrylic, boxed. 2 shakers.",
   "price": 690,
   "unit": "2pc set",
   "added": "2026-11-19",
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "jar-spice-6012",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🫙 Glass spice & canister jars, 6pcs with 2-tier stand (6012)",
   "detail": "6 clear glass jars with cream lids and wood-look labels for sugar, tea, coffee, pasta, pepper and salt, on a chrome 2-tier rack. Keeps the counter neat",
   "price": 2990,
   "unit": "6 jars + stand",
   "added": "2026-11-22",
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "foil-freezer-bags",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧊 Reusable aluminium foil freezer bags with zipper",
   "detail": "Thick aluminium-coated food bags with slider zip, stand-up bottom and a Content/Date label to write on. Keep meat, fish, chicken, vegetables and leftovers fresh in the fridge or freezer, no freezer burn. Wash and reuse. Boxed. Any 2 freezer bag packs KES 890",
   "price": 490,
@@ -14082,7 +14099,7 @@
     ]
    }
   ],
-  "sub": "Freezer & zip bags"
+  "sub": "Food containers & freezer bags"
  },
  {
   "id": "dish-rack",
@@ -14361,17 +14378,17 @@
   "price": 790,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Storage boxes, bags & baskets"
+  "sub": "Clothes & duvet storage bags"
  },
  {
   "id": "duvet-bags",
   "cat": "storage",
-  "name": "Duvet storage bags",
+  "name": "🧺 Houndstooth duvet storage bags, set of 3 sizes",
   "detail": "3 sizes, largest 65 x 50 x 30 cm",
   "price": 2290,
   "unit": "3pc set",
   "added": "2026-11-01",
-  "sub": "Storage boxes, bags & baskets"
+  "sub": "Clothes & duvet storage bags"
  },
  {
   "id": "mosquito-lamp-shock",
@@ -14418,7 +14435,7 @@
     ]
    }
   ],
-  "sub": "Storage boxes, bags & baskets"
+  "sub": "Clothes & duvet storage bags"
  },
  {
   "id": "soap-dispenser",
@@ -17474,7 +17491,7 @@
  },
  {
   "id": "storage-kenstar-box",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "📦 KenStar clear storage box with clip lid",
   "detail": "Made-in-Kenya clear storage box with clip lid, food safe and stackable. For food, snacks, toys, stationery and the fridge. 1.2L, 3L, 5L or 10L, or all 4 sizes together",
   "price": 190,
@@ -17507,17 +17524,17 @@
     ]
    }
   ],
-  "sub": "Storage jars & containers"
+  "sub": "Food containers & freezer bags"
  },
  {
   "id": "storage-fridge-7l",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧊 3-in-1 acrylic fridge storage box with date dial, 7L",
   "detail": "Big 7 litre clear fridge organiser with 2 removable drain baskets and a date dial on the lid to track freshness. Clip-lock lid, handle, stackable, cold and fall resistant. Fruit, vegetables, meat and leftovers",
   "price": 2490,
   "unit": "1 box",
   "added": "2026-11-23",
-  "sub": "Storage jars & containers"
+  "sub": "Food containers & freezer bags"
  },
  {
   "id": "tablemat-woven-6",
@@ -19651,13 +19668,16 @@
  },
  {
   "id": "storage-boro-1030",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🍱 Borosilicate glass food container 1030ml with lock lid",
   "detail": "High-quality borosilicate glass food container, 1030ml, with a 4-clip airtight lock lid. Microwave, oven and freezer safe (-20°C to 400°C, glass only), stain and odour resistant, BPA free. For meal prep, lunch boxes and leftovers. Any 2 glass containers KES 1,790",
   "price": 990,
   "unit": "1 container",
   "added": "2026-11-24",
-  "sub": "Storage jars & containers"
+  "sub": "Food containers & freezer bags",
+  "imgs": [
+   "storage-boro-1030-g1"
+  ]
  },
  {
   "id": "umb-auto-uv",
@@ -20092,38 +20112,38 @@
    }
   ],
   "added": "2026-11-26",
-  "sub": "Lunch boxes"
+  "sub": "Lunch boxes & picnic"
  },
  {
   "id": "spice-royal-3",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧂 Star Royal salt, pepper & sugar shakers set, 3pcs",
   "detail": "Kenyan-made Star Royal multipurpose set: salt shaker, pepper shaker and a sugar or spice pot with lid in a gold basket stand. Clear jars, boxed. Great gift and table set. Any 3 multipurpose sets KES 1,590",
   "price": 590,
   "unit": "3pc set",
   "added": "2026-11-26",
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "spice-classic-4",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧂 Star Classic multipurpose spice & shakers set, 4 jars",
   "detail": "Kenyan-made Star Classic multipurpose set: 2 lidded jars for sugar or spices and 2 salt and pepper shakers on a brown tray stand, with 2 teaspoons. Boxed. Any 3 multipurpose sets KES 1,590",
   "price": 750,
   "unit": "1 set",
   "added": "2026-11-26",
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "spice-rack-rotating",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🔄 Rotating stainless steel spice rack with 12 glass jars",
   "detail": "360° rotating stainless steel spice carousel with 12 clear glass spice jars and steel lids. Keeps pilau masala, curry, paprika, herbs and more tidy on the counter. Easy to refill and clean",
   "price": 2790,
   "unit": "1 set",
   "added": "2026-11-26",
   "hero": 2390,
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "tree-popup-tinsel",
@@ -20603,7 +20623,7 @@
  },
  {
   "id": "kit-shelf-raiser",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🗄️ Expandable shelf raiser, 32 to 57cm",
   "detail": "Carbon steel wire shelf that doubles cupboard space for plates, bowls, spices and containers. Expands from 32cm to 57cm, 14.5cm high, 24.3cm deep. White or black",
   "price": 1190,
@@ -20622,7 +20642,7 @@
    }
   ],
   "added": "2026-11-26",
-  "sub": "Drawer & shelf organisers"
+  "sub": "Kitchen racks & organisers"
  },
  {
   "id": "kit-dumpling-4",
@@ -20962,7 +20982,7 @@
    "shoe-rack-7-g1"
   ],
   "added": "2026-11-26",
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "gloves-silicone-wash",
@@ -21159,13 +21179,13 @@
  },
  {
   "id": "kit-drawer-organizer",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🗄️ Expandable drawer & cutlery organiser",
   "detail": "Cream tray with grey sliding tray that pulls out to fit wider drawers. Long slots for spoons, forks and knives plus small boxes for peelers, openers, pens or makeup. Kitchen, office or dressing table",
   "price": 1390,
   "unit": "1 pc",
   "added": "2026-11-26",
-  "sub": "Drawer & shelf organisers"
+  "sub": "Kitchen racks & organisers"
  },
  {
   "id": "mixer-scarlett-7",
@@ -21472,7 +21492,7 @@
  },
  {
   "id": "storage-drain-4",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🥬 Fridge storage containers with drain baskets, 4pcs",
   "detail": "4 clear airtight boxes with clip-lock lids and a removable white drain basket inside each. Wash fruit, sukuma, dhania and berries, drain and store in the fridge so they stay fresh longer. 4 sizes that stack",
   "price": 1990,
@@ -21481,17 +21501,17 @@
   "imgs": [
    "storage-drain-4-g1"
   ],
-  "sub": "Storage jars & containers"
+  "sub": "Food containers & freezer bags"
  },
  {
   "id": "jar-black-gold-3",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🖤 Black & gold canisters, 3pcs",
   "detail": "3 black canisters with raised gold crackle pattern and gold crown lids, in 3 heights. Sugar, tea, coffee, cotton or as decor. Gift boxed",
   "price": 1890,
   "unit": "3pc set",
   "added": "2026-11-26",
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters"
  },
  {
   "id": "ladle-colour-4",
@@ -21601,7 +21621,10 @@
    "Green": "basket-star-orbit-2",
    "Pink": "basket-star-orbit-3"
   },
-  "sub": "Storage boxes, bags & baskets"
+  "sub": "Baskets & storage boxes",
+  "imgs": [
+   "basket-star-orbit-g1"
+  ]
  },
  {
   "id": "kit-chapati-press",
@@ -22174,7 +22197,7 @@
  },
  {
   "id": "storage-foodmate-1000",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🍲 Kenpoly Foodmate round containers 1000ml",
   "detail": "Kenyan-made round food containers with snap lids, 1 litre. Food grade, BPA free, freezer and microwave safe. Leftovers, githeri, rice, snacks and school food. 6 for KES 550, 12 for KES 890",
   "price": 550,
@@ -22195,9 +22218,10 @@
     ]
    }
   ],
-  "sub": "Storage jars & containers",
+  "sub": "Food containers & freezer bags",
   "imgs": [
-   "storage-foodmate-1000-g1"
+   "storage-foodmate-1000-g1",
+   "storage-foodmate-1000-g2"
   ]
  },
  {
@@ -22246,13 +22270,13 @@
  },
  {
   "id": "jar-heravin-bird",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🐦 Heravin vintage bird glass jar 660ml",
   "detail": "Made in Turkey glass jar with robin and roses print and airtight screw metal lid. Sugar, tea, coffee, cookies and spices. Any 3 jars KES 1,090",
   "price": 450,
   "unit": "1 pc",
   "added": "2026-11-27",
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters"
  },
  {
   "id": "gl-rok-bg2",
@@ -22692,7 +22716,7 @@
   "price": 5990,
   "unit": "1 pc",
   "added": "2026-11-27",
-  "sub": "Microwave & kitchen racks"
+  "sub": "Kitchen racks & organisers"
  },
  {
   "id": "marwa-yemetel-12",
@@ -23392,7 +23416,7 @@
   "price": 5990,
   "unit": "1 pc",
   "added": "2026-11-28",
-  "sub": "Microwave & kitchen racks"
+  "sub": "Kitchen racks & organisers"
  },
  {
   "id": "solar-tntorch",
@@ -24593,7 +24617,10 @@
   "vids": [
    "lunchbox-glass-bag-1"
   ],
-  "sub": "Lunch boxes"
+  "sub": "Lunch boxes & picnic",
+  "imgs": [
+   "lunchbox-glass-bag-g1"
+  ]
  },
  {
   "id": "cover-washing-machine-front",
@@ -25281,7 +25308,7 @@
  },
  {
   "id": "zip-freezer-bags",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧊 Elite Zipper reusable freezer bags",
   "detail": "Clear BPA-free zip-lock freezer bags with a double blue seal and a write-on label strip. Keep meat, chicken, fish, vegetables, fruit and leftovers fresh in the fridge or freezer. Boxed with an easy-pull dispenser. Medium (1kg size), 20 bags KES 490. Large (2kg size) 26.7 x 27.9cm, about 3.8L, 12 bags KES 490. Any 2 freezer bag packs KES 890",
   "price": 490,
@@ -25302,7 +25329,7 @@
     ]
    }
   ],
-  "sub": "Freezer & zip bags"
+  "sub": "Food containers & freezer bags"
  },
  {
   "id": "mug-25001-41b",
@@ -26574,7 +26601,7 @@
    "shoe-cabinet-yk004-g1",
    "shoe-cabinet-yk004-g2"
   ],
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "shoe-rack-wood-exec",
@@ -26584,7 +26611,7 @@
   "unit": "1 pc",
   "detail": "Imported white wooden shoe rack with two columns of shelves for about 14 pairs, including taller spaces for boots. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "shoe-cabinet-glass",
@@ -26594,7 +26621,7 @@
   "unit": "1 pc",
   "detail": "Imported white steel-leg shoe storage cabinet with two arched fluted-glass doors, gold knobs and inside shelves. Also works as a display or storage cabinet. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "shoe-rack-bench",
@@ -26604,7 +26631,7 @@
   "unit": "1 pc",
   "detail": "Oak shoe bench with a padded grey seat, four rows for shoes and a tall side space for boots. Sit to put on shoes at the door. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "shoe-rack-exec-9-xframe",
@@ -26628,7 +26655,7 @@
     ]
    }
   ],
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "shoe-rack-exec-9-2col",
@@ -26639,7 +26666,7 @@
   "detail": "Tall white wooden shoe rack with 2 columns, 8 rows and boot spaces. Ask for dimensions. Delivery charged by distance",
   "added": "2026-12-04",
   "of": "shoe-rack-exec-9",
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "shoe-rack-wood-arch",
@@ -26675,7 +26702,7 @@
   ],
   "added": "2026-12-05",
   "unit": "1 pc",
-  "sub": "Shoe racks"
+  "sub": "Shoe racks & cabinets"
  },
  {
   "id": "baby-feeding-silicone",
@@ -26761,7 +26788,7 @@
  },
  {
   "id": "spice-rack-bamboo12",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🧂 Bamboo spice rack with 12 glass jars",
   "detail": "Angled 2-tier bamboo rack with 12 clear glass spice jars (about 120ml each) and airtight bamboo lids. Keeps masala, pilau, curry, salt and herbs neat and in view. About 30 x 20 x 15cm. Boxed with a handle, a great gift",
   "price": 2990,
@@ -26771,7 +26798,7 @@
    "spice-rack-bamboo12-g1",
    "spice-rack-bamboo12-g2"
   ],
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "camp-table-fold",
@@ -28277,7 +28304,7 @@
  },
  {
   "id": "egg-box-24",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🥚 24-egg stackable storage box with lid",
   "price": 1490,
   "unit": "1 pc",
@@ -28303,11 +28330,11 @@
    "Grey": "egg-box-24-1",
    "Amber": "egg-box-24-2"
   },
-  "sub": "Storage jars & containers"
+  "sub": "Food containers & freezer bags"
  },
  {
   "id": "canister-ceramic-3",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "☕ Ceramic tea, coffee & sugar canister jars, set of 3 with bamboo tray, white or black",
   "price": 2290,
   "unit": "3pc set",
@@ -28330,7 +28357,10 @@
    "White": "canister-ceramic-3-1",
    "Black": "canister-ceramic-3-2"
   },
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters",
+  "imgs": [
+   "canister-ceramic-3-g1"
+  ]
  },
  {
   "id": "bottle-sport-316",
@@ -28425,13 +28455,13 @@
  },
  {
   "id": "jar-honey-400",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🍯 Beehive glass honey jar 400ml with dipper & lid",
   "price": 990,
   "unit": "1 pc",
   "detail": "Beehive-shaped glass jar, 400ml, with a matching glass lid topped with a little bird, and a glass honey dipper. For honey, syrup, jam or sugar. Pretty on the breakfast table and a sweet gift. Any 2 jars KES 1,790",
   "added": "2026-12-06",
-  "sub": "Storage jars & containers"
+  "sub": "Jars & canisters"
  },
  {
   "id": "disp-sunflower-500",
@@ -30424,7 +30454,7 @@
  },
  {
   "id": "spice-rack-windmill18",
-  "cat": "storage",
+  "cat": "kitchen",
   "name": "🎡 Windmill rotating spice rack with 18 glass jars",
   "detail": "Windmill-style 2-tier rack that turns 360° so every jar is in reach. 18 glass spice jars, about 180ml each (9.5 x 5cm), with black shaker-and-pour lids. Comes with chalkboard sticker labels, a white marker pen and a silicone funnel. Rack 34cm tall, 23cm wide. ABS + PP plastic frame",
   "price": 2990,
@@ -30439,7 +30469,7 @@
   "vids": [
    "spice-rack-windmill18-1"
   ],
-  "sub": "Spice jars & shakers"
+  "sub": "Spice racks, jars & shakers"
  },
  {
   "id": "mat-shower-scrub-4560",
