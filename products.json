@@ -1,5 +1,212 @@
 [
  {
+  "id": "spare-vent-tube-saral",
+  "cat": "pressure",
+  "sub": "Pressure cooker spare parts",
+  "name": "⚙️ Saral pressure cooker vent tube (steam pipe)",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Replacement stainless steel vent tube for Saral manual pressure cookers: the pipe the weight (whistle) sits on. Replace it if it is blocked, bent or loose and the cooker will not whistle. Send us a photo of your lid on WhatsApp if unsure.",
+  "nosale": true,
+  "added": "2026-12-18",
+  "imgs": [
+   "spare-vent-tube-saral-g1"
+  ]
+ },
+ {
+  "id": "spare-gasket",
+  "cat": "pressure",
+  "name": "⭕ Pressure cooker lid gaskets (rubber rings), 17–34cm",
+  "detail": "Replacement lid gasket (rubber ring) for manual pressure cookers. A worn, cracked or loose gasket leaks steam and the cooker will not whistle. Black rubber in all sizes 17–34cm, or food-grade silicone: blue (17, 19, 21, 23, 25cm), green (24, 26cm) and clear (19.5, 22, 24, 27cm). Also the original Prestige 34cm gasket for Prestige Popular 16L and 20L cookers. Size guide: about 18cm fits 2–3L cookers, 22cm fits 5–6L and 26cm fits 8L and up. Measure your old gasket or lid and send the size on WhatsApp. Original Saral clear silicone gaskets for Saral pressure cookers: 3L, 5L, 7.5L, 10L and 12L.",
+  "price": 850,
+  "unit": "1 gasket",
+  "opts": [
+   {
+    "n": "Gasket",
+    "v": [
+     [
+      "Black rubber 17–22cm",
+      850
+     ],
+     [
+      "Black rubber 24–29cm",
+      950
+     ],
+     [
+      "Black rubber 30–34cm",
+      1050
+     ],
+     [
+      "Blue silicone",
+      1050
+     ],
+     [
+      "Green silicone",
+      1050
+     ],
+     [
+      "Clear silicone",
+      1050
+     ],
+     [
+      "Prestige 34cm (Popular 16L & 20L)",
+      1050
+     ],
+     [
+      "Saral silicone 3L",
+      950
+     ],
+     [
+      "Saral silicone 5L",
+      950
+     ],
+     [
+      "Saral silicone 7.5L",
+      950
+     ],
+     [
+      "Saral silicone 10L",
+      950
+     ],
+     [
+      "Saral silicone 12L",
+      950
+     ]
+    ]
+   }
+  ],
+  "nosale": true,
+  "sub": "Pressure cooker spare parts",
+  "added": "2026-11-28",
+  "vi": {
+   "Black rubber 17–22cm": "spare-gasket-black-rubber-17-22cm",
+   "Blue silicone": "spare-gasket-blue-silicone",
+   "Green silicone": "spare-gasket-green-silicone",
+   "Clear silicone": "spare-gasket-clear-silicone",
+   "Prestige 34cm (Popular 16L & 20L)": "spare-gasket-prestige-34cm-popular-16l-20l",
+   "Black rubber 24–29cm": "spare-gasket-black-rubber-24-29cm",
+   "Black rubber 30–34cm": "spare-gasket-black-rubber-30-34cm",
+   "Saral silicone 5L": "spare-gasket-saral-silicone-5l",
+   "Saral silicone 7.5L": "spare-gasket-saral-silicone-7-5l",
+   "Saral silicone 10L": "spare-gasket-saral-silicone-10l",
+   "Saral silicone 12L": "spare-gasket-saral-silicone-12l",
+   "Saral silicone 3L": "spare-gasket-saral-silicone-3l"
+  }
+ },
+ {
+  "id": "spare-handle",
+  "cat": "pressure",
+  "name": "⚙️ Pressure cooker handles: double handle (body + lid pair) & side handle",
+  "detail": "Black heat-resistant replacement handles for manual pressure cookers. The double handle is the long body + lid handle pair that locks the lid, for 6–10L cookers (Saral and generic types). The side (helper) handle is the small loop on the opposite side. Most generic handles fit most cookers; send us a photo of your cooker on WhatsApp if unsure. Saral side handle also available.",
+  "price": 550,
+  "unit": "1 piece",
+  "opts": [
+   {
+    "n": "Handle",
+    "v": [
+     [
+      "Double handle (body + lid pair)",
+      1190
+     ],
+     [
+      "Saral body + lid handle set",
+      1190
+     ],
+     [
+      "Side helper handle",
+      550
+     ],
+     [
+      "Saral side handle",
+      550
+     ]
+    ]
+   }
+  ],
+  "nosale": true,
+  "sub": "Pressure cooker spare parts",
+  "added": "2026-11-28",
+  "vi": {
+   "Double handle (body + lid pair)": "spare-handle-double-handle-body-lid-pair",
+   "Side helper handle": "spare-handle-side-helper-handle",
+   "Saral body + lid handle set": "spare-handle-saral-body-lid-handle-set",
+   "Saral side handle": "spare-handle-saral-side-handle"
+  }
+ },
+ {
+  "id": "jug-storage-4l-4cups",
+  "cat": "jugs",
+  "sub": "Plastic & acrylic jugs",
+  "name": "🥛 4L fridge storage jug with 4 tumblers",
+  "price": 1490,
+  "unit": "5pc set",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green"
+     ],
+     [
+      "Peach"
+     ],
+     [
+      "Purple"
+     ]
+    ]
+   }
+  ],
+  "detail": "Big 4-litre BPA-free plastic storage jug with a flip-top pour lid and carry handle, plus 4 matching tumblers. Holds 4L. Keeps water, milk, juice or boiled water in the fridge. Tumblers in green, peach or purple.",
+  "added": "2026-12-18",
+  "vi": {
+   "Green": "jug-storage-4l-4cups-green"
+  }
+ },
+ {
+  "id": "apron-canvas-crossback",
+  "cat": "kitchen",
+  "sub": "Aprons, gloves & sleeves",
+  "name": "👨‍🍳 Canvas work apron with leather straps, cross-back",
+  "price": 1290,
+  "unit": "1 pc",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Grey"
+     ],
+     [
+      "Khaki"
+     ],
+     [
+      "Burgundy"
+     ]
+    ]
+   }
+  ],
+  "detail": "Splash-proof canvas apron, 72cm long and 66cm wide, with cross-back straps that take the weight off your neck, leather tabs and metal clips. Two pen pockets on the chest and a big split front pocket. Adult size, fits men and women. For cooking, baking, barbers, baristas and workshops. Grey, khaki or burgundy.",
+  "added": "2026-12-18",
+  "vi": {
+   "Grey": "apron-canvas-crossback-grey",
+   "Khaki": "apron-canvas-crossback-khaki",
+   "Burgundy": "apron-canvas-crossback-burgundy"
+  },
+  "imgs": [
+   "apron-canvas-crossback-g1"
+  ]
+ },
+ {
+  "id": "mel-fluted-squares",
+  "cat": "plates",
+  "sub": "Melamine plates",
+  "name": "🟧 Fluted-rim melamine plates with geometric squares",
+  "price": 790,
+  "unit": "6pc set",
+  "detail": "White melamine dinner plates with a wavy fluted rim and orange, lime and maroon square prints. Light and unbreakable for daily use. Set of 6. Any 2 sets (12 plates) for KES 1,490.",
+  "added": "2026-12-18"
+ },
+ {
   "id": "tray-bamboo-round-3",
   "cat": "trays",
   "sub": "Tray sets",
@@ -23400,122 +23607,10 @@
   "added": "2026-11-28",
   "of": "spare-plug-prestige",
   "nosale": true,
-  "sub": "Pressure cooker spare parts"
- },
- {
-  "id": "spare-handle",
-  "cat": "pressure",
-  "name": "⚙️ Pressure cooker handles: double handle (body + lid pair) & side handle",
-  "detail": "Black heat-resistant replacement handles for manual pressure cookers. The double handle is the long body + lid handle pair that locks the lid, for 6–10L cookers (Saral and generic types). The side (helper) handle is the small loop on the opposite side. Most generic handles fit most cookers; send us a photo of your cooker on WhatsApp if unsure.",
-  "price": 550,
-  "unit": "1 piece",
-  "opts": [
-   {
-    "n": "Handle",
-    "v": [
-     [
-      "Double handle (body + lid pair)",
-      1190
-     ],
-     [
-      "Saral body + lid handle set",
-      1190
-     ],
-     [
-      "Side helper handle",
-      550
-     ]
-    ]
-   }
-  ],
-  "added": "2026-11-28",
-  "vi": {
-   "Double handle (body + lid pair)": "spare-handle-3",
-   "Side helper handle": "spare-handle-1",
-   "Saral body + lid handle set": "spare-handle-6"
-  },
-  "nosale": true,
-  "sub": "Pressure cooker spare parts"
- },
- {
-  "id": "spare-gasket",
-  "cat": "pressure",
-  "name": "⭕ Pressure cooker lid gaskets (rubber rings), 17–34cm",
-  "detail": "Replacement lid gasket (rubber ring) for manual pressure cookers. A worn, cracked or loose gasket leaks steam and the cooker will not whistle. Black rubber in all sizes 17–34cm, or food-grade silicone: blue (17, 19, 21, 23, 25cm), green (24, 26cm) and clear (19.5, 22, 24, 27cm). Also the original Prestige 34cm gasket for Prestige Popular 16L and 20L cookers. Size guide: about 18cm fits 2–3L cookers, 22cm fits 5–6L and 26cm fits 8L and up. Measure your old gasket or lid and send the size on WhatsApp. Original Saral clear silicone gaskets for Saral pressure cookers: 3L, 5L, 7.5L, 10L and 12L.",
-  "price": 850,
-  "unit": "1 gasket",
-  "opts": [
-   {
-    "n": "Gasket",
-    "v": [
-     [
-      "Black rubber 17–22cm",
-      850
-     ],
-     [
-      "Black rubber 24–29cm",
-      950
-     ],
-     [
-      "Black rubber 30–34cm",
-      1050
-     ],
-     [
-      "Blue silicone",
-      1050
-     ],
-     [
-      "Green silicone",
-      1050
-     ],
-     [
-      "Clear silicone",
-      1050
-     ],
-     [
-      "Prestige 34cm (Popular 16L & 20L)",
-      1050
-     ],
-     [
-      "Saral silicone 3L",
-      950
-     ],
-     [
-      "Saral silicone 5L",
-      950
-     ],
-     [
-      "Saral silicone 7.5L",
-      950
-     ],
-     [
-      "Saral silicone 10L",
-      950
-     ],
-     [
-      "Saral silicone 12L",
-      950
-     ]
-    ]
-   }
-  ],
-  "added": "2026-11-28",
-  "vi": {
-   "Black rubber 17–22cm": "spare-gasket-1",
-   "Blue silicone": "spare-gasket-2",
-   "Green silicone": "spare-gasket-3",
-   "Clear silicone": "spare-gasket-4",
-   "Prestige 34cm (Popular 16L & 20L)": "spare-gasket-5",
-   "Black rubber 24–29cm": "spare-gasket-1",
-   "Black rubber 30–34cm": "spare-gasket-1",
-   "Saral silicone 5L": "spare-gasket-8",
-   "Saral silicone 7.5L": "spare-gasket-8",
-   "Saral silicone 10L": "spare-gasket-9",
-   "Saral silicone 12L": "spare-gasket-10",
-   "Saral silicone 3L": "spare-gasket-11"
-  },
-  "nosale": true,
-  "sub": "Pressure cooker spare parts"
+  "sub": "Pressure cooker spare parts",
+  "imgs": [
+   "spare-plug-prestige-saral-g1"
+  ]
  },
  {
   "id": "spare-vent-tube-steel",
