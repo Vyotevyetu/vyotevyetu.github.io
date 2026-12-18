@@ -1,5 +1,83 @@
 [
  {
+  "id": "box-acrylic-airtight-3",
+  "cat": "kitchen",
+  "sub": "Food containers & freezer bags",
+  "name": "🫙 Airtight acrylic pantry & fridge boxes, 3pcs (700ml, 1.7L, 3.3L)",
+  "price": 1990,
+  "unit": "3pc set",
+  "detail": "Set of 3 crystal-clear acrylic storage boxes with 4-side snap-lock lids and a silicone seal that keeps air and moisture out. 700ml, 1.7 litres and 3.3 litres. Stack neatly in the fridge or pantry for meat, vegetables, fruit, bread, cakes, flour and cereals. White clips. For the 4-box set with black clips see our 4-in-1 airtight pantry boxes.",
+  "added": "2026-12-18",
+  "imgs": [
+   "box-acrylic-airtight-3-g1",
+   "box-acrylic-airtight-3-g2"
+  ]
+ },
+ {
+  "id": "box-acrylic-airtight-4",
+  "cat": "kitchen",
+  "sub": "Food containers & freezer bags",
+  "name": "🫙 4-in-1 airtight acrylic pantry boxes, black clips (800ml to 3.3L)",
+  "price": 2390,
+  "unit": "4pc set",
+  "detail": "Set of 4 clear ribbed acrylic storage boxes with snap-lock lids, black clips and silicone seals: 800ml, 1.2 litres, 1.8 litres and 3.3 litres. Airtight and leak-proof for fruit, vegetables, leftovers, grains and snacks in the fridge or pantry. Nest inside each other when empty.",
+  "added": "2026-12-18",
+  "imgs": [
+   "box-acrylic-airtight-4-g1",
+   "box-acrylic-airtight-4-g2",
+   "box-acrylic-airtight-4-g3"
+  ]
+ },
+ {
+  "id": "ice-bucket-silicone-120",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🧊 Silicone ice bucket maker with lid, 120 cubes",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "2-in-1 food-grade silicone ice cube maker: fill the gap between the inner cup and outer bucket with water, cover and freeze for 4 hours, then squeeze out up to 120 ice cubes. The inner cup then works as an ice bucket to chill a drink. Leak-proof lid, space-saving, BPA free. Blue.",
+  "added": "2026-12-18",
+  "imgs": [
+   "ice-bucket-silicone-120-g1",
+   "ice-bucket-silicone-120-g2",
+   "ice-bucket-silicone-120-g3"
+  ]
+ },
+ {
+  "id": "ice-tray-lid-12-pair",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🧊 Ice cube trays with lids, 12 cubes, pair",
+  "price": 690,
+  "unit": "2 trays",
+  "opts": [
+   {
+    "n": "Colours",
+    "v": [
+     [
+      "Blue & pink"
+     ],
+     [
+      "Pink & purple"
+     ],
+     [
+      "Pink & green"
+     ]
+    ]
+   }
+  ],
+  "detail": "Pack of 2 BPA-free plastic ice cube trays, 12 cubes each, with clear snap-on lids that keep ice clean and stop freezer smells. Stack in the freezer. Each pack comes in two colours: blue & pink, pink & purple or pink & green. Any 2 packs for KES 1,190",
+  "added": "2026-12-18",
+  "vi": {
+   "Blue & pink": "ice-tray-lid-12-pair-blue-pink"
+  },
+  "imgs": [
+   "ice-tray-lid-12-pair-g1",
+   "ice-tray-lid-12-pair-g2",
+   "ice-tray-lid-12-pair-g3"
+  ]
+ },
+ {
   "id": "hwb-knit-2l",
   "cat": "beauty",
   "sub": "Health & body care",
