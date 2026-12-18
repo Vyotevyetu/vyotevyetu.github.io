@@ -1,5 +1,109 @@
 [
  {
+  "id": "tray-bamboo-round-3",
+  "cat": "trays",
+  "sub": "Tray sets",
+  "name": "🎋 Round bamboo serving trays with gold handles, set of 3",
+  "price": 3490,
+  "unit": "3 pcs",
+  "detail": "Set of 3 round bamboo trays in nesting sizes with gold metal handles and a raised rim. For tea, breakfast in bed, snacks and coffee-table décor in homes, hotels and cafés. Wipe clean.",
+  "added": "2026-12-18",
+  "imgs": [
+   "tray-bamboo-round-3-g1"
+  ]
+ },
+ {
+  "id": "tray-bamboo-rect-3",
+  "cat": "trays",
+  "sub": "Tray sets",
+  "name": "🎋 Rectangular bamboo serving trays with gold handles, set of 3",
+  "price": 2990,
+  "unit": "3 pcs",
+  "detail": "Set of 3 rectangular bamboo trays in nesting sizes with deep sides and gold bar handles. For serving tea, breakfast and snacks, or as a neat ottoman and counter organiser. Wipe clean.",
+  "added": "2026-12-18",
+  "imgs": [
+   "tray-bamboo-rect-3-g1"
+  ]
+ },
+ {
+  "id": "tray-steel-goldleaf-3",
+  "cat": "trays",
+  "sub": "Tray sets",
+  "name": "✨ Silver serving trays with gold leaf handles, set of 3",
+  "price": 4290,
+  "unit": "3 pcs",
+  "detail": "Set of 3 round stainless steel serving trays in nesting sizes, with a textured rim, gold leaf design and ornate gold handles. For serving guests, weddings, ruracio and church events. Also comes in a rectangular set: ask on WhatsApp.",
+  "added": "2026-12-18"
+ },
+ {
+  "id": "apron-striped",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "👩‍🍳 Striped cotton kitchen apron with big pocket",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Breathable striped cotton-blend apron with an adjustable neck strap, waist ties and a big front pocket. Adult size, fits men and women. Red or green. Any 2 for KES 790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-18",
+  "vi": {
+   "Red": "apron-striped-red",
+   "Green": "apron-striped-green"
+  },
+  "imgs": [
+   "apron-striped-g1"
+  ]
+ },
+ {
+  "id": "apron-cooking",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "👩‍🍳 Waterproof COOKING apron with hand-wipe towels",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Waterproof, oil-proof cooking apron with a \"COOKING\" utensil print, front pocket and a soft towel on each side to wipe your hands. Adjustable neck strap, adult size for men and women. Black, cream, brown or green. Any 2 for KES 790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Cream"
+     ],
+     [
+      "Brown"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-18",
+  "vi": {
+   "Black": "apron-cooking-black",
+   "Cream": "apron-cooking-cream",
+   "Brown": "apron-cooking-brown",
+   "Green": "apron-cooking-green"
+  },
+  "imgs": [
+   "apron-cooking-g1"
+  ]
+ },
+ {
   "id": "vac-ramtons-rm553",
   "cat": "home",
   "sub": "Vacuum & steam cleaners",
@@ -5393,35 +5497,6 @@
   "name": "👙 Bra washing mesh bag for washing machines",
   "price": 450,
   "detail": "Bra-shaped zip-up mesh bag with a carry strap. Holds bras in shape in the washing machine so the cups and wires do not bend or tangle. White mesh with blue zip",
-  "unit": "1 pc",
-  "added": "2026-12-12"
- },
- {
-  "id": "apron-cooking",
-  "cat": "kitchen",
-  "sub": "Kitchen tools & gadgets",
-  "name": "👩‍🍳 Adult kitchen apron with hand-wipe towels",
-  "price": 450,
-  "opts": [
-   {
-    "n": "Colour",
-    "v": [
-     [
-      "Black"
-     ],
-     [
-      "Cream"
-     ],
-     [
-      "Brown"
-     ],
-     [
-      "Green"
-     ]
-    ]
-   }
-  ],
-  "detail": "Waterproof cooking apron with a \"COOKING\" utensil print, front pocket and a soft towel on each side to wipe your hands. Adjustable neck strap. Colours: black, cream, brown, green",
   "unit": "1 pc",
   "added": "2026-12-12"
  },
@@ -13268,7 +13343,10 @@
   "price": 590,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Acrylic trays"
+  "sub": "Acrylic trays",
+  "imgs": [
+   "tray-clear-round-g1"
+  ]
  },
  {
   "id": "tray-clear-rect",
@@ -13278,7 +13356,11 @@
   "price": 590,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Acrylic trays"
+  "sub": "Acrylic trays",
+  "imgs": [
+   "tray-clear-rect-g1",
+   "tray-clear-rect-g2"
+  ]
  },
  {
   "id": "tray-oval-heavy",
