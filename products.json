@@ -1,5 +1,98 @@
 [
  {
+  "id": "flowers-dried-gypsophila",
+  "cat": "decor",
+  "sub": "Vases & home décor",
+  "name": "💐 Dried baby's breath flower bouquet",
+  "price": 490,
+  "unit": "1 bouquet",
+  "detail": "Natural dried baby's breath (gypsophila) bouquet in a clear printed wrap. Lasts for months without water. Great for vases, gifts, cake and table décor, weddings and photo shoots. Pink or cream; other colours on request. Any 3 for KES 1,290",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Cream"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19",
+  "vi": {
+   "Pink": "flowers-dried-gypsophila-pink",
+   "Cream": "flowers-dried-gypsophila-cream"
+  }
+ },
+ {
+  "id": "stool-rainbow-retract",
+  "cat": "furniture",
+  "sub": "Outdoor & camping",
+  "name": "🌈 Retractable rainbow stool, portable",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Pull-up telescopic stool that folds flat to 6cm and opens to a 45cm seat in seconds. 25cm wide, strong plastic rings with a padded seat lid and carry strap. For camping, fishing, queues, the balcony or extra seats at home. Any 2 for KES 2,290",
+  "vids": [
+   "stool-rainbow-retract-1"
+  ],
+  "added": "2026-12-19",
+  "imgs": [
+   "stool-rainbow-retract-g1",
+   "stool-rainbow-retract-g2",
+   "stool-rainbow-retract-g3"
+  ]
+ },
+ {
+  "id": "airfryer-liner-silicone",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🍟 Reusable silicone air fryer liner",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Food-grade silicone liner for your air fryer basket. No more scrubbing: catches oil and crumbs, lifts out with side handles and washes easily. Also works for baking cakes and pizza in the air fryer or oven. Purple, pink, green, yellow or blue. Any 3 for KES 990",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Purple"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19",
+  "imgs": [
+   "airfryer-liner-silicone-g1"
+  ]
+ },
+ {
+  "id": "car-sunshade-fold-140",
+  "cat": "umbrellas",
+  "sub": "Car sunshades & covers",
+  "name": "🚗 Foldable pop-up car windscreen sunshade, 140 x 70cm",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Pop-up windscreen sunshade, 140 x 70cm, with a memory steel frame. Silver reflective side blocks heat and UV, black side faces the car. Twists down into a small round pouch for the door pocket. Fits most saloons and small SUVs. Any 2 for KES 1,190",
+  "added": "2026-12-19",
+  "imgs": [
+   "car-sunshade-fold-140-g1"
+  ]
+ },
+ {
   "id": "mixer-rebune-sq",
   "cat": "blenders",
   "sub": "Stand mixers",
