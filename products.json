@@ -1,5 +1,184 @@
 [
  {
+  "id": "watch-nurse-fob",
+  "cat": "clothing",
+  "sub": "Watches",
+  "name": "⌚ Nurse fob watch, silicone, pin-on",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Classic nurse's fob watch in soft silicone with a clear quartz dial and second hand for taking pulse. Pins on the uniform pocket, hangs upside down so you read it at a glance. Wipe clean. Blue or pink. Great gift for nurses, clinical officers and students.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "watch-jiall-sport",
+  "cat": "clothing",
+  "sub": "Watches",
+  "name": "⌚ Sporty silicone strap quartz watch",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Bold everyday analogue watch with a sparkly bezel, gold-tone numbers and a soft silicone strap. Light and comfortable for school, work and casual wear. Black, red or teal. Any 2 for KES 1,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Red"
+     ],
+     [
+      "Teal"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-a58-ladies-7in1",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 Ladies 7-in-1 smartwatch & jewellery gift set (A58 Plus)",
+  "price": 3290,
+  "unit": "1 set",
+  "detail": "Gift box with a 2.02-inch large-screen smartwatch (fitness, heart rate, notifications), a sparkly gold ladies quartz watch, gold bracelet, necklace and earrings, an extra pink strap and a charger. Ready to wrap for birthdays, Christmas and Valentine's.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-gift-wireless-pad",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 Smartwatch gift set with earbuds, wireless power pad & charger",
+  "price": 3490,
+  "unit": "1 set",
+  "detail": "All-in-one box: big-screen smartwatch, wireless earbuds with case, a clear watch case, magnetic wireless power pad, charging cable, wall plug and 3 extra straps (orange and black sport). Bluetooth calls and notifications on Android and iPhone.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-ztfit-i70-golden",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 ZTFIT i70 Promax golden smartwatch set with headphones",
+  "price": 3790,
+  "unit": "1 set",
+  "detail": "Gold-tone smartwatch with metal link strap, plus over-ear wireless Bluetooth headphones, extra silicone and woven straps and a magnetic charger, in a gift box. Calls, music, heart rate, sleep and sports modes.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-k88-mini-set",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 K88 Mini ladies smartwatch & quartz watch gift set",
+  "price": 3290,
+  "unit": "1 set",
+  "detail": "Pink smartwatch (heart rate, sports modes, IP67 splash-proof, wireless charging) with a matching rose-gold ladies dress watch and extra bands, in a gift box.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-x9-plus-phone",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 X9 Plus smartwatch set with mini phone, earbuds & power bank",
+  "price": 5490,
+  "unit": "1 set",
+  "detail": "Unique combination box: big-screen smartwatch with orange sport strap, a pocket mini mobile phone, wireless earbuds, a magnetic power bank, wall charger, cables and wireless watch charger.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-ztfit-watch-gold",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "⌚ ZTFIT round gold smartwatch, 2 straps",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Round smartwatch with curved glass and a gold-tone case, gold metal link strap plus a brown leather strap and a spare case. Calls, notifications, heart rate and sports modes. Smart for office and events.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-h28-plus-set",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 H28 Plus ladies smartwatch, earbuds & gold watch gift set",
+  "price": 4290,
+  "unit": "1 set",
+  "detail": "2.19-inch big-screen smartwatch with rainbow, navy and black straps, see-through LED earbuds and a sparkly gold ladies watch, plus wireless watch charger, in a gift box.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-h96-speaker-set",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 H96 2.3-inch AMOLED smartwatch set with speaker, earbuds & power bank",
+  "price": 5490,
+  "unit": "1 set",
+  "detail": "Big 2.3-inch AMOLED smartwatch with 4 straps, a mini Bluetooth speaker, wireless earbuds, magnetic power bank, wall charger, cables and spare case in one box.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-d58-cat-headphones",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 D58 smartwatch & cat-ear headphones 4-in-1 set",
+  "price": 3990,
+  "unit": "1 set",
+  "detail": "Smartwatch with 4 sport straps plus wireless cat-ear Bluetooth headphones and a wireless watch charger. Fun gift for teens and young adults.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-round-active",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "⌚ Round smartwatch, slim active style",
+  "price": 3790,
+  "unit": "1 pc",
+  "detail": "Slim round smartwatch with a bright touch screen and soft sport strap. Calls and notifications, heart rate, steps, sleep and sports modes. Works with Android and iPhone.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-ek10-4g",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "⌚ EK10 4G smartwatch with SIM, Android apps",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "4G smartwatch that takes a SIM: make calls, use WhatsApp and other apps on the watch, NFC, heart rate and blood oxygen, sleep and sports modes. Large 2-inch screen. Works with Android and iPhone.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-k008-calling",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "⌚ K008 calling smartwatch with SIM slot",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Budget calling watch: put in a SIM card to make and receive calls from your wrist, or pair by Bluetooth. Camera remote, music control, pedometer and notifications. Black strap, silver case.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-hu19-5in1",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "⌚ HU19 smartwatch with 4 straps, 5-in-1",
+  "price": 2690,
+  "unit": "1 set",
+  "detail": "Big-screen smartwatch with 4 interchangeable straps. Fitness tracker, message and call reminders, sleep, heart rate and blood oxygen. Works with Android and iPhone.",
+  "added": "2026-12-19"
+ },
+ {
   "id": "mug-pot-marble-6",
   "cat": "mugs",
   "sub": "Printed & coloured mugs",
