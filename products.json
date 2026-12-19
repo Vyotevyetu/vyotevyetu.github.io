@@ -1,5 +1,86 @@
 [
  {
+  "id": "lug-ftl-ribbed-4in1",
+  "cat": "luggage",
+  "sub": "Suitcase sets",
+  "name": "🧳 4-in-1 ribbed unbreakable suitcase set with vanity case, black or grey",
+  "price": 8990,
+  "unit": "1 set",
+  "detail": "Set of 3 ribbed hard-shell suitcases plus a matching vanity (beauty) case. Heights about 64cm, 62cm, 58cm and 38cm (size 3). Unbreakable PP (rubber) shells with zip closure, 360° spinner wheels, telescopic handle that locks at several heights and inside compression straps to keep clothes neat. Black or grey.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Grey"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19",
+  "vi": {
+   "Black": "lug-ftl-ribbed-4in1-black",
+   "Grey": "lug-ftl-ribbed-4in1-grey"
+  }
+ },
+ {
+  "id": "lug-block-4in1",
+  "cat": "luggage",
+  "sub": "Suitcase sets",
+  "name": "🧳 4-in-1 double-zip unbreakable suitcase set with beauty case, navy or purple",
+  "price": 8990,
+  "unit": "1 set",
+  "detail": "Set of 3 PP suitcases with a two-tone panel line design plus a matching beauty case. Double zip, anti-theft zipper, light weight. Heights about 64cm, 62cm, 58cm and 38cm (size 3). Unbreakable PP (rubber) shells with zip closure, 360° spinner wheels, telescopic handle that locks at several heights and inside compression straps to keep clothes neat. Navy blue or purple.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Navy blue"
+     ],
+     [
+      "Purple"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19",
+  "vi": {
+   "Navy blue": "lug-block-4in1-navy-blue",
+   "Purple": "lug-block-4in1-purple"
+  }
+ },
+ {
+  "id": "lug-wave-4in1",
+  "cat": "luggage",
+  "sub": "Suitcase sets",
+  "name": "🧳 4-in-1 wave unbreakable suitcase set with beauty case, pink or taupe",
+  "price": 9490,
+  "unit": "1 set",
+  "detail": "Bigger set of 3 PP suitcases with a diagonal wave design plus a matching beauty case. Double zip, anti-theft zipper, light weight. Heights about 69cm, 64cm, 59cm and 38cm (size 2). Unbreakable PP (rubber) shells with zip closure, 360° spinner wheels, telescopic handle that locks at several heights and inside compression straps to keep clothes neat. Pink or taupe.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Taupe"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19",
+  "vi": {
+   "Pink": "lug-wave-4in1-pink",
+   "Taupe": "lug-wave-4in1-taupe"
+  }
+ },
+ {
   "id": "nunix-c20mx1",
   "cat": "microwaves",
   "sub": "Digital & manual microwaves",
