@@ -1,5 +1,71 @@
 [
  {
+  "id": "runner-rect-fabric",
+  "cat": "decor",
+  "sub": "Table runners, banners & party",
+  "name": "🍽️ Elegant fabric table runner, 30 x 183cm, 3 designs",
+  "price": 1190,
+  "unit": "1 runner",
+  "detail": "Smooth jacquard fabric table runner with pointed ends and a tassel, 30cm wide and 183cm long, for a 4 to 6 seater dining table. A white leaf pattern, B beige arc pattern, C cream with beige flowers. Any 2 for KES 2,190",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A White leaf"
+     ],
+     [
+      "B Beige arc"
+     ],
+     [
+      "C Cream flowers"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A White leaf": "runner-rect-fabric-white",
+   "B Beige arc": "runner-rect-fabric-beige",
+   "C Cream flowers": "runner-rect-fabric-flower"
+  },
+  "imgs": [
+   "runner-rect-fabric-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "runner-mats-braided-green",
+  "cat": "decor",
+  "sub": "Table runners, banners & party",
+  "name": "🍽️ Braided woven table runner + 6 table mats, green",
+  "price": 2790,
+  "unit": "7pc set",
+  "detail": "Textured woven table runner with a green diamond pattern and tassel ends, 35 x 180cm, with 6 matching table mats of 35 x 45cm. Dresses a 6 seater dining table for Christmas and every day",
+  "imgs": [
+   "runner-mats-braided-green-g1",
+   "runner-mats-braided-green-g2"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "glasses-audio-okop-y102",
+  "cat": "umbrellas",
+  "sub": "Smart gadgets",
+  "name": "🕶️ OKOP Bluetooth audio glasses with 2 clip-on lenses (KP-Y102)",
+  "price": 2390,
+  "unit": "1 pc",
+  "detail": "Smart glasses with built-in open-ear speakers and a mic for music and hands-free calls over Bluetooth 5.4. Clear frame with magnetic clip-on dark sunglass lenses and yellow lenses, light and comfortable for all-day wear. 200mAh battery, comes boxed with a charging cable",
+  "imgs": [
+   "glasses-audio-okop-y102-g1",
+   "glasses-audio-okop-y102-g2",
+   "glasses-audio-okop-y102-g3"
+  ],
+  "vids": [
+   "glasses-audio-okop-y102-1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "teapot-pumpkin-wood-12",
   "cat": "glass",
   "sub": "Glass tea pots",
