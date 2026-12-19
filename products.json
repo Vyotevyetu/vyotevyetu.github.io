@@ -1,5 +1,88 @@
 [
  {
+  "id": "chafe-round28-gold",
+  "cat": "hotpots",
+  "sub": "Chafing dishes & food warmers",
+  "name": "🍲 Round 28cm chafing dish with gold legs, about 4 litres",
+  "price": 5990,
+  "unit": "1 pc",
+  "detail": "Mirror-polished stainless steel round buffet food warmer with curved gold legs, gold side handles and a gold crown knob on the dome lid. 28cm across, holds about 4 litres. Lift the lid off to serve. Uses chafing fuel or gel (not included). For weddings, harambees, church events, parties, hotels and catering. Any 2 for KES 11,490",
+  "imgs": [
+   "chafe-round28-gold-g1",
+   "chafe-round28-gold-g2",
+   "chafe-round28-gold-g3"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "cookset-uakeen-cream8",
+  "cat": "cookware",
+  "sub": "Non-stick & granite sets",
+  "name": "✨ Uakeen ceramic non-stick cookware set, cream & gold 8pc (VK22)",
+  "price": 14990,
+  "unit": "1 set",
+  "detail": "Cream-white pots with brushed gold handles and a grey ceramic non-stick coating inside. Matching cream lids with steam holes. Heavy and durable, works on gas, vitroceramic, halogen and induction. 24cm casserole 4.1L, 28cm casserole 6.3L, 18cm saucepan 1.9L and 28cm deep fry pan 4.0L, each with its lid (8 pieces). A showpiece Christmas or wedding gift",
+  "of": "cookset-uakeen",
+  "imgs": [
+   "cookset-uakeen-cream8-g1",
+   "cookset-uakeen-cream8-g2"
+  ],
+  "vids": [
+   "cookset-uakeen-cream8-1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "table-side-oval-c",
+  "cat": "furniture",
+  "sub": "Coffee tables",
+  "name": "🪵 Oval C-shaped side table, wood brown or marble",
+  "price": 3790,
+  "unit": "1 pc",
+  "detail": "Oval side table whose C-shaped metal base slides under the sofa or bed, so the top sits right over your lap for tea, a laptop, a book or the remote. Oval top about 45 x 30cm with a raised edge, about 70cm tall, base 32 x 26cm. Wood brown and marble white come on a gold frame, marble black on a black frame. Any 2 for KES 6,990",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Wood brown"
+     ],
+     [
+      "Marble white"
+     ],
+     [
+      "Marble black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Wood brown": "table-side-oval-c-wood",
+   "Marble white": "table-side-oval-c-white",
+   "Marble black": "table-side-oval-c-black"
+  },
+  "dupmain": "table-side-oval-c-white",
+  "imgs": [
+   "table-side-oval-c-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "laundry-rack-yh6002",
+  "cat": "home",
+  "sub": "Laundry & drying",
+  "name": "🧺 Folding 3-bag laundry rack on wheels with shelf (YH6002-2A)",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Dirty-clothes rack with a big white bag below for everyday laundry and two black top bags marked for socks and underwear. A shelf in the middle holds folded clothes, towels or detergent. White steel frame on 4 wheels, folds away for storage and is easy to assemble. About 55 x 25 x 95cm",
+  "imgs": [
+   "laundry-rack-yh6002-g1",
+   "laundry-rack-yh6002-g2",
+   "laundry-rack-yh6002-g3"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "flowers-dried-gypsophila",
   "cat": "decor",
   "sub": "Vases & home décor",
