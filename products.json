@@ -1,5 +1,22 @@
 [
  {
+  "id": "roller-jade-guasha",
+  "cat": "beauty",
+  "sub": "Skin, nail & foot care",
+  "name": "💆 Jade-style face roller & heart gua sha stone set, green",
+  "price": 550,
+  "unit": "1 set",
+  "detail": "Double-head face roller and a heart-shaped gua sha stone in green jade-style stone. The roller is 14.5cm long, with a 5.5cm head and a 4cm head on a gold zinc alloy frame. Roll or glide over the forehead, cheeks, jaw and neck during your skin care routine, and use the gua sha on the neck, back and legs too. Comes in a gift box. Any 2 sets for KES 950",
+  "imgs": [
+   "roller-jade-guasha-g1",
+   "roller-jade-guasha-g2",
+   "roller-jade-guasha-g3",
+   "roller-jade-guasha-g4",
+   "roller-jade-guasha-g5"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "runner-rect-fabric",
   "cat": "decor",
   "sub": "Table runners, banners & party",
@@ -4711,11 +4728,16 @@
   "name": "✨ Wireless 7-colour LED face mask, rechargeable",
   "price": 3490,
   "unit": "1 pc",
-  "detail": "Cordless LED light face mask with 7 light colours and a touch button on the forehead. Rechargeable, light and adjustable strap, for an at-home skin care routine in about 10 minutes. Popular beauty gift.",
+  "detail": "Cordless LED light face mask with 7 light colours and a touch button on the forehead. USB rechargeable (3.7W), with an adjustable strap so it sits hands-free while you relax. Comes boxed with its USB cable. Popular beauty gift",
   "added": "2026-12-15",
   "imgs": [
    "led-face-mask-7-g1",
-   "led-face-mask-7-g2"
+   "led-face-mask-7-g2",
+   "led-face-mask-7-g3",
+   "led-face-mask-7-g4"
+  ],
+  "vids": [
+   "led-face-mask-7-1"
   ]
  },
  {
