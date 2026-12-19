@@ -1,5 +1,74 @@
 [
  {
+  "id": "knife-chef-jinjunli",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Jinjunli chef knife 30cm, black or wood-look handle",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Big stainless steel chef knife, 30cm long with a 5cm wide blade and a 12cm handle. For meat, chicken, fish and chopping vegetables. Handle in black textured grip or wood-look with a black collar. Any 2 for KES 850",
+  "opts": [
+   {
+    "n": "Handle",
+    "v": [
+     [
+      "Black textured"
+     ],
+     [
+      "Wood-look"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black textured": "knife-chef-jinjunli-black",
+   "Wood-look": "knife-chef-jinjunli-wood"
+  },
+  "added": "2026-12-19"
+ },
+ {
+  "id": "knife-fruit-chuck",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Chuck utility fruit knife 23cm with cover, marble or wood handle",
+  "price": 350,
+  "unit": "1 pc",
+  "detail": "Elegant 23cm utility knife for peeling and cutting fruit, vegetables and bread. Dark non-stick blade, rose-gold collar and a plastic blade cover for safe storage. Handle in white marble print or brown wood print. Display stand not included. Any 3 for KES 790",
+  "opts": [
+   {
+    "n": "Handle",
+    "v": [
+     [
+      "Marble white"
+     ],
+     [
+      "Wood brown"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "piggy-bank-atm",
+  "cat": "decor",
+  "sub": "Gifts & desk décor",
+  "name": "🏧 Electronic ATM piggy bank with password, black & silver",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Mini ATM money safe that pulls notes in automatically through the cash slot and takes coins through the top slot. Opens with a 4-digit password on the keypad and a turning knob, with an indicator light and sound. Teaches children to save, and makes a fun Christmas gift. About 13.5 x 14 x 18.5cm. Uses 3 AA batteries (not included)",
+  "imgs": [
+   "piggy-bank-atm-g1",
+   "piggy-bank-atm-g2",
+   "piggy-bank-atm-g3",
+   "piggy-bank-atm-g4"
+  ],
+  "vids": [
+   "piggy-bank-atm-1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "shears-garden-orange",
   "cat": "home",
   "sub": "Garden & outdoor",
