@@ -1,5 +1,58 @@
 [
  {
+  "id": "grater-5in1-green",
+  "cat": "kitchen",
+  "sub": "Cutters & choppers",
+  "name": "🥕 5-in-1 vegetable grater & slicer with hand guard, green",
+  "price": 590,
+  "unit": "1 set",
+  "detail": "Multifunctional green slicing board with 4 swap-in stainless steel blades for slices, thin strips, thick strips and fine grating, plus a hand guard and a peeler. Fast work of carrots, cabbage, potatoes, cucumber and onions for kachumbari, salads and chips. Any 2 for KES 1,090",
+  "imgs": [
+   "grater-5in1-green-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "grater-box-yrich-9",
+  "cat": "kitchen",
+  "sub": "Cutters & choppers",
+  "name": "🧀 YRich 9 inch 6-sided box grater, black",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Big 9 inch box grater with 6 grating and slicing sides for cheese, carrots, cabbage, ginger, garlic, lemon zest and potatoes. Stainless steel blades with a black coating and a strong handle on top. For home kitchens, restaurants and catering",
+  "imgs": [
+   "grater-box-yrich-9-g1",
+   "grater-box-yrich-9-g2",
+   "grater-box-yrich-9-g3"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "strainer-3in1",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🍵 Stainless steel strainer set, 3pcs (8, 10 & 12cm)",
+  "price": 550,
+  "unit": "3pc set",
+  "detail": "Set of 3 fine mesh stainless steel strainers with long handles and hanging loops, 8cm, 10cm and 12cm. Strain tea and juice, sift flour and icing sugar, rinse rice and drain small portions",
+  "imgs": [
+   "strainer-3in1-g1",
+   "strainer-3in1-g2",
+   "strainer-3in1-g3"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "dinner-32-blueflower",
+  "cat": "sets",
+  "sub": "Dinner sets",
+  "name": "💙 32pc ceramic dinner set, white with blue flowers",
+  "price": 15990,
+  "unit": "32pc set",
+  "detail": "Elegant white ceramic dinner set with a blue flower print and a fine blue rim, for 6 people. 6 dinner plates, 6 side plates, 6 bowls, 6 cups, 6 saucers and 2 serving platters (32 pieces). A showpiece for Christmas, weddings and visitors",
+  "added": "2026-12-19"
+ },
+ {
   "id": "knife-chef-jinjunli",
   "cat": "cutlery",
   "sub": "Kitchen & butcher knives",
