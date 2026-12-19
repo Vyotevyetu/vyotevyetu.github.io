@@ -1,5 +1,151 @@
 [
  {
+  "id": "sw-y100-12in1-shaver",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 Y100 12-in-1 smartwatch combo with earbuds, shaver & bracelet",
+  "price": 4990,
+  "unit": "1 set",
+  "detail": "Big-screen smartwatch with 5 straps (black sport, black rugged, orange woven, orange wave, navy), wireless earbuds with case, a mini electric shaver, a bead bracelet, clear watch case and wireless charger, all in a gift box. Bluetooth calls, heart rate, sleep and sports modes. Android and iPhone.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sw-i20-ultramax-10in1",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "🎁 i20 10-in-1 smartwatch set with earbuds & 7 straps",
+  "price": 3290,
+  "unit": "1 set",
+  "detail": "2.3-inch big-screen smartwatch with Bluetooth calling, heart rate, blood oxygen and sleep tracking, plus wireless earbuds with charging case, 7 straps (wave, sport and a silver metal link), a clear case and wireless charging cable. Android 5+ and iPhone. Battery lasts 2 to 5 days.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "watch-ladies-square-silicone",
+  "cat": "clothing",
+  "sub": "Watches",
+  "name": "⌚ Ladies square watch with stone bezel, silicone strap",
+  "price": 790,
+  "unit": "1 pc",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Teal & rose gold"
+     ],
+     [
+      "Navy & rose gold"
+     ],
+     [
+      "Pink & rose gold"
+     ],
+     [
+      "Black & gold"
+     ]
+    ]
+   }
+  ],
+  "detail": "Pretty square quartz watch with a sparkly stone-set bezel and soft silicone strap. Light, comfortable and smart for school, office and outings. Teal, navy or pink with rose-gold case, or black with gold case. Any 2 for KES 1,390",
+  "added": "2026-12-19",
+  "vi": {
+   "Black & gold": "watch-ladies-square-silicone-black-gold"
+  }
+ },
+ {
+  "id": "watch-unisex-silicone",
+  "cat": "clothing",
+  "sub": "Watches",
+  "name": "⌚ Unisex silicone strap watch, assorted styles",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Everyday analogue quartz watch with a soft silicone strap for kids, teens and adults. Round and square faces in black, gold and rose gold, mostly black straps with some pink, red, brown and white. Tell us your preferred colour on WhatsApp and we will pick the closest. Any 2 for KES 1,790",
+  "added": "2026-12-19",
+  "imgs": [
+   "watch-unisex-silicone-g1"
+  ]
+ },
+ {
+  "id": "watch-men-official-chrono",
+  "cat": "clothing",
+  "sub": "Watches",
+  "name": "⌚ Men's official metal watch, chronograph style",
+  "price": 1290,
+  "unit": "1 pc",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Gold"
+     ],
+     [
+      "Silver"
+     ]
+    ]
+   }
+  ],
+  "detail": "Bold men's quartz watch with a metal link bracelet and chronograph-style dial (sub-dials are decorative). Smart for the office, church and events. Gold or silver/gunmetal, several dial designs. Gift box available, ask on WhatsApp. Any 2 for KES 2,390",
+  "added": "2026-12-19",
+  "vi": {
+   "Gold": "watch-men-official-chrono-gold",
+   "Silver": "watch-men-official-chrono-silver"
+  }
+ },
+ {
+  "id": "watch-oruss-blue-dial",
+  "cat": "clothing",
+  "sub": "Watches",
+  "name": "⌚ ORUSS men's watch, blue rotating-disc dial, black steel",
+  "price": 4490,
+  "unit": "1 pc",
+  "detail": "Eye-catching men's watch with a deep blue sunray dial, rolling hour and minute discs read against a red pointer, and a black stainless-steel link bracelet. Comes in a gift box with a strap-adjusting pin. A great gift.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "watch-sk-his-hers-stretch",
+  "cat": "clothing",
+  "sub": "Watches",
+  "name": "⌚ His & hers stretch-band watch pair",
+  "price": 1490,
+  "unit": "1 pair",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Gold"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Silver"
+     ]
+    ]
+   }
+  ],
+  "detail": "Matching his and hers quartz watches, one bigger and one smaller, with clear easy-read numbers and a stretchy expanding metal band, no buckle and no holes to fit. Gold, black or silver. Lovely for couples, parents and grandparents.",
+  "added": "2026-12-19",
+  "vi": {
+   "Gold": "watch-sk-his-hers-stretch-gold",
+   "Black": "watch-sk-his-hers-stretch-black",
+   "Silver": "watch-sk-his-hers-stretch-silver"
+  }
+ },
+ {
+  "id": "sw-t800-big-screen",
+  "cat": "clothing",
+  "sub": "Smartwatches & gift sets",
+  "name": "⌚ T800 / T900 big-screen smartwatch with wireless charger",
+  "price": 1690,
+  "unit": "1 pc",
+  "detail": "Big-screen square smartwatch with wireless charging, Bluetooth calls and notifications, heart rate, steps, sleep and sports modes. Comes with charger cable and manual. Android and iPhone.",
+  "added": "2026-12-19",
+  "imgs": [
+   "sw-t800-big-screen-g1"
+  ]
+ },
+ {
   "id": "watch-nurse-fob",
   "cat": "clothing",
   "sub": "Watches",
