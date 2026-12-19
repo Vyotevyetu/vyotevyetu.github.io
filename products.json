@@ -1,5 +1,62 @@
 [
  {
+  "id": "teapot-glass-bamboo",
+  "cat": "glass",
+  "sub": "Glass tea pots",
+  "name": "🫖 Heat-resistant glass teapot with bamboo lid, 1L or 1.8L",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Clear borosilicate glass teapot with a natural bamboo lid and a stainless steel spiral strainer inside the spout, so leaves stay in the pot. Heat-resistant for hot tea, chai, herbal and fruit tea. 1 litre pours 4 to 5 cups, 1.8 litres 7 to 8 cups",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "1 litre",
+      1290
+     ],
+     [
+      "1.8 litres",
+      1590
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "teapot-glass-bamboo-g1",
+   "teapot-glass-bamboo-g2"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "teapot-square-gold-950",
+  "cat": "glass",
+  "sub": "Glass tea pots",
+  "name": "✨ Square glass tea decanter with gold infuser & lid, 950ml",
+  "price": 1090,
+  "unit": "1 pc",
+  "detail": "Square borosilicate glass tea decanter with a tall gold-colour stainless steel infuser and a gold lid with a crown knob. Holds 950ml. Lift out the infuser to stop the brew. A smart piece for the tea table and a lovely gift",
+  "imgs": [
+   "teapot-square-gold-950-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "teapot-ribbed-steel-12",
+  "cat": "glass",
+  "sub": "Glass tea pots",
+  "name": "🫖 Ribbed glass tea decanter with steel infuser & folding handle, 1.2L",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Heat-resistant ribbed glass teapot with a removable stainless steel infuser, a stainless steel lid and a black folding top handle. Holds 1.2 litres, about 5 to 6 cups. For loose tea, chai, herbal and fruit tea",
+  "imgs": [
+   "teapot-ribbed-steel-12-g1",
+   "teapot-ribbed-steel-12-g2",
+   "teapot-ribbed-steel-12-g3"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "grater-5in1-green",
   "cat": "kitchen",
   "sub": "Cutters & choppers",
