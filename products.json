@@ -1,5 +1,115 @@
 [
  {
+  "id": "mixer-7speed-bowl",
+  "cat": "blenders",
+  "sub": "Stand mixers",
+  "name": "🎂 7-speed hand & stand mixer with stainless steel bowl",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "2-in-1 mixer: lift the hand mixer off the stand to use it on its own. 7 speeds, whisks and dough hooks, stainless steel bowl that turns as it mixes. Good for cakes, mandazi, chapati dough, cookies and cream.",
+  "added": "2026-12-19",
+  "imgs": [
+   "mixer-7speed-bowl-g1"
+  ]
+ },
+ {
+  "id": "waffle-raf-r2212",
+  "cat": "kettles",
+  "sub": "Toasters & sandwich makers",
+  "name": "🧇 RAF heart waffle maker, 1000W (R.2212)",
+  "price": 2790,
+  "unit": "1 pc",
+  "detail": "RAF R.2212 waffle maker that makes 5 heart-shaped waffles at once. 1000W double-sided heating, non-stick plates, power and ready lights, cool-touch handle. Easy to wipe clean.",
+  "added": "2026-12-19",
+  "imgs": [
+   "waffle-raf-r2212-g1",
+   "waffle-raf-r2212-g2"
+  ]
+ },
+ {
+  "id": "mixer-ramtons-rm369",
+  "cat": "blenders",
+  "sub": "Stand mixers",
+  "name": "🎂 Ramtons 4.3L stand mixer (RM/369)",
+  "price": 7990,
+  "unit": "1 pc",
+  "detail": "Ramtons RM/369 stand mixer with a 4.3L stainless steel bowl. 5 speeds + turbo, beaters and dough hooks, detachable mixer head. 1 year warranty.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "mixer-silverlove-7l",
+  "cat": "blenders",
+  "sub": "Stand mixers",
+  "name": "🎂 Silver Love 7L stand mixer, white (CX-6081)",
+  "price": 9490,
+  "unit": "1 pc",
+  "detail": "Silver Love CX-6081 tilt-head stand mixer with a big 7L stainless steel bowl, 6 speeds, kneading hook, whisk and flat beater. Rated 2800W on the box. White.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "mixer-reki-6l",
+  "cat": "blenders",
+  "sub": "Stand mixers",
+  "name": "🎂 Reki 6L stand mixer, 1200W, black chrome",
+  "price": 9990,
+  "unit": "1 pc",
+  "detail": "Reki 6L tilt-head stand mixer with planetary mixing action. 1200W, 6 speeds + pulse, stainless steel bowl, splash cover, dough hook, whisk and beater.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "mixer-reki-68l",
+  "cat": "blenders",
+  "sub": "Stand mixers",
+  "name": "🎂 Reki 6.8L commercial stand mixer, black (GI-013B)",
+  "price": 10990,
+  "unit": "1 pc",
+  "detail": "Reki GI-013B heavy-duty stand mixer with a 6.8L stainless steel bowl. 1200W, 6 speeds with turbo, dough hook, whisk, beater and bowl cover. 2 year warranty.",
+  "added": "2026-12-19",
+  "imgs": [
+   "mixer-reki-68l-g1"
+  ]
+ },
+ {
+  "id": "mixer-roch-5in1",
+  "cat": "blenders",
+  "sub": "Stand mixers",
+  "name": "🎂 Roch 5-in-1 stand mixer with blender & meat grinder (RSTM-6676-D)",
+  "price": 14990,
+  "unit": "1 pc",
+  "detail": "Roch RSTM-6676-D(B) all-in-one kitchen machine: stand mixer, glass blender jug and meat mincer on one 1400W base. 6 speeds + pulse, stainless steel bowl, egg whisk, dough hook, mixing blade and splash cover.",
+  "added": "2026-12-19",
+  "imgs": [
+   "mixer-roch-5in1-g1"
+  ]
+ },
+ {
+  "id": "mixer-rebune-sq",
+  "cat": "blenders",
+  "sub": "Stand mixers",
+  "name": "🎂 Rebune heavy-duty stand mixer, black square head",
+  "price": 16990,
+  "unit": "1 pc",
+  "detail": "Rebune heavy-duty stand mixer with a large stainless steel bowl with handle, splash cover, whisk, beater and dough hook. Dial speed control with pulse. Box marked 10L. 2 year warranty.",
+  "added": "2026-12-19",
+  "imgs": [
+   "mixer-rebune-sq-g1"
+  ]
+ },
+ {
+  "id": "mixer-rebune-7l",
+  "cat": "blenders",
+  "sub": "Stand mixers",
+  "name": "🎂 Rebune 7L stand mixer, black & chrome",
+  "price": 17490,
+  "unit": "1 pc",
+  "detail": "Rebune 7L tilt-head stand mixer with chrome trim and a 7L stainless steel bowl with handle. 6 speeds with pulse, splash cover, whisk, beater and dough hook. 2 year warranty.",
+  "added": "2026-12-19",
+  "imgs": [
+   "mixer-rebune-7l-g1",
+   "mixer-rebune-7l-g2"
+  ]
+ },
+ {
   "id": "lug-ftl-ribbed-4in1",
   "cat": "luggage",
   "sub": "Suitcase sets",
