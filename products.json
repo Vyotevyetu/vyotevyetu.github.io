@@ -1,5 +1,60 @@
 [
  {
+  "id": "teapot-pumpkin-wood-12",
+  "cat": "glass",
+  "sub": "Glass tea pots",
+  "name": "🫖 Pumpkin glass tea decanter with steel infuser & wooden grip, 1.2L",
+  "price": 2190,
+  "unit": "1 pc",
+  "detail": "Heat-resistant ribbed pumpkin-shape glass teapot with a removable stainless steel infuser, a stainless steel lid with a dark wood knob and a glass handle with a wooden grip. Holds 1.2 litres, about 5 to 6 cups. Comes boxed, a classy gift",
+  "imgs": [
+   "teapot-pumpkin-wood-12-g1",
+   "teapot-pumpkin-wood-12-g2",
+   "teapot-pumpkin-wood-12-g3"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "teapot-steel-infuser-1300",
+  "cat": "glass",
+  "sub": "Glass tea pots",
+  "name": "🫖 Borosilicate glass tea decanter with steel infuser & lid, 1.3L",
+  "price": 1590,
+  "unit": "1 pc",
+  "detail": "Clear borosilicate glass tea decanter with a tall removable stainless steel infuser and a silver steel lid. Holds 1,300ml, about 6 cups. For loose tea, chai, herbal and fruit tea",
+  "imgs": [
+   "teapot-steel-infuser-1300-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "throw-stripe-tassel",
+  "cat": "bedding",
+  "sub": "Blankets",
+  "name": "🛋️ Striped cotton sofa throw with tassels, 127 x 172cm",
+  "price": 2690,
+  "unit": "1 pc",
+  "detail": "Soft woven cotton sofa cover and throw with tassel ends, 127 x 172cm. Drape it over the sofa, chair or bed for warmth and style. A grey & white stripes, B beige & white stripes",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Grey & white"
+     ],
+     [
+      "B Beige & white"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Grey & white": "throw-stripe-tassel-grey",
+   "B Beige & white": "throw-stripe-tassel-beige"
+  },
+  "added": "2026-12-19"
+ },
+ {
   "id": "teapot-glass-bamboo",
   "cat": "glass",
   "sub": "Glass tea pots",
