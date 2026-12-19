@@ -1,5 +1,219 @@
 [
  {
+  "id": "ext-highastra-6way",
+  "cat": "home",
+  "sub": "Switches & sockets",
+  "name": "🔌 High Astra 6-way extension with USB & Type-C charging, switch, 3m",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "High Astra 6-way power extension with 6 universal sockets that take UK 3-pin, 2-pin and round plugs, plus USB and Type-C ports to charge phones without an adapter. Main on/off switch, 3 metre cable, 2500W max, 250V. Colour-ringed sockets so you see which plug is which. Unibody design, rated for 5000 plug-ins",
+  "imgs": [
+   "ext-highastra-6way-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "ext-highastra-5way",
+  "cat": "home",
+  "sub": "Switches & sockets",
+  "name": "🔌 High Astra 5-way extension with 2 USB + Type-C, switch, 2m",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "High Astra 5-way power extension with 5 universal sockets for UK 3-pin, 2-pin and round plugs, 2 USB ports and 1 Type-C port for phone charging. Red on/off rocker switch, 2 metre cable, 2500W max. Colour-ringed sockets, unibody design",
+  "imgs": [
+   "ext-highastra-5way-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "ext-f8-8way",
+  "cat": "home",
+  "sub": "Switches & sockets",
+  "name": "🔌 F8 8-way extension with 2 USB + Type-C ports",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Long 8-way power extension (model F8) with 8 colour-coded universal sockets for UK 3-pin, 2-pin and round plugs, 2 USB ports and 1 Type-C port. Power for the TV, decoder, router, fridge and phone chargers from one wall socket. White body with a UK 3-pin plug",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "reg-13kg-cosco",
+  "cat": "cookers",
+  "sub": "Gas pipes & accessories",
+  "name": "🔥 13kg gas regulator, Cosco type, with on/off lever",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Low-pressure LPG gas regulator for 12kg and 13kg cylinders (Cosco type). Screws onto the cylinder valve, with a black on/off lever and a hose nozzle for the gas pipe. Fits K-Gas, Total, Pro Gas, Afrigas and other 13kg cylinders with the same valve. Add a 2m orange gas pipe for KES 290",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "reg-6kg-pac-gr18",
+  "cat": "cookers",
+  "sub": "Gas pipes & accessories",
+  "name": "🔥 PAC GR18 snap-on gas regulator for 6kg cylinders",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "PAC GR18 compact snap-on low-pressure regulator for 6kg LPG cylinders. Clicks onto the cylinder valve, with a knob to open and close the gas and a hose nozzle for the pipe. Comes boxed. Add a 2m orange gas pipe for KES 290",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "reg-13kg-gauge-gr35m",
+  "cat": "cookers",
+  "sub": "Gas pipes & accessories",
+  "name": "🔥 13kg gas regulator with pressure gauge (GR35-M)",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Low-pressure LPG regulator for 13kg cylinders with a built-in pressure gauge, so you can see when the gas is running low before it finishes mid-cooking. On/off switch and hose nozzle for the gas pipe. Model GR35-M, comes boxed. Add a 2m orange gas pipe for KES 290",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "gas-pipe-orange",
+  "cat": "cookers",
+  "sub": "Gas pipes & accessories",
+  "name": "🔥 Orange LPG gas delivery pipe, cut to length",
+  "price": 390,
+  "unit": "2 metres",
+  "detail": "Flexible orange LPG gas pipe that connects the cylinder regulator to your cooker or burner. Cut to the length you need: 2, 3 or 5 metres. Add 2 metres to any gas regulator for KES 290. Fit with hose clips and replace a cracked pipe straight away",
+  "opts": [
+   {
+    "n": "Length",
+    "v": [
+     [
+      "2 metres",
+      390
+     ],
+     [
+      "3 metres",
+      490
+     ],
+     [
+      "5 metres",
+      750
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "mug-a003-plain",
+  "cat": "mugs",
+  "sub": "Printed & coloured mugs",
+  "name": "☕ Plain glossy ceramic mugs, grey, mint, teal or white (A003)",
+  "price": 690,
+  "unit": "6pc set",
+  "detail": "Plain glossy ceramic mugs, set of 6 in one colour. A grey (A003-4P), B mint green with black rim (A003-138P), C teal with white inside (A003-7P) KES 790 a set. D plain white (A003-2P) KES 690 a set, great for printing or office tea. Any 2 coloured sets for KES 1,450. Stand not included",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Grey",
+      790
+     ],
+     [
+      "B Mint green, black rim",
+      790
+     ],
+     [
+      "C Teal",
+      790
+     ],
+     [
+      "D White",
+      690
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Grey": "mug-a003-plain-grey",
+   "B Mint green, black rim": "mug-a003-plain-mint",
+   "C Teal": "mug-a003-plain-teal",
+   "D White": "mug-a003-plain-white"
+  },
+  "added": "2026-12-19"
+ },
+ {
+  "id": "wine-deli-1261",
+  "cat": "glass",
+  "sub": "Wine, whisky & party glasses",
+  "name": "🍷 Deli Yunze ribbed wine glasses 350ml, 6pcs (1261)",
+  "price": 1490,
+  "unit": "6pc set",
+  "detail": "Deli Glass Yunze goblets with a soft wave-ribbed bowl and a tall slim stem. Holds 350ml each. Lead-free clear glass, box of 6. For wine, juice and parties, and a neat Christmas gift",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "wok-honeycomb-3",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🍳 Honeycomb non-stick wok pans 24, 26 & 28cm, single or set of 3",
+  "price": 1390,
+  "unit": "1 pc",
+  "detail": "Deep wok frying pans with a honeycomb etched non-stick surface that resists scratches, and a long stainless steel handle. 24cm holds about 2L, 26cm about 2.5L, 28cm about 3L. For stir fry, eggs, chips and stews. Buy one size or the full set of 3 in a box",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "24cm",
+      1390
+     ],
+     [
+      "26cm",
+      1550
+     ],
+     [
+      "28cm",
+      1690
+     ],
+     [
+      "Set of 3",
+      3990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "bucket-steel",
+  "cat": "home",
+  "sub": "Cleaning supplies",
+  "name": "🪣 Stainless steel bucket with handle, 10L to 20L",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Heavy stainless steel bucket with a steel carry handle and red grips. Rust-free and easy to clean. For water storage, bathing, laundry, milk and the shamba. Sizes 10L, 12L, 16L, 18L and 20L",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "10L",
+      1190
+     ],
+     [
+      "12L",
+      1350
+     ],
+     [
+      "16L",
+      1590
+     ],
+     [
+      "18L",
+      1750
+     ],
+     [
+      "20L",
+      1890
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "chafe-round28-gold",
   "cat": "hotpots",
   "sub": "Chafing dishes & food warmers",
