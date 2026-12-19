@@ -1,5 +1,15 @@
 [
  {
+  "id": "mixer-rebune-sq",
+  "cat": "blenders",
+  "sub": "Stand mixers",
+  "name": "🎂 Rebune 7L heavy-duty stand mixer, black square head",
+  "price": 16990,
+  "unit": "1 pc",
+  "detail": "Rebune heavy-duty stand mixer with a 7L stainless steel bowl with handle, splash cover, whisk, beater and dough hook. Dial speed control with pulse. 2 year warranty.",
+  "added": "2026-12-19"
+ },
+ {
   "id": "mixer-7speed-bowl",
   "cat": "blenders",
   "sub": "Stand mixers",
@@ -80,19 +90,6 @@
   "added": "2026-12-19",
   "imgs": [
    "mixer-roch-5in1-g1"
-  ]
- },
- {
-  "id": "mixer-rebune-sq",
-  "cat": "blenders",
-  "sub": "Stand mixers",
-  "name": "🎂 Rebune heavy-duty stand mixer, black square head",
-  "price": 16990,
-  "unit": "1 pc",
-  "detail": "Rebune heavy-duty stand mixer with a large stainless steel bowl with handle, splash cover, whisk, beater and dough hook. Dial speed control with pulse. Box marked 10L. 2 year warranty.",
-  "added": "2026-12-19",
-  "imgs": [
-   "mixer-rebune-sq-g1"
   ]
  },
  {
