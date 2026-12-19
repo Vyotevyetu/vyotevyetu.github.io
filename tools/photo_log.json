@@ -238,5 +238,125 @@
   "date": "2026-12-19",
   "action": "hd",
   "source": "https://img.ltwebstatic.com/images3_spmp/2024/12/29/31/17354054002d7c1def4305fcda7e31216f2e0b4604_thumbnail_750x999.jpg"
+ },
+ {
+  "id": "dish-rack-sunda-3",
+  "date": "2026-12-20",
+  "action": "upscale",
+  "source": "Canva AI upscale of the existing photo; no exact HD match online (1850 label kept, it sits between the rack arches)"
+ },
+ {
+  "id": "garlic-tools-ring",
+  "date": "2026-12-20",
+  "action": "hd",
+  "source": "https://m.media-amazon.com/images/I/61O0wIQHujL.jpg (Amazon B0D8WSJLP1, same listing as the supplier poster; cropped to the press)"
+ },
+ {
+  "id": "mwcover-vent",
+  "date": "2026-12-20",
+  "action": "upscale",
+  "source": "cropped off the 3 inset circles, then Canva AI upscale"
+ },
+ {
+  "id": "kit-chapati-press",
+  "date": "2026-12-20",
+  "action": "upscale",
+  "source": "cropped one press from the poster, then Canva AI upscale; poster kept in gallery"
+ },
+ {
+  "id": "soap-acrylic",
+  "date": "2026-12-20",
+  "action": "crop",
+  "source": "trimmed blurred side bars; not upscaled because of the box text"
+ },
+ {
+  "id": "towel-combo",
+  "date": "2026-12-20",
+  "action": "crop",
+  "source": "cut off poster text remains; small blurred patch still at top; AI upscale rejected: it changed the towel texture"
+ },
+ {
+  "id": "towel-cotton",
+  "date": "2026-12-20",
+  "action": "crop",
+  "source": "cut off icons, slogan and blurred sides; AI upscale rejected: it made the terry cotton look flat"
+ },
+ {
+  "id": "towel-hanging",
+  "date": "2026-12-20",
+  "action": "skip",
+  "source": "icons and slogan badge overlap the towels, cannot crop; no exact match online; own photo would help"
+ },
+ {
+  "id": "board-bamboo",
+  "date": "2026-12-20",
+  "action": "crop",
+  "source": "cut off headline; AI upscale rejected: it changed the bamboo grain"
+ },
+ {
+  "id": "uken-oil-filter",
+  "date": "2026-12-20",
+  "action": "skip",
+  "source": "already a clean real photo (1080px)"
+ },
+ {
+  "id": "dish-rack-kenpoly-dd1",
+  "date": "2026-12-20",
+  "action": "skip",
+  "source": "already cropped and clean (752px), full clean photo in gallery"
+ },
+ {
+  "id": "uken-strainer",
+  "date": "2026-12-20",
+  "action": "skip",
+  "source": "already a clean real photo (1080px)"
+ },
+ {
+  "id": "mortar-wooden",
+  "date": "2026-12-20",
+  "action": "upscale",
+  "source": "new crop from the poster showing the whole pestle, then Canva AI upscale"
+ },
+ {
+  "id": "foodcover-umbrella",
+  "date": "2026-12-20",
+  "action": "upscale",
+  "source": "cropped the top photo from the poster, then Canva AI upscale; poster kept in gallery"
+ },
+ {
+  "id": "uken-fruit-basket",
+  "date": "2026-12-20",
+  "action": "skip",
+  "source": "already a clean real photo (1080px); top basket is cut off, own photo would help"
+ },
+ {
+  "id": "dish-rack-kenstar-tray",
+  "date": "2026-12-20",
+  "action": "crop",
+  "source": "cut off white sliver and empty black space; still only 496px: Canva AI credits ran out; original photo would help"
+ },
+ {
+  "id": "kit-shelf-raiser",
+  "date": "2026-12-20",
+  "action": "skip",
+  "source": "already a clean HD photo (1000px)"
+ },
+ {
+  "id": "thermometer-food-digital",
+  "date": "2026-12-20",
+  "action": "skip",
+  "source": "text is the product packaging itself; photo is clean (1080px)"
+ },
+ {
+  "id": "oil-jar-bamboo",
+  "date": "2026-12-20",
+  "action": "skip",
+  "source": "already a clean HD photo (1025px)"
+ },
+ {
+  "id": "squeezer-767-classic",
+  "date": "2026-12-20",
+  "action": "skip",
+  "source": "clean real photo (1080px); text is the box and the 767 model code"
  }
 ]

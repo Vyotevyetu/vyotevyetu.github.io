@@ -3923,7 +3923,8 @@
   "detail": "Natural mango wood kinu with pestle and dark band details (702225). Crush garlic, ginger, pepper, cumin and pilau masala, or grind herbs into paste. Light and easy to clean. For a heavy stone-look one see our black marbled kinu.",
   "added": "2026-12-17",
   "imgs": [
-   "mortar-wooden-g1"
+   "mortar-wooden-g1",
+   "mortar-wooden-g2"
   ]
  },
  {
@@ -8195,7 +8196,8 @@
    "mwcover-vent-g1",
    "mwcover-vent-g2",
    "mwcover-vent-g3",
-   "mwcover-vent-g4"
+   "mwcover-vent-g4",
+   "mwcover-vent-g6"
   ],
   "vids": [
    "mwcover-vent-1"
@@ -8729,7 +8731,8 @@
   },
   "sub": "Dish racks",
   "imgs": [
-   "dish-rack-kenstar-tray-g1"
+   "dish-rack-kenstar-tray-g1",
+   "dish-rack-kenstar-tray-g2"
   ]
  },
  {
@@ -16151,7 +16154,8 @@
   "price": 790,
   "unit": "1 pc",
   "imgs": [
-   "soap-acrylic-g1"
+   "soap-acrylic-g1",
+   "soap-acrylic-g2"
   ],
   "added": "2026-11-01",
   "sub": "Sink accessories"
@@ -16180,7 +16184,10 @@
   "price": 990,
   "unit": "3 pcs",
   "added": "2026-11-01",
-  "sub": "Kitchen towels & holders"
+  "sub": "Kitchen towels & holders",
+  "imgs": [
+   "towel-cotton-g1"
+  ]
  },
  {
   "id": "towel-hanging",
@@ -16200,7 +16207,10 @@
   "price": 1290,
   "unit": "6pc set",
   "added": "2026-11-01",
-  "sub": "Kitchen towels & holders"
+  "sub": "Kitchen towels & holders",
+  "imgs": [
+   "towel-combo-g1"
+  ]
  },
  {
   "id": "hold-gold-set",
@@ -23590,7 +23600,10 @@
   "price": 450,
   "unit": "1 pc",
   "added": "2026-11-27",
-  "sub": "Baking & measuring"
+  "sub": "Baking & measuring",
+  "imgs": [
+   "kit-chapati-press-g1"
+  ]
  },
  {
   "id": "bottle-motion-800",
@@ -24099,7 +24112,10 @@
   "detail": "Curved stainless garlic grater: just rock it over the cloves. Easy to wash. Any 2 garlic tools KES 790",
   "added": "2026-11-27",
   "of": "garlic-tools",
-  "sub": "Garlic, lemon & kinu tools"
+  "sub": "Garlic, lemon & kinu tools",
+  "imgs": [
+   "garlic-tools-ring-g1"
+  ]
  },
  {
   "id": "grater-cone",
@@ -30144,7 +30160,10 @@
   "unit": "1 pc",
   "detail": "Fold-up blue mesh food cover with a lace edge. Opens like an umbrella over plates and bowls to keep off flies, dust and insects while air flows through. Folds flat to store. Home, picnics and parties. Any 3 cooking spoons, skimmers or food covers KES 1,050",
   "added": "2026-12-04",
-  "sub": "Food covers & foil"
+  "sub": "Food covers & foil",
+  "imgs": [
+   "foodcover-umbrella-g1"
+  ]
  },
  {
   "id": "board-bamboo",
@@ -30181,7 +30200,10 @@
    }
   ],
   "added": "2026-12-04",
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Kitchen tools & gadgets",
+  "imgs": [
+   "board-bamboo-g1"
+  ]
  },
  {
   "id": "fruit-rack-fr03",
