@@ -1,5 +1,246 @@
 [
  {
+  "id": "nunix-c20mx1",
+  "cat": "microwaves",
+  "sub": "Digital & manual microwaves",
+  "name": "🍕 Nunix 20L manual microwave, white or black (C20MX1)",
+  "price": 7490,
+  "unit": "1 pc",
+  "detail": "Nunix C20MX1 20L solo microwave with easy dial controls: 700W output, 5 power levels, 35-minute timer, defrost, glass turntable and a ding when cooking ends. White or black. 1 year warranty.",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-11-01",
+  "vi": {
+   "White": "nunix-c20mx1-white",
+   "Black": "nunix-c20mx1-black"
+  },
+  "imgs": [
+   "nunix-c20mx1-g1"
+  ]
+ },
+ {
+  "id": "microwave-mw-20l-digital",
+  "cat": "microwaves",
+  "sub": "Digital & manual microwaves",
+  "name": "🍕 20L digital microwave, white (MW-003) or black (MW-005)",
+  "price": 7790,
+  "unit": "1 pc",
+  "detail": "20L microwave with a touch keypad and one-touch menus for potato, pasta, pizza, popcorn, veggies, meat, fish and reheat. Defrost setting, glass turntable, kitchen timer and a cooking end signal. White (MW-003) or black (MW-005). Any 2 for KES 14,490",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "White (MW-003)"
+     ],
+     [
+      "Black (MW-005)"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19",
+  "vi": {
+   "White (MW-003)": "microwave-mw-20l-digital-white-mw-003",
+   "Black (MW-005)": "microwave-mw-20l-digital-black-mw-005"
+  },
+  "imgs": [
+   "microwave-mw-20l-digital-g1"
+  ]
+ },
+ {
+  "id": "nunix-c20pg",
+  "cat": "microwaves",
+  "sub": "Microwaves with grill",
+  "name": "🍕 Nunix 20L digital microwave with grill, silver (C20PG)",
+  "price": 8990,
+  "unit": "1 pc",
+  "detail": "Nunix C20PG 20L digital microwave with an 800W grill for crisping chicken, toast and pizza. Touch panel with auto menus, defrost, child lock, glass turntable. Black glass door with silver panel. 1 year warranty.",
+  "added": "2026-11-01",
+  "imgs": [
+   "nunix-c20pg-g1",
+   "nunix-c20pg-g2"
+  ]
+ },
+ {
+  "id": "microwave-hanmac-hmr20mb",
+  "cat": "microwaves",
+  "sub": "Digital & manual microwaves",
+  "name": "🍕 Hanmac 20L manual microwave, black (HMR20MB)",
+  "price": 7490,
+  "unit": "1 pc",
+  "detail": "Hanmac HMR20MB 20L solo microwave with 2 simple dials: 700W energy-saving output, 5 power levels, 35-minute timer and defrost by weight. Black. 3 year warranty.",
+  "added": "2026-12-19",
+  "imgs": [
+   "microwave-hanmac-hmr20mb-g1",
+   "microwave-hanmac-hmr20mb-g2"
+  ]
+ },
+ {
+  "id": "microwave-hanmac-hmr20m2",
+  "cat": "microwaves",
+  "sub": "Digital & manual microwaves",
+  "name": "🍕 Hanmac 20L retro manual microwave, mint green & rose gold (HMR20M2)",
+  "price": 7990,
+  "unit": "1 pc",
+  "detail": "Retro-style Hanmac HMR20M2 20L microwave in mint green with rose gold knobs, rose gold window trim and a marble-look handle. 700W, 5 power levels, 35-minute timer and defrost. 3 year warranty.",
+  "added": "2026-12-19",
+  "imgs": [
+   "microwave-hanmac-hmr20m2-g1",
+   "microwave-hanmac-hmr20m2-g2"
+  ]
+ },
+ {
+  "id": "microwave-hanmac-hmr20e2",
+  "cat": "microwaves",
+  "sub": "Digital & manual microwaves",
+  "name": "🍕 Hanmac 20L retro digital microwave, mint green & rose gold (HMR20E2)",
+  "price": 8990,
+  "unit": "1 pc",
+  "detail": "Retro Hanmac HMR20E2 20L digital microwave in mint green with rose gold buttons and a marble-look handle. Digital display, 8 auto menus, multi-stage cooking, 95-minute timer, 700W and defrost. 3 year warranty.",
+  "added": "2026-12-19",
+  "imgs": [
+   "microwave-hanmac-hmr20e2-g1",
+   "microwave-hanmac-hmr20e2-g2"
+  ]
+ },
+ {
+  "id": "microwave-hanmac-hmr20eg3",
+  "cat": "microwaves",
+  "sub": "Microwaves with grill",
+  "name": "🍕 Hanmac 20L digital microwave with grill, silver (HMR20EG3)",
+  "price": 9990,
+  "unit": "1 pc",
+  "detail": "Hanmac HMR20EG3 20L digital microwave with grill in a silver mirror finish. 800W, 9 auto menus incl. popcorn, 99:99 cooking timer, defrost, child lock and cooking end signal. 3 year warranty.",
+  "added": "2026-12-19",
+  "imgs": [
+   "microwave-hanmac-hmr20eg3-g1",
+   "microwave-hanmac-hmr20eg3-g2"
+  ]
+ },
+ {
+  "id": "microwave-primdale-wl111",
+  "cat": "microwaves",
+  "sub": "Digital & manual microwaves",
+  "name": "🍕 Primdale 20L retro digital microwave, black (WL-111)",
+  "price": 7990,
+  "unit": "1 pc",
+  "detail": "Primdale WL-111 20L microwave with a retro rounded window, chrome handle and dial. 700W, touch keypad with auto-cook menus, power levels, defrost and child lock. Black.",
+  "added": "2026-12-19",
+  "imgs": [
+   "microwave-primdale-wl111-g1"
+  ]
+ },
+ {
+  "id": "microwave-syinix-20l-grill",
+  "cat": "microwaves",
+  "sub": "Microwaves with grill",
+  "name": "🍕 Syinix 20L digital microwave with grill, black",
+  "price": 9490,
+  "unit": "1 pc",
+  "detail": "Syinix 20L digital microwave with a 1000W grill combo for a crispy finish. Digital display, dial for time, weight and auto menus, defrost and quick start. Black glass door. 12 months warranty.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "microwave-ramtons-rm682",
+  "cat": "microwaves",
+  "sub": "Microwaves with grill",
+  "name": "🍕 Ramtons 20L digital microwave with grill, mirror black (RM/682)",
+  "price": 11490,
+  "unit": "1 pc",
+  "detail": "Ramtons RM/682 20L microwave with grill in a black mirror finish. 700W microwave, 1000W grill, combi cooking, 5 power levels, weight and time defrost, auto menus and +30 sec quick start. Grill rack included. 1 year warranty.",
+  "added": "2026-12-19",
+  "imgs": [
+   "microwave-ramtons-rm682-g1"
+  ]
+ },
+ {
+  "id": "microwave-roch-25l-grill",
+  "cat": "microwaves",
+  "sub": "Microwaves with grill",
+  "name": "🍕 Roch 25L digital microwave with grill, black (RMW-25LDG-A)",
+  "price": 11990,
+  "unit": "1 pc",
+  "detail": "Roch RMW-25LDG-A(B) 25L microwave with grill. 900W output, digital display with dial, auto menu, defrost by weight and time, speedy cooking and clock. Black mirror door. Holds about 25 litres.",
+  "added": "2026-12-19",
+  "imgs": [
+   "microwave-roch-25l-grill-g1",
+   "microwave-roch-25l-grill-g2"
+  ]
+ },
+ {
+  "id": "microwave-mika-20l-grill-silver",
+  "cat": "microwaves",
+  "sub": "Microwaves with grill",
+  "name": "🍕 Mika 20L digital microwave with grill, silver mirror (Diamond collection)",
+  "price": 11990,
+  "unit": "1 pc",
+  "detail": "Mika Diamond collection 20L microwave with a 1000W combi grill and mirror door. 7 auto menus, 11 power levels, multi-stage cooking, express cook buttons, weight/time defrost and clock. Grill rack included. 2 year warranty.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "microwave-visionplus-25l-grill",
+  "cat": "microwaves",
+  "sub": "Microwaves with grill",
+  "name": "🍕 Vision Plus 25L digital microwave with grill, silver (VPMW25GD-S)",
+  "price": 12490,
+  "unit": "1 pc",
+  "detail": "Vision Plus VPMW25GD-S 25L extra-large microwave with grill. 900W, digital panel, large 10.5-inch glass turntable, grill rack, child safety lock and zero leakage design. Silver. 24 month warranty.",
+  "added": "2026-12-19",
+  "imgs": [
+   "microwave-visionplus-25l-grill-g1",
+   "microwave-visionplus-25l-grill-g2",
+   "microwave-visionplus-25l-grill-g3",
+   "microwave-visionplus-25l-grill-g4"
+  ]
+ },
+ {
+  "id": "microwave-mika-25l-grill",
+  "cat": "microwaves",
+  "sub": "Microwaves with grill",
+  "name": "🍕 Mika 25L digital microwave with grill, mirror black (MMWDGPH2525MB)",
+  "price": 14490,
+  "unit": "1 pc",
+  "detail": "Mika 25L digital microwave with grill. Big 25L cavity for family meals, grill, combi and microwave modes, 11 power levels, auto menus, multi-stage cooking, memory function, kitchen timer and weight/time defrost. 2 year warranty.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "microwave-roch-28l-grill",
+  "cat": "microwaves",
+  "sub": "Microwaves with grill",
+  "name": "🍕 Roch 28L digital microwave with grill, black mirror (RMW-30LDGT-A)",
+  "price": 16490,
+  "unit": "1 pc",
+  "detail": "Large Roch RMW-30LDGT-A(B) microwave, 28 litres on the box. Membrane touch control with auto menus, 900W, grill, 11 power levels, speedy cooking, defrost by weight and time and a stainless handle.",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "microwave-lg-ms2595cis",
+  "cat": "microwaves",
+  "sub": "Digital & manual microwaves",
+  "name": "🍕 LG NeoChef 25L smart inverter microwave, stainless (MS2595CIS)",
+  "price": 21990,
+  "unit": "1 pc",
+  "detail": "LG MS2595CIS NeoChef 25L solo microwave with Smart Inverter for even heating and defrosting, 1000W, EasyClean antibacterial coating, touch panel with auto cook and a sleek stainless steel finish.",
+  "added": "2026-12-19",
+  "imgs": [
+   "microwave-lg-ms2595cis-g1",
+   "microwave-lg-ms2595cis-g2",
+   "microwave-lg-ms2595cis-g3"
+  ]
+ },
+ {
   "id": "sw-y100-12in1-shaver",
   "cat": "clothing",
   "sub": "Smartwatches & gift sets",
@@ -11351,31 +11592,11 @@
   "sub": "Digital & manual microwaves"
  },
  {
-  "id": "nunix-c20pg",
-  "cat": "microwaves",
-  "name": "Nunix microwave with grill",
-  "detail": "C20PG, 20L digital, silver, 800W grill. 1 year warranty",
-  "price": 8790,
-  "unit": "1 pc",
-  "added": "2026-11-01",
-  "sub": "Microwaves with grill"
- },
- {
   "id": "nunix-c20pg1",
   "cat": "microwaves",
   "name": "Nunix digital microwave",
   "detail": "C20PG1, 20L, black, child lock. 1 year warranty",
   "price": 8490,
-  "unit": "1 pc",
-  "added": "2026-11-01",
-  "sub": "Digital & manual microwaves"
- },
- {
-  "id": "nunix-c20mx1",
-  "cat": "microwaves",
-  "name": "Nunix manual microwave",
-  "detail": "C20MX1, 20L, white, dial controls. 1 year warranty",
-  "price": 7490,
   "unit": "1 pc",
   "added": "2026-11-01",
   "sub": "Digital & manual microwaves"
