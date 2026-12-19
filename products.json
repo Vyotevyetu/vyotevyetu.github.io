@@ -1,5 +1,151 @@
 [
  {
+  "id": "plate-steel-3sec-28",
+  "cat": "plates",
+  "sub": "Stainless steel plates",
+  "name": "🍽️ Stainless steel 3-section partition plate, 28cm",
+  "price": 550,
+  "unit": "1 pc",
+  "detail": "Round 28cm stainless steel plate with 3 sections, one big for ugali or rice and two smaller for stew and greens. Rolled rim, rust-free and unbreakable. For homes, schools, hotels and canteens. Any 6 for KES 2,990",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "kettle-lion-alu",
+  "cat": "cookware",
+  "sub": "Aluminium sufuria sets",
+  "name": "🫖 Lion Brand aluminium kettle, 1.5L to 12L",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Kenyan-made Lion Brand aluminium kettle (birika) for the gas cooker, jiko or stove. Black heat-safe handle and green lid knob. Sizes: 14cm holds 1.5L, 16cm 2L, 18cm 2.5L, 20cm 3L, 22cm 5L, 24cm 7L, 26cm 8L, 28cm 10L and 30cm 12L for big families, schools and hotels",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "14cm, 1.5L",
+      1190
+     ],
+     [
+      "16cm, 2L",
+      1250
+     ],
+     [
+      "18cm, 2.5L",
+      1390
+     ],
+     [
+      "20cm, 3L",
+      1490
+     ],
+     [
+      "22cm, 5L",
+      1590
+     ],
+     [
+      "24cm, 7L",
+      2450
+     ],
+     [
+      "26cm, 8L",
+      2690
+     ],
+     [
+      "28cm, 10L",
+      3190
+     ],
+     [
+      "30cm, 12L",
+      3490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "knife-silverstone-butcher",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Silverstone heavy butcher knife, wooden handle",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Heavy wide-blade butcher knife with a riveted wooden handle. Cuts meat, chicken and big vegetables with ease. For butcheries, hotels and home kitchens. Any 2 for KES 790",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "bowl-wood-salad",
+  "cat": "plates",
+  "sub": "Bowls",
+  "name": "🥗 Wooden salad & dough bowl, round or oval",
+  "price": 2690,
+  "unit": "1 pc",
+  "detail": "Natural wooden bowl for salads, fruit, serving and kneading dough. Round in dark acacia wood or oval in light bamboo. Smooth finish, sturdy and long lasting. Wash by hand and dry well",
+  "opts": [
+   {
+    "n": "Shape",
+    "v": [
+     [
+      "Round, acacia"
+     ],
+     [
+      "Oval, bamboo"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Round, acacia": "bowl-wood-salad-round",
+   "Oval, bamboo": "bowl-wood-salad-oval"
+  },
+  "added": "2026-12-19"
+ },
+ {
+  "id": "bowl-acrylic-bamboo-lid",
+  "cat": "plates",
+  "sub": "Bowls",
+  "name": "🥗 Ribbed acrylic salad bowl with handle & bamboo lid",
+  "price": 1590,
+  "unit": "1 pc",
+  "detail": "Clear ribbed acrylic bowl with a side handle and a round bamboo lid with a wooden knob. For salad, fruit, popcorn and serving. Light and unbreakable, the lid keeps food covered",
+  "imgs": [
+   "bowl-acrylic-bamboo-lid-g1",
+   "bowl-acrylic-bamboo-lid-g2"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "bowl-acrylic-lid-spoons",
+  "cat": "plates",
+  "sub": "Bowls",
+  "name": "🥗 Acrylic fruit & salad bowl with lid and 2 serving spoons",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Clear patterned acrylic bowl with a snap-on plastic lid and 2 salad serving spoons that store on the lid. Spoons in green, blue, cream or pink. For fruit salad, salad and snacks. Any 2 for KES 1,690",
+  "opts": [
+   {
+    "n": "Spoon colour",
+    "v": [
+     [
+      "Green"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Cream"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "bowl-acrylic-lid-spoons-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "ext-highastra-6way",
   "cat": "home",
   "sub": "Switches & sockets",
@@ -211,7 +357,10 @@
     ]
    }
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgs": [
+   "bucket-steel-g1"
+  ]
  },
  {
   "id": "chafe-round28-gold",
