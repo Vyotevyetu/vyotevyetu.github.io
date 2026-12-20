@@ -1,5 +1,137 @@
 [
  {
+  "id": "mat-kitchen-zigzag-2pc",
+  "cat": "mats",
+  "sub": "Door, floor & kitchen mats",
+  "name": "🧡 3D zigzag kitchen runner set, 2pc, 50 x 180cm + 50 x 80cm",
+  "price": 1790,
+  "unit": "2pc set",
+  "detail": "Two-piece kitchen floor set in a 3D zigzag pattern: a long 50 x 180cm runner for the sink and counter plus a 50 x 80cm mat. Non-slip grip underneath and an easy-clean surface, also good for the entryway or hallway. A brown, B black and grey, C light grey. Any 2 sets for KES 3,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Brown"
+     ],
+     [
+      "B Black & grey"
+     ],
+     [
+      "C Light grey"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Brown": "mat-kitchen-zigzag-2pc-brown",
+   "B Black & grey": "mat-kitchen-zigzag-2pc-black",
+   "C Light grey": "mat-kitchen-zigzag-2pc-lgrey"
+  },
+  "imgs": [
+   "mat-kitchen-zigzag-2pc-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "net-round-school",
+  "cat": "bedding",
+  "sub": "Mosquito nets",
+  "name": "🦟 Round hanging mosquito net, school & baby cot size, blue or white",
+  "price": 550,
+  "unit": "1 net",
+  "detail": "Plain round mosquito net in soft polyester mesh that hangs from one hook above the bed. School and baby cot size, for a boarding school bed, single bed or cot. Blue or white. Any 2 nets for KES 990",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Blue": "net-round-school-blue",
+   "White": "net-round-school-white"
+  },
+  "added": "2026-12-19"
+ },
+ {
+  "id": "bucket-uken-steel",
+  "cat": "home",
+  "sub": "Cleaning supplies",
+  "name": "🪣 Uken stainless steel bucket with handle, 11L to 20L",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Uken stainless steel bucket with a steel wire handle and a rolled rim. Rust-free and easy to clean, for water, laundry, bathing, milk and the shamba. Sizes 11L, 13L, 16L and 20L",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "11L",
+      990
+     ],
+     [
+      "13L",
+      1090
+     ],
+     [
+      "16L",
+      1250
+     ],
+     [
+      "20L",
+      1450
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sound-artel-at107t",
+  "cat": "microwaves",
+  "sub": "Home theatre & speakers",
+  "name": "🔊 Artel AT-107T 3.1 tall boy speaker system",
+  "price": 5990,
+  "unit": "1 set",
+  "detail": "3.1 tall boy speaker system: two tall tower speakers, a centre speaker and a subwoofer in black with orange accents. Bluetooth, FM radio, USB, SD card and AUX in, with a big remote control. Rated 20,000W PMPO on the box",
+  "imgs": [
+   "sound-artel-at107t-g1",
+   "sound-artel-at107t-g2",
+   "sound-artel-at107t-g3"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sound-artel-at101",
+  "cat": "microwaves",
+  "sub": "Home theatre & speakers",
+  "name": "🔊 Artel AT-101 3.1 subwoofer speaker system",
+  "price": 4490,
+  "unit": "1 set",
+  "detail": "3.1 home speaker system: a subwoofer with a green RGB light ring, a horizontal centre speaker and two side speakers. Bluetooth, FM radio, USB, SD card and AUX in, with a remote control. Rated 20,000W PMPO on the box",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "sound-artel-at108",
+  "cat": "microwaves",
+  "sub": "Home theatre & speakers",
+  "name": "🔊 Artel AT-108 3.1 subwoofer speaker system",
+  "price": 4490,
+  "unit": "1 set",
+  "detail": "3.1 home speaker system: a subwoofer with blue LED light bars and a display, a horizontal centre speaker and two side speakers. Bluetooth, FM radio, USB, SD card and a remote control. Rated 20,000W PMPO on the box. About 5.8kg, box 40 x 37.5 x 35cm",
+  "imgs": [
+   "sound-artel-at108-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "roller-jade-guasha",
   "cat": "beauty",
   "sub": "Skin, nail & foot care",
