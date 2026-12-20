@@ -1,5 +1,68 @@
 [
  {
+  "id": "bedsheet-2plus2-6x6",
+  "cat": "bedding",
+  "sub": "Bedsheets",
+  "name": "🛏️ Cotton bedsheet set, 2 bedsheets + 2 pillowcases, 6x6, 11 designs",
+  "price": 1490,
+  "unit": "4pc set",
+  "detail": "Soft, durable cotton bedsheet set with 2 flat bedsheets and 2 matching pillowcases for a 6 x 6 bed. Two sheets means one to lay on the mattress and one to cover with, or a spare for wash day. 11 designs: grey floral, navy and beige stripe, sky blue with pink flowers, cream hearts, navy stars, grey check, blue plaid, grey with blue and orange flowers, small black leaves, navy and grey stripe, and cream moons and stars. Any 2 sets for KES 2,790",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Grey floral on white"
+     ],
+     [
+      "B Navy & beige stripe"
+     ],
+     [
+      "C Sky blue with pink flowers"
+     ],
+     [
+      "D Cream with brown hearts"
+     ],
+     [
+      "E White with navy stars"
+     ],
+     [
+      "F Grey check"
+     ],
+     [
+      "G Blue plaid"
+     ],
+     [
+      "H Grey with blue & orange flowers"
+     ],
+     [
+      "I White with small black leaves"
+     ],
+     [
+      "J Navy, white & grey stripe"
+     ],
+     [
+      "K Cream with black moons & stars"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Grey floral on white": "bedsheet-2plus2-6x6-greyfloral",
+   "B Navy & beige stripe": "bedsheet-2plus2-6x6-navystripe",
+   "C Sky blue with pink flowers": "bedsheet-2plus2-6x6-skyfloral",
+   "D Cream with brown hearts": "bedsheet-2plus2-6x6-hearts",
+   "E White with navy stars": "bedsheet-2plus2-6x6-stars",
+   "F Grey check": "bedsheet-2plus2-6x6-greycheck",
+   "G Blue plaid": "bedsheet-2plus2-6x6-blueplaid",
+   "H Grey with blue & orange flowers": "bedsheet-2plus2-6x6-greyflowers",
+   "I White with small black leaves": "bedsheet-2plus2-6x6-leaves",
+   "J Navy, white & grey stripe": "bedsheet-2plus2-6x6-navygrey",
+   "K Cream with black moons & stars": "bedsheet-2plus2-6x6-moons"
+  },
+  "added": "2026-12-19"
+ },
+ {
   "id": "juicer-electromate-800",
   "cat": "blenders",
   "sub": "Juicers & extractors",
