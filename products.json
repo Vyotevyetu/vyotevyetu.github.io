@@ -1,5 +1,127 @@
 [
  {
+  "id": "juicer-electromate-800",
+  "cat": "blenders",
+  "sub": "Juicers & extractors",
+  "name": "🍊 ElectroMate 800W juicer & juice extractor, silver or red",
+  "price": 3690,
+  "unit": "1 pc",
+  "detail": "Centrifugal juice extractor with an 800W motor, stainless steel blades and a large feed chute for whole fruit and vegetables. Juice runs into its own jug and the pulp collects in a separate container. Safety lock, and the parts come apart for easy cleaning. A silver or B red",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Silver"
+     ],
+     [
+      "B Red"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Silver": "juicer-electromate-800-silver",
+   "B Red": "juicer-electromate-800-red"
+  },
+  "added": "2026-12-19"
+ },
+ {
+  "id": "pc-homemate-pc01",
+  "cat": "pressure",
+  "sub": "Stove-top pressure cookers",
+  "name": "🍲 HomeMate PC01 pressure cooker, 5L, 7L or 9L",
+  "price": 2390,
+  "unit": "1 pc",
+  "detail": "HomeMate PC01 manual pressure cooker with a polished silver body, a lid bar that clamps over the top with a big black knob, a pressure weight and two side handles. Cooks beans, githeri, meat and matumbo much faster than a sufuria. Comes boxed. 5 litres, 7 litres or 9 litres",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "5L",
+      2390
+     ],
+     [
+      "7L",
+      2690
+     ],
+     [
+      "9L",
+      2990
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "5L": "pc-homemate-pc01-5l",
+   "7L": "pc-homemate-pc01-7l",
+   "9L": "pc-homemate-pc01-9l"
+  },
+  "added": "2026-12-19"
+ },
+ {
+  "id": "slicer-oval-5blade-pink",
+  "cat": "kitchen",
+  "sub": "Cutters & choppers",
+  "name": "🥒 Multifunction vegetable slicer & grater, 5 blades with container, pink",
+  "price": 1290,
+  "unit": "1 set",
+  "detail": "Oval slicer that sits on its own clear catch container, with 5 swap-in blades for slicing, grating, shredding and cutting strips. The lid closes over the container for storage. For carrots, cabbage, potatoes, cucumber and cheese. Comes boxed",
+  "imgs": [
+   "slicer-oval-5blade-pink-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "bottle-eyun-15",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "💧 EYUN 1.5L sports water bottle with straw & carry handle",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Big 1.5 litre clear sports bottle with a straw lid, a coloured carry handle and drink-time markings on the side. For the gym, school, office and travel. Purple, teal, black or blue. Any 2 bottles for KES 1,590",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Purple"
+     ],
+     [
+      "Teal"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Blue"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "popcorn-maker-1200",
+  "cat": "business",
+  "sub": "Popcorn machines",
+  "name": "🍿 Electric hot-air popcorn maker 1200W, oil free, red",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Home popcorn maker that pops maize kernels with hot air, so no oil is needed. 1200W, 240V. Pour kernels in the top and the popcorn blows out of the clear chute straight into your bowl. Red and black, compact for the kitchen counter",
+  "imgs": [
+   "popcorn-maker-1200-g1",
+   "popcorn-maker-1200-g2",
+   "popcorn-maker-1200-g3"
+  ],
+  "vids": [
+   "popcorn-maker-1200-1",
+   "popcorn-maker-1200-2"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "mug-goal-6",
   "cat": "mugs",
   "sub": "Printed & coloured mugs",
