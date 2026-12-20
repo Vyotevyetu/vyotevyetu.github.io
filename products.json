@@ -17647,7 +17647,7 @@
   "name": "🛏️ Printed binded duvet set, Honey G 6x7",
   "price": 3490,
   "unit": "4pc set",
-  "detail": "Thick binded Honey G duvet with a matching bedsheet and 2 pillowcases. Big 6 x 7 size, soft and warm. 10 prints: medallion, feathers, tree roots, diamonds, hydrangea, hexagons, peacock, stripes, circles and leaves. Any 2 binded duvet sets KES 6,790",
+  "detail": "Thick binded Honey G duvet with a matching bedsheet and 2 pillowcases. Big 6 x 7 size, soft and warm. 11 prints: medallion, feathers, tree roots, diamonds, hydrangea, hexagons, peacock, stripes, circles, leaves and flower vine. Any 2 binded duvet sets KES 6,790",
   "opts": [
    {
     "n": "Design",
@@ -17681,6 +17681,9 @@
      ],
      [
       "Grey & yellow circles"
+     ],
+     [
+      "Grey & brown flower vine"
      ]
     ]
    }
@@ -17695,7 +17698,8 @@
    "Blue hexagons": "duvet-set-print-binded-7",
    "Grey peacock feathers": "duvet-set-print-binded-8",
    "Navy & grey stripes": "duvet-set-print-binded-9",
-   "Grey & yellow circles": "duvet-set-print-binded-10"
+   "Grey & yellow circles": "duvet-set-print-binded-10",
+   "Grey & brown flower vine": "duvet-set-print-binded-11"
   },
   "cat": "bedding",
   "added": "2026-11-26",
@@ -29152,7 +29156,7 @@
   "id": "pillow-neck-u",
   "cat": "bedding",
   "name": "😴 U-shaped memory foam neck pillow",
-  "detail": "Ergonomic travel neck pillow with slow-rebound memory foam, soft velour cover with hidden zip (washable) and an adjustable drawstring. 28 x 25 x 13cm. For matatu and bus trips, flights, office naps and reading. Pink, mint green, grey, navy or blue. Any 2 neck pillows KES 2,390",
+  "detail": "Ergonomic travel neck pillow with slow-rebound memory foam, soft velour cover with hidden zip (washable) and an adjustable drawstring. 28 x 25 x 13cm. For matatu and bus trips, flights, office naps and reading. Pink, mint green, grey, navy, blue, light grey, black, royal blue or brown chocolate. The light grey, black, royal blue and brown chocolate ones have a phone side pocket. Any 2 neck pillows KES 2,390",
   "price": 1290,
   "unit": "1 pc",
   "opts": [
@@ -29173,6 +29177,18 @@
      ],
      [
       "Blue"
+     ],
+     [
+      "Light grey"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Royal blue"
+     ],
+     [
+      "Brown chocolate"
      ]
     ]
    }
@@ -29186,7 +29202,11 @@
    "Mint green": "pillow-neck-u-2",
    "Grey": "pillow-neck-u-3",
    "Navy": "pillow-neck-u-4",
-   "Blue": "pillow-neck-u-g3"
+   "Blue": "pillow-neck-u-g3",
+   "Light grey": "pillow-neck-u-5",
+   "Black": "pillow-neck-u-6",
+   "Royal blue": "pillow-neck-u-7",
+   "Brown chocolate": "pillow-neck-u-8"
   },
   "imgs": [
    "pillow-neck-u-g1",
