@@ -1,5 +1,113 @@
 [
  {
+  "id": "mug-goal-6",
+  "cat": "mugs",
+  "sub": "Printed & coloured mugs",
+  "name": "☕ Ceramic goal mugs 300ml, set of 6: Dream, Luck, Friend or Enjoy",
+  "price": 2590,
+  "unit": "6pc set",
+  "detail": "Speckled ceramic mugs with a two-tone colour-dipped base and a hand-lettered word on the white top, 300ml each. A Dream in pink, B Luck in sage green, C Friend in grey-green, D Enjoy in blue. Set of 6 in one design. Mix with the message or luxury Coffee mugs: any 2 sets of these 300ml mugs for KES 4,990",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Dream (pink)"
+     ],
+     [
+      "B Luck (green)"
+     ],
+     [
+      "C Friend (grey-green)"
+     ],
+     [
+      "D Enjoy (blue)"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Dream (pink)": "mug-goal-6-dream",
+   "B Luck (green)": "mug-goal-6-luck",
+   "C Friend (grey-green)": "mug-goal-6-friend",
+   "D Enjoy (blue)": "mug-goal-6-enjoy"
+  },
+  "imgs": [
+   "mug-goal-6-g1"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "mug-message-6",
+  "cat": "mugs",
+  "sub": "Printed & coloured mugs",
+  "name": "☕ Ceramic coffee message mugs 300ml, set of 6, 4 designs",
+  "price": 2590,
+  "unit": "6pc set",
+  "detail": "Matte cream ceramic mugs with a brown coffee quote and a coloured inside, 300ml each. A All You Need Is Coffee (pink inside), B Stressed, Blessed and Coffee Obsessed (yellow inside), C Sometimes I Like Coffee More Than People (blue inside), D Yes You Can (brown rim and handle). Set of 6 in one design. Mix with the goal or luxury Coffee mugs: any 2 sets of these 300ml mugs for KES 4,990",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A All You Need Is Coffee"
+     ],
+     [
+      "B Stressed Blessed Coffee Obsessed"
+     ],
+     [
+      "C Sometimes I Like Coffee"
+     ],
+     [
+      "D Yes You Can"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A All You Need Is Coffee": "mug-message-6-allyouneed",
+   "B Stressed Blessed Coffee Obsessed": "mug-message-6-stressed",
+   "C Sometimes I Like Coffee": "mug-message-6-sometimes",
+   "D Yes You Can": "mug-message-6-yesyoucan"
+  },
+  "added": "2026-12-19"
+ },
+ {
+  "id": "mug-coffee-lux-6",
+  "cat": "mugs",
+  "sub": "Printed & coloured mugs",
+  "name": "☕ Luxury COFFEE mugs 300ml, set of 6: doodle, pink dash or beige pattern",
+  "price": 2590,
+  "unit": "6pc set",
+  "detail": "Matte ceramic COFFEE mugs with a square comfort-grip handle, 300ml each. A beige with black coffee doodles, B dusty pink with black dashes, C beige with a black coffee-bean and snowflake band. Set of 6 in one design. Mix with the goal or message mugs: any 2 sets of these 300ml mugs for KES 4,990",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Doodle"
+     ],
+     [
+      "B Pink dash"
+     ],
+     [
+      "C Beige pattern"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Doodle": "mug-coffee-lux-6-doodle",
+   "B Pink dash": "mug-coffee-lux-6-pink",
+   "C Beige pattern": "mug-coffee-lux-6-beige"
+  },
+  "imgs": [
+   "mug-coffee-lux-6-g1",
+   "mug-coffee-lux-6-g2"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "mat-kitchen-zigzag-2pc",
   "cat": "mats",
   "sub": "Door, floor & kitchen mats",
