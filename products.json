@@ -1,5 +1,99 @@
 [
  {
+  "id": "wrap-dispenser-3in1",
+  "cat": "kitchen",
+  "sub": "Food covers & foil",
+  "name": "🧻 3-in-1 wall wrap dispenser: cling film, foil & paper towel",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Wall-mounted kitchen roll holder with two slide-cutter compartments for cling film and aluminium foil, and a paper towel bar underneath. Pull out the wrap and slide the cutter across for a clean, straight cut every time, no tangled film. Mounts on the wall to free up counter and drawer space. White and grey",
+  "imgs": [
+   "wrap-dispenser-3in1-g1",
+   "wrap-dispenser-3in1-g2",
+   "wrap-dispenser-3in1-g3"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "tea-organizer-acrylic",
+  "cat": "kitchen",
+  "sub": "Kitchen racks & organisers",
+  "name": "🍵 Clear acrylic tea bag organiser with lid",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Clear stackable storage box with a lid and divided compartments for tea bags, coffee sachets, sugar sticks, sweeteners and hot chocolate packets. Keeps your coffee station, pantry or office kitchen neat and lets you see what is running low. Also good for spices, sauces and stationery",
+  "imgs": [
+   "tea-organizer-acrylic-g1"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "food-flask-m0026",
+  "cat": "flasks",
+  "sub": "Food flasks",
+  "name": "🍲 800ml insulated food flask with spoon (M0026)",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Stainless steel vacuum food flask, 800ml, for carrying a hot lunch of rice, githeri, stew, soup or porridge to work or school. Screw-top lid with a spoon that clips inside the cap. Colours: green, orange. Any 2 flasks KES 2,790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green"
+     ],
+     [
+      "Orange"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "mel-p2242-deco",
+  "cat": "plates",
+  "sub": "Melamine plates",
+  "name": "🌸 Wavy-edge melamine plates P2242, 10 inch, 2 designs",
+  "price": 890,
+  "unit": "6pc set",
+  "detail": "Deep 10 inch melamine plates with a scalloped edge: cream with a white lily, or white with a grey flower. Light and hard to break for everyday meals. Set of 6, one design per set. Any 2 sets KES 1,690",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "Cream, white lily"
+     ],
+     [
+      "White, grey flower"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "mel-p2245-white",
+  "cat": "plates",
+  "sub": "Melamine plates",
+  "name": "🍽️ Plain white melamine dinner plates P2245",
+  "price": 850,
+  "unit": "6pc set",
+  "detail": "All-white round melamine dinner plates with a wide rim. Light, tough and hard to break, for everyday meals at home, hotels, schools and events. Set of 6. Any 2 sets KES 1,590",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "leg-protector-8pc",
+  "cat": "furniture",
+  "sub": "Floor & furniture protectors",
+  "name": "🪑 Silicone chair leg covers with felt pads, 8pcs",
+  "price": 290,
+  "unit": "8pc set",
+  "detail": "Clear stretchy silicone caps that slip over chair, table and stool legs, with a red felt pad underneath. Stop scratches on tiles and wooden floors, cut the scraping noise and keep chairs from sliding. Any 2 packs KES 490",
+  "added": "2026-12-21"
+ },
+ {
   "id": "poinsettia-26-red",
   "cat": "decor",
   "sub": "Bows, stockings & ornaments",
@@ -24688,7 +24782,10 @@
   "price": 790,
   "unit": "6pc set",
   "added": "2026-11-27",
-  "sub": "Drinking glasses"
+  "sub": "Drinking glasses",
+  "imgs": [
+   "gl-25001-g1"
+  ]
  },
  {
   "id": "jug-glass-4508",
