@@ -28781,7 +28781,7 @@
   "id": "mel-p2231",
   "cat": "plates",
   "name": "🌼 Wavy-edge melamine plates P2231, 10 inch",
-  "detail": "Deep plates with a scalloped edge: white with a yellow flower, or cream with a pink jewel flower.",
+  "detail": "Deep plates with a scalloped edge: white with a yellow flower, cream with a pink jewel flower, or white with a white and green flower.",
   "price": 890,
   "unit": "6pc set",
   "opts": [
@@ -28793,6 +28793,9 @@
      ],
      [
       "Cream, pink flower"
+     ],
+     [
+      "White, green flower"
      ]
     ]
    }
@@ -28800,7 +28803,8 @@
   "added": "2026-12-02",
   "vi": {
    "White, yellow flower": "mel-p2231-1",
-   "Cream, pink flower": "mel-p2231-2"
+   "Cream, pink flower": "mel-p2231-2",
+   "White, green flower": "mel-p2231-3"
   },
   "sub": "Melamine plates"
  },
