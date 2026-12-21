@@ -682,7 +682,7 @@
  {
   "id": "teapot-pumpkin-wood-12",
   "cat": "glass",
-  "sub": "Glass tea pots",
+  "sub": "Teapots & tea decanters",
   "name": "🫖 Pumpkin glass tea decanter with steel infuser & wooden grip, 1.2L",
   "price": 2190,
   "unit": "1 pc",
@@ -697,7 +697,7 @@
  {
   "id": "teapot-steel-infuser-1300",
   "cat": "glass",
-  "sub": "Glass tea pots",
+  "sub": "Teapots & tea decanters",
   "name": "🫖 Borosilicate glass tea decanter with steel infuser & lid, 1.3L",
   "price": 1590,
   "unit": "1 pc",
@@ -737,7 +737,7 @@
  {
   "id": "teapot-glass-bamboo",
   "cat": "glass",
-  "sub": "Glass tea pots",
+  "sub": "Teapots & tea decanters",
   "name": "🫖 Heat-resistant glass teapot with bamboo lid, 1L or 1.8L",
   "price": 1290,
   "unit": "1 pc",
@@ -766,7 +766,7 @@
  {
   "id": "teapot-square-gold-950",
   "cat": "glass",
-  "sub": "Glass tea pots",
+  "sub": "Teapots & tea decanters",
   "name": "✨ Square glass tea decanter with gold infuser & lid, 950ml",
   "price": 1090,
   "unit": "1 pc",
@@ -779,7 +779,7 @@
  {
   "id": "teapot-ribbed-steel-12",
   "cat": "glass",
-  "sub": "Glass tea pots",
+  "sub": "Teapots & tea decanters",
   "name": "🫖 Ribbed glass tea decanter with steel infuser & folding handle, 1.2L",
   "price": 1990,
   "unit": "1 pc",
@@ -892,7 +892,11 @@
     ]
    }
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "vi": {
+   "Marble white": "knife-fruit-chuck-marble-white",
+   "Wood brown": "knife-fruit-chuck-wood-brown"
+  }
  },
  {
   "id": "piggy-bank-atm",
@@ -1067,7 +1071,13 @@
   "imgs": [
    "bowl-acrylic-lid-spoons-g1"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "vi": {
+   "Green": "bowl-acrylic-lid-spoons-green",
+   "Cream": "bowl-acrylic-lid-spoons-cream",
+   "Blue": "bowl-acrylic-lid-spoons-blue",
+   "Pink": "bowl-acrylic-lid-spoons-pink"
+  }
  },
  {
   "id": "ext-highastra-6way",
@@ -3249,7 +3259,7 @@
  {
   "id": "teapot-cast-iron-900",
   "cat": "glass",
-  "sub": "Cast iron teapots",
+  "sub": "Teapots & tea decanters",
   "name": "🫖 Japanese-style cast iron teapot 900ml with strainer",
   "price": 3490,
   "unit": "1 pc",
@@ -4468,7 +4478,17 @@
     ]
    }
   ],
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "vi": {
+   "Pink": "mug-ascot-as12-pink",
+   "Lime green": "mug-ascot-as12-lime-green",
+   "Crystal white": "mug-ascot-as12-crystal-white",
+   "Beige": "mug-ascot-as12-beige",
+   "Grey": "mug-ascot-as12-grey",
+   "Blue": "mug-ascot-as12-blue",
+   "Ice blue": "mug-ascot-as12-ice-blue",
+   "Aqua blue": "mug-ascot-as12-aqua-blue"
+  }
  },
  {
   "id": "ladle-soup-hook-180",
@@ -5340,8 +5360,8 @@
  },
  {
   "id": "wine-rack-fold-10",
-  "cat": "glass",
-  "sub": "Wine, whisky & party glasses",
+  "cat": "kitchen",
+  "sub": "Kitchen racks & organisers",
   "name": "🍷 Foldable wooden wine rack, 10 bottles",
   "price": 2790,
   "unit": "1 pc",
@@ -5939,7 +5959,10 @@
   "vi": {
    "A Ribbed": "ws-acrylic-18-3-a-ribbed",
    "B Diamond cut": "ws-acrylic-18-3-b-diamond-cut",
-   "C Dimpled": "ws-acrylic-18-3-c-dimpled"
+   "C Dimpled": "ws-acrylic-18-3-c-dimpled",
+   "Pink": "ws-acrylic-18-3-pink",
+   "Blue-grey": "ws-acrylic-18-3-blue-grey",
+   "Beige": "ws-acrylic-18-3-beige"
   },
   "imgs": [
    "ws-acrylic-18-3-g1",
@@ -7019,7 +7042,12 @@
     ]
    }
   ],
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "vi": {
+   "Pink": "knife-changfeng-k705-pink",
+   "Green": "knife-changfeng-k705-green",
+   "Orange": "knife-changfeng-k705-orange"
+  }
  },
  {
   "id": "knife-changfeng-fk7107",
@@ -9391,7 +9419,13 @@
     ]
    }
   ],
-  "sub": "Bowls"
+  "sub": "Bowls",
+  "vi": {
+   "Peach": "bowl-kenstar-2000-peach",
+   "Green": "bowl-kenstar-2000-green",
+   "Red": "bowl-kenstar-2000-red",
+   "Yellow": "bowl-kenstar-2000-yellow"
+  }
  },
  {
   "id": "mug-kenstar-cm500",
@@ -11455,8 +11489,8 @@
  {
   "id": "marble-set",
   "cat": "sets",
-  "name": "Marble gold dinner set",
-  "detail": "6 dinner plates, 6 side plates, 6 bowls, 6 cups. Ceramic with gold rims. Stands not included",
+  "name": "✨ Marble & gold ceramic dinner set, 24pcs",
+  "detail": "White marble-look ceramic dinner set with shiny gold rims: 6 dinner plates, 6 side plates, 6 bowls and 6 cups. Serves a family of 6 and looks smart on the table for visitors, Christmas and Sunday lunch. A lovely wedding or housewarming gift. Stands not included",
   "price": 7490,
   "unit": "24pc set",
   "added": "2026-11-01",
@@ -11465,8 +11499,8 @@
  {
   "id": "japanese-27",
   "cat": "sets",
-  "name": "Japanese dinner set with casseroles",
-  "detail": "6 dinner plates, 6 side plates, 6 bowls, 6 mugs, 3 casseroles with glass lids. Stands not included",
+  "name": "🍱 Japanese-style dinner set with 3 casseroles, 27pcs",
+  "detail": "Japanese-style ceramic dinner set: 6 dinner plates, 6 side plates, 6 bowls, 6 mugs and 3 serving casseroles with glass lids. Serve rice, stew and greens straight to the table. Serves a family of 6. Stands not included",
   "price": 6990,
   "unit": "27pc set",
   "added": "2026-11-01",
@@ -11475,8 +11509,8 @@
  {
   "id": "japanese-18",
   "cat": "sets",
-  "name": "Japanese dinner set",
-  "detail": "6 big plates, 6 side plates, 6 bowls. White with black rim. Stands not included",
+  "name": "🍱 Japanese-style dinner set, white with black rim, 18pcs",
+  "detail": "Simple Japanese-style ceramic dinner set in white with a thin black rim: 6 big plates, 6 side plates and 6 bowls. Clean modern look for everyday meals and visitors. Serves 6. Stands not included",
   "price": 3490,
   "unit": "18pc set",
   "added": "2026-11-01",
@@ -11485,8 +11519,8 @@
  {
   "id": "black-combo",
   "cat": "sets",
-  "name": "All-black dinner combo",
-  "detail": "6 square 11 inch plates, 6 mugs, 2L flask. Stands not included",
+  "name": "🖤 All-black dinner combo: 6 square plates, 6 mugs & 2L flask, 13pcs",
+  "detail": "Matching all-black set of 6 square 11 inch ceramic plates, 6 mugs and a 2 litre vacuum flask for tea or coffee. Bold modern look for the dining table and a great gift. Stands not included",
   "price": 3690,
   "unit": "13pc set",
   "added": "2026-11-01",
@@ -11495,8 +11529,8 @@
  {
   "id": "breakfast-geo",
   "cat": "sets",
-  "name": "Breakfast set, geometric",
-  "detail": "6 plates (10 inch) and 6 mugs. Stands not included",
+  "name": "☕ Geometric breakfast set: 6 plates & 6 mugs, 12pcs",
+  "detail": "Ceramic breakfast set with a geometric line print: 6 plates (10 inch) and 6 matching mugs. Tea, coffee, uji, bread and eggs for a family of 6. Stands not included",
   "price": 2890,
   "unit": "12pc set",
   "added": "2026-11-01",
@@ -11505,8 +11539,8 @@
  {
   "id": "breakfast-blue",
   "cat": "sets",
-  "name": "Breakfast set, blue floral",
-  "detail": "6 plates (10 inch) and 6 mugs. Stands not included",
+  "name": "💙 Blue floral breakfast set: 6 plates & 6 mugs, 12pcs",
+  "detail": "White ceramic breakfast set with a blue floral print: 6 plates (10 inch) and 6 matching mugs. Tea, coffee, uji and breakfast for a family of 6. Stands not included",
   "price": 2890,
   "unit": "12pc set",
   "added": "2026-11-01",
@@ -11515,8 +11549,8 @@
  {
   "id": "black-breakfast",
   "cat": "sets",
-  "name": "Black breakfast set",
-  "detail": "6 mugs and a 2 litre flask. Stands not included",
+  "name": "🖤 Black breakfast set: 6 mugs & 2L flask, 7pcs",
+  "detail": "6 glossy black ceramic mugs with a matching 2 litre vacuum flask that keeps tea or coffee hot. Ready for visitors and family tea time. Stands not included",
   "price": 2190,
   "unit": "7pc set",
   "added": "2026-11-01",
@@ -11525,8 +11559,8 @@
  {
   "id": "gold-white-24",
   "cat": "sets",
-  "name": "White and gold dinner set",
-  "detail": "6 dinner plates, 6 side plates, 6 bowls, 6 cups. Gold rims. Stands not included",
+  "name": "✨ White & gold ceramic dinner set, 24pcs",
+  "detail": "White ceramic dinner set with gold rims: 6 dinner plates, 6 side plates, 6 bowls and 6 cups. Serves 6, elegant for visitors, weddings and Christmas. Stands not included",
   "price": 6490,
   "unit": "24pc set",
   "added": "2026-11-01",
@@ -11535,8 +11569,8 @@
  {
   "id": "ribbed-19",
   "cat": "sets",
-  "name": "Ribbed dinner set with flask",
-  "detail": "6 plates, 6 bowls, 6 cups and a flask. Stands not included",
+  "name": "🤍 Ribbed ceramic dinner set with flask, 19pcs",
+  "detail": "White ribbed ceramic set: 6 plates, 6 bowls, 6 cups and a vacuum flask for tea. Serves a family of 6, simple modern look. Stands not included",
   "price": 3890,
   "unit": "19pc set",
   "added": "2026-11-01",
@@ -11545,8 +11579,8 @@
  {
   "id": "marble-flask-13",
   "cat": "sets",
-  "name": "Marble dinner set with flask",
-  "detail": "6 plates, 6 tree mugs, 1 flask. 6 colour mixes. Stands not included",
+  "name": "🌳 Marble dinner set with tree mugs & flask, 13pcs",
+  "detail": "6 marble-look ceramic plates, 6 tall tree-print mugs and 1 vacuum flask. Comes in 6 colour mixes. Breakfast and tea for a family of 6. Stands not included",
   "price": 4290,
   "unit": "13pc set",
   "added": "2026-11-01",
@@ -11555,8 +11589,8 @@
  {
   "id": "grey-marble-12",
   "cat": "sets",
-  "name": "Grey marble breakfast set",
-  "detail": "6 plates (10.5 inch) and 6 mugs. Stands not included",
+  "name": "🩶 Grey marble breakfast set: 6 plates & 6 mugs, 12pcs",
+  "detail": "Grey marble-look ceramic breakfast set: 6 plates (10.5 inch) and 6 matching mugs. Tea, coffee and breakfast for 6. Stands not included",
   "price": 3290,
   "unit": "12pc set",
   "added": "2026-11-01",
@@ -11565,8 +11599,8 @@
  {
   "id": "black-tree-12",
   "cat": "sets",
-  "name": "Black marble breakfast set with black tree mugs",
-  "detail": "6 plates and 6 mugs. Stands not included",
+  "name": "🖤 Black marble breakfast set with black tree mugs, 12pcs",
+  "detail": "6 black marble-look ceramic plates and 6 black mugs with a white tree print. Bold look for breakfast and tea for 6. Stands not included",
   "price": 3290,
   "unit": "12pc set",
   "added": "2026-11-01",
@@ -11575,8 +11609,8 @@
  {
   "id": "tree-breakfast-12",
   "cat": "sets",
-  "name": "Grey marble breakfast set with white tree mugs",
-  "detail": "6 tree mugs and 6 grey marble plates. Stands not included",
+  "name": "🌳 Grey marble breakfast set with white tree mugs, 12pcs",
+  "detail": "6 grey marble-look ceramic plates and 6 tall white mugs with a black tree print. Breakfast and tea for a family of 6. Stands not included",
   "price": 3290,
   "unit": "12pc set",
   "added": "2026-11-01",
@@ -11585,8 +11619,8 @@
  {
   "id": "gold-rain-30",
   "cat": "sets",
-  "name": "Gold Rain dinner set",
-  "detail": "6 plates, 6 side plates, 6 bowls, 6 cups, 3 casseroles with glass lids. Stands not included",
+  "name": "✨ Gold Rain ceramic dinner set with 3 casseroles, 30pcs",
+  "detail": "White ceramic dinner set with gold rain detail: 6 plates, 6 side plates, 6 bowls, 6 cups and 3 serving casseroles with glass lids. Serves 6, a showpiece for visitors, Christmas and weddings. Stands not included",
   "price": 8990,
   "unit": "30pc set",
   "added": "2026-11-01",
@@ -11595,8 +11629,8 @@
  {
   "id": "swirl-30",
   "cat": "sets",
-  "name": "White swirl dinner set",
-  "detail": "6 plates, 6 side plates, 6 bowls, 6 cups (250ml), 6 saucers. Stands not included",
+  "name": "🤍 White swirl ceramic dinner set, 30pcs",
+  "detail": "White ceramic dinner set with a raised swirl pattern: 6 plates, 6 side plates, 6 bowls, 6 cups (250ml) and 6 saucers. Serves 6 for meals and tea. Stands not included",
   "price": 6990,
   "unit": "30pc set",
   "added": "2026-11-01",
@@ -11605,8 +11639,8 @@
  {
   "id": "powder-blue-24",
   "cat": "sets",
-  "name": "Powder blue dinner set",
-  "detail": "6 plates, 6 side plates, 6 bowls, 6 cups. Stands not included",
+  "name": "💙 Powder blue ceramic dinner set, 24pcs",
+  "detail": "Soft powder blue ceramic dinner set: 6 plates, 6 side plates, 6 bowls and 6 cups. Serves a family of 6 with a calm modern look. Stands not included",
   "price": 6990,
   "unit": "24pc set",
   "added": "2026-11-01",
@@ -11615,8 +11649,8 @@
  {
   "id": "ceramic-24",
   "cat": "sets",
-  "name": "Ceramic dinner set, 4 designs",
-  "detail": "Brown, teal, matte white or speckled white. 6 plates, 6 side plates, 6 bowls, 6 cups. Stands not included",
+  "name": "🍽️ Ceramic dinner set, 24pcs: brown, teal, matte white or speckled white",
+  "detail": "Ceramic dinner set in 4 designs: brown, teal, matte white or speckled white. 6 plates, 6 side plates, 6 bowls and 6 cups. Serves a family of 6. Stands not included",
   "price": 6490,
   "unit": "24pc set",
   "opts": [
@@ -11650,8 +11684,8 @@
  {
   "id": "matte-black-24",
   "cat": "sets",
-  "name": "Matte black dinner set",
-  "detail": "6 plates, 6 side plates, 6 bowls, 6 cups. Stands not included",
+  "name": "🖤 Matte black ceramic dinner set, 24pcs",
+  "detail": "Matte black ceramic dinner set: 6 plates, 6 side plates, 6 bowls and 6 cups. Bold modern look that makes food stand out. Serves 6. Stands not included",
   "price": 5790,
   "unit": "24pc set",
   "added": "2026-11-01",
@@ -11660,8 +11694,8 @@
  {
   "id": "white-square-24",
   "cat": "sets",
-  "name": "White square dinner set",
-  "detail": "Textured. 6 plates, 6 side plates, 6 bowls, 6 cups. Stands not included",
+  "name": "⬜ White square textured dinner set, 24pcs",
+  "detail": "White textured ceramic dinner set with square plates: 6 plates, 6 side plates, 6 bowls and 6 cups. Clean hotel look for family meals and visitors. Stands not included",
   "price": 5490,
   "unit": "24pc set",
   "added": "2026-11-01",
@@ -13937,8 +13971,8 @@
  {
   "id": "bear-mug",
   "cat": "mugs",
-  "name": "Bear lid glass mug",
-  "detail": "400ml textured glass, bear lid and spoon. 2 for KES 1,190",
+  "name": "🐻 Bear lid glass mug with spoon, 400ml",
+  "detail": "Textured clear glass mug with a cute bear lid and a long spoon, 400ml. Tea, coffee, juice and milkshakes. A fun gift for kids, teens and friends. 2 for KES 1,190",
   "price": 650,
   "unit": "1 pc",
   "added": "2026-11-01",
@@ -13947,8 +13981,8 @@
  {
   "id": "mug-sawa",
   "cat": "mugs",
-  "name": "Ribbed mugs, black rim",
-  "detail": "White ribbed body, black handle. Any 2 sets (12 mugs) KES 1,990",
+  "name": "☕ Ribbed white mugs with black rim, 6pcs (Sawa)",
+  "detail": "Ceramic mugs with a white ribbed body, black rim and black handle. Set of 6 for tea, coffee and uji at home or the office. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -13957,8 +13991,8 @@
  {
   "id": "mug-7007",
   "cat": "mugs",
-  "name": "Embossed white mugs, wave",
-  "detail": "Textured wave pattern, all white. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🤍 Embossed white mugs, wave pattern, 6pcs (7007)",
+  "detail": "All-white ceramic mugs with a raised wave pattern. Set of 6 for tea, coffee and uji. Clean look for home, office and hotels. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -13967,8 +14001,8 @@
  {
   "id": "mug-7028",
   "cat": "mugs",
-  "name": "Embossed white mugs, diamond",
-  "detail": "Diamond cable pattern, all white. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🤍 Embossed white mugs, diamond pattern, 6pcs (7028)",
+  "detail": "All-white ceramic mugs with a raised diamond cable pattern. Set of 6 for tea, coffee and uji. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -13977,8 +14011,8 @@
  {
   "id": "mug-7026",
   "cat": "mugs",
-  "name": "Embossed white mugs, drop",
-  "detail": "Raindrop and dot pattern, all white. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🤍 Embossed white mugs, raindrop pattern, 6pcs (7026)",
+  "detail": "All-white ceramic mugs with a raised raindrop and dot pattern. Set of 6 for tea, coffee and uji. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -13987,8 +14021,8 @@
  {
   "id": "mug-a009",
   "cat": "mugs",
-  "name": "Chevron mugs, black rim",
-  "detail": "Embossed chevron, thin black rim. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🖤 Chevron embossed mugs with black rim, 6pcs (A009)",
+  "detail": "White ceramic mugs with an embossed chevron pattern and a thin black rim. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -13997,8 +14031,8 @@
  {
   "id": "mug-a016",
   "cat": "mugs",
-  "name": "Basketweave white mugs",
-  "detail": "Raised basketweave pattern, all white, tapered.",
+  "name": "🤍 Basketweave white mugs, tapered, 6pcs (A016)",
+  "detail": "All-white tapered ceramic mugs with a raised basketweave pattern. Set of 6 for tea, coffee and uji",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14007,8 +14041,8 @@
  {
   "id": "mug-109",
   "cat": "mugs",
-  "name": "Blue & purple flower mugs",
-  "detail": "White with blue and purple flowers. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🌸 Blue & purple flower mugs, 6pcs (109)",
+  "detail": "White ceramic mugs with a blue and purple flower print. Set of 6 for tea and coffee, a pretty gift. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14017,8 +14051,8 @@
  {
   "id": "mug-5992",
   "cat": "mugs",
-  "name": "Blue triangle mugs",
-  "detail": "White with blue and gold geometric print. Any 2 sets (12 mugs) KES 1,990",
+  "name": "💙 Blue & gold triangle mugs, 6pcs (5992)",
+  "detail": "White ceramic mugs with a blue and gold geometric triangle print. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14027,8 +14061,8 @@
  {
   "id": "mug-5990",
   "cat": "mugs",
-  "name": "Cat Day mugs",
-  "detail": "Fun blue cat print. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🐱 Cat Day mugs, blue cat print, 6pcs (5990)",
+  "detail": "White ceramic mugs with a fun blue cat print. Set of 6, a great gift for cat lovers and kids. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14037,8 +14071,8 @@
  {
   "id": "mug-5991",
   "cat": "mugs",
-  "name": "Black and teal diamond mugs",
-  "detail": "Bold black, teal and white diamond print. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🖤 Black & teal diamond mugs, 6pcs (5991)",
+  "detail": "Ceramic mugs with a bold black, teal and white diamond print. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14047,8 +14081,8 @@
  {
   "id": "mug-5989",
   "cat": "mugs",
-  "name": "Cat and rainbow mugs",
-  "detail": "White with a cat on a branch, gold rims. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🐱 Cat & rainbow mugs with gold rim, 6pcs (5989)",
+  "detail": "White ceramic mugs with a cat on a branch and gold rims. Set of 6, a sweet gift. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14057,8 +14091,8 @@
  {
   "id": "mug-1832",
   "cat": "mugs",
-  "name": "Yellow floral mugs",
-  "detail": "Sunny yellow, white flowers, green leaves. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🌼 Yellow floral mugs, 6pcs (1832)",
+  "detail": "Sunny yellow ceramic mugs with white flowers and green leaves. Set of 6 to brighten tea time. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14067,8 +14101,8 @@
  {
   "id": "mug-1831",
   "cat": "mugs",
-  "name": "Tropical palm mugs",
-  "detail": "Mint green with orange palm and teal leaves. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🌴 Tropical palm mugs, mint & orange, 6pcs (1831)",
+  "detail": "Mint green ceramic mugs with an orange palm and teal leaf print. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14077,8 +14111,8 @@
  {
   "id": "mug-1830",
   "cat": "mugs",
-  "name": "Blue leaf mugs",
-  "detail": "Deep blue with white flowers and teal leaves. Any 2 sets (12 mugs) KES 1,990",
+  "name": "💙 Blue leaf & flower mugs, 6pcs (1830)",
+  "detail": "Deep blue ceramic mugs with white flowers and teal leaves. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14087,8 +14121,8 @@
  {
   "id": "mug-1833",
   "cat": "mugs",
-  "name": "Tropical fruit mugs",
-  "detail": "Watercolour fruit and ferns, green rims. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🍋 Tropical fruit mugs with green rim, 6pcs (1833)",
+  "detail": "White ceramic mugs with watercolour fruit and ferns and green rims. Set of 6 for tea, coffee and juice. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14097,8 +14131,8 @@
  {
   "id": "mug-1828",
   "cat": "mugs",
-  "name": "Bold leaf mugs",
-  "detail": "Red, yellow, black and blue leaves all round. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🍂 Bold leaf print mugs, 6pcs (1828)",
+  "detail": "Ceramic mugs with red, yellow, black and blue leaves all round. Set of 6, colourful and cheerful. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14107,8 +14141,8 @@
  {
   "id": "mug-1834",
   "cat": "mugs",
-  "name": "Monstera and palm mugs",
-  "detail": "Teal monstera and gold palm, gold rims. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🌿 Monstera & palm mugs with gold rim, 6pcs (1834)",
+  "detail": "White ceramic mugs with a teal monstera and gold palm print and gold rims. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14117,8 +14151,8 @@
  {
   "id": "mug-1836",
   "cat": "mugs",
-  "name": "Monstera mugs, gift box",
-  "detail": "Green monstera leaf, boxed. Ready to gift. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🎁 Monstera leaf mugs in gift box, 6pcs (1836)",
+  "detail": "White ceramic mugs with a green monstera leaf print, boxed and ready to gift. Set of 6. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14127,8 +14161,8 @@
  {
   "id": "mug-1837",
   "cat": "mugs",
-  "name": "Happy Day mugs, gift box",
-  "detail": "Yellow Happy Day banner, boxed. Ready to gift. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🎁 Happy Day mugs in gift box, 6pcs (1837)",
+  "detail": "White ceramic mugs with a yellow Happy Day banner, boxed and ready to gift. Set of 6. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14137,8 +14171,8 @@
  {
   "id": "mug-8304",
   "cat": "mugs",
-  "name": "Big Boss blue flower mugs, gift box",
-  "detail": "Tall Big Boss shape, blue flowers, boxed. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🎁 Big Boss blue flower mugs in gift box, 6pcs (8304)",
+  "detail": "Tall Big Boss shape ceramic mugs with blue flowers, boxed and ready to gift. Set of 6. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14147,8 +14181,8 @@
  {
   "id": "mug-3418",
   "cat": "mugs",
-  "name": "Gold lattice mugs",
-  "detail": "White with a gold lattice and gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold lattice mugs with gold handles, 6pcs (3418)",
+  "detail": "White ceramic mugs with a gold lattice print and shiny gold handles. Set of 6, a classy gift. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1490,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14157,8 +14191,8 @@
  {
   "id": "mug-3406",
   "cat": "mugs",
-  "name": "Golden Coffee Brewing mugs",
-  "detail": "Polka dot coffee print, gold rims and handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Golden Coffee Brewing mugs, 6pcs (3406)",
+  "detail": "Ceramic mugs with a polka dot coffee print, gold rims and gold handles. Set of 6 for coffee lovers. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14167,8 +14201,8 @@
  {
   "id": "mug-3412",
   "cat": "mugs",
-  "name": "Golden abstract mugs",
-  "detail": "Brown and gold shapes, gold rims and handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Golden abstract mugs, 6pcs (3412)",
+  "detail": "White ceramic mugs with brown and gold abstract shapes, gold rims and gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14177,8 +14211,8 @@
  {
   "id": "mug-5707",
   "cat": "mugs",
-  "name": "Long tree mugs, black",
-  "detail": "Tall black latte mugs with a white tree print.",
+  "name": "🌳 Tall black tree latte mugs, 6pcs (5707)",
+  "detail": "Tall black ceramic latte mugs with a white tree print. Set of 6 for coffee, tea and uji",
   "price": 1990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14187,8 +14221,8 @@
  {
   "id": "mug-5708",
   "cat": "mugs",
-  "name": "Long tree mugs, grey",
-  "detail": "Tall grey latte mugs with a black tree print.",
+  "name": "🌳 Tall grey tree latte mugs, 6pcs (5708)",
+  "detail": "Tall light grey ceramic latte mugs with a black tree print. Set of 6 for coffee, tea and uji",
   "price": 1990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14197,8 +14231,8 @@
  {
   "id": "mug-yb26",
   "cat": "mugs",
-  "name": "Swirl Coffee mugs",
-  "detail": "Black swirls with a yellow Coffee script. Any 2 sets (12 mugs) KES 1,990",
+  "name": "☕ Swirl Coffee mugs, 6pcs (YB-26)",
+  "detail": "Ceramic mugs with black swirls and a yellow Coffee script. Set of 6 for coffee lovers. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14207,8 +14241,8 @@
  {
   "id": "mug-yb16",
   "cat": "mugs",
-  "name": "Pour Coffee mugs",
-  "detail": "White with a black coffee pot print. Any 2 sets (12 mugs) KES 1,990",
+  "name": "☕ Pour Coffee mugs, 6pcs (YB-16)",
+  "detail": "White ceramic mugs with a black coffee pot print. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14217,8 +14251,8 @@
  {
   "id": "mug-7020",
   "cat": "mugs",
-  "name": "Embossed white mugs, geometric",
-  "detail": "Raised geometric lines, all white. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🤍 Embossed white mugs, geometric lines, 6pcs (7020)",
+  "detail": "All-white ceramic mugs with raised geometric lines. Set of 6 for tea, coffee and uji. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14227,8 +14261,8 @@
  {
   "id": "mug-7021",
   "cat": "mugs",
-  "name": "Embossed white mugs, tribal band",
-  "detail": "Raised lines with a dotted band, all white. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🤍 Embossed white mugs, dotted band, 6pcs (7021)",
+  "detail": "All-white ceramic mugs with raised lines and a dotted band. Set of 6 for tea, coffee and uji. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14237,8 +14271,8 @@
  {
   "id": "mug-7027",
   "cat": "mugs",
-  "name": "Embossed white mugs, grid",
-  "detail": "Raised grid squares, all white. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🤍 Embossed white mugs, grid pattern, 6pcs (7027)",
+  "detail": "All-white ceramic mugs with a raised grid of squares. Set of 6 for tea, coffee and uji. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14248,8 +14282,8 @@
  {
   "id": "mug-6013h",
   "cat": "mugs",
-  "name": "Gold hearts and planes mugs",
-  "detail": "Gold hearts or planes on white, gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold hearts or planes mugs, 6pcs (6013H)",
+  "detail": "White ceramic mugs with gold hearts or gold planes and gold handles. Set of 6, a lovely gift. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1590,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14275,8 +14309,8 @@
  {
   "id": "mug-6001",
   "cat": "mugs",
-  "name": "Gold Y-pattern mugs",
-  "detail": "Gold Y shapes, gold rims and handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold Y-pattern mugs, 6pcs (6001)",
+  "detail": "White ceramic mugs with a gold Y-shape pattern, gold rims and gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1590,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14285,8 +14319,8 @@
  {
   "id": "mug-2293",
   "cat": "mugs",
-  "name": "Black bird and branch mugs",
-  "detail": "Black mugs with white branches and birds. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🐦 Black bird & branch mugs, 6pcs (2293)",
+  "detail": "Black ceramic mugs with white branches and birds. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14296,8 +14330,8 @@
  {
   "id": "mug-2292",
   "cat": "mugs",
-  "name": "White branch and crow mugs",
-  "detail": "White mugs with black branches and a crow. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🐦 White branch & crow mugs, 6pcs (2292)",
+  "detail": "White ceramic mugs with black branches and a crow. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14306,8 +14340,8 @@
  {
   "id": "mug-5891",
   "cat": "mugs",
-  "name": "Black dash mugs",
-  "detail": "Bold black brush dashes all round. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🖤 Black dash print mugs, 6pcs (5891)",
+  "detail": "White ceramic mugs with bold black brush dashes all round. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14316,8 +14350,8 @@
  {
   "id": "mug-a024",
   "cat": "mugs",
-  "name": "Octagon cups, black rim",
-  "detail": "Eight-sided white cups with black rims. Stand not included. Any 2 sets (12 mugs) KES 1,990",
+  "name": "☕ Octagon cups with black rim, 6pcs (A024)",
+  "detail": "Eight-sided white ceramic cups with black rims. Set of 6 for tea and coffee. Stand not included. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14326,8 +14360,8 @@
  {
   "id": "mug-a012",
   "cat": "mugs",
-  "name": "Ribbed white mugs, square handle",
-  "detail": "White ribbed body, black rim, square handle. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🤍 Ribbed white mugs with square handle, 6pcs (A012)",
+  "detail": "White ribbed ceramic mugs with a black rim and square handle. Set of 6 for tea, coffee and uji. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14336,8 +14370,8 @@
  {
   "id": "mug-a011",
   "cat": "mugs",
-  "name": "Green textured mugs",
-  "detail": "Deep green with a hammered texture.",
+  "name": "💚 Deep green textured mugs, 6pcs (A011)",
+  "detail": "Deep green ceramic mugs with a hammered texture. Set of 6 for tea and coffee",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14346,8 +14380,8 @@
  {
   "id": "mug-7553",
   "cat": "mugs",
-  "name": "Lumi cups, blue rose",
-  "detail": "Opal glass cups with a blue rose band. Set of 6.",
+  "name": "💙 Opal glass cups, blue rose band, 6pcs (7553)",
+  "detail": "Opal glass cups with a blue rose band. Light, smooth and easy to wash. Set of 6 for tea and coffee",
   "price": 1790,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14356,8 +14390,8 @@
  {
   "id": "mug-j0425",
   "cat": "mugs",
-  "name": "Gold dot mugs, mixed colours",
-  "detail": "White, sage, peach and red with gold dots and gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold dot mugs, mixed colours, 6pcs (J0425)",
+  "detail": "Ceramic mugs in white, sage, peach and red with gold dots and gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14366,8 +14400,8 @@
  {
   "id": "mug-3875",
   "cat": "mugs",
-  "name": "Luminarc cups, blue vine",
-  "detail": "Opal glass mugs with a blue vine band.",
+  "name": "💙 Luminarc opal glass cups, blue vine, 6pcs (3875)",
+  "detail": "Luminarc opal glass mugs with a blue vine band. Light, smooth and easy to wash. Set of 6",
   "price": 1790,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14376,8 +14410,8 @@
  {
   "id": "mug-3877",
   "cat": "mugs",
-  "name": "Luminarc cups, square print",
-  "detail": "Opal glass mugs with red and black squares.",
+  "name": "❤️ Luminarc opal glass cups, red & black squares, 6pcs (3877)",
+  "detail": "Luminarc opal glass mugs with a red and black square print. Light, smooth and easy to wash. Set of 6",
   "price": 1790,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14386,8 +14420,8 @@
  {
   "id": "mug-25001b",
   "cat": "mugs",
-  "name": "Black ribbed mugs",
-  "detail": "All black ribbed Japanese-style mugs. Stand not included. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🖤 Black ribbed Japanese-style mugs, 6pcs (25001-B)",
+  "detail": "All-black ribbed ceramic mugs in a Japanese style. Set of 6 for tea and coffee. Stand not included. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14396,8 +14430,8 @@
  {
   "id": "mug-25003",
   "cat": "mugs",
-  "name": "All black mugs",
-  "detail": "Plain glossy black ceramic mugs.",
+  "name": "🖤 Plain glossy black mugs, 6pcs (25003)",
+  "detail": "Plain glossy black ceramic mugs. Set of 6 for tea, coffee and uji at home or the office",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14406,8 +14440,8 @@
  {
   "id": "mug-25002",
   "cat": "mugs",
-  "name": "Small brown mugs, 230ml",
-  "detail": "Glossy brown, white rim, 230ml.",
+  "name": "🤎 Small brown mugs with white rim, 230ml, 6pcs (25002)",
+  "detail": "Small glossy brown ceramic mugs with a white rim, 230ml each. Set of 6, good for tea, coffee and kids",
   "price": 790,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14416,8 +14450,8 @@
  {
   "id": "mug-5881",
   "cat": "mugs",
-  "name": "Blue rose mugs, gift box",
-  "detail": "Blue and orange roses, boxed. Ready to gift. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🎁 Blue & orange rose mugs in gift box, 6pcs (5881)",
+  "detail": "White ceramic mugs with blue and orange roses, boxed and ready to gift. Set of 6. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14426,8 +14460,8 @@
  {
   "id": "mug-22036",
   "cat": "mugs",
-  "name": "Embossed white mugs, weave",
-  "detail": "Raised weave pattern, matte white. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🤍 Embossed matte white mugs, weave pattern, 6pcs (22036)",
+  "detail": "Matte white ceramic mugs with a raised weave pattern. Set of 6 for tea, coffee and uji. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14436,8 +14470,8 @@
  {
   "id": "mug-9541",
   "cat": "mugs",
-  "name": "Tall black mugs, white inside",
-  "detail": "Glossy black outside, white inside. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🖤 Tall black mugs, white inside, 6pcs (9541)",
+  "detail": "Tall glossy black ceramic mugs with a white inside. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14446,8 +14480,8 @@
  {
   "id": "mug-a011r",
   "cat": "mugs",
-  "name": "White textured mugs, red handle",
-  "detail": "Hammered white body, red rim and handle.",
+  "name": "❤️ White textured mugs with red handle, 6pcs (A011)",
+  "detail": "Hammered-texture white ceramic mugs with a red rim and red handle. Set of 6",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14456,8 +14490,8 @@
  {
   "id": "mug-26003",
   "cat": "mugs",
-  "name": "Black diamond mugs",
-  "detail": "Glossy black with a faceted diamond shape.",
+  "name": "🖤 Black diamond-shape mugs, 6pcs (26003)",
+  "detail": "Glossy black ceramic mugs with a faceted diamond shape. Set of 6 for tea and coffee",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14466,8 +14500,8 @@
  {
   "id": "mug-26006",
   "cat": "mugs",
-  "name": "Black mugs, white rim",
-  "detail": "Glossy black with a thin white rim.",
+  "name": "🖤 Black mugs with white rim, 6pcs (26006)",
+  "detail": "Glossy black ceramic mugs with a thin white rim. Set of 6 for tea and coffee",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14476,8 +14510,8 @@
  {
   "id": "mug-21824",
   "cat": "mugs",
-  "name": "Blue flower mugs",
-  "detail": "Big blue flower print all round. Any 2 sets (12 mugs) KES 1,990",
+  "name": "💙 Big blue flower mugs, 6pcs (21824)",
+  "detail": "White ceramic mugs with a big blue flower print all round. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14486,8 +14520,8 @@
  {
   "id": "mug-21826",
   "cat": "mugs",
-  "name": "Blue palm mugs, red band",
-  "detail": "Blue palm leaves with a red band. Any 2 sets (12 mugs) KES 1,990",
+  "name": "🌴 Blue palm mugs with red band, 6pcs (21826)",
+  "detail": "White ceramic mugs with blue palm leaves and a red band. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14496,8 +14530,8 @@
  {
   "id": "mug-a012r",
   "cat": "mugs",
-  "name": "Ribbed white mugs, red handle",
-  "detail": "White ribbed body, red rim and square handle. Any 2 sets (12 mugs) KES 1,990",
+  "name": "❤️ Ribbed white mugs with red handle, 6pcs (A012)",
+  "detail": "White ribbed ceramic mugs with a red rim and square red handle. Set of 6. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14507,8 +14541,8 @@
  {
   "id": "mug-a012g",
   "cat": "mugs",
-  "name": "Ribbed white mugs, green handle",
-  "detail": "White ribbed body, green rim and square handle. Any 2 sets (12 mugs) KES 1,990",
+  "name": "💚 Ribbed white mugs with green handle, 6pcs (A012)",
+  "detail": "White ribbed ceramic mugs with a green rim and square green handle. Set of 6. Any 2 sets (12 mugs) KES 1,990",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14517,8 +14551,8 @@
  {
   "id": "mug-a013",
   "cat": "mugs",
-  "name": "Macchiato mugs",
-  "detail": "White with a Macchiato coffee print.",
+  "name": "☕ Macchiato print white mugs, 6pcs (A013)",
+  "detail": "White ceramic mugs with a Macchiato coffee print. Set of 6 for coffee lovers",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14527,8 +14561,8 @@
  {
   "id": "mug-a011b",
   "cat": "mugs",
-  "name": "Blue textured mugs",
-  "detail": "Sky blue hammered texture, black rim.",
+  "name": "💙 Sky blue textured mugs with black rim, 6pcs (A011)",
+  "detail": "Sky blue ceramic mugs with a hammered texture and black rim. Set of 6",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14537,8 +14571,8 @@
  {
   "id": "mug-25003w",
   "cat": "mugs",
-  "name": "Black mugs, white inside",
-  "detail": "Glossy black outside, white inside.",
+  "name": "🖤 Black mugs, white inside, 6pcs (25003)",
+  "detail": "Glossy black ceramic mugs with a white inside. Set of 6 for tea and coffee",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14547,8 +14581,8 @@
  {
   "id": "mug-a005",
   "cat": "mugs",
-  "name": "Tall teal mugs",
-  "detail": "Tall tapered teal mugs, white inside. Any 2 sets (12 mugs) KES 1,990",
+  "name": "💚 Tall teal tapered mugs, 6pcs (A005)",
+  "detail": "Tall tapered teal ceramic mugs with a white inside. Set of 6 for tea and coffee. Any 2 sets (12 mugs) KES 1,990",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14557,8 +14591,8 @@
  {
   "id": "mug-4396",
   "cat": "mugs",
-  "name": "All green mugs",
-  "detail": "Glossy green all over.",
+  "name": "💚 Glossy green mugs, 6pcs (4396)",
+  "detail": "Plain glossy green ceramic mugs. Set of 6 for tea, coffee and uji",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14567,8 +14601,8 @@
  {
   "id": "mug-21573",
   "cat": "mugs",
-  "name": "Cream mugs",
-  "detail": "Plain glossy cream, curved handle.",
+  "name": "🤍 Plain cream mugs with curved handle, 6pcs (21573)",
+  "detail": "Plain glossy cream ceramic mugs with a curved handle. Set of 6 for tea, coffee and uji at home or the office",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14577,8 +14611,8 @@
  {
   "id": "mug-a011m",
   "cat": "mugs",
-  "name": "Mint textured mugs",
-  "detail": "Mint green hammered texture, black rim.",
+  "name": "💚 Mint textured mugs with black rim, 6pcs (A011)",
+  "detail": "Mint green ceramic mugs with a hammered texture and black rim. Set of 6",
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14587,8 +14621,8 @@
  {
   "id": "mug-25002y",
   "cat": "mugs",
-  "name": "Two-tone mugs, yellow, 230ml",
-  "detail": "Yellow and white dipped look, 230ml.",
+  "name": "💛 Two-tone mugs, yellow & white, 230ml, 6pcs (25002)",
+  "detail": "Yellow and white dipped-look ceramic mugs, 230ml each. Set of 6, small and cheerful for tea and kids",
   "price": 790,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14597,8 +14631,8 @@
  {
   "id": "mug-25002b",
   "cat": "mugs",
-  "name": "Two-tone mugs, blue, 230ml",
-  "detail": "Blue and white dipped look, 230ml.",
+  "name": "💙 Two-tone mugs, blue & white, 230ml, 6pcs (25002)",
+  "detail": "Blue and white dipped-look ceramic mugs, 230ml each. Set of 6, small and cheerful for tea and kids",
   "price": 790,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14607,8 +14641,8 @@
  {
   "id": "mug-25002g",
   "cat": "mugs",
-  "name": "Two-tone mugs, mint, 230ml",
-  "detail": "Mint and white dipped look, 230ml.",
+  "name": "💚 Two-tone mugs, mint & white, 230ml, 6pcs (25002)",
+  "detail": "Mint and white dipped-look ceramic mugs, 230ml each. Set of 6, small and cheerful for tea and kids",
   "price": 790,
   "unit": "6pc set",
   "added": "2026-11-18",
@@ -14654,8 +14688,8 @@
  {
   "id": "boro-set",
   "cat": "glass",
-  "name": "Borosilicate water set",
-  "detail": "Glass jug and 4 glasses",
+  "name": "💧 Borosilicate glass water set: jug + 4 glasses, 5pcs",
+  "detail": "Heat-resistant borosilicate glass water jug with 4 matching glasses. Clear and light, for water, juice and cold tea on the dining table",
   "price": 1590,
   "unit": "5pc set",
   "added": "2026-11-01",
@@ -14664,7 +14698,7 @@
  {
   "id": "champagne",
   "cat": "glass",
-  "name": "Champagne glasses",
+  "name": "🥂 Champagne flutes 190ml, 6pcs",
   "detail": "Tall stemmed champagne flutes, 190ml, set of 6. Weddings, birthdays, toasts and New Year",
   "price": 1290,
   "unit": "6pc set",
@@ -14677,8 +14711,8 @@
  {
   "id": "martini",
   "cat": "glass",
-  "name": "Martini glasses",
-  "detail": "300ml",
+  "name": "🍸 Martini cocktail glasses 300ml, 6pcs",
+  "detail": "Classic stemmed martini glasses, 300ml each. Set of 6 for cocktails, desserts and parties",
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14687,8 +14721,8 @@
  {
   "id": "ribbed-cups",
   "cat": "glass",
-  "name": "Ribbed glass cups",
-  "detail": "345ml, with handle",
+  "name": "☕ Ribbed glass cups with handle 345ml, 6pcs",
+  "detail": "Clear ribbed glass cups with a handle, 345ml each. Set of 6 for tea, coffee and juice",
   "price": 1050,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14697,8 +14731,8 @@
  {
   "id": "dawa-mugs",
   "cat": "glass",
-  "name": "Dawa mugs",
-  "detail": "345ml glass mugs",
+  "name": "🍺 Dawa & beer glass mugs 345ml, 6pcs",
+  "detail": "Heavy clear glass mugs with a handle, 345ml each. Set of 6 for dawa, beer, juice and cold drinks",
   "price": 1050,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14707,8 +14741,8 @@
  {
   "id": "milkshake",
   "cat": "glass",
-  "name": "Milkshake glasses",
-  "detail": "360ml",
+  "name": "🥤 Milkshake glasses 360ml, 6pcs (DF-25009)",
+  "detail": "Tall footed milkshake glasses, 360ml each. Set of 6 for milkshakes, smoothies, desserts and juice",
   "price": 890,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14717,8 +14751,8 @@
  {
   "id": "cut-glasses",
   "cat": "glass",
-  "name": "Cut glasses",
-  "detail": "330ml, 4 designs",
+  "name": "💎 Cut drinking glasses 330ml, 4 designs, 6pcs",
+  "detail": "Crystal-look cut glass tumblers, 330ml each, in 4 designs. Set of 6 for water and juice",
   "price": 690,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14727,8 +14761,8 @@
  {
   "id": "twisted",
   "cat": "glass",
-  "name": "Twisted glasses",
-  "detail": "335ml",
+  "name": "🌀 Twisted drinking glasses 335ml, 6pcs (DF-25017)",
+  "detail": "Clear glasses with a twisted pattern, 335ml each. Set of 6 for water and juice",
   "price": 690,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14740,8 +14774,8 @@
  {
   "id": "gl-25003",
   "cat": "glass",
-  "name": "Diamond-cut tall glasses",
-  "detail": "330ml crystal-look. Set of 6. Want 12? Pick 12 glasses for KES 1,590",
+  "name": "💎 Diamond-cut tall glasses 330ml, 6pcs (DF-25003)",
+  "detail": "Tall crystal-look glasses with a diamond cut, 330ml each. Set of 6. Want 12? Pick 12 glasses for KES 1,590",
   "price": 890,
   "unit": "6pc set",
   "opts": [
@@ -14765,8 +14799,8 @@
  {
   "id": "gl-25006",
   "cat": "glass",
-  "name": "Starburst-cut tall glasses",
-  "detail": "Crystal-look. Set of 6. Want 12? Pick 12 glasses for KES 1,590",
+  "name": "💎 Starburst-cut tall glasses 330ml, 6pcs (DF-25006)",
+  "detail": "Tall crystal-look glasses with a starburst cut, 330ml each. Set of 6. Want 12? Pick 12 glasses for KES 1,590",
   "price": 890,
   "unit": "6pc set",
   "opts": [
@@ -14790,8 +14824,8 @@
  {
   "id": "gl-25002",
   "cat": "glass",
-  "name": "Leaf-cut glasses",
-  "detail": "Crystal-look. Set of 6. Want 12? Pick 12 glasses for KES 1,590",
+  "name": "🍃 Leaf-cut glasses 330ml, 6pcs (DF-25002)",
+  "detail": "Crystal-look glasses with a leaf cut, 330ml each. Set of 6. Want 12? Pick 12 glasses for KES 1,590",
   "price": 890,
   "unit": "6pc set",
   "opts": [
@@ -14815,8 +14849,8 @@
  {
   "id": "gl-25007",
   "cat": "glass",
-  "name": "Star-cut glasses",
-  "detail": "330ml crystal-look",
+  "name": "⭐ Star-cut glasses 330ml, 6pcs (DF-25007)",
+  "detail": "Crystal-look glasses with a star cut, 330ml each. Set of 6 for water and juice",
   "price": 890,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14825,8 +14859,8 @@
  {
   "id": "gl-25004",
   "cat": "glass",
-  "name": "Cross-cut glasses",
-  "detail": "330ml crystal-look",
+  "name": "✖️ Cross-cut glasses 330ml, 6pcs (DF-25004)",
+  "detail": "Crystal-look glasses with a cross cut, 330ml each. Set of 6 for water and juice",
   "price": 890,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14835,8 +14869,8 @@
  {
   "id": "gl-25011",
   "cat": "glass",
-  "name": "Hexagon-base glasses",
-  "detail": "Water and juice",
+  "name": "🔷 Hexagon-base drinking glasses, 6pcs (DF-25011)",
+  "detail": "Clear drinking glasses with a heavy hexagon base. Set of 6 for water and juice",
   "price": 790,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14845,8 +14879,8 @@
  {
   "id": "gl-25018",
   "cat": "glass",
-  "name": "Chopper glasses, ribbed heavy base",
-  "detail": "Ribbed, heavy base. Sizes: 270ml KES 690, 335ml KES 690.",
+  "name": "🥛 Chopper glasses with heavy ribbed base, 270 or 335ml, 6pcs (DF-25018)",
+  "detail": "Clear ribbed chopper glasses with a heavy base, in 270ml or 335ml. Set of 6 for water, juice and tea. Sizes: 270ml KES 690, 335ml KES 690",
   "price": 690,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14875,8 +14909,8 @@
  {
   "id": "gl-25010",
   "cat": "glass",
-  "name": "Long horn glasses",
-  "detail": "360ml tall tumbler",
+  "name": "🥛 Long horn tall glasses 360ml, 6pcs (DF-25010)",
+  "detail": "Tall tapered long horn tumblers, 360ml each. Set of 6 for juice, soda and cocktails",
   "price": 690,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14884,13 +14918,13 @@
  },
  {
   "id": "glass-holder-heart",
-  "cat": "glass",
+  "cat": "mugs",
   "name": "💖 Heart glass holder",
   "detail": "Holds 6 cups, stainless steel, drip tray included.",
   "price": 790,
   "unit": "1 pc",
   "added": "2026-11-19",
-  "sub": "Drinking glasses"
+  "sub": "Mug & glass holders"
  },
  {
   "id": "gl-byd29",
@@ -14945,8 +14979,8 @@
  {
   "id": "blue-plates",
   "cat": "plates",
-  "name": "Blue dinner plates",
-  "detail": "Ceramic, 10.5 inch",
+  "name": "💙 Blue ceramic dinner plates 10.5 inch, 6pcs",
+  "detail": "Blue glazed ceramic dinner plates, 10.5 inch. Set of 6 for rice, ugali and stew. Stands not included",
   "price": 1490,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14955,8 +14989,8 @@
  {
   "id": "rim-plates",
   "cat": "plates",
-  "name": "Grey white-rim plates",
-  "detail": "Ceramic, 10.5 inch",
+  "name": "🩶 Grey ceramic dinner plates with white rim 10.5 inch, 6pcs",
+  "detail": "Grey ceramic dinner plates with a white rim, 10.5 inch. Set of 6 for everyday meals. Stands not included",
   "price": 1290,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14965,8 +14999,8 @@
  {
   "id": "green-plates",
   "cat": "plates",
-  "name": "Matte green plates",
-  "detail": "Ceramic, 10.5 inch",
+  "name": "💚 Matte green ceramic dinner plates 10.5 inch, 6pcs",
+  "detail": "Matte green ceramic dinner plates, 10.5 inch. Set of 6 with a calm modern look. Stands not included",
   "price": 1490,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14975,8 +15009,8 @@
  {
   "id": "ring-plates",
   "cat": "plates",
-  "name": "Japanese ring plates",
-  "detail": "Ceramic, 10.5 inch",
+  "name": "🍽️ Japanese ring ceramic dinner plates 10.5 inch, 6pcs",
+  "detail": "Japanese-style ceramic dinner plates with ring lines, 10.5 inch. Set of 6. Stands not included",
   "price": 1490,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14985,8 +15019,8 @@
  {
   "id": "marble-plates",
   "cat": "plates",
-  "name": "Marble grey plates",
-  "detail": "Ceramic, glazed",
+  "name": "🩶 Grey marble ceramic dinner plates, 6pcs",
+  "detail": "Glazed grey marble-look ceramic dinner plates. Set of 6 for meals and visitors. Stands not included",
   "price": 1490,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -14995,8 +15029,8 @@
  {
   "id": "side-plates",
   "cat": "plates",
-  "name": "Blue side plates",
-  "detail": "Ceramic, 8 inch",
+  "name": "💙 Blue ceramic side plates 8 inch, 6pcs",
+  "detail": "Blue glazed ceramic side plates, 8 inch. Set of 6 for snacks, cake, bread and fruit. Stands not included",
   "price": 790,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -15005,8 +15039,8 @@
  {
   "id": "gold-melamine",
   "cat": "plates",
-  "name": "Gold border melamine plates",
-  "detail": "Unbreakable, honeycomb centre",
+  "name": "✨ Gold border melamine plates, 6pcs",
+  "detail": "Unbreakable melamine plates with a gold border and honeycomb centre. Set of 6 for home, kids and outdoor meals",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -15015,8 +15049,8 @@
  {
   "id": "blue-melamine",
   "cat": "plates",
-  "name": "Blue border melamine plates",
-  "detail": "Unbreakable, deep plate",
+  "name": "💙 Blue border melamine deep plates, 6pcs",
+  "detail": "Unbreakable deep melamine plates with a blue border. Set of 6 for rice, githeri and stew",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -15025,8 +15059,8 @@
  {
   "id": "tree-melamine",
   "cat": "plates",
-  "name": "Black tree melamine plates",
-  "detail": "Unbreakable, fluted edge",
+  "name": "🌳 Black tree melamine plates with fluted edge, 6pcs",
+  "detail": "Unbreakable white melamine plates with a black tree print and fluted edge. Set of 6",
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-01",
@@ -15748,8 +15782,8 @@
  {
   "id": "tray-wood-3",
   "cat": "trays",
-  "name": "Wooden serving trays, gold handles",
-  "detail": "3-piece set, nesting sizes",
+  "name": "🪵 Wooden serving trays with gold handles, set of 3",
+  "detail": "3 nesting wooden serving trays with gold handles. Serve tea, snacks and breakfast, or use as display trays",
   "price": 2490,
   "unit": "3pc set",
   "added": "2026-11-01",
@@ -15758,8 +15792,8 @@
  {
   "id": "tray-oval-steel",
   "cat": "trays",
-  "name": "Heavy steel oval tray",
-  "detail": "45cm. 50cm size: KES 1,690",
+  "name": "🍽️ Heavy stainless steel oval tray, 45 or 50cm",
+  "detail": "Heavy shiny stainless steel oval serving tray in 45cm or 50cm. For nyama choma, pilau, chapati and big family meals. 50cm size: KES 1,690",
   "price": 1390,
   "unit": "45cm",
   "opts": [
@@ -15783,8 +15817,8 @@
  {
   "id": "tray-round-steel",
   "cat": "trays",
-  "name": "Round steel trays",
-  "detail": "35cm, 40cm and 45cm",
+  "name": "⚪ Round stainless steel trays, 35, 40 & 45cm, set of 3",
+  "detail": "3 round shiny steel serving trays: 35cm, 40cm and 45cm. For serving, nyama choma and tea time",
   "price": 1190,
   "unit": "3pc set",
   "added": "2026-11-01",
@@ -15793,8 +15827,8 @@
  {
   "id": "tray-mel-18",
   "cat": "trays",
-  "name": "Melamine tray with handles",
-  "detail": "18 inch, blue diamond pattern",
+  "name": "💙 Melamine serving tray with handles, 18 inch, blue diamond",
+  "detail": "Unbreakable 18 inch melamine serving tray with cut-out handles and a blue diamond pattern. For tea, breakfast and serving visitors",
   "price": 690,
   "unit": "1 pc",
   "added": "2026-11-01",
@@ -15803,8 +15837,8 @@
  {
   "id": "tray-printed-17",
   "cat": "trays",
-  "name": "Printed melamine tray",
-  "detail": "17 inch, Africa or coffee print",
+  "name": "🌍 Printed melamine tray, Africa or coffee print, 17 inch",
+  "detail": "Unbreakable 17 inch melamine serving tray with handles, in an Africa or coffee print",
   "price": 590,
   "unit": "1 pc",
   "opts": [
@@ -15830,8 +15864,8 @@
  {
   "id": "tray-floral-17",
   "cat": "trays",
-  "name": "Floral melamine tray",
-  "detail": "17 inch, 2 designs",
+  "name": "🌸 Floral melamine serving tray, 17 inch, 2 designs",
+  "detail": "Unbreakable 17 inch melamine serving tray with handles and a floral print, 2 designs",
   "price": 550,
   "unit": "1 pc",
   "added": "2026-11-01",
@@ -15840,8 +15874,8 @@
  {
   "id": "tray-plain-17",
   "cat": "trays",
-  "name": "Plain melamine tray",
-  "detail": "17 inch, white or cream",
+  "name": "🤍 Plain melamine serving tray, 17 inch, white or cream",
+  "detail": "Unbreakable 17 inch melamine serving tray with handles, plain white or cream",
   "price": 550,
   "unit": "1 pc",
   "opts": [
@@ -15863,8 +15897,8 @@
  {
   "id": "tray-mel-rect",
   "cat": "trays",
-  "name": "White melamine platters",
-  "detail": "Rectangular, set of 2",
+  "name": "⬜ White rectangular melamine platters, set of 2",
+  "detail": "2 unbreakable white rectangular melamine serving platters for fish, chips, chicken and snacks",
   "price": 890,
   "unit": "2pc set",
   "added": "2026-11-01",
@@ -15873,8 +15907,8 @@
  {
   "id": "tray-mel-oval",
   "cat": "trays",
-  "name": "Oval melamine platters",
-  "detail": "Marble rim, 2 sizes",
+  "name": "🍽️ Oval melamine platters with marble rim, set of 2",
+  "detail": "2 unbreakable oval melamine serving platters with a marble rim, in 2 sizes",
   "price": 850,
   "unit": "2pc set",
   "added": "2026-11-01",
@@ -16398,7 +16432,11 @@
    }
   ],
   "vi": {
-   "Red": "jug-wj1-1"
+   "Red": "jug-wj1-1",
+   "Blue": "jug-wj1-blue",
+   "Yellow": "jug-wj1-yellow",
+   "Green": "jug-wj1-green",
+   "Pink": "jug-wj1-pink"
   },
   "sub": "Plastic & acrylic jugs"
  },
@@ -16839,7 +16877,7 @@
   "price": 990,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Gold mugs",
+  "sub": "Mug & glass holders",
   "imgs": [
    "hold-mug-gold-g1"
   ]
@@ -19994,7 +20032,7 @@
  },
  {
   "id": "mug-stallion-6",
-  "cat": "mugs",
+  "cat": "glass",
   "name": "🖤 Stallion gold & silver tumblers, 6 pcs (19G)",
   "detail": "Sturdy tumbler cups: glossy black with gold GOLD print, or white with floral SILVER print. For tea, juice, water and serving guests at home or office",
   "price": 690,
@@ -20017,7 +20055,7 @@
    "Black gold": "mug-stallion-6-1",
    "White silver": "mug-stallion-6-2"
   },
-  "sub": "Gold mugs",
+  "sub": "Unbreakable acrylic glasses",
   "imgs": [
    "mug-stallion-6-g1"
   ]
@@ -20267,8 +20305,8 @@
  {
   "id": "mug-3407",
   "cat": "mugs",
-  "name": "Gold Coffee swirl mugs (3407)",
-  "detail": "White mugs with gold and black swirl lines, Coffee print and shiny gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold Coffee swirl mugs, 6pcs (3407)",
+  "detail": "White ceramic mugs with gold and black swirl lines, a Coffee print and shiny gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20277,8 +20315,8 @@
  {
   "id": "mug-3420",
   "cat": "mugs",
-  "name": "Gold geometric cube mugs (3420)",
-  "detail": "White mugs with a gold geometric cube pattern, gold rims and gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold geometric cube mugs, 6pcs (3420)",
+  "detail": "White ceramic mugs with a gold geometric cube pattern, gold rims and gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20287,8 +20325,8 @@
  {
   "id": "mug-1872",
   "cat": "mugs",
-  "name": "Blue cappuccino gold-handle mugs (1872)",
-  "detail": "White mugs with blue Cappuccino and Macchiato coffee print, gold rims. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Blue cappuccino gold-handle mugs, 6pcs (1872)",
+  "detail": "White ceramic mugs with a blue Cappuccino and Macchiato coffee print, gold rims and gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20297,8 +20335,8 @@
  {
   "id": "mug-3409",
   "cat": "mugs",
-  "name": "Just Coffee red & gold mugs (3409)",
-  "detail": "Red Just Coffee band with gold coffee beans and gold stripes. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Just Coffee red & gold mugs, 6pcs (3409)",
+  "detail": "Ceramic mugs with a red Just Coffee band, gold coffee beans, gold stripes and gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20307,8 +20345,8 @@
  {
   "id": "mug-1873",
   "cat": "mugs",
-  "name": "Brown coffee pot gold-handle mugs (1873)",
-  "detail": "Cream mugs with brown espresso pot and Coffee lettering, gold rims. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Brown coffee pot gold-handle mugs, 6pcs (1873)",
+  "detail": "Cream ceramic mugs with a brown espresso pot and Coffee lettering, gold rims and gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20317,8 +20355,8 @@
  {
   "id": "mug-1881",
   "cat": "mugs",
-  "name": "Gold coffee & chocolate mugs (1881)",
-  "detail": "White mugs with gold coffee beans, diamonds and coffee, chocolate and espresso lettering. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold coffee & chocolate mugs, 6pcs (1881)",
+  "detail": "White ceramic mugs with gold coffee beans, diamonds and coffee, chocolate and espresso lettering, with gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20327,8 +20365,8 @@
  {
   "id": "mug-3423",
   "cat": "mugs",
-  "name": "Gold Coffee letters mugs (3423)",
-  "detail": "White mugs with wide gold rims and gold COFFEE letters filled with beans. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold COFFEE letters mugs, 6pcs (3423)",
+  "detail": "White ceramic mugs with wide gold rims and gold COFFEE letters filled with beans, with gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20337,8 +20375,8 @@
  {
   "id": "mug-3410",
   "cat": "mugs",
-  "name": "Gold & blue abstract mugs (3410)",
-  "detail": "White mugs with gold lines, zigzags and blue dots. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold & blue abstract mugs, 6pcs (3410)",
+  "detail": "White ceramic mugs with gold lines, zigzags and blue dots, with gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20347,8 +20385,8 @@
  {
   "id": "mug-3428",
   "cat": "mugs",
-  "name": "Blue café gold-handle mugs (3428)",
-  "detail": "White mugs with blue café print, blue coffee beans and gold strokes. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Blue café gold-handle mugs, 6pcs (3428)",
+  "detail": "White ceramic mugs with a blue café print, blue coffee beans and gold strokes, with gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20357,8 +20395,8 @@
  {
   "id": "mug-3425",
   "cat": "mugs",
-  "name": "Full gold Coffee mugs (3425)",
-  "detail": "Shiny full-gold mugs with white Coffee and Intense Flavor panels. The boldest gold set. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Full gold Coffee mugs, 6pcs (3425)",
+  "detail": "Shiny full-gold ceramic mugs with white Coffee and Intense Flavor panels and gold handles. The boldest gold set. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20367,8 +20405,8 @@
  {
   "id": "mug-3419",
   "cat": "mugs",
-  "name": "Gold heart lattice mugs (3419)",
-  "detail": "White mugs with a gold diamond lattice joined by little gold hearts. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold heart lattice mugs, 6pcs (3419)",
+  "detail": "White ceramic mugs with a gold diamond lattice joined by little gold hearts, with gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20377,8 +20415,8 @@
  {
   "id": "mug-3411",
   "cat": "mugs",
-  "name": "Gold Celtic knot mugs (3411)",
-  "detail": "White mugs with fine gold Celtic knot lines and gold rims. Gold handles. Any 2 gold sets (12 mugs) KES 2,590",
+  "name": "✨ Gold Celtic knot mugs, 6pcs (3411)",
+  "detail": "White ceramic mugs with fine gold Celtic knot lines, gold rims and gold handles. Set of 6. Any 2 gold sets (12 mugs) KES 2,590",
   "price": 1390,
   "unit": "6pc set",
   "added": "2026-11-23",
@@ -20693,7 +20731,10 @@
   "detail": "Yachule Boutique long stainless steel rice spoon with a swirl-engraved handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
   "added": "2026-11-23",
   "of": "ladle-engraved",
-  "sub": "Serving spoons & ladles"
+  "sub": "Serving spoons & ladles",
+  "imgs": [
+   "ladle-engraved-rice-g1"
+  ]
  },
  {
   "id": "ladle-engraved-serving",
@@ -20704,7 +20745,10 @@
   "detail": "Yachule Boutique long stainless steel serving spoon with a swirl-engraved handle and hanging hole. Any 3 steel serving spoons KES 1,290 (mix shiny, engraved and mirror)",
   "added": "2026-11-23",
   "of": "ladle-engraved",
-  "sub": "Serving spoons & ladles"
+  "sub": "Serving spoons & ladles",
+  "imgs": [
+   "ladle-engraved-serving-g1"
+  ]
  },
  {
   "id": "ladle-engraved-soup",
@@ -20759,7 +20803,10 @@
   "detail": "Light stainless steel short rice serving spoon with a flower-pressed handle. Any 4 budget spoons KES 890",
   "added": "2026-11-23",
   "of": "ladle-floral",
-  "sub": "Serving spoons & ladles"
+  "sub": "Serving spoons & ladles",
+  "imgs": [
+   "ladle-floral-short-rice-g1"
+  ]
  },
  {
   "id": "ladle-floral-rice",
@@ -28886,7 +28933,7 @@
    "teapot-5in1-1"
   ],
   "added": "2026-12-02",
-  "sub": "Glass tea pots"
+  "sub": "Teapots & tea decanters"
  },
  {
   "id": "pot-coaster-cross",
@@ -33632,7 +33679,7 @@
  },
  {
   "id": "uken-bowl",
-  "cat": "plates",
+  "cat": "kitchen",
   "name": "🥣 Uken heavy stainless steel bowl (basin), 26 to 50cm",
   "detail": "Heavy-duty mirror-finish stainless steel bowl, made in India by Uken. For mixing, kneading dough, washing vegetables, serving and storing. Easy to clean. 4 sizes: 26cm, 30cm, 40cm, 50cm",
   "unit": "1 pc",
@@ -33661,7 +33708,7 @@
     ]
    }
   ],
-  "sub": "Bowls"
+  "sub": "Steel bowls & basins"
  },
  {
   "id": "uken-plate-ss",
@@ -33905,7 +33952,7 @@
  },
  {
   "id": "uken-basin-dolphin",
-  "cat": "plates",
+  "cat": "kitchen",
   "name": "🐬 Uken dolphin stainless steel basin set",
   "detail": "Hammered-scale stainless steel basins with a dolphin-embossed base by Uken. For washing, kneading dough, mixing and serving. Buy one size or the full 11pc set (20 to 40cm)",
   "unit": "1 pc",
@@ -33966,11 +34013,11 @@
     ]
    }
   ],
-  "sub": "Bowls"
+  "sub": "Steel bowls & basins"
  },
  {
   "id": "uken-basin-sunflower",
-  "cat": "plates",
+  "cat": "kitchen",
   "name": "🌻 Uken sunflower stainless steel basin set",
   "detail": "Embossed sunflower-pattern stainless steel basins by Uken. For washing, kneading dough, mixing and serving. Buy one size or the full 11pc set (24 to 50cm)",
   "unit": "1 pc",
@@ -34031,11 +34078,11 @@
     ]
    }
   ],
-  "sub": "Bowls"
+  "sub": "Steel bowls & basins"
  },
  {
   "id": "uken-basin-ring",
-  "cat": "plates",
+  "cat": "kitchen",
   "name": "💍 Uken Ring Yaige stainless steel basin set",
   "detail": "Heavy shiny stainless steel basins with an embossed ring rim by Uken. For washing, kneading, mixing and serving. Buy one size or the full 11pc set (24 to 50cm)",
   "unit": "1 pc",
@@ -34096,11 +34143,11 @@
     ]
    }
   ],
-  "sub": "Bowls"
+  "sub": "Steel bowls & basins"
  },
  {
   "id": "uken-basin-barley",
-  "cat": "plates",
+  "cat": "kitchen",
   "name": "🌾 Uken barley flower stainless steel bowl set",
   "detail": "Barley-flower embossed stainless steel serving bowls by Uken, with a matching cover plate. Buy one size or the full 5pc set (30 to 50cm)",
   "unit": "1 pc",
@@ -34137,7 +34184,7 @@
     ]
    }
   ],
-  "sub": "Bowls"
+  "sub": "Steel bowls & basins"
  },
  {
   "id": "uken-oil-filter",
@@ -34707,13 +34754,13 @@
  },
  {
   "id": "milkcan-lion-45",
-  "cat": "jugs",
+  "cat": "kitchen",
   "name": "🥛 Lion Brand aluminium milk can with lock, 4.5L",
   "detail": "Kenyan-made food-grade aluminium milk can with a lockable clip lid and carry handle. 4.5 litres. Leak-proof for storing and carrying milk, maziwa lala and other drinks. For homes, dairy farmers and milk vendors",
   "price": 1290,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Milk cans"
+  "sub": "Jars & canisters"
  },
  {
   "id": "pardini-stockpot-31",
