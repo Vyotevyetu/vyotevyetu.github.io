@@ -10787,7 +10787,8 @@
    "Brown": "hp-desire-2",
    "Grey": "hp-desire-3"
   },
-  "sub": "Marble & designer hotpots"
+  "sub": "Marble & designer hotpots",
+  "about": "Selvel Desire is a 4 piece hotpot set made in India, with a fluted marble-print body and a shiny gold rim and handles. The four sizes are 1000, 1500, 2500 and 3500ml, from a small pot for chapati or bhajia up to a large one for rice or stew. Choose white, brown or grey marble. The set comes boxed, which makes it a good gift for a wedding, a housewarming or Christmas."
  },
  {
   "id": "hp-taj",
@@ -11024,7 +11025,8 @@
    "White": "hp-cello-ornetto-2",
    "Grey": "hp-cello-ornetto-3"
   },
-  "sub": "Insulated hotpots"
+  "sub": "Insulated hotpots",
+  "about": "Cello Ornetto is a set of 4 insulated hotpots with a quilted body, gold ring handles and locking lids. The sizes are 1000, 1500, 2000 and 2500ml, enough for chapati, rice and stew at a family meal. Choose blue, white or grey. The quilted design looks smart on the dining table and makes a good gift."
  },
  {
   "id": "hp-cello-jewel",
@@ -11086,7 +11088,8 @@
    "Black": "hp-cello-exotic-2",
    "Beige": "hp-cello-exotic-3"
   },
-  "sub": "Insulated hotpots"
+  "sub": "Insulated hotpots",
+  "about": "Cello Exotic is a set of 4 insulated hotpots with shiny gold rims and a gold damask print. The sizes are 500, 1000, 1500 and 2500ml. The lids twist to lock, and the set is BPA free. Choose white, black or beige to match your dining table."
  },
  {
   "id": "hp-selvel-classic-glass",
@@ -11983,7 +11986,8 @@
   "detail": "Tempered glass table-top gas cooker with 2 burners, auto ignition and a silver leaf print. Easy to wipe clean, saves gas. Gas pipe and regulator not included",
   "added": "2026-11-01",
   "of": "glass-cooker",
-  "sub": "Table-top gas cookers"
+  "sub": "Table-top gas cookers",
+  "about": "The Ailyons GS015-1 is a 2 burner table-top gas cooker with a tempered glass top and a silver leaf print. It lights with auto ignition, so there is no need for matches. The glass top is easy to wipe clean after cooking. The gas pipe and regulator are not included, so check that you have them or add them to your order."
  },
  {
   "id": "glass-cooker-electromate",
@@ -14238,7 +14242,8 @@
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
-  "sub": "White & embossed mugs"
+  "sub": "White & embossed mugs",
+  "about": "A set of 6 white ceramic mugs with a raised grid of small squares all over the body. The all-white look suits tea, coffee and uji at home or in the office, and fits any kitchen. The grid is one of several embossed white designs in the shop, so you can mix patterns across sets. Sold as a set of 6 mugs."
  },
  {
   "id": "mug-6013h",
@@ -14285,7 +14290,8 @@
   "price": 1190,
   "unit": "6pc set",
   "added": "2026-11-18",
-  "sub": "Black mugs"
+  "sub": "Black mugs",
+  "about": "A set of 6 black mugs printed with white branches and birds. The bold black and white design stands out on a tea tray or an office desk. Use them for tea, coffee or hot chocolate. Sold as a set of 6 mugs."
  },
  {
   "id": "mug-2292",
@@ -14495,7 +14501,8 @@
   "price": 1090,
   "unit": "6pc set",
   "added": "2026-11-18",
-  "sub": "White & embossed mugs"
+  "sub": "White & embossed mugs",
+  "about": "A set of 6 white ribbed mugs with a red rim and a red square handle. The red handle adds a bright touch to a plain white set. Use them for tea, coffee or uji at home or in the office. Sold as a set of 6 mugs."
  },
  {
   "id": "mug-a012g",
@@ -15871,7 +15878,8 @@
   "price": 850,
   "unit": "2pc set",
   "added": "2026-11-01",
-  "sub": "Melamine & plastic trays"
+  "sub": "Melamine & plastic trays",
+  "about": "A set of 2 oval melamine serving platters with a marble-pattern rim, in two sizes. Use the big one for nyama choma or rice, and the small one for fruit, samosas or snacks. Melamine is light and harder to break than ceramic, so it suits parties and outdoor meals. Sold as a set of 2."
  },
  {
   "id": "tray-peony-mel",
@@ -16807,7 +16815,8 @@
   "sub": "Kitchen towels & holders",
   "imgs": [
    "towel-combo-g1"
-  ]
+  ],
+  "about": "A kitchen towel set of 6: 3 cotton kitchen towels and 3 hanging hand towels. Use the cotton towels for drying dishes and pots, and hang the hand towels by the sink or the cooker. The combo is a simple way to refresh the kitchen, and it makes a handy small gift for a new home. Sold as one set of 6 towels."
  },
  {
   "id": "hold-gold-set",
@@ -16945,7 +16954,8 @@
   "price": 2290,
   "unit": "3pc set",
   "added": "2026-11-01",
-  "sub": "Clothes & duvet storage bags"
+  "sub": "Clothes & duvet storage bags",
+  "about": "A set of 3 houndstooth storage bags in 3 sizes, for duvets, blankets and clothes. The largest bag measures 65 x 50 x 30cm. Pack away heavy duvets when the weather is warm and keep them clean until you need them. The bags store well under the bed or on top of a wardrobe."
  },
  {
   "id": "mosquito-lamp-shock",
@@ -17702,7 +17712,8 @@
    "White": "duvet-set-velvet-10",
    "Lilac purple": "duvet-set-velvet-11"
   },
-  "sub": "Duvet sets"
+  "sub": "Duvet sets",
+  "about": "A 4 piece velvet bedding set for a 6 x 7 bed: a plush ribbed velvet duvet, a matching fleece bedsheet and 2 pillowcases. The duvet has a grey contrast reverse side. It is soft and very warm for cold Nairobi nights. Choose from 11 colours, from mustard yellow and emerald green to cream, maroon and navy blue."
  },
  {
   "id": "duvet-set-lace",
@@ -19866,7 +19877,8 @@
    "3: Snowy red": "mat-xmas-door-3",
    "5: Santa Merry Christmas": "mat-xmas-door-4"
   },
-  "sub": "Christmas mats"
+  "sub": "Christmas mats",
+  "about": "A bright Christmas door mat, 40 x 60cm, with a red trim and a non-slip back so it stays in place at the door. Choose from Felices Fiestas, knitted mittens, snowy red or Santa Merry Christmas designs. It welcomes guests through the festive season and suits a front door, a balcony or a kitchen entrance."
  },
  {
   "id": "pj-family-xmas",
@@ -24680,7 +24692,8 @@
   "detail": "Rock it over the cloves to crush garlic and ginger in seconds, no smelly fingers. Assorted colour handles. Any 2 garlic tools KES 750",
   "added": "2026-11-27",
   "of": "garlic-tools",
-  "sub": "Garlic, lemon & kinu tools"
+  "sub": "Garlic, lemon & kinu tools",
+  "about": "A curved rocker garlic crusher: press it down and rock it over peeled cloves to crush garlic in seconds. It also crushes ginger. You do not have to touch the garlic, so your fingers stay free of the smell. Handles come in assorted colours."
  },
  {
   "id": "garlic-tools-chopper",
@@ -27831,7 +27844,8 @@
    "Black, red & white check": "shuka-kr-4x6-10",
    "Red, green & black tartan": "shuka-kr-4x6-11"
   },
-  "sub": "Blankets"
+  "sub": "Blankets",
+  "about": "An original KR Maasai shuka woven in India, 4 x 6 feet (about 120 x 180cm). The cloth is bright and tough. Use it as a throw, a picnic blanket, a sofa cover or a wrap, or for cultural events, graduations and gifts. It comes in 11 designs, including plaids, checks, tartans and striped patterns in red, blue, green, yellow, orange and black."
  },
  {
   "id": "runner-boho-tassel",
@@ -28015,7 +28029,8 @@
     ]
    }
   ],
-  "sub": "Aluminium sufuria sets"
+  "sub": "Aluminium sufuria sets",
+  "about": "A Deluxe set of the 4 smallest polished aluminium sufurias (sizes 12/15), about 1.2L, 1.7L, 2L and 3L. They nest inside each other, so the set takes little shelf space. Aluminium heats evenly and stays light, which makes these sizes handy for tea, uji, rice and everyday cooking. You can add 4 matching lids by picking the \"+ lids\" size option."
  },
  {
   "id": "lum-granity-6",
@@ -31825,7 +31840,8 @@
    }
   ],
   "added": "2026-12-07",
-  "sub": "Dumbbells & weights"
+  "sub": "Dumbbells & weights",
+  "about": "Hexagonal dumbbells coated in rubber, so they sit flat on the floor and do not roll away between sets. The chrome handles are knurled for a firm grip. Weights run from 2.5kg to 30kg, and the price is for one dumbbell, so order two of the same weight for a pair. A good fit for a home gym, from light toning work to heavy lifting."
  },
  {
   "id": "dumbbell-set-york50",
@@ -32499,7 +32515,8 @@
   "detail": "Sturdy steel executive tricycle with a parent push handle, backrest, front basket and rubber pedals, for ages about 2 to 5. Pink",
   "added": "2026-12-07",
   "of": "tricycle-kids",
-  "sub": "Tricycles"
+  "sub": "Tricycles",
+  "about": "A sturdy steel executive tricycle in pink, for children of about 2 to 5 years. A parent push handle lets you push and guide while your child is still learning to pedal. It has a backrest for support, a front basket for toys and rubber pedals. A good gift for a birthday or Christmas."
  },
  {
   "id": "bike-crossroad",
@@ -33160,7 +33177,8 @@
   "vids": [
    "massage-gun-hotcold-1"
   ],
-  "sub": "Massagers & body supports"
+  "sub": "Massagers & body supports",
+  "about": "A rechargeable mini percussion massage gun with a matt finish, 6 speeds and 6 heads. Two heads are special: a hot compress head and a cold head with ice gel. The other four are round, flat, fork and precision heads for different muscles. Use it on a sore back, a stiff neck or tired legs after work or the gym. It charges with the USB cable in the box and comes in black, blue, white or grey."
  },
  {
   "id": "lint-remover-handle",
