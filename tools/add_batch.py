@@ -27,7 +27,10 @@ for p in NEW:
         SUBS.setdefault(p['cat'], []).append(p['sub'])
 ix = re.sub(r'^const PRODUCTS = .*;$', lambda m: 'const PRODUCTS = ' + json.dumps(P, ensure_ascii=False) + ';', ix, count=1, flags=re.M)
 ix = re.sub(r'^const SUBS = .*;$', lambda m: 'const SUBS = ' + json.dumps(SUBS, ensure_ascii=False) + ';', ix, count=1, flags=re.M)
-dl = ''.join('{ label: %s, qty: %d, price: %d, test: p => p.id === %s }, ' % (json.dumps(d['label']), d['qty'], d['price'], json.dumps(d['id'])) for d in DEALS)
+def _test(d):
+    ids = d.get('ids') or [d['id']]
+    return ' || '.join('p.id === %s' % json.dumps(i) for i in ids)
+dl = ''.join('{ label: %s, qty: %d, price: %d, test: p => %s }, ' % (json.dumps(d['label']), d['qty'], d['price'], _test(d)) for d in DEALS)
 assert ix.count('const DEALS = [ ') == 1
 ix = ix.replace('const DEALS = [ ', 'const DEALS = [ ' + dl, 1)
 open(f'{S}/index.html', 'w', encoding='utf-8').write(ix)

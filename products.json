@@ -1,5 +1,269 @@
 [
  {
+  "id": "flask-6021c",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "☕ Slim steel vacuum flask 500ml, unbreakable (6021-C)",
+  "price": 650,
+  "unit": "1 pc",
+  "detail": "Slim 500ml stainless steel vacuum flask with a screw lid, for tea, coffee or cold water on the go. Unbreakable steel body with a white line-art print. Holds 500ml. Silver, navy, pink, gold or black. Any 2 flasks KES 1,190",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Silver"
+     ],
+     [
+      "Navy"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Gold"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Silver": "flask-6021c-silver",
+   "Navy": "flask-6021c-navy",
+   "Pink": "flask-6021c-pink",
+   "Gold": "flask-6021c-gold",
+   "Black": "flask-6021c-black"
+  },
+  "added": "2026-12-21"
+ },
+ {
+  "id": "toothbrush-sterilizer-5slot",
+  "cat": "bathroom",
+  "sub": "Toothbrush & toothpaste holders",
+  "name": "🪥 Smart 5-slot toothbrush holder with UV light, time display & 2 cups",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Wall-mounted smart toothbrush holder with 5 brush slots, 2 cups with covers, an automatic toothpaste dispenser and a digital time display. A UV light shines over the brush heads when switched on. Fits manual and electric toothbrushes. Black or white",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Black": "toothbrush-sterilizer-5slot-black",
+   "White": "toothbrush-sterilizer-5slot-white"
+  },
+  "imgs": [
+   "toothbrush-sterilizer-5slot-g1",
+   "toothbrush-sterilizer-5slot-g2"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "mat-quickdry-rect",
+  "cat": "bathroom",
+  "sub": "Bathroom accessories",
+  "name": "🛁 Quick-dry absorbent bath mat 40 x 60cm, marble & gold designs",
+  "price": 490,
+  "unit": "1 mat",
+  "detail": "Super absorbent quick-dry bathroom mat, 40 x 60cm, with a soft leather-look top that soaks up water from wet feet and a non-slip rubber bottom. For the bathroom door, shower or kitchen sink. 9 designs: A to F marble and gold prints, plus brown, navy or blue with a gold frame and BATHROOM print. Oval designs G to L are listed separately. Any 2 quick-dry mats KES 890 (mix rectangle and oval)",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A: grey & gold marble"
+     ],
+     [
+      "B: blue & gold marble"
+     ],
+     [
+      "C: black with gold frame"
+     ],
+     [
+      "D: black, white & gold marble"
+     ],
+     [
+      "E: black with gold waves"
+     ],
+     [
+      "F: grey with gold frame"
+     ],
+     [
+      "Brown BATHROOM print"
+     ],
+     [
+      "Navy BATHROOM print"
+     ],
+     [
+      "Blue BATHROOM print"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A: grey & gold marble": "mat-quickdry-rect-a",
+   "B: blue & gold marble": "mat-quickdry-rect-b",
+   "C: black with gold frame": "mat-quickdry-rect-c",
+   "D: black, white & gold marble": "mat-quickdry-rect-d",
+   "E: black with gold waves": "mat-quickdry-rect-e",
+   "F: grey with gold frame": "mat-quickdry-rect-f",
+   "Brown BATHROOM print": "mat-quickdry-rect-brown",
+   "Navy BATHROOM print": "mat-quickdry-rect-navy",
+   "Blue BATHROOM print": "mat-quickdry-rect-blue"
+  },
+  "imgs": [
+   "mat-quickdry-rect-g1"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "mat-quickdry-oval",
+  "cat": "bathroom",
+  "sub": "Bathroom accessories",
+  "name": "🛁 Oval quick-dry absorbent bath mat 40 x 60cm",
+  "price": 490,
+  "unit": "1 mat",
+  "detail": "Oval super absorbent quick-dry bathroom mat, 40 x 60cm, with a soft leather-look top that soaks up water and a non-slip rubber bottom. 6 designs, G to L. G and J come without the WELCOME lettering shown in the photo. Rectangle designs are listed separately. Any 2 quick-dry mats KES 890 (mix rectangle and oval)",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "G: grey & black, gold circle"
+     ],
+     [
+      "H: blue marble"
+     ],
+     [
+      "I: grey BATHROOM print"
+     ],
+     [
+      "J: grey stripes, gold centre"
+     ],
+     [
+      "K: white & blue marble"
+     ],
+     [
+      "L: navy BATHROOM print"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "G: grey & black, gold circle": "mat-quickdry-oval-g",
+   "H: blue marble": "mat-quickdry-oval-h",
+   "I: grey BATHROOM print": "mat-quickdry-oval-i",
+   "J: grey stripes, gold centre": "mat-quickdry-oval-j",
+   "K: white & blue marble": "mat-quickdry-oval-k",
+   "L: navy BATHROOM print": "mat-quickdry-oval-l"
+  },
+  "added": "2026-12-21"
+ },
+ {
+  "id": "sewing-machine-handheld",
+  "cat": "home",
+  "sub": "Sewing & tailoring",
+  "name": "🧵 Handheld mini sewing machine, battery powered",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Small cordless sewing machine that fits in one hand, for quick repairs at home or while travelling: hems, curtains, torn seams, school uniforms and light fabrics. Battery powered, no cable needed. Comes with spare bobbins, a needle threader, a spool pin and a spare needle",
+  "imgs": [
+   "sewing-machine-handheld-g1",
+   "sewing-machine-handheld-g2",
+   "sewing-machine-handheld-g3"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "mat-shower-suction-7040",
+  "cat": "bathroom",
+  "sub": "Bathroom accessories",
+  "name": "🚿 Antislip shower mat with suction cups, 70 x 40cm",
+  "price": 790,
+  "unit": "1 mat",
+  "detail": "Antislip bathtub and shower mat, 70 x 40cm, with suction cups underneath and drain holes so water runs off. Stops slips in the shower or bathtub and rinses clean. White, green, grey, light blue, pink or blue. Any 2 for KES 1,490 (mix with the round 55cm shower mats)",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A: White"
+     ],
+     [
+      "B: Green"
+     ],
+     [
+      "C: Grey"
+     ],
+     [
+      "D: Light blue"
+     ],
+     [
+      "E: Pink"
+     ],
+     [
+      "F: Blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A: White": "mat-shower-suction-7040-a",
+   "B: Green": "mat-shower-suction-7040-b",
+   "C: Grey": "mat-shower-suction-7040-c",
+   "D: Light blue": "mat-shower-suction-7040-d",
+   "E: Pink": "mat-shower-suction-7040-e",
+   "F: Blue": "mat-shower-suction-7040-f"
+  },
+  "added": "2026-12-21"
+ },
+ {
+  "id": "mat-shower-round-55",
+  "cat": "bathroom",
+  "sub": "Bathroom accessories",
+  "name": "🚿 Round antislip shower mat with suction cups, 55 x 55cm",
+  "price": 790,
+  "unit": "1 mat",
+  "detail": "Round antislip shower mat, 55cm across, with suction cups underneath, drain holes and a textured top. Fits round and corner shower areas. Pink, teal, light blue or grey. Any 2 for KES 1,490 (mix with the 70 x 40cm shower mats)",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A: Pink"
+     ],
+     [
+      "B: Teal"
+     ],
+     [
+      "C: Light blue"
+     ],
+     [
+      "E: Grey"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A: Pink": "mat-shower-round-55-a",
+   "B: Teal": "mat-shower-round-55-b",
+   "C: Light blue": "mat-shower-round-55-c",
+   "E: Grey": "mat-shower-round-55-e"
+  },
+  "added": "2026-12-21"
+ },
+ {
   "id": "food-flask-handpan",
   "cat": "flasks",
   "sub": "Food flasks",
