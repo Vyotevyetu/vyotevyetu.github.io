@@ -1,5 +1,110 @@
 [
  {
+  "id": "food-flask-handpan",
+  "cat": "flasks",
+  "sub": "Food flasks",
+  "name": "🍲 Handpan stainless food flask with inner bowl, 1L, 1.4L or 1.8L",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Insulated stainless steel food flask with a carry handle, an inner stainless bowl and a lid, for carrying a hot lunch of rice, stew, githeri or soup to work or school, or keeping food warm at home. Easy to carry and clean. 3 sizes: 1000ml, 1400ml and 1800ml",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "1000ml (TITM0303)",
+      1190
+     ],
+     [
+      "1400ml",
+      1390
+     ],
+     [
+      "1800ml (TITM0304)",
+      1590
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "food-flask-handpan-g1",
+   "food-flask-handpan-g2"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "mic-lavalier-dual",
+  "cat": "home",
+  "sub": "Ring lights & phone stands",
+  "name": "🎙️ Wireless lavalier microphones, 2 mics + receiver with charging case",
+  "price": 2690,
+  "unit": "1 set",
+  "detail": "2.4G wireless clip-on microphone set: 2 magnetic mics and 1 plug-in receiver that sit in a charging case with a digital battery display. Noise reduction for clear voice on TikTok, YouTube and Instagram videos, live streams, interviews and church or class recordings. Plug the receiver into your phone or laptop, no app needed. Charging port on the receiver so the phone keeps charging while you record",
+  "opts": [
+   {
+    "n": "Phone plug",
+    "v": [
+     [
+      "iPhone (Lightning)"
+     ],
+     [
+      "Type-C (Android, iPhone 15 and newer)"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "mic-lavalier-dual-g1",
+   "mic-lavalier-dual-g2",
+   "mic-lavalier-dual-g3",
+   "mic-lavalier-dual-g4",
+   "mic-lavalier-dual-g5",
+   "mic-lavalier-dual-g6",
+   "mic-lavalier-dual-g7",
+   "mic-lavalier-dual-g8"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "hip-flask-gift-200",
+  "cat": "decor",
+  "sub": "Gifts & desk décor",
+  "name": "🥃 200ml hip flask gift set with 2 tot cups",
+  "price": 1490,
+  "unit": "1 set",
+  "detail": "Stainless steel pocket hip flask, 200ml (about 9 x 12cm), wrapped in leather-look cover with an eagle design, packed with 2 tot cups in a gift box. A good Christmas, birthday or groomsman gift",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "arm-sleeves-uv",
+  "cat": "clothing",
+  "sub": "Hats & accessories",
+  "name": "🧢 UV sun protection arm sleeves, 1 pair",
+  "price": 650,
+  "unit": "1 pair",
+  "detail": "Stretchy cooling arm sleeves that cover from wrist to upper arm and shield your skin from sun while driving, riding a boda, walking, farming, golf or cycling. Light and breathable. Colours: black, grey, white. Any 2 pairs KES 1,150",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Grey"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "arm-sleeves-uv-g1"
+  ],
+  "added": "2026-12-21"
+ },
+ {
   "id": "sk-big-casserole",
   "cat": "cookware",
   "sub": "Big catering sufurias",
