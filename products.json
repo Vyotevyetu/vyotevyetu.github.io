@@ -1,5 +1,177 @@
 [
  {
+  "id": "toilet-feet-stool-heart",
+  "cat": "bathroom",
+  "sub": "Bathroom accessories",
+  "name": "🚽 Toilet feet stool with footprint pads, pink or green",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "New-design toilet foot stool with raised non-slip footprint pads and a little heart on the front. Rest your feet on it at the toilet so your knees lift to about 35 degrees, a natural squat position that many people find eases constipation. Light, strong plastic that wipes clean, for adults and children. 2 colours: A Pink, B Green. Any 2 feet stools KES 2,290",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Pink"
+     ],
+     [
+      "B Green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Pink": "toilet-feet-stool-heart-a-pink",
+   "B Green": "toilet-feet-stool-heart-b-green"
+  },
+  "added": "2026-12-21"
+ },
+ {
+  "id": "epilator-crystal",
+  "cat": "beauty",
+  "sub": "Clippers, trimmers & shavers",
+  "name": "✨ Crystal hair eraser, painless reusable hair remover",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Nano-crystal glass hair eraser for men and women. Rub it in small circles on clean, dry skin and it buffs off hair on arms, legs and chest, with no blades, creams or batteries. Works best on short, fine hair. Rinse to clean and use again. About 10.7 x 6.5 x 3cm, fits the palm. 5 colours: rose gold, black, blue, pink and silver. Any 2 hair erasers KES 850",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Rose gold"
+     ],
+     [
+      "Black"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "Silver"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Rose gold": "epilator-crystal-rosegold",
+   "Black": "epilator-crystal-black",
+   "Blue": "epilator-crystal-blue",
+   "Pink": "epilator-crystal-pink",
+   "Silver": "epilator-crystal-silver"
+  },
+  "imgs": [
+   "epilator-crystal-g1"
+  ],
+  "vids": [
+   "epilator-crystal-1"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "lunchbox-glass-2x650-bag",
+  "cat": "storage",
+  "sub": "Lunch boxes & picnic",
+  "name": "🍱 Glass lunch box set: 2 amber 650ml containers + insulated lunch bag",
+  "price": 1790,
+  "unit": "1 set",
+  "detail": "2 round amber borosilicate glass food containers, 650ml each (1.3L in all), with airtight 4-clip leak-proof lids, plus a navy insulated lunch bag with handles and a front pocket. The glass is microwave safe with the lid off. For school, work and travel, and boxed as a neat gift. Any 2 sets KES 3,190",
+  "imgs": [
+   "lunchbox-glass-2x650-bag-g1",
+   "lunchbox-glass-2x650-bag-g2"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "oil-filter-pot-14",
+  "cat": "kitchen",
+  "sub": "Oil bottles & sprayers",
+  "name": "🫗 Oil filter pot 1.4L with steel mesh strainer, metallic black",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Pour used cooking oil through the fine 304 stainless steel mesh to catch crumbs, then keep it clean for the next fry. Non-stick coated pot with a pouring spout, dust-proof lid, comfortable handle and a non-slip drip tray underneath. Holds 1.4L. About 13cm across the top and 15.5cm across the tray. Any 2 oil pots KES 2,350",
+  "imgs": [
+   "oil-filter-pot-14-g1"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "tummy-trimmer",
+  "cat": "fitness",
+  "sub": "Resistance bands & gym ropes",
+  "name": "💪 Tummy trimmer spring exerciser with foot pedals",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Simple home workout tool for the tummy, arms, back and legs. Hook your feet into the padded pedals and pull the foam handle against the steel spring for sit-ups and rowing moves. Light, needs no assembly and stores under the bed. Any 2 tummy trimmers KES 1,790",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "dinner-32-goldring-white",
+  "cat": "sets",
+  "sub": "Dinner sets",
+  "name": "✨ 32pc white ceramic dinner set with gold rims",
+  "price": 10990,
+  "unit": "32pc set",
+  "detail": "Cream-white ceramic dinner set with finely ribbed sides and shiny gold rims, for 6 people. 6 dinner plates, 6 side plates, 6 bowls, 6 cups, 6 saucers and 2 rectangular serving platters (32 pieces). A showpiece for Christmas, weddings and visitors. Plate and cup stands are not included",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "potato-chipper-steel",
+  "cat": "kitchen",
+  "sub": "Cutters & choppers",
+  "name": "🍟 Stainless steel potato chipper with 2 blades",
+  "price": 1590,
+  "unit": "1 pc",
+  "detail": "Heavy-duty chips cutter for home and small kitchens. Put a peeled potato in, pull the long lever down and it pushes through the grid for even chips in one go. 2 interchangeable blades for thin or thick chips, and feet that keep it steady. Also cuts sweet potato, carrot and cucumber sticks",
+  "imgs": [
+   "potato-chipper-steel-g1"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "utensil-silicone-marble-25",
+  "cat": "cutlery",
+  "sub": "Serving spoons & ladles",
+  "name": "🥄 25pc silicone utensil set with knives & chopping board, white marble",
+  "price": 3290,
+  "unit": "25pc set",
+  "detail": "Matching 25-piece kitchen set in white marble print. Heat-resistant silicone spoons, turners, ladle, whisk and tongs that are safe on non-stick pans, knives and scissors with rose-gold collars, a chopping board, measuring spoons and a silicone pot grip, all standing in a 2-cup marble holder. A lovely house-warming or wedding gift",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "wine-deli-ej6261",
+  "cat": "glass",
+  "sub": "Wine, whisky & party glasses",
+  "name": "🍷 Deli Glass EJ6261 goblet wine glasses 410ml, 6pcs",
+  "price": 1590,
+  "unit": "6pc set",
+  "detail": "Deli Glass maple fruit goblets with a wide tulip bowl and a short sturdy stem. 410ml each (the box says 490ml filled to the brim). Clear glass, boxed set of 6. For wine, juice, whisky and parties, and a neat Christmas gift",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "oven-nunix-e40r",
+  "cat": "microwaves",
+  "sub": "Electric ovens",
+  "name": "🍗 Nunix 40L electric oven with rotisserie, 1600W (E40-R)",
+  "price": 7990,
+  "unit": "1 pc",
+  "detail": "Big 40 litre electric oven for baking cakes and bread, grilling and roasting a whole chicken on the rotisserie. 1600W, temperature knob from 100 to 250°C, function knob and a 60-minute timer with bell. Glass door and black finish, with baking tray, wire rack and rotisserie spit. 1 year warranty. This is an electric oven, not a microwave",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "oven-nunix-e20r",
+  "cat": "microwaves",
+  "sub": "Electric ovens",
+  "name": "🍗 Nunix 20L electric oven with rotisserie, 1200W (E20-R)",
+  "price": 4690,
+  "unit": "1 pc",
+  "detail": "Compact 20 litre electric oven with built-in grill and rotisserie for baking, grilling and roasting. 1200W, 3 knobs for temperature (100 to 250°C), function and a 60-minute timer with bell. Glass door and black finish, with baking tray, wire rack and rotisserie spit. 1 year warranty. This is an electric oven, not a microwave",
+  "added": "2026-12-21"
+ },
+ {
   "id": "bedsheet-2plus2-6x6",
   "cat": "bedding",
   "sub": "Bedsheets",
