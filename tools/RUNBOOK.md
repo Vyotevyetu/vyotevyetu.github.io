@@ -46,3 +46,9 @@ Then `git add -A && git commit -m "Night photo clean-up <date>" && git push orig
 ## Report
 Send the owner (Vyote) a short message: how many fixed (by type), list of names, items skipped and why,
 items where his own photo or the supplier's original (sent as WhatsApp "Document") would help.
+
+## Adding a new product batch
+Prepare photos with `apply_hd.prep()` (main `img/<id>.jpg` + 390px thumb `img/t/<id>.jpg`, options/gallery in `img/v/`, videos in `vid/<id>-1.mp4` + `.jpg` poster).
+Write the new listings (newest first) and their cart deals as JSON like `tools/batch_example_products.json` and `tools/batch_example_deals.json`, then from the repo root:
+`python3 tools/add_batch.py new_products.json new_deals.json`
+It updates products.json, index.html (PRODUCTS, SUBS, DEALS), new p/ pages, c/ category pages (cards, counts, new sections), sitemap.xml and catalog.csv. Run it once per batch (it refuses ids that already exist).
