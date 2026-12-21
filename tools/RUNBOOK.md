@@ -52,3 +52,10 @@ Prepare photos with `apply_hd.prep()` (main `img/<id>.jpg` + 390px thumb `img/t/
 Write the new listings (newest first) and their cart deals as JSON like `tools/batch_example_products.json` and `tools/batch_example_deals.json`, then from the repo root:
 `python3 tools/add_batch.py new_products.json new_deals.json`
 It updates products.json, index.html (PRODUCTS, SUBS, DEALS), new p/ pages, c/ category pages (cards, counts, new sections), sitemap.xml and catalog.csv. Run it once per batch (it refuses ids that already exist).
+
+## Deal of the day
+Pool and deal prices: `deal.js` (POOL rows `[id, price]`, rotates daily at Nairobi midnight from START).
+Each deal price covers supplier cost + KES 150 errand with at least KES 250 profit (costs from the price list sheet).
+Preview: `deal-preview.html` (built with `python3 tools/deal_patch.py index.html deal-preview.html --preview`; `?dealday=N` shows pool item N).
+Go live: `python3 tools/deal_patch.py index.html index.html`, and add `<script src="../deal.js"></script>` before `<title>` on p/ pages.
+On the deal day the item gets no bundle deal, and the WhatsApp order line says "(Deal of the day, <date>)".
