@@ -13,6 +13,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "OnlineStore", "@id": "https://vyotevyetu.github.io/#store", "name": "Vyetu Vyote", "alternateName": "Vyote Vyetu", "url": "https://vyotevyetu.github.io/", "logo": "https://vyotevyetu.github.io/img/logo.png", "image": "https://vyotevyetu.github.io/img/logo.png", "description": "Kitchenware and household items from Nairobi, Kenya. Order on WhatsApp, delivery in Nairobi and worldwide.", "telephone": "+254114308114", "priceRange": "KES", "areaServed": [{"@type": "City", "name": "Nairobi"}, {"@type": "Country", "name": "Kenya"}], "currenciesAccepted": "KES", "paymentAccepted": "M-Pesa", "contactPoint": {"@type": "ContactPoint", "telephone": "+254114308114", "contactType": "sales", "availableLanguage": ["English", "Swahili"]}, "sameAs": ["https://wa.me/c/254114308114", "https://whatsapp.com/channel/0029Vb7b4x2K5cDA0J3oNU3e"]}, {"@type": "WebSite", "url": "https://vyotevyetu.github.io/", "name": "Vyetu Vyote", "alternateName": "Vyote Vyetu", "publisher": {"@id": "https://vyotevyetu.github.io/#store"}}]}</script>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<script src="deal.js"></script>
 <title>Vyetu Vyote · Everything for Your Home & More in Nairobi, Kenya</title>
 <meta name="description" content="Vyetu Vyote (Vyote Vyetu): sufurias, hotpots, dinner sets, mugs, flasks, cookers, appliances, furniture, suitcases, clothing and household items in Nairobi, Kenya. Order on WhatsApp 0114 308 114. Delivery in Nairobi and worldwide.">
 <link rel="canonical" href="https://vyotevyetu.github.io/">
@@ -557,6 +558,28 @@ body{padding-bottom:70px}
 .drwb .sub2 button.di{padding:9px 16px 9px 64px;font-size:.9rem}
 .drwb .di .ar{margin-left:8px;color:#aaa;transition:transform .2s}.drwb .di.open .ar{transform:rotate(90deg)}
 .rvsec .hb-row{gap:10px}.rvsec .sub{color:#e8f3ec}.rvc{flex:0 0 200px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);scroll-snap-align:start}.rvc .im{display:block;width:100%;padding:0;border:0;background:#eee}.rvc .im img{width:100%;height:220px;object-fit:cover;display:block}.rvc .b{padding:8px 10px 10px}.rvc .st{color:#1a7f4b;font-size:.8rem;margin:0}.rvc .rq{color:#222;font-size:.82rem;margin:3px 0 4px;line-height:1.3}.rvc .who{font-size:.72rem;color:#666;margin:0}.rvc .lk{border:0;background:none;padding:0;color:#c2341f;font:inherit;text-decoration:underline;cursor:pointer}
+
+/* deal of the day */
+.dod{margin:12px 0 14px;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#e08e0b,#f5a524);color:#2a1d00;box-shadow:0 8px 24px -14px rgba(120,70,0,.6)}
+.dod-h{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px 0}
+.dod-h b{font:800 1.08rem var(--display);letter-spacing:-.01em}
+.dod-cd{display:inline-flex;align-items:center;gap:6px;font:800 .78rem var(--body);background:rgba(42,29,0,.14);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.dod-cd .dcdt{font-variant-numeric:tabular-nums}
+.dod-b{display:flex;gap:12px;padding:10px 12px 12px;align-items:stretch}
+.dod-im{position:relative;flex:0 0 42%;max-width:220px;aspect-ratio:1;border:0;padding:0;border-radius:14px;overflow:hidden;background:#fff;cursor:pointer}
+.dod-im img{width:100%;height:100%;object-fit:cover}
+.dod-off{position:absolute;left:8px;top:8px;background:#d9412e;color:#fff;font:800 .8rem var(--body);padding:3px 8px;border-radius:8px}
+.dod-t{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.dod-n{margin:0;font:700 .95rem/1.25 var(--body);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.dod-p{margin:2px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.dod-p b{font:800 1.45rem var(--display);color:#7a1a10}
+.dod-p s{font:600 .88rem var(--body);opacity:.7}
+.dod-s{margin:0;font:700 .78rem var(--body)}
+.dod-a{display:flex;align-items:center;gap:8px;margin-top:6px}
+.dod-a .add,.dod-a .step,.dod-a .choose{background:#0b5d43;color:#fff}
+.dod-a .step button{color:#fff}
+.dod-v{border:0;border-radius:12px;background:rgba(255,255,255,.75);color:#2a1d00;font:800 .82rem var(--body);padding:0 14px;height:38px;cursor:pointer}
+@media (min-width:700px){.dod-p b{font-size:1.8rem}.dod-n{font-size:1.1rem}}
 </style>
 <script>try{history.scrollRestoration="manual"}catch(e){};window.addEventListener("load",function(){if(!/[#&]p=/.test(location.hash))window.scrollTo(0,0)});window.addEventListener("pageshow",function(e){if(e.persisted&&!/[#&]p=/.test(location.hash))window.scrollTo(0,0)});</script></head>
 <body>
@@ -580,6 +603,7 @@ body{padding-bottom:70px}
   <nav class="htabs" id="htabs"></nav>
   <div class="vhero" id="vhero"></div>
   <div class="hb-row hb-promos" id="hpromos"></div>
+  <div id="hdeal"></div>
   <div id="hrows"></div>
   <div class="hall"><h2>All products</h2></div>
 </section>
@@ -666,6 +690,7 @@ const SALE = (() => { const n = Date.now(), pv = /[?&]salepreview(?:=(\d))?/.exe
 const SALE_ON = !!SALE;
 function saleP(x) { if (!x || x < 500) return x; let t = x <= 1000 ? x - 40 : Math.floor(x * (x <= 3000 ? 0.93 : 0.92)); t = Math.max(t, x - 1000); let n = Math.floor(t / 10) * 10; while (n % 100 !== 50 && n % 100 !== 90) n -= 10; return n; }
 if (SALE_ON) PRODUCTS.forEach(p => { if (p.soldout || p.nosale) return; const sp = p.hero && p.hero < p.price ? p.hero : saleP(p.price); if (sp < p.price) { p.was = p.price; p.price = sp; } (p.opts || []).forEach(o => o.v.forEach(v => { if (v[1]) { const s2 = saleP(v[1]); if (s2 < v[1]) { v[2] = v[1]; v[1] = s2; } } })); });
+const DEAL = (() => { const D = window.VV_DEAL; if (!D) return null; const p = PRODUCTS.find(x => x.id === D.id); if (!p || p.soldout || !(D.price < p.price)) return null; const reg = p.was || p.price; p.was = reg; p.price = D.price; p.dealday = 1; (p.opts || []).forEach(o => o.v.forEach(v => { if (v[1]) { v[2] = v[2] || v[1]; v[1] = D.price; } })); return Object.assign({}, D, { reg }); })();
 const pct = (now, was) => was && was > now ? Math.round((1 - now / was) * 100) : 0;
 const wasHTML = (now, was) => pct(now, was) ? `<s class="was">${fmt(was)}</s>` : "";
 const REDIR = {"pardini-18": "pardini-28", "hp-happyhome4": "hp-happyhome6", "pc-signature8": "pc-signature", "flask-7754": "flask-7753", "flask-02789": "flask-1825", "flask-10108": "flask-18108", "flask-vfp017": "flask-vfp007", "bottle-6444": "bottle-6443", "bottle-6448": "bottle-6447", "kettle-0317": "kettle-0338", "gl-0026": "gl-25018", "dish-rack-95": "dish-rack", "boro-350": "boro-500", "gl-25017": "twisted"};
@@ -1272,6 +1297,7 @@ const DEALS = [ { label: "Any 3 poinsettia flowers", qty: 3, price: 1290, test: 
   { label: "Any 2 cotton bedsheet sets (2+2, 6x6)", qty: 2, price: 2790, test: p => p.id === "bedsheet-2plus2-6x6" },
 ];
 if (SALE_ON) { const sb = $("salebar"); sb.hidden = false; $("sbn").textContent = SALE.emoji + " " + SALE.name; const tick = () => { let d = Math.max(0, Date.parse(SALE.end) - Date.now()) / 1000; const dd = Math.floor(d / 86400); d %= 86400; const h = String(Math.floor(d / 3600)).padStart(2, "0"), m = String(Math.floor(d % 3600 / 60)).padStart(2, "0"), sec = String(Math.floor(d % 60)).padStart(2, "0"); $("sbt").textContent = (dd ? dd + "d " : "") + h + ":" + m + ":" + sec; }; tick(); setInterval(tick, 1000); }
+if (DEAL) DEALS.forEach(d => { const t = d.test; d.test = p => p.id !== DEAL.id && t(p); });
 if (SALE_ON) DEALS.forEach(d => { let sp = saleP(d.price); const its = PRODUCTS.filter(p => { try { return d.test(p); } catch (e) { return false; } });
   if (its.length) { const mw = Math.min(...its.map(p => p.was || p.price)), mn = Math.min(...its.map(p => p.price)); if (d.price < d.qty * mw && sp >= d.qty * mn) { sp = d.qty * mn - 10; while (sp % 100 !== 50 && sp % 100 !== 90) sp -= 10; } }
   if (sp < d.price) { d.was = d.price; d.price = sp; } });
@@ -1299,7 +1325,7 @@ function dealCalc() {
 function totals() { let n = 0, t = 0; for (const [k, q] of Object.entries(cart)) { n += q; t += q * item(k).price; } const d = dealCalc(); return { n, t, disc: d.disc, net: t - d.disc, d }; }
 function photoURL(id) { try { const u = new URL("img/" + id + ".jpg", document.baseURI); return /^https?:$/.test(u.protocol) ? u.href : ""; } catch (e) { return ""; } }
 function message() {
-  const lines = Object.entries(cart).map(([k, q]) => { const it = item(k), u = photoURL(varPic(k) || it.id); return `- ${q} x ${it.name} (${it.unit}) @ ${fmt(it.price)} = ${fmt(q * it.price)}` + (u ? `\n  Photo: ${u}` : ""); });
+  const lines = Object.entries(cart).map(([k, q]) => { const it = item(k), u = photoURL(varPic(k) || it.id); return `- ${q} x ${it.name} (${it.unit}) @ ${fmt(it.price)}${it.dealday ? " (Deal of the day, " + DEAL.label + ")" : ""} = ${fmt(q * it.price)}` + (u ? `\n  Photo: ${u}` : ""); });
   const where = $("where").value.trim();
   const T = totals(); const dl = T.d.used.map(u => `- Deal: ${u.label}${u.times > 1 ? " x" + u.times : ""} = -${fmt(u.save)}`);
   return `Hi Vyetu Vyote, I would like to order:\n${lines.join("\n")}` + (dl.length ? `\n\nBundle deals:\n${dl.join("\n")}\nSubtotal: ${fmt(T.t)}` : "") + `\n\nTotal: ${fmt(T.net)} plus delivery (at my cost)` + custBlock(where);
@@ -1681,6 +1707,25 @@ const _ov=openV; openV=function(id){try{let r=JSON.parse(localStorage.getItem("v
 const _rg=renderGrid; renderGrid=function(){const r=_rg.apply(this,arguments);document.body.classList.toggle("home-off",cat!=="all"||!!query.trim()||!!bud);return r;};
 renderHome(); document.body.classList.toggle("home-off",cat!=="all"||!!query.trim()||!!bud);
 addEventListener("pageshow",()=>{try{renderHome()}catch(e){}});
+})();
+
+/* ===== deal of the day ===== */
+(function(){
+if(!DEAL||!byId[DEAL.id]) return;
+const p=byId[DEAL.id], off=pct(p.price,p.was);
+function render(){
+ $("hdeal").innerHTML=`<section class="dod" aria-label="Deal of the day"><div class="dod-h"><b>⚡ Deal of the day</b><span class="dod-cd">Ends in <span class="dcdt"></span></span></div>
+ <div class="dod-b"><button class="dod-im" type="button" data-view="${p.id}" aria-label="${esc(p.name)}"><img src="img/${p.id}.jpg" alt="${esc(p.name)}" loading="eager"><span class="dod-off">-${off}%</span></button>
+ <div class="dod-t"><p class="dod-n">${esc(p.name.replace(/^\W+\s*/,""))}</p><p class="dod-p"><b>${fmt(p.price)}</b><s>${fmt(p.was)}</s></p>
+ <p class="dod-s">You save ${fmt(p.was-p.price)} · today, ${esc(DEAL.label)}, only</p>
+ <div class="dod-a"><span data-hb="${p.id}">${buyHTML(p)}</span><button class="dod-v" type="button" data-view="${p.id}">View</button></div></div></div></section>`;
+ tk();
+}
+function tk(){ const d=Math.max(0,DEAL.ends-Date.now()); if(!d){ location.reload(); return; } const s=Math.floor(d/1000); const t=[s/3600,s%3600/60,s%60].map(x=>String(Math.floor(x)).padStart(2,"0")).join(":"); document.querySelectorAll(".dcdt").forEach(e=>e.textContent=t); }
+render(); setInterval(tk,1000);
+addEventListener("pageshow",()=>{try{render()}catch(e){}});
+document.addEventListener("visibilitychange",()=>{ if(!document.hidden && Date.now()>=DEAL.ends) location.reload(); });
+const _rv=renderVBuy; renderVBuy=function(){ const r=_rv.apply(this,arguments); if(vid===DEAL.id) $("vprice").insertAdjacentHTML("beforeend",`<span class="vdeal">⚡ Deal of the day: today, ${esc(DEAL.label)}, only</span>`); return r; };
 })();
 
 

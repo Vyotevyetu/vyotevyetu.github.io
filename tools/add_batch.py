@@ -71,7 +71,7 @@ def page(p):
               {"@type": "ListItem", "position": 2, "name": cl, "item": f'{B}c/{cat}.html'},
               {"@type": "ListItem", "position": 3, "name": nm, "item": url}]}]
     h = ['<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n']
-    h.append(f'<title>{e(title)}</title><meta name="description" content="{e(desc)}">\n')
+    h.append(f'<script src="../deal.js"></script><title>{e(title)}</title><meta name="description" content="{e(desc)}">\n')
     h.append(f'<link rel="canonical" href="{url}"><meta name="theme-color" content="#0b5d43">\n')
     h.append('<meta property="og:type" content="product"><meta property="og:site_name" content="Vyetu Vyote"><meta property="og:locale" content="en_KE">\n')
     h.append(f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">\n')
