@@ -1,5 +1,176 @@
 [
  {
+  "id": "sk-big-casserole",
+  "cat": "cookware",
+  "sub": "Big catering sufurias",
+  "name": "🍲 SK heavy aluminium big sufuria with lid, 16L to 110L",
+  "price": 3290,
+  "unit": "1 pc",
+  "detail": "SK Cookware (The First Choice) heavy-gauge aluminium catering sufuria made in Pakistan, with riveted side handles and a domed lid. The lid's top handle comes in the box, ready to screw on. For hotels, schools, churches, weddings, funerals and big family cooking. 10 sizes from 16 litres to 110 litres",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "16L",
+      3290
+     ],
+     [
+      "20L",
+      3890
+     ],
+     [
+      "25L",
+      4590
+     ],
+     [
+      "30L",
+      6290
+     ],
+     [
+      "35L",
+      6990
+     ],
+     [
+      "40L",
+      7590
+     ],
+     [
+      "50L",
+      8790
+     ],
+     [
+      "60L",
+      9990
+     ],
+     [
+      "80L",
+      12990
+     ],
+     [
+      "110L",
+      17490
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "sk-big-casserole-g1",
+   "sk-big-casserole-g2"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "sk-saucepan",
+  "cat": "cookware",
+  "sub": "Milk pans & sauce pans",
+  "name": "🍲 SK heavy aluminium sauce pan with lid, 2.75L to 5.75L",
+  "price": 1890,
+  "unit": "1 pc",
+  "detail": "Deep 12-gauge aluminium pan with a domed lid and a long riveted wooden handle, for stew, rice, sauces, porridge and boiling. 3 sizes: 19cm (2.75L), 21cm (4L) and 23cm (5.75L)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "19cm · 2.75L",
+      1890
+     ],
+     [
+      "21cm · 4L",
+      2190
+     ],
+     [
+      "23cm · 5.75L",
+      2490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "sk-milkpan",
+  "cat": "cookware",
+  "sub": "Milk pans & sauce pans",
+  "name": "🥛 SK metal finish aluminium milk pan, 14 to 22cm",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Heavy 12-gauge aluminium milk and tea pan with a pouring lip and a riveted wooden handle with hanging loop. Heats fast for tea, milk, uji and sauces. 5 sizes: 14cm (0.75L), 16cm (1L), 18cm (1.25L), 20cm (1.5L) and 22cm (about 2L)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "14cm · 0.75L",
+      890
+     ],
+     [
+      "16cm · 1L",
+      990
+     ],
+     [
+      "18cm · 1.25L",
+      1150
+     ],
+     [
+      "20cm · 1.5L",
+      1350
+     ],
+     [
+      "22cm · about 2L",
+      1490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "sk-frypan",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🍳 SK metal finish aluminium frying pan, 22 to 32cm",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Plain heavy aluminium frying pan with a riveted wooden handle and hanging loop. No coating to peel off, so it takes high heat for eggs, sausages, fish, onions and stir-fries. 6 sizes from 22cm to 32cm",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "22cm",
+      990
+     ],
+     [
+      "24cm",
+      1290
+     ],
+     [
+      "26cm",
+      1390
+     ],
+     [
+      "28cm",
+      1590
+     ],
+     [
+      "30cm",
+      1750
+     ],
+     [
+      "32cm",
+      1990
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "sk-frypan-g1"
+  ],
+  "added": "2026-12-21"
+ },
+ {
   "id": "wrap-dispenser-3in1",
   "cat": "kitchen",
   "sub": "Food covers & foil",
