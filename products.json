@@ -1,5 +1,164 @@
 [
  {
+  "id": "wok-karai-wood",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🥘 Non-stick karai wok with wooden handle, 30 to 36cm",
+  "price": 1390,
+  "unit": "1 pc",
+  "detail": "Deep round wok (karai) with a black non-stick coating, a long stay-cool wooden handle with a hanging ring and a steel loop helper handle on the other side for lifting it full. Good for frying mandazi, chips, samosas and chicken, stir-fry, pilau and stews on gas or jiko. 4 sizes: 30cm KES 1,390 (holds about 3L), 32cm KES 1,550 (about 4L), 34cm KES 1,690 (about 4.5L), 36cm KES 1,850 (about 5.5L)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "30cm · about 3L",
+      1390
+     ],
+     [
+      "32cm · about 4L",
+      1550
+     ],
+     [
+      "34cm · about 4.5L",
+      1690
+     ],
+     [
+      "36cm · about 5.5L",
+      1850
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "wok-karai-wood-g1",
+   "wok-karai-wood-g2"
+  ],
+  "vids": [
+   "wok-karai-wood-1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "pan-stone-red-26",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🍳 Red STONE non-stick frying pan 26cm, wood-look handle",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "26cm frying pan with a black speckled stone non-stick coating inside, a glossy red outside and a heat-spreading steel base. Stay-cool wood-look handle with a hanging hole. Fry eggs, sausages, fish, pancakes and stir-fry with little oil, and wipe clean in seconds. Any 2 stone pans KES 2,390",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "knife-set-edenberg-11022",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Edenberg knife set with stand (EB-11022), 3 colours",
+  "price": 1990,
+  "unit": "1 set",
+  "detail": "Edenberg stainless steel kitchen knives in a matching two-tone stand: chef knife, bread knife, slicing knife, utility knife and paring knife, with non-slip textured handles. The stand keeps the blades safe and the counter neat. A good gift for a new home. 3 colours: A green & black, B red & black, C brown & green",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Green & black"
+     ],
+     [
+      "B Red & black"
+     ],
+     [
+      "C Brown & green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Green & black": "knife-set-edenberg-11022-a-green-black",
+   "B Red & black": "knife-set-edenberg-11022-b-red-black",
+   "C Brown & green": "knife-set-edenberg-11022-c-brown-green"
+  },
+  "imgs": [
+   "knife-set-edenberg-11022-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "hold-tissue-beaded",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "🧻 Wooden bead kitchen towel holder with black metal base",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Freestanding kitchen paper towel holder made of natural and white-washed wooden beads stacked on a pole, with a black bead on top and a round black metal base that keeps it steady. Slide on a roll of kitchen towel or tissue and keep it handy on the counter, dining table or bathroom shelf. Any 2 bead holders KES 1,790",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "flask-exco-32-gold",
+  "cat": "flasks",
+  "sub": "Tea flasks",
+  "name": "☕ Exco 3.2L flask with gold lid, 4 colours",
+  "price": 2190,
+  "unit": "1 pc",
+  "detail": "Big family-size Exco vacuum flask, holds 3.2 litres, with a glass refill inside that keeps tea, coffee, uji and hot water hot for hours, or juice and water cold. Shiny gold lid, ribbed body with gold trim and a side carry handle. Good for big families, offices, events and visitors. Colours: maroon, white, navy blue, black",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Maroon"
+     ],
+     [
+      "White"
+     ],
+     [
+      "Navy blue"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Maroon": "flask-exco-32-gold-maroon",
+   "White": "flask-exco-32-gold-white",
+   "Navy blue": "flask-exco-32-gold-navy"
+  },
+  "added": "2026-12-22"
+ },
+ {
+  "id": "flask-exco-pw100",
+  "cat": "flasks",
+  "sub": "Tea flasks",
+  "name": "☕ UBL Exco 1L glass refill thermos flask with cup (PW100)",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "UBL Exco PW100 thermos flask, holds 1 litre, with a tough plastic body and a glass refill inside that keeps tea and coffee hot or drinks cold for hours. Cup lid on top, side handle and screw stopper. For home, office, school and travel. Colours: pink, silver, black & steel",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Silver"
+     ],
+     [
+      "Black & steel"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Pink": "flask-exco-pw100-pink",
+   "Silver": "flask-exco-pw100-silver",
+   "Black & steel": "flask-exco-pw100-black-steel"
+  },
+  "added": "2026-12-22"
+ },
+ {
   "id": "pan-skillet-steel-xheavy",
   "cat": "cookware",
   "sub": "Chapati pans, frying pans & sizzlers",
