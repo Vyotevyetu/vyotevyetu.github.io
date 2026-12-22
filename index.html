@@ -743,6 +743,9 @@ const NEWCUT = (() => { const c = {}; PRODUCTS.forEach(p => { if (p.added && (NO
 const isNew = p => !!p.added && p.added >= NEWCUT;
 const NEWN = PRODUCTS.filter(isNew).length;
 const SITE = "https://vyotevyetu.github.io/";
+/* Analytics tags on shared shop links: GoatCounter reads utm_source as the referrer and utm_campaign as the campaign. The tag goes before any # part. */
+const UTM = { wa: "whatsapp", ch: "whatsapp", st: "whatsapp", fb: "facebook", ig: "instagram", tt: "tiktok", x: "x" };
+function tag(url, src) { if (!src) return url; const i = url.indexOf("#"), base = i < 0 ? url : url.slice(0, i), h = i < 0 ? "" : url.slice(i); return base + (base.includes("?") ? "&" : "?") + "utm_source=" + src + "&utm_campaign=shop-share" + h; }
 
 /* seasonal recommendations (Kenyan calendar, Nairobi time) */
 const SEASON = (() => {
@@ -902,7 +905,7 @@ function renderBud() {
 function catLink() { if (query.trim()) return SITE; return SITE + "s/" + cat + (sub ? "--" + slug(sub) : "") + ".html" + (bud ? "?b=" + bud : ""); }
 function catTitle() { return cat === "all" ? "All products" : cat === "new" ? "New arrivals" : cat === "deals" ? "🔥 Deals" : (sub || CATNAME[cat] || "Shop"); }
 $("csh").addEventListener("click", async () => {
-  const L = visible(), lo = L.filter(p => !p.soldout).reduce((m, p) => Math.min(m, p.price), 1e9), url = catLink();
+  const L = visible(), lo = L.filter(p => !p.soldout).reduce((m, p) => Math.min(m, p.price), 1e9), url = tag(catLink(), "whatsapp");
   const text = `${catTitle()}${bud ? " · " + BUD.find(x => x[0] === bud)[1] : ""}: ${L.length} item${L.length === 1 ? "" : "s"} to choose from${lo < 1e9 ? ", starting at KES " + lo.toLocaleString("en-US") : ""} ✨\n${SALE_ON ? "🎄 Festive prices on now\n" : ""}🚚 Delivery in Nairobi & worldwide\n👉 ${url}`;
   gc("share/section/" + cat + (sub ? "/" + slug(sub) : ""), "Share section: " + catTitle());
   if (navigator.share) { try { await navigator.share({ text }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
@@ -1532,7 +1535,7 @@ function caption(p, plat, st) {
   const strk = t => plat === "wa" || plat === "ch" ? `~${t}~` : [...t.replace(/ /g, "\u00a0")].map(c => c + "\u0336").join("");
   const picked = photo ? pickedVals(p) : null;
   const shSel = (SHPICS || []).filter(u => gallery(p).includes(u)), multi = !picked && photo && p.opts && (shSel.length > 1 || (shSel.length === 1 && shSel[0] === "img/" + p.id + ".jpg"));
-  const k = vkey(), link = SITE + "p/" + p.id + ".html";
+  const k = vkey(), link = tag(SITE + "p/" + p.id + ".html", UTM[plat] || "whatsapp");
   const chosen = picked || (p.opts && !multi ? (VSEL[vid] || []).map((v, i) => p.opts[i] && [p.opts[i], p.opts[i].v.find(x => x[0] === v)]).filter(x => x && x[1]) : []);
   const cprice = ([, v]) => v[1] || p.price;
   const it = multi ? { price: Math.min(p.price, ...p.opts.flatMap(o => o.v.map(v => v[1] || p.price))) } : picked ? { price: Math.min(...picked.map(cprice)) } : (item(k) || p);
@@ -1597,7 +1600,7 @@ function renderShare() {
 const _renderShare = renderShare; renderShare = function () { _renderShare(); if (PLAT !== "wa" && PLAT !== "x") prepShare(byId[vid]); };
 $("vshb").addEventListener("click", async e => {
   const pb = e.target.closest("[data-pl]"); if (pb) { PLAT = pb.dataset.pl; renderShare(); return; }
-  const p = byId[vid], t = $("shtxt") ? $("shtxt").value : "", link = SITE + "p/" + p.id + ".html";
+  const p = byId[vid], t = $("shtxt") ? $("shtxt").value : "", link = tag(SITE + "p/" + p.id + ".html", UTM[PLAT] || "whatsapp");
   const sp = e.target.closest("[data-sp]"), keep = () => renderShare();
   if (sp) { let sel = shPics(p); sel = sel.includes(sp.dataset.sp) ? sel.filter(u => u !== sp.dataset.sp) : sel.concat(sp.dataset.sp); if (!sel.length) { toast("Keep at least one photo"); return; } SHPICS = sel; keep(); return; }
   if (e.target.id === "spall") { SHPICS = media(p); keep(); return; }
@@ -1822,7 +1825,7 @@ fromHash(); addEventListener("hashchange", fromHash);
 
 </script>
 <script data-goatcounter="https://vyotevyetu.goatcounter.com/count" async src="https://gc.zgo.at/count.js">
-</script>
+</script><script>/* Once GoatCounter has counted the visit, drop utm_/ref tags from the address bar */(function(){if(!/[?&](utm_[a-z]+|ref)=/i.test(location.search))return;function strip(){try{var q=new URLSearchParams(location.search);Array.from(q.keys()).forEach(function(k){if(/^(utm_[a-z]+|ref)$/i.test(k))q.delete(k)});q=q.toString();history.replaceState(history.state,"",location.pathname+(q?"?"+q:"")+location.hash)}catch(e){}}function after(){if(!("visibilityState" in document)||document.visibilityState==="visible")return setTimeout(strip,500);document.addEventListener("visibilitychange",function f(){if(document.visibilityState!=="visible")return;document.removeEventListener("visibilitychange",f);setTimeout(strip,500)})}var s=document.querySelector("script[data-goatcounter]");if(window.goatcounter&&window.goatcounter.count)after();else if(s){s.addEventListener("load",after);s.addEventListener("error",strip)}})();</script>
 <!--v5-->
 <style>
 /* ===== v5: living hero, smoother swiping, smarter floating buttons ===== */
