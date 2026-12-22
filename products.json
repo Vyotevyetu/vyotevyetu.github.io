@@ -1,5 +1,182 @@
 [
  {
+  "id": "chopper-push-red-heavy",
+  "cat": "kitchen",
+  "sub": "Cutters & choppers",
+  "name": "🧅 Heavy push-down hand chopper, red",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Heavy-duty manual chopper: put onions, tomatoes, capsicum, carrots, garlic or dhania in the clear bowl and press the red top down a few times. The stainless steel blades spin with each press for fine or chunky pieces, no electricity needed. Strong body, easy to take apart and wash. For kachumbari, stews, pilau and salads. Any 2 push choppers KES 2,390",
+  "imgs": [
+   "chopper-push-red-heavy-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "teapot-steel-classy-15",
+  "cat": "glass",
+  "sub": "Teapots & tea decanters",
+  "name": "🫖 Classy Pot 1.5L stainless steel tea & coffee pot with infuser",
+  "price": 1690,
+  "unit": "1 pc",
+  "detail": "Shiny mirror-finish stainless steel pot, holds 1.5 litres. Long gooseneck spout for a neat pour, side handle and a removable steel infuser for loose tea leaves, chai masala or coffee. Serves tea, coffee, hot water or cold drinks at the table. Boxed, a good housewarming or Christmas gift",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "chopper-lac-steel",
+  "cat": "blenders",
+  "sub": "Blenders & grinders",
+  "name": "🥩 LAC Laichy stainless steel electric chopper, 2L, 3L or 5L",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Electric food chopper with a stainless steel bowl and stainless motor housing with a carry handle. Press the top button to chop onions, tomatoes, garlic, dhania and pepper, mince meat or crush nuts in seconds. 3 sizes: 2L KES 1,990, 3L KES 2,390, 5L KES 2,990 (the 5L handles big family and catering batches). Boxed",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "2 litres",
+      1990
+     ],
+     [
+      "3 litres",
+      2390
+     ],
+     [
+      "5 litres",
+      2990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "canister-gold-deco-3",
+  "cat": "kitchen",
+  "sub": "Jars & canisters",
+  "name": "✨ 3pc gold & white ceramic canister set on gold stand, 1L each",
+  "price": 3490,
+  "unit": "3pc set",
+  "detail": "Ribbed white ceramic jars with a shiny gold top half, white lids and crystal-cut knobs, standing on a curly gold metal stand. Each jar holds about 1 litre (about 3 litres in all) for sugar, coffee and tea. Turns the counter into a feature, and a lovely wedding, housewarming or Christmas gift",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "chipper-huanpu-table",
+  "cat": "business",
+  "sub": "Chips fryers & cutters",
+  "name": "🍟 Huanpu heavy-duty table potato chipper, 2 blade sizes",
+  "price": 2990,
+  "unit": "1 pc",
+  "detail": "Table-top lever chips cutter on a steel stand. Put a peeled potato in, pull the long handle down and it pushes through the grid for even chips in one press. Comes with 2 grids for thin or thick chips. For chips kibandas, cafés, schools and big families. Also cuts sweet potato, arrow roots and carrots",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "chair-fold-rn8421",
+  "cat": "furniture",
+  "sub": "Desks, chairs & dressing tables",
+  "name": "🪑 Rashnik white folding chair with plastic seat (RN-8421)",
+  "price": 3290,
+  "unit": "1 pc",
+  "detail": "Light white folding chair with a moulded plastic seat and backrest, a carry handle cut into the back and a white steel frame with floor caps. Folds flat in a second for storage behind a door. For homes, offices, churches, events and extra guests. Any 4 Rashnik white folding chairs KES 12,490",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "chair-fold-rn8422",
+  "cat": "furniture",
+  "sub": "Desks, chairs & dressing tables",
+  "name": "🪑 Rashnik white metal folding chair (RN-8422)",
+  "price": 3490,
+  "unit": "1 pc",
+  "detail": "All-metal white folding chair: padded-look steel seat and curved backrest on a strong steel frame with a cross bar and rubber feet. Folds flat and stacks to save space. For meetings, churches, events, the dining table and extra guests. Any 4 Rashnik white folding chairs KES 12,490",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "chair-beach-rn8424",
+  "cat": "furniture",
+  "sub": "Outdoor & camping",
+  "name": "🏖️ Folding beach & garden chair, blue stripes (RN-8424)",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Light folding lounge chair with a blue and white striped mesh seat and back, white steel frame and armrests. Quick to fold and carry to the beach, garden, balcony, picnics and events. The mesh dries fast and stays cool in the sun. Any 2 camping or beach chairs KES 4,690",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "chair-camp-rn8427",
+  "cat": "furniture",
+  "sub": "Outdoor & camping",
+  "name": "🏕️ Folding camping chair with cup holder, red (RN-8427)",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Red fabric camping chair on a black X-frame steel base with armrests and a mesh cup holder. Opens in a second and folds slim to carry. Size about 48 x 48 x 80cm. For camping, road trips, matches, the beach, garden and events. Any 2 camping or beach chairs KES 4,690",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "cotton-candy-maker",
+  "cat": "business",
+  "sub": "Cotton candy machines",
+  "name": "🍭 Electric cotton candy maker, pink",
+  "price": 3690,
+  "unit": "1 pc",
+  "detail": "Home cotton candy (candy floss) machine: let it warm up, add sugar to the centre and twirl a stick round the bowl to catch the fluffy floss. Comes with a sugar scoop and sticks, and the clear splash guard keeps the floss in. For kids' birthdays, Christmas parties, school events and a small side business",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "tent-rn50016",
+  "cat": "furniture",
+  "sub": "Outdoor & camping",
+  "name": "⛺ Camping dome tent 200 x 200 x 135cm, 3 to 4 people (RN-50016)",
+  "price": 3990,
+  "unit": "1 pc",
+  "detail": "Colourful dome tent in red, blue and orange with a big zip door that has a mesh screen and a silver flap,. Floor 200 x 200cm, 135cm high: sleeps about 3 to 4 people. Quick to set up. For camping, school trips, hiking, the beach and kids' play in the garden",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "tent-rn50015",
+  "cat": "furniture",
+  "sub": "Outdoor & camping",
+  "name": "⛺ Camping dome tent 200 x 150 x 110cm, 2 to 3 people, grey & orange (RN-50015)",
+  "price": 3490,
+  "unit": "1 pc",
+  "detail": "Grey and orange dome tent with a big zip door that has a mesh screen and a silver flap,. Floor about 200 x 150cm, 110cm high: sleeps about 2 to 3 people. Packs small. For camping, hiking, school trips, the beach and kids' play in the garden",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "umb-beach-rn54952",
+  "cat": "umbrellas",
+  "sub": "Shade & garden umbrellas",
+  "name": "⛱️ Big beach & shade umbrella 28 inch, 5 colours (RN-54952)",
+  "price": 2990,
+  "unit": "1 pc",
+  "detail": "Large outdoor umbrella with water-resistant UV-protection fabric on a tall white pole. Gives wide shade for the beach, garden, pool side, events, hawkers, mama mboga and shop stalls. Size 28 inch. 5 colours: dark maroon, dark blue, yellow, red, green",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Dark maroon"
+     ],
+     [
+      "Dark blue"
+     ],
+     [
+      "Yellow"
+     ],
+     [
+      "Red"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "umb-beach-rn54952-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
   "id": "wok-karai-wood",
   "cat": "cookware",
   "sub": "Chapati pans, frying pans & sizzlers",
