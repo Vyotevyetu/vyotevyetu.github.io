@@ -1,5 +1,84 @@
 [
  {
+  "id": "carpet-fluffy-5x8",
+  "cat": "mats",
+  "sub": "Carpets & rugs",
+  "name": "☁️ Fluffy shaggy carpet 5 x 8 ft, plain & patterned, 15 colours",
+  "price": 2290,
+  "unit": "1 pc",
+  "detail": "Soft, thick fluffy shaggy carpet, 5 x 8 feet (about 150 x 240cm). Warm and cosy underfoot on cold mornings, for the sitting room, bedroom or kids' room. Plain colours, tie-dye and patterned (patched) designs. 15 colours: A royal blue, B navy blue, C hot pink, D pastel rainbow tie-dye, E brown & cream zigzag, F light grey, G black, H red, I wine red, J grey & black check, K charcoal tie-dye, L pink & maroon tie-dye, M brown tie-dye, N blue tie-dye, O cream white. Any 2 fluffy carpets KES 4,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Royal blue"
+     ],
+     [
+      "B Navy blue"
+     ],
+     [
+      "C Hot pink"
+     ],
+     [
+      "D Pastel rainbow tie-dye"
+     ],
+     [
+      "E Brown & cream zigzag"
+     ],
+     [
+      "F Light grey"
+     ],
+     [
+      "G Black"
+     ],
+     [
+      "H Red"
+     ],
+     [
+      "I Wine red"
+     ],
+     [
+      "J Grey & black check"
+     ],
+     [
+      "K Charcoal tie-dye"
+     ],
+     [
+      "L Pink & maroon tie-dye"
+     ],
+     [
+      "M Brown tie-dye"
+     ],
+     [
+      "N Blue tie-dye"
+     ],
+     [
+      "O Cream white"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Royal blue": "carpet-fluffy-5x8-a-royal-blue",
+   "B Navy blue": "carpet-fluffy-5x8-b-navy-blue",
+   "C Hot pink": "carpet-fluffy-5x8-c-hot-pink",
+   "D Pastel rainbow tie-dye": "carpet-fluffy-5x8-d-pastel-rainbow-tie-dye",
+   "E Brown & cream zigzag": "carpet-fluffy-5x8-e-brown-cream-zigzag",
+   "F Light grey": "carpet-fluffy-5x8-f-light-grey",
+   "G Black": "carpet-fluffy-5x8-g-black",
+   "H Red": "carpet-fluffy-5x8-h-red",
+   "I Wine red": "carpet-fluffy-5x8-i-wine-red",
+   "J Grey & black check": "carpet-fluffy-5x8-j-grey-black-check",
+   "K Charcoal tie-dye": "carpet-fluffy-5x8-k-charcoal-tie-dye",
+   "L Pink & maroon tie-dye": "carpet-fluffy-5x8-l-pink-maroon-tie-dye",
+   "M Brown tie-dye": "carpet-fluffy-5x8-m-brown-tie-dye",
+   "N Blue tie-dye": "carpet-fluffy-5x8-n-blue-tie-dye",
+   "O Cream white": "carpet-fluffy-5x8-o-cream-white"
+  },
+  "added": "2026-12-22"
+ },
+ {
   "id": "flask-6021c",
   "cat": "flasks",
   "sub": "Water bottles",
