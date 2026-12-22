@@ -1,5 +1,148 @@
 [
  {
+  "id": "pan-skillet-steel-xheavy",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🍳 Extra heavy stainless finish frying pan (skillet), 20 to 30cm",
+  "price": 1990,
+  "unit": "1 pc",
+  "detail": "Extra heavy aluminium skillet with a polished stainless steel finish inside and out and a long stay-cool tubular steel handle with a hanging loop. No coating to peel, takes high heat for eggs, steak, fish, sausages and stir-fries. 20cm KES 1,990 (about 1.2L), 22cm KES 2,190 (about 1.5L), 26cm KES 2,590 (about 2.2L), 28cm KES 2,790 (about 2.6L), 30cm KES 2,990 (about 3L). 24cm out of stock",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "20cm",
+      1990
+     ],
+     [
+      "22cm",
+      2190
+     ],
+     [
+      "26cm",
+      2590
+     ],
+     [
+      "28cm",
+      2790
+     ],
+     [
+      "30cm",
+      2990
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "pan-skillet-steel-xheavy-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "pan-deep-steel-xheavy",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🥘 Heavy duty stainless finish deep frying pan, 32cm or 34cm",
+  "price": 2490,
+  "unit": "1 pc",
+  "detail": "Big heavy duty aluminium deep frying pan with a stainless steel finish and a long tubular steel handle. Deep sides for stir-fry, pilau, deep frying chips and chicken, and cooking for a big family or a kibanda. 32cm KES 2,490 (holds about 5L), 34cm KES 2,690 (holds about 6L)",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "32cm",
+      2490
+     ],
+     [
+      "34cm",
+      2690
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "pan-deep-steel-xheavy-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "pan-deep-sraha",
+  "cat": "cookware",
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "name": "🍳 S.Raha black granite non-stick deep frying pan, 30cm or 32cm",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Deep wok-style frying pan with a black speckled granite non-stick coating and a stay-cool black handle with a hanging hole. Fry eggs, stir-fry, deep fry and cook stews with little oil, and wash clean in seconds. 30cm KES 1,290 (holds about 4L), 32cm KES 1,390 (holds about 5L). Any 2 S.Raha deep pans KES 2,390",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "30cm",
+      1290
+     ],
+     [
+      "32cm",
+      1390
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "30cm": "pan-deep-sraha-a-30cm",
+   "32cm": "pan-deep-sraha-b-32cm"
+  },
+  "added": "2026-12-22"
+ },
+ {
+  "id": "scoop-icecream-topchoice",
+  "cat": "kitchen",
+  "sub": "Kitchen tools & gadgets",
+  "name": "🍨 Top Choice ice cream scoop with trigger release",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Stainless steel ice cream scoop with a squeeze trigger that sweeps out round, even balls of ice cream every time. Also scoops cookie dough, mashed potato, rice, melon and muffin batter. Soft black handle with a hanging loop. Any 2 scoops KES 1,390",
+  "imgs": [
+   "scoop-icecream-topchoice-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "serviette-holder-gold-tri",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "✨ Gold triangle serviette holder with round cut-outs",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Shiny gold metal napkin and serviette holder in a triangle shape with rows of round cut-outs. Holds serviettes upright and makes the dining table, buffet or coffee table look classy, at home, hotels and events. Any 2 serviette holders KES 790",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "serviette-holder-hex-black",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "🖤 Black carbon steel half-moon serviette holder (JB-1011)",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Black carbon steel napkin and serviette holder in a half-moon shape with hexagon and round cut-outs. Strong, simple and modern for the dining table, kitchen counter, cafés and kibandas. Any 2 serviette holders KES 790",
+  "imgs": [
+   "serviette-holder-hex-black-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "knives-steak-wood-6",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 Serrated steak knives with wooden handles, pack of 6",
+  "price": 790,
+  "unit": "1 pack (6 pcs)",
+  "detail": "6 sharp serrated stainless steel steak knives with riveted light wooden handles. Cut nyama choma, steak, chicken, chapati, tomatoes and fruit cleanly at the table. For homes, hotels and restaurants. Any 2 packs KES 1,450",
+  "added": "2026-12-22"
+ },
+ {
   "id": "chafing-insert-gn",
   "cat": "hotpots",
   "sub": "Chafing dish inserts & food pans",
