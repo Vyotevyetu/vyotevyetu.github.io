@@ -1,12 +1,222 @@
 [
  {
+  "id": "chafing-insert-gn",
+  "cat": "hotpots",
+  "sub": "Chafing dish inserts & food pans",
+  "name": "🥘 Stainless steel chafing dish inserts (food pans), 10cm deep: full, half & third size",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Heavy-duty stainless steel food pans for chafing dishes, bain-maries and buffet counters, all 10cm deep. Serve rice, pilau, stew, chicken and veg at weddings, harambees, church events, hotels and restaurants. A full size 53 x 33cm, holds about 14 litres, with or without lid. B half size 33 x 27cm, holds about 6.5 litres, 2 halves fill one full-size frame. C third size 33 x 18cm, holds about 4 litres, 3 thirds fill one full-size frame, with or without lids. Full size KES 2,390, with lid KES 3,390. Half KES 1,690, pair KES 3,190. Third KES 1,190, set of 3 KES 3,290. Third with lid KES 1,690, set of 3 with lids KES 4,790",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "A Full size 53x33cm, no lid",
+      2390
+     ],
+     [
+      "A Full size 53x33cm with lid",
+      3390
+     ],
+     [
+      "B Half size 33x27cm, 1 pc",
+      1690
+     ],
+     [
+      "B Half size 33x27cm, pair",
+      3190
+     ],
+     [
+      "C Third size 33x18cm, 1 pc",
+      1190
+     ],
+     [
+      "C Third size 33x18cm, set of 3",
+      3290
+     ],
+     [
+      "C Third size with lid, 1 pc",
+      1690
+     ],
+     [
+      "C Third size with lids, set of 3",
+      4790
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Full size 53x33cm, no lid": "chafing-insert-gn-a-full",
+   "A Full size 53x33cm with lid": "chafing-insert-gn-a-full",
+   "B Half size 33x27cm, 1 pc": "chafing-insert-gn-b-half",
+   "B Half size 33x27cm, pair": "chafing-insert-gn-b-half",
+   "C Third size 33x18cm, 1 pc": "chafing-insert-gn-c-third",
+   "C Third size 33x18cm, set of 3": "chafing-insert-gn-c-third",
+   "C Third size with lid, 1 pc": "chafing-insert-gn-c-third",
+   "C Third size with lids, set of 3": "chafing-insert-gn-c-third"
+  },
+  "imgs": [
+   "chafing-insert-gn-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "sinia-heavy-diamond",
+  "cat": "trays",
+  "sub": "Steel trays & sinia plates",
+  "name": "🍽️ Extra heavy stainless steel sinia (thali) plates, diamond pattern, 30 to 50cm",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Extra heavy-duty round stainless steel sinia plates with a shiny diamond pattern in the middle. They do not bend or rust. Serve nyama choma, pilau, ugali, chapati and family platters, or use them as serving trays. 5 sizes: 30cm KES 590, 35cm KES 690, 40cm KES 790, 45cm KES 990, 50cm KES 1,190. Full set of all 5 sizes KES 3,790",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "30cm",
+      590
+     ],
+     [
+      "35cm",
+      690
+     ],
+     [
+      "40cm",
+      790
+     ],
+     [
+      "45cm",
+      990
+     ],
+     [
+      "50cm",
+      1190
+     ],
+     [
+      "Set of 5 (30 to 50cm)",
+      3790
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "sinia-heavy-diamond-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "serviette-holder-ginkgo",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "🍃 Ginkgo leaf serviette holder, silver chrome finish",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Silver-coated metal napkin and serviette holder with ginkgo leaves on an arched frame and little ball feet. Looks classy on the dining table, buffet or coffee table, and in hotels and cafés. Any 2 serviette holders KES 790",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "serviette-holder-wire",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "🧻 Stainless steel wire serviette holder, arch design (JB-1013)",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Shiny stainless steel wire napkin and serviette holder with 3 arches on each side and ball feet. Holds a full stack of serviettes upright on the table. For homes, hotels, cafés and kibandas. Any 2 serviette holders KES 790",
+  "imgs": [
+   "serviette-holder-wire-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "gl-acrylic-whisky-12",
+  "cat": "glass",
+  "sub": "Unbreakable acrylic glasses",
+  "name": "🥃 Unbreakable acrylic whisky glasses, diamond-cut base, 6 or 12 pcs",
+  "price": 990,
+  "unit": "6pc set",
+  "detail": "Clear acrylic whisky glasses with a diamond-cut base that look like crystal but do not break. For whisky, brandy, juice and water at home, bars, parties and outdoor events. 6 pcs KES 990, 12 pcs (1 dozen) KES 1,790",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 pcs",
+      990
+     ],
+     [
+      "12 pcs (1 dozen)",
+      1790
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "gl-acrylic-pilsner-12",
+  "cat": "glass",
+  "sub": "Unbreakable acrylic glasses",
+  "name": "🍹 Unbreakable acrylic cocktail & pilsner glasses, 6 or 12 pcs",
+  "price": 1390,
+  "unit": "6pc set",
+  "detail": "Tall clear acrylic glasses with a flared top and heavy round base. They look like glass but do not break. For cocktails, juice, mocktails, beer and soda at home, bars, hotels and parties. 6 pcs KES 1,390, 12 pcs (1 dozen) KES 2,590",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 pcs",
+      1390
+     ],
+     [
+      "12 pcs (1 dozen)",
+      2590
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "gl-acrylic-pilsner-12-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "id": "gl-acrylic-highball-310",
+  "cat": "glass",
+  "sub": "Unbreakable acrylic glasses",
+  "name": "🥤 Unbreakable acrylic highball & juice glasses 310ml, 6 or 12 pcs",
+  "price": 1390,
+  "unit": "6pc set",
+  "detail": "Tall clear acrylic highball glasses, 310ml each, with a thick base. They look like glass but do not break. For juice, water, soda and cocktails at home, bars, hotels and parties. 6 pcs KES 1,390, 12 pcs (1 dozen) KES 2,590",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 pcs",
+      1390
+     ],
+     [
+      "12 pcs (1 dozen)",
+      2590
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "gl-acrylic-highball-310-g1"
+  ],
+  "added": "2026-12-22"
+ },
+ {
   "id": "carpet-fluffy-5x8",
   "cat": "mats",
   "sub": "Carpets & rugs",
-  "name": "☁️ Fluffy shaggy carpet 5 x 8 ft, plain & patterned, 15 colours",
+  "name": "☁️ Fluffy shaggy carpet 5 x 8 ft, plain & patterned, 17 colours",
   "price": 2290,
   "unit": "1 pc",
-  "detail": "Soft, thick fluffy shaggy carpet, 5 x 8 feet (about 150 x 240cm). Warm and cosy underfoot on cold mornings, for the sitting room, bedroom or kids' room. Plain colours, tie-dye and patterned (patched) designs. 15 colours: A royal blue, B navy blue, C hot pink, D pastel rainbow tie-dye, E brown & cream zigzag, F light grey, G black, H red, I wine red, J grey & black check, K charcoal tie-dye, L pink & maroon tie-dye, M brown tie-dye, N blue tie-dye, O cream white. Any 2 fluffy carpets KES 4,390",
+  "detail": "Soft, thick fluffy shaggy carpet, 5 x 8 feet (about 150 x 240cm). Warm and cosy underfoot on cold mornings, for the sitting room, bedroom or kids' room. Plain colours, tie-dye and patterned (patched) designs. 17 colours: A royal blue, B navy blue, C hot pink, D pastel rainbow tie-dye, E brown & cream zigzag, F light grey, G black, H red, I wine red, J grey & black check, K charcoal tie-dye, L pink & maroon tie-dye, M brown tie-dye, N blue tie-dye, O cream white, P navy tie-dye, Q purple tie-dye. Any 2 fluffy carpets KES 4,390",
   "opts": [
    {
     "n": "Colour",
@@ -55,6 +265,12 @@
      ],
      [
       "O Cream white"
+     ],
+     [
+      "P Navy tie-dye"
+     ],
+     [
+      "Q Purple tie-dye"
      ]
     ]
    }
@@ -74,7 +290,9 @@
    "L Pink & maroon tie-dye": "carpet-fluffy-5x8-l-pink-maroon-tie-dye",
    "M Brown tie-dye": "carpet-fluffy-5x8-m-brown-tie-dye",
    "N Blue tie-dye": "carpet-fluffy-5x8-n-blue-tie-dye",
-   "O Cream white": "carpet-fluffy-5x8-o-cream-white"
+   "O Cream white": "carpet-fluffy-5x8-o-cream-white",
+   "P Navy tie-dye": "carpet-fluffy-5x8-p-navy-tie-dye",
+   "Q Purple tie-dye": "carpet-fluffy-5x8-q-purple-tie-dye"
   },
   "added": "2026-12-22"
  },
