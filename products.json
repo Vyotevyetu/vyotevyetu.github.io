@@ -111,7 +111,8 @@
   "price": 14490,
   "unit": "1 pc",
   "detail": "Compact Roch 90 litre single door fridge in silver for bedsitters, hostels, offices and small families. Adjustable thermostat, adjustable shelves, door bins, a crisper drawer and an ice tray. Low noise and energy saving. 5 year compressor warranty",
-  "added": "2026-12-23"
+  "added": "2026-12-23",
+  "nosale": true
  },
  {
   "id": "fridge-roch-rfr160dt",
@@ -154,7 +155,8 @@
     ]
    }
   ],
-  "added": "2026-12-23"
+  "added": "2026-12-23",
+  "nosale": true
  },
  {
   "id": "dispenser-ramtons-rm739",
@@ -169,7 +171,8 @@
    "dispenser-ramtons-rm739-g2",
    "dispenser-ramtons-rm739-g3"
   ],
-  "added": "2026-12-23"
+  "added": "2026-12-23",
+  "nosale": true
  },
  {
   "id": "dispenser-ramtons-rm699",
