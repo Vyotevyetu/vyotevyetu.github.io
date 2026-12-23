@@ -1,5 +1,187 @@
 [
  {
+  "id": "jp-14-ns-1826",
+  "cat": "cookware",
+  "sub": "Non-stick & granite sets",
+  "name": "🖤 JP Jamespot 14pc non-stick granite cookware set (JPTG1826)",
+  "price": 5990,
+  "unit": "14pc set",
+  "detail": "New model Jamespot granite non-stick cookware set, item JPTG1826: 5 black speckled granite pots with tempered glass lids and steam vents, a non-stick frying pan, a soup ladle, a slotted turner and a cleaning sponge. Stay-cool black handles, needs little oil and food does not stick. For ugali, rice, stews, chapati and frying. Works on gas and electric cookers. Stand not included",
+  "imgs": [
+   "jp-14-ns-1826-g1"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "jp-10-ns-granite",
+  "cat": "cookware",
+  "sub": "Non-stick & granite sets",
+  "name": "🖤 JP Jamespot 10pc non-stick granite sufuria set, 16 to 24cm",
+  "price": 4990,
+  "unit": "10pc set",
+  "detail": "New model Jamespot black granite non-stick sufuria set: 5 pots with glass lids, 16cm (about 1.5L), 18cm (about 2L), 20cm (about 3L), 22cm (about 4L) and 24cm (about 5L), so about 15 litres in all. Speckled stone-look coating, needs little oil and washes clean easily. Black stay-cool handles and steel rims. For gas and electric cookers",
+  "imgs": [
+   "jp-10-ns-granite-g1",
+   "jp-10-ns-granite-g2",
+   "jp-10-ns-granite-g3"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "jp-11-ns-concord",
+  "cat": "cookware",
+  "sub": "Non-stick & granite sets",
+  "name": "🍳 JP Jamespot 11pc heavy duty non-stick Concord cookware set",
+  "price": 5490,
+  "unit": "11pc set",
+  "detail": "Jamespot Concord set with a durable granite-look non-stick coating: 5 heavy duty casserole pots with tempered glass lids and a non-stick frying pan. Bakelite handles stay cool, the coating is heat resistant and the pots are easy to clean. For family cooking on gas and electric cookers",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "induction-jp-double",
+  "cat": "cookers",
+  "sub": "Induction cookers",
+  "name": "⚡ JP Jamespot double induction cooker, wood-grain glass top",
+  "price": 7990,
+  "unit": "1 pc",
+  "detail": "2-zone electric induction cooker by Jamespot with a brown wood-grain glass top and gold frame. Each zone has its own touch control panel with digital display, so you can boil, fry and simmer 2 pots at once. Heats fast and turns off when the pot is lifted, no gas or flame. Use induction-ready pots with a flat magnetic base (steel). UK plug",
+  "imgs": [
+   "induction-jp-double-g1"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "jp-ss10-jptg021",
+  "cat": "cookware",
+  "sub": "Stainless steel cookware",
+  "name": "✨ JP Jamespot 10pc stainless steel cookware set, 16 to 24cm (JPTG021)",
+  "price": 3990,
+  "unit": "10pc set",
+  "detail": "High Class Jamespot stainless steel set, item JPTG021: 4 cooking pots with 2 side handles and 1 saucepan with a long handle, all with tempered glass lids and steel knobs. Sizes 16, 18, 20, 22 and 24cm, from about 1.5L to about 5L, about 15 litres in all. Black heat-resistant handles. For gas, electric and induction cookers",
+  "imgs": [
+   "jp-ss10-jptg021-g1"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "kettle-jp-7-5l",
+  "cat": "kettles",
+  "sub": "Electric kettles",
+  "name": "🫖 JP Jamespot 7.5 litre big electric kettle, stainless steel",
+  "price": 2790,
+  "unit": "1 pc",
+  "detail": "Extra large 7.5L stainless steel electric kettle by Jamespot with a black lid knob, carry handle and red power light. Boils enough water for a big family, office, church, school, hotel or event in one go. Plug-in cord, no gas needed",
+  "imgs": [
+   "kettle-jp-7-5l-g1",
+   "kettle-jp-7-5l-g2",
+   "kettle-jp-7-5l-g3"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "oven-roch-reo60",
+  "cat": "microwaves",
+  "sub": "Electric ovens",
+  "name": "🍗 Roch 60L electric oven with rotisserie (REO-60LM-G(B))",
+  "price": 12490,
+  "unit": "1 pc",
+  "detail": "Big 60 litre Roch countertop electric oven for baking cakes and bread, toasting, grilling and roasting a whole chicken on the rotisserie. 4 control knobs for temperature, heat mode and a 60-minute timer with auto switch-off. Tempered glass door, black finish. 1 year warranty. This is an electric oven, not a microwave",
+  "imgs": [
+   "oven-roch-reo60-g1",
+   "oven-roch-reo60-g2",
+   "oven-roch-reo60-g3"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "oven-roch-reo100",
+  "cat": "microwaves",
+  "sub": "Electric ovens",
+  "name": "🍗 Roch 100L electric oven (REO-100LM-G(B))",
+  "price": 18490,
+  "unit": "1 pc",
+  "detail": "Extra large 100 litre Roch countertop electric oven for big families, bakeries and catering: bake, toast and grill several trays at once. 4 control knobs with a 60-minute timer and auto switch-off, tempered glass door, black finish. 1 year warranty. This is an electric oven, not a microwave",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "fridge-roch-rfr120",
+  "cat": "microwaves",
+  "sub": "Fridges",
+  "name": "🧊 Roch 90L single door fridge, silver (RFR-120S-M)",
+  "price": 14490,
+  "unit": "1 pc",
+  "detail": "Compact Roch 90 litre single door fridge in silver for bedsitters, hostels, offices and small families. Adjustable thermostat, adjustable shelves, door bins, a crisper drawer and an ice tray. Low noise and energy saving. 5 year compressor warranty",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "fridge-roch-rfr160dt",
+  "cat": "microwaves",
+  "sub": "Fridges",
+  "name": "🧊 Roch 128L double door fridge, silver (RFR-160DT-B)",
+  "price": 24990,
+  "unit": "1 pc",
+  "detail": "Roch 128 litre double door fridge in silver: separate top freezer door for meat, fish and ice, and a bigger fridge section below with shelves, door bins and a vegetable crisper. Good for a family of 2 to 4. 220-240V. 12 month warranty",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "airbed-intex-pump",
+  "cat": "bedding",
+  "sub": "Mattresses & protectors",
+  "name": "🛏️ Intex inflatable air mattress with free electric pump, 3x6 to 6x6",
+  "price": 3790,
+  "unit": "1 pc",
+  "detail": "Navy blue Intex flocked inflatable air mattress (airbed) with a free electric pump that blows it up in minutes. Soft velvety top, firm wave-beam support, folds small to store or carry. For visitors, camping, students, hospital stays and travel. 4 sizes: 3x6 KES 3,790, 4x6 KES 4,290, 5x6 KES 4,890, 6x6 KES 5,490",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "3x6 ft",
+      3790
+     ],
+     [
+      "4x6 ft",
+      4290
+     ],
+     [
+      "5x6 ft",
+      4890
+     ],
+     [
+      "6x6 ft",
+      5490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "dispenser-ramtons-rm739",
+  "cat": "dispensers",
+  "sub": "Standing & table top dispensers",
+  "name": "💧 Ramtons hot & normal standing water dispenser, white (RM/739)",
+  "price": 7990,
+  "unit": "1 pc",
+  "detail": "Ramtons free-standing top-load water dispenser in white and grey: hot and normal water taps, a storage cabinet below and a stainless steel tank. 550W heating with overheat protection. For 18-20L bottles. 1 year warranty",
+  "imgs": [
+   "dispenser-ramtons-rm739-g1",
+   "dispenser-ramtons-rm739-g2",
+   "dispenser-ramtons-rm739-g3"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "dispenser-ramtons-rm699",
+  "cat": "dispensers",
+  "sub": "Standing & table top dispensers",
+  "name": "💧 Ramtons hot & normal standing water dispenser, black (RM/699)",
+  "price": 8490,
+  "unit": "1 pc",
+  "detail": "Ramtons free-standing top-load water dispenser in black: hot and normal water taps with indicator lights, a cabinet below and overheat safety cut-off. For homes, offices, schools and reception areas. Takes 18-20L bottles",
+  "added": "2026-12-23"
+ },
+ {
   "id": "shredder-cabbage-crank",
   "cat": "kitchen",
   "sub": "Cutters & choppers",
