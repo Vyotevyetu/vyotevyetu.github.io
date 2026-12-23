@@ -1,5 +1,47 @@
 [
  {
+  "id": "shredder-cabbage-crank",
+  "cat": "kitchen",
+  "sub": "Cutters & choppers",
+  "name": "🥬 Hand-crank cabbage shredder machine, adjustable 0.5-2.5mm",
+  "price": 2790,
+  "unit": "1 pc",
+  "detail": "Manual cabbage shredder machine: press the cabbage onto the spike, turn the handle and it shreds a whole cabbage in about a minute, no electricity needed. Turn the knob to set the thickness from 0.5mm fine coleslaw shreds to 2.5mm thick strips for stir-fry and kachumbari. Comes with 3 replaceable stainless steel blades. Also works on lettuce and other firm vegetables. Good for homes, hotels, schools, canteens and food vendors. Cream & green, about 30 x 20 x 16cm (H x W x D). For quick hand shredding see the double-blade cabbage slicer knife",
+  "imgs": [
+   "shredder-cabbage-crank-g1",
+   "shredder-cabbage-crank-g2",
+   "shredder-cabbage-crank-g3",
+   "shredder-cabbage-crank-g4",
+   "shredder-cabbage-crank-g5",
+   "shredder-cabbage-crank-g6",
+   "shredder-cabbage-crank-g7"
+  ],
+  "vids": [
+   "shredder-cabbage-crank-1"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "knife-cabbage-2blade",
+  "cat": "kitchen",
+  "sub": "Cutters & choppers",
+  "name": "🔪 Double-blade cabbage slicer & cassava crisps knife",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Stainless steel slicing knife with 2 blades side by side, so every stroke gives you two thin slices. Shreds cabbage for coleslaw and kachumbari, cuts cassava crisps straight into the pan, and slices cucumber, potatoes, onions and carrots. Comfortable red handle. About 29.7 x 8cm, blade 20cm long. Any 2 knives KES 690",
+  "imgs": [
+   "knife-cabbage-2blade-g1",
+   "knife-cabbage-2blade-g2",
+   "knife-cabbage-2blade-g3",
+   "knife-cabbage-2blade-g4"
+  ],
+  "vids": [
+   "knife-cabbage-2blade-1",
+   "knife-cabbage-2blade-2"
+  ],
+  "added": "2026-12-23"
+ },
+ {
   "id": "kw-gift-eve1",
   "cat": "cookware",
   "sub": "Cookware gift sets",
