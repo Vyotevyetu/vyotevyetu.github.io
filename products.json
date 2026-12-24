@@ -1,5 +1,324 @@
 [
  {
+  "id": "bottle-teddy-pack",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🧸 Rok Teddy bear kids water bottles 500ml, pack of 6 or 12",
+  "price": 590,
+  "unit": "6 bottles",
+  "detail": "Rok Teddy bear-shaped plastic water bottles for kids, 500ml each, with a flip-up lid and a carry strap. Mixed colours: orange, green, red, blue, sky blue and pink. For school, birthday party gifts, picnics and juice sellers. Pack of 6 KES 590, pack of 12 KES 990",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 bottles, mixed colours",
+      590
+     ],
+     [
+      "12 bottles, mixed colours",
+      990
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24",
+  "spo": {
+   "6 bottles, mixed colours": 0
+  },
+  "sp": 590
+ },
+ {
+  "id": "bottle-wb11-pack",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "💧 Rok WB-11 water bottles with handle 500ml, pack of 6 or 12",
+  "price": 550,
+  "unit": "6 bottles",
+  "detail": "Rok WB-11 plastic water bottles, 500ml each, with a textured grip, screw cap and a strap handle. Mixed colours: orange, blue, sky blue, pink, green and red. For school, the gym, events and juice or yoghurt sellers. Pack of 6 KES 550, pack of 12 KES 890",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 bottles, mixed colours",
+      550
+     ],
+     [
+      "12 bottles, mixed colours",
+      890
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24",
+  "spo": {
+   "6 bottles, mixed colours": 0
+  },
+  "sp": 550
+ },
+ {
+  "id": "brush-hockey",
+  "cat": "bathroom",
+  "sub": "Toilet brushes",
+  "name": "🚽 Hockey toilet brush, curved head",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Curved hockey-stick toilet brush with stiff bristles that reach under the toilet rim and into corners. Long ribbed handle with a hanging loop. Also scrubs bathroom floors, drains and tiles. Colours: green, blue, red. Any 2 hockey brushes KES 650",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Red"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "bedsheet-plain-pair",
+  "cat": "bedding",
+  "sub": "Bedsheets",
+  "name": "🛏️ Plain bedsheets, pair (2 flat sheets), 3 colours",
+  "price": 790,
+  "unit": "1 pair",
+  "detail": "A pair of plain flat bedsheets in one colour: one to lay on the mattress and one to cover with, or a spare for wash day. Good for homes, boarding school, hostels and Airbnb. Colours: pink, blue, green. Any 2 pairs KES 1,450",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Green"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "blanket-stripe-heavy",
+  "cat": "bedding",
+  "sub": "Blankets",
+  "name": "🛏️ Heavy striped blanket, grey with blue & pink stripes",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Thick, warm striped blanket for cold nights, in grey with blue and pink stripes and stitched edges. A good everyday or spare blanket for home, boarding school, hostels, workers' quarters and travel. Any 2 blankets KES 1,290",
+  "added": "2026-12-24",
+  "nosale": true
+ },
+ {
+  "id": "bottle-bear-cap-kids",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🐻 Naughty Bear kids water bottle with cap lid, strap & stickers",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Cute bear-shaped kids water bottle with a baseball-cap lid that flips open to a straw. Frosted gradient body, comes with a carry strap, a ring handle and a sticker sheet to decorate it. Colours: purple, green, orange, pink. Any 2 bear bottles KES 1,290",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Purple"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Orange"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "bottle-bear-cap-kids-g1"
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "bottle-bear-headphone-kids",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🎧 Bear with cap & headphones kids water bottle with strap",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Fun kids water bottle with a bear head lid wearing a cap and headphones. The lid flips open to a straw, and the frosted gradient bottle has a crossbody strap. Colours: pink, orange, cream, green, black. Any 2 bear bottles KES 1,290",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Orange"
+     ],
+     [
+      "Cream"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "bottle-bear-headphone-kids-g1"
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "sharpener-3stage",
+  "cat": "cutlery",
+  "sub": "Kitchen & butcher knives",
+  "name": "🔪 3-stage manual knife sharpener",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Hand-held knife sharpener with 3 slots, from coarse to fine, to bring back a sharp edge on kitchen knives in a few pulls. Non-slip red and black grip and base keep it steady on the counter. Any 2 sharpeners KES 790",
+  "imgs": [
+   "sharpener-3stage-g1"
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "massager-handheld-3head",
+  "cat": "fitness",
+  "sub": "Massagers & body supports",
+  "name": "💆 Handheld electric body massager with 3 heads",
+  "price": 1590,
+  "unit": "1 pc",
+  "detail": "Plug-in handheld body massager with a spinning head to massage the back, shoulders, arms, thighs and legs after a long day. Comes with 3 heads that change over: a smooth head, a wavy head and a nub head. Curved grip with an on-off switch",
+  "imgs": [
+   "massager-handheld-3head-g1"
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "food-flask-800-handle",
+  "cat": "flasks",
+  "sub": "Food flasks",
+  "name": "🍲 800ml stainless food flask with handle & spoon",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Stainless steel vacuum food flask, 800ml, with a carry handle and a spoon in the lid. Keeps lunch, soup, porridge, rice or stew warm on the way to work or school. Screw-top lid, matt finish, boxed. Colours: green, cream",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Green"
+     ],
+     [
+      "Cream"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "flask-shiny-1000-gold",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "✨ 1L shiny steel vacuum flask with gold top & strap",
+  "price": 1290,
+  "unit": "1 pc",
+  "detail": "Tall 1000ml stainless steel vacuum flask with a glossy marble-line finish, a shiny gold lid and neck, and a carry strap. For tea, coffee or cold water at work, school or on a trip, and a classy Christmas gift. Colours: black, pink, white. Any 2 flasks KES 2,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Black"
+     ],
+     [
+      "Pink"
+     ],
+     [
+      "White"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "flask-signature-500-wood",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "☕ Signature 500ml vacuum flask with cup lid, wood look or black",
+  "price": 1090,
+  "unit": "1 pc",
+  "detail": "Signature high grade stainless steel vacuum flask, 500ml, with a cup lid that has a handle, so you can pour and drink on the go. Unbreakable steel body. The box says it keeps drinks hot 12 hours and cold 12 hours. Wood-look brown or black. Any 2 flasks KES 1,990",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Wood-look brown"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Wood-look brown": "flask-signature-500-wood-brown",
+   "Black": "flask-signature-500-wood-black"
+  },
+  "imgs": [
+   "flask-signature-500-wood-g1"
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "flask-always-life-450",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "☕ Always LIFE slim vacuum flask, about 450ml (AL6918)",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Always LIFE slim stainless steel vacuum flask with a soft-touch matt finish and a screw lid. Holds about 450ml, sold as a 500ml flask. Fits in a handbag or school bag for tea, coffee or water. Colours: navy blue, red, black. Any 2 flasks KES 1,850",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Navy blue"
+     ],
+     [
+      "Red"
+     ],
+     [
+      "Black"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
   "id": "hotpot-deluxe-01",
   "cat": "hotpots",
   "sub": "Plastic & kids hotpots",
@@ -34423,7 +34742,7 @@
   "name": "🔥 Rechargeable electric arc gas lighter, USB",
   "price": 890,
   "unit": "1 pc",
-  "detail": "Flameless electric arc lighter with a long flexible neck, so hands stay far from the flame. No gas or fuel, charge with the USB cable included. Safety switch. Lights gas cookers, ovens, charcoal grills, candles and jikos. Pink, gold, silver or blue. Any 2 lighters KES 1,590",
+  "detail": "Flameless electric arc lighter with a long flexible neck, so hands stay far from the flame. No gas or fuel, charge with the USB cable included. Safety switch. Lights gas cookers, ovens, charcoal grills, candles and jikos. Pink, gold, silver, blue, red or black. Any 2 lighters KES 1,590",
   "opts": [
    {
     "n": "Colour",
@@ -34439,6 +34758,12 @@
      ],
      [
       "Blue"
+     ],
+     [
+      "Red"
+     ],
+     [
+      "Black"
      ]
     ]
    }
@@ -34448,9 +34773,14 @@
    "Pink": "gas-lighter-arc-1",
    "Gold": "gas-lighter-arc-2",
    "Silver": "gas-lighter-arc-3",
-   "Blue": "gas-lighter-arc-4"
+   "Blue": "gas-lighter-arc-4",
+   "Red": "gas-lighter-arc-5",
+   "Black": "gas-lighter-arc-6"
   },
-  "sub": "Gas pipes & accessories"
+  "sub": "Gas pipes & accessories",
+  "imgs": [
+   "gas-lighter-arc-g1"
+  ]
  },
  {
   "id": "cooker-steel-gs017",
