@@ -1,5 +1,253 @@
 [
  {
+  "id": "hotpot-deluxe-01",
+  "cat": "hotpots",
+  "sub": "Plastic & kids hotpots",
+  "name": "🍱 Deluxe small plastic hotpot with carry handle",
+  "price": 490,
+  "unit": "1 pc",
+  "detail": "Small insulated plastic hotpot with a snap-on lid and a carry handle. Keeps ugali, rice, githeri or chapati warm for lunch at school, work or the shamba. Light, stackable and easy to wash. Colours: pink, blue, mint green. Any 2 small hotpots KES 890",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Mint green"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "hotpot-deluxe-two",
+  "cat": "hotpots",
+  "sub": "Plastic & kids hotpots",
+  "name": "🍲 Deluxe Hot Pot Two, insulated plastic hotpot with handle",
+  "price": 590,
+  "unit": "1 pc",
+  "detail": "Star Plastics Deluxe Hot Pot Two: a bigger insulated plastic hotpot for hot and cold food, with a removable inner bowl, an inner cover, a grip lid and a carry handle. Good for packed lunches, school food, picnics and keeping food warm at home. Made in Kenya. Colours: blue, mint green, pink. Label design may vary. Any 2 Hot Pot Two KES 1,050",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Mint green"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "imgs": [
+   "hotpot-deluxe-two-g1"
+  ],
+  "added": "2026-12-24",
+  "nosale": true
+ },
+ {
+  "id": "hotpot-rosabella-2in1",
+  "cat": "hotpots",
+  "sub": "Plastic & kids hotpots",
+  "name": "🤍 Rosabella 2-in-1 hotpot set, 2 hotpots",
+  "price": 790,
+  "unit": "2pc set",
+  "detail": "Rosabella 2-in-1: two insulated hotpots in one pack, cream with a printed band, grey side handles and white lids. Keep chapati, rice, stew and ugali warm on the table or for visitors. Stackable for storage. Any 2 Rosabella sets KES 1,450",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "hotpot-tulip",
+  "cat": "hotpots",
+  "sub": "Plastic & kids hotpots",
+  "name": "🌷 Tulip ribbed hotpot with lid, 4 colours",
+  "price": 450,
+  "unit": "1 pc",
+  "detail": "Tulip hotpot with a ribbed body, a dark rim with side handles and a ribbed lid with a grip knob. Keeps food warm and looks neat on the table. Colours: pink, cream, brown, sage green. Any 2 Tulip hotpots KES 790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Cream"
+     ],
+     [
+      "Brown"
+     ],
+     [
+      "Sage green"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "bottle-p06-pack",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "💧 P06 plastic water bottles, pack of 6 or 12",
+  "price": 690,
+  "unit": "6 bottles",
+  "detail": "Slim P06 plastic water bottles with a screw cap and a hanging loop. Mixed colours: green, blue, pink and red. For school, the gym, juice and yoghurt sellers, parties and events. Pack of 6 KES 690, pack of 12 KES 1,190",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 bottles, mixed colours",
+      690
+     ],
+     [
+      "12 bottles, mixed colours",
+      1190
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "bottle-dotted-loop-pack",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "💧 Dotted plastic water bottles with carry loop, pack of 6 or 12",
+  "price": 750,
+  "unit": "6 bottles",
+  "detail": "Water bottles with a dotted grip body and a screw lid with a big carry loop. Mixed colours: blue, green, orange, purple and pink. For school, sports, travel and back-to-school January. Pack of 6 KES 750, pack of 12 KES 1,350",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 bottles, mixed colours",
+      750
+     ],
+     [
+      "12 bottles, mixed colours",
+      1350
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "lunchbox-snacktime-pack",
+  "cat": "storage",
+  "sub": "Lunch boxes & picnic",
+  "name": "🍱 Snack Time kids lunch boxes with clip lid, pack of 6 or 12",
+  "price": 790,
+  "unit": "6 boxes",
+  "detail": "White Snack Time lunch boxes with a cartoon sticker and coloured side clips that lock the lid. For school snacks, sandwiches and fruit. Clip colours mixed: yellow, blue, green, pink and orange. Good for back to school, birthday party packs and school snack programmes. Pack of 6 KES 790, pack of 12 KES 1,390",
+  "opts": [
+   {
+    "n": "Pack",
+    "v": [
+     [
+      "6 boxes, mixed clips",
+      790
+     ],
+     [
+      "12 boxes, mixed clips",
+      1390
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "container-zpl-oval",
+  "cat": "kitchen",
+  "sub": "Food containers & freezer bags",
+  "name": "🥡 ZPL oval food containers with clip lids, nesting set",
+  "price": 790,
+  "unit": "1 set",
+  "detail": "ZPL oval plastic food containers that nest inside each other, with white clip-lock lids. For leftovers, the fridge, lunch and storing snacks or spices. Colours: blue or pink. Any 2 ZPL sets KES 1,450",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Blue"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "container-zpl-square-6",
+  "cat": "kitchen",
+  "sub": "Food containers & freezer bags",
+  "name": "🥡 ZPL square food containers with lock lids, 6pcs",
+  "price": 790,
+  "unit": "6 pcs",
+  "detail": "ZPL square plastic containers with white lids and coloured lock clips, 6 pieces that stack neatly. For lunch, leftovers, the fridge and the freezer. Colours: teal, purple or pink. Any 2 ZPL sets KES 1,450",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Teal"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "food-flask-star-600",
+  "cat": "flasks",
+  "sub": "Food flasks",
+  "name": "🍲 Star 600ml plastic food flask, hot & cold",
+  "price": 390,
+  "unit": "1 pc",
+  "detail": "Star Plastics food flask, holds about 600ml. Insulated for hot and cold food, with a screw lid and a carry handle. For school lunch, tea, uji, soup and stew. Colours: red, blue, green, pink. Any 2 food flasks KES 690",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Red"
+     ],
+     [
+      "Blue"
+     ],
+     [
+      "Green"
+     ],
+     [
+      "Pink"
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
   "id": "jp-14-ns-1826",
   "cat": "cookware",
   "sub": "Non-stick & granite sets",
