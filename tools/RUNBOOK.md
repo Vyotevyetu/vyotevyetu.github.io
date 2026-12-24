@@ -62,11 +62,11 @@ On the deal day the item gets no bundle deal, and the WhatsApp order line says "
 
 ## Minimum-profit check (sales)
 During a sale (Festive Sale, Black Friday) the shop cuts prices with saleP (40 off up to 1,000, 7% to 3,000, 8% above, max 1,000 off).
-Rule: after the cut an item must still make at least max(KES 250, 5% of its price) after supplier cost and the KES 150 errand.
+Rule: after the cut an item must still make at least max(KES 150, 5% of its price) after supplier cost and the KES 150 errand.
 If not, it gets the biggest cut that still does (fields `sp` / `spo`), or stays at full price (`nosale`) when that cut would be under KES 40.
 Code: `tools/minprofit.py` (rule and constants), used by `add_batch.py` and `profit_check.py`. Hand-set `nosale` and `hero` prices are never changed.
 - New batch: put `"cost": <supplier cost>` on each product in new_products.json (and `"costs": {"<option>": cost}` when options cost differently).
   add_batch.py applies the check, prints what it changed, and strips the costs before saving. Products without a cost are listed as skipped.
 - Whole shop: export the price list sheet as .xlsx (Claude Docs read, payload {"export":{"format":"xlsx"}}) to a folder OUTSIDE the repo, then
   `python3 tools/profit_check.py /path/pricelist.xlsx --report /path/report.csv` (report only) or add `--apply`.
-  `--min 150 --pct 5` changes the floor. Never commit the .xlsx or the report: the repo is public and they hold costs.
+  `--min 250 --pct 5` changes the floor. Never commit the .xlsx or the report: the repo is public and they hold costs.

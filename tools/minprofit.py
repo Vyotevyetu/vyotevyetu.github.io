@@ -21,7 +21,7 @@ Costs never go into the repo: they come from the price list (profit_check.py) or
 import re
 
 ERRAND = 150       # errand fee per order, as in the price list "After errand (150)" column
-MIN_PROFIT = 250   # same floor the Deal of the day uses (deal.js)
+MIN_PROFIT = 150   # Vyote chose 150 on 24 Dec (deal.js keeps 250 for the one-day deal)
 MIN_PCT = 0.05     # big-ticket items keep at least 5% of their price
 MIN_CUT = 40       # a cut smaller than this isn't worth showing as a sale
 

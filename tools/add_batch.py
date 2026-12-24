@@ -5,7 +5,7 @@ p/<id>.html pages, c/<cat>.html category pages, sitemap.xml and catalog.csv.
 
 Minimum-profit check: give each new product its supplier cost as "cost": 3000 (and per option
 "costs": {"3x6 ft": 3000, ...} when options cost different amounts). The sale price is then
-capped so the item still makes max(KES 250, 5% of price) after the KES 150 errand, or the item
+capped so the item still makes max(KES 150, 5% of price) after the KES 150 errand, or the item
 stays out of the sale (see tools/minprofit.py). Deals use the dearest item's cost x qty.
 The cost keys are removed before anything is saved: costs never reach the public shop."""
 import json, re, csv, io, html, urllib.parse, datetime, os, sys
