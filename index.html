@@ -688,8 +688,9 @@ const SALES = [
   { name: "Festive Sale", emoji: "🎄", start: "2026-12-01T00:00:00+03:00", end: "2027-01-01T00:00:00+03:00", ends: "31 Dec" }];
 const SALE = (() => { const n = Date.now(), pv = /[?&]salepreview(?:=(\d))?/.exec(location.search); if (pv) return SALES[+(pv[1] || 0)]; return SALES.find(x => n >= Date.parse(x.start) && n < Date.parse(x.end)) || null; })();
 const SALE_ON = !!SALE;
+/* Minimum-profit check (tools/minprofit.py): p.nosale keeps a listing at full price, p.sp / p.spo[option] give a smaller sale cut (0 = full price), same for deals (d.nosale, d.sp) */
 function saleP(x) { if (!x || x < 500) return x; let t = x <= 1000 ? x - 40 : Math.floor(x * (x <= 3000 ? 0.93 : 0.92)); t = Math.max(t, x - 1000); let n = Math.floor(t / 10) * 10; while (n % 100 !== 50 && n % 100 !== 90) n -= 10; return n; }
-if (SALE_ON) PRODUCTS.forEach(p => { if (p.soldout || p.nosale) return; const sp = p.hero && p.hero < p.price ? p.hero : saleP(p.price); if (sp < p.price) { p.was = p.price; p.price = sp; } (p.opts || []).forEach(o => o.v.forEach(v => { if (v[1]) { const s2 = saleP(v[1]); if (s2 < v[1]) { v[2] = v[1]; v[1] = s2; } } })); });
+if (SALE_ON) PRODUCTS.forEach(p => { if (p.soldout || p.nosale) return; const sp = p.hero && p.hero < p.price ? p.hero : (p.sp || saleP(p.price)); if (sp < p.price) { p.was = p.price; p.price = sp; } (p.opts || []).forEach(o => o.v.forEach(v => { if (v[1]) { const s2 = p.spo && v[0] in p.spo ? (p.spo[v[0]] || v[1]) : saleP(v[1]); if (s2 < v[1]) { v[2] = v[1]; v[1] = s2; } } })); });
 const DEAL = (() => { const D = window.VV_DEAL; if (!D) return null; const p = PRODUCTS.find(x => x.id === D.id); if (!p || p.soldout || !(D.price < p.price)) return null; const reg = p.was || p.price; p.was = reg; p.price = D.price; p.dealday = 1; (p.opts || []).forEach(o => o.v.forEach(v => { if (v[1]) { v[2] = v[2] || v[1]; v[1] = D.price; } })); return Object.assign({}, D, { reg }); })();
 /* Christmas-week tree cuts (approved by Vyote 21 Dec): end 25 Dec 00:00 Nairobi, then sale prices return */
 const PROMOS = [{ id: "tree-green", end: "2026-12-25T00:00:00+03:00", opt: { "6ft · 180cm": 3490, "7ft · 210cm": 4490, "8ft · 240cm": 5990 } }];
@@ -1304,8 +1305,8 @@ const DEALS = [ { label: "Any 2 double-blade cabbage slicer knives", qty: 2, pri
 ];
 if (SALE_ON) { const sb = $("salebar"); sb.hidden = false; $("sbn").textContent = SALE.emoji + " " + SALE.name; const tick = () => { let d = Math.max(0, Date.parse(SALE.end) - Date.now()) / 1000; const dd = Math.floor(d / 86400); d %= 86400; const h = String(Math.floor(d / 3600)).padStart(2, "0"), m = String(Math.floor(d % 3600 / 60)).padStart(2, "0"), sec = String(Math.floor(d % 60)).padStart(2, "0"); $("sbt").textContent = (dd ? dd + "d " : "") + h + ":" + m + ":" + sec; }; tick(); setInterval(tick, 1000); }
 if (DEAL) DEALS.forEach(d => { const t = d.test; d.test = p => p.id !== DEAL.id && t(p); });
-if (SALE_ON) DEALS.forEach(d => { let sp = saleP(d.price); const its = PRODUCTS.filter(p => { try { return d.test(p); } catch (e) { return false; } });
-  if (its.length) { const mw = Math.min(...its.map(p => p.was || p.price)), mn = Math.min(...its.map(p => p.price)); if (d.price < d.qty * mw && sp >= d.qty * mn) { sp = d.qty * mn - 10; while (sp % 100 !== 50 && sp % 100 !== 90) sp -= 10; } }
+if (SALE_ON) DEALS.forEach(d => { if (d.nosale) return; let sp = d.sp || saleP(d.price); const its = PRODUCTS.filter(p => { try { return d.test(p); } catch (e) { return false; } });
+  if (its.length) { const mw = Math.min(...its.map(p => p.was || p.price)), mn = Math.min(...its.map(p => p.price)); if (!d.sp && d.price < d.qty * mw && sp >= d.qty * mn) { sp = d.qty * mn - 10; while (sp % 100 !== 50 && sp % 100 !== 90) sp -= 10; } }
   if (sp < d.price) { d.was = d.price; d.price = sp; } });
 function dealCalc() {
   const used = [], hints = []; let disc = 0;

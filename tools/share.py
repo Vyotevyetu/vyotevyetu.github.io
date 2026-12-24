@@ -24,6 +24,7 @@ def strip_emoji(s): return re.sub(r'^[^\w(]+\s*', '', s).strip()
 def sp(p):
     x = p['price']
     if not SALE_ON or p.get('nosale') or x < 500: return x
+    if p.get('sp'): return p['sp']  # smaller cut from the minimum-profit check (tools/minprofit.py)
     if x <= 1000: t = x - 40
     elif x <= 3000: t = x * 0.93
     else: t = max(x * 0.92, x - 1000)

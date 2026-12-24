@@ -1,7 +1,13 @@
 """Add a batch of new products to the shop.
 Usage: python3 tools/add_batch.py new_products.json new_deals.json   (run from the repo root; newest first)
 Updates products.json, index.html (PRODUCTS, SUBS, DEALS),
-p/<id>.html pages, c/<cat>.html category pages, sitemap.xml and catalog.csv."""
+p/<id>.html pages, c/<cat>.html category pages, sitemap.xml and catalog.csv.
+
+Minimum-profit check: give each new product its supplier cost as "cost": 3000 (and per option
+"costs": {"3x6 ft": 3000, ...} when options cost different amounts). The sale price is then
+capped so the item still makes max(KES 250, 5% of price) after the KES 150 errand, or the item
+stays out of the sale (see tools/minprofit.py). Deals use the dearest item's cost x qty.
+The cost keys are removed before anything is saved: costs never reach the public shop."""
 import json, re, csv, io, html, urllib.parse, datetime, os, sys
 S = os.getcwd()
 B = 'https://vyotevyetu.github.io/'
@@ -9,6 +15,27 @@ TODAY = datetime.date.today().isoformat()
 
 NEW = json.load(open(sys.argv[1]))
 DEALS = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else []
+
+sys.path.insert(0, os.path.join(S, 'tools'))
+import minprofit as mp
+MP_ROWS, MISSING = [], []
+UNIT = {}
+for p in NEW:
+    cs = [x for x in [p.get('cost')] + list((p.get('costs') or {}).values()) if x is not None]
+    if cs:
+        UNIT[p['id']] = max(cs)
+        f, rr = mp.check_product(p, p.get('cost'), p.get('costs'))
+        p.update(f); MP_ROWS += rr
+    elif not p.get('soldout'):
+        MISSING.append(p['id'])
+    mp.strip_cost(p)
+for d in DEALS:
+    ids_ = d.get('ids') or [d['id']]
+    uc = d.get('cost') or (max(UNIT[i] for i in ids_) if all(i in UNIT for i in ids_) else None)
+    if uc:
+        f, row = mp.check_deal(d['label'], d['qty'], d['price'], uc)
+        d.update(f); MP_ROWS.append(row)
+    mp.strip_cost(d)
 
 P = json.load(open(f'{S}/products.json'))
 ids = {p['id'] for p in P}
@@ -30,7 +57,9 @@ ix = re.sub(r'^const SUBS = .*;$', lambda m: 'const SUBS = ' + json.dumps(SUBS, 
 def _test(d):
     ids = d.get('ids') or [d['id']]
     return ' || '.join('p.id === %s' % json.dumps(i) for i in ids)
-dl = ''.join('{ label: %s, qty: %d, price: %d, test: p => %s }, ' % (json.dumps(d['label']), d['qty'], d['price'], _test(d)) for d in DEALS)
+def _extra(d):
+    return 'nosale: true, ' if d.get('nosale') else ('sp: %d, ' % d['sp'] if d.get('sp') else '')
+dl = ''.join('{ label: %s, qty: %d, price: %d, %stest: p => %s }, ' % (json.dumps(d['label']), d['qty'], d['price'], _extra(d), _test(d)) for d in DEALS)
 assert ix.count('const DEALS = [ ') == 1
 ix = ix.replace('const DEALS = [ ', 'const DEALS = [ ' + dl, 1)
 open(f'{S}/index.html', 'w', encoding='utf-8').write(ix)
@@ -88,7 +117,7 @@ def page(p):
     h.append(f'<div class="crumb"><a href="{B}">Shop</a> › <a href="{B}c/{cat}.html">{e(cl)}</a> › <a href="{B}c/{cat}.html#{slug(sub)}">{e(sub)}</a></div>\n')
     gal = ''.join(f'<img loading="lazy" src="../img/{"" if n == pid else "v/"}{n}.jpg" alt="{e(nm)} photo {k+1}" onclick="document.getElementById(\'mainimg\').src=this.src">' for k, n in enumerate(allimgs))
     vids = ''.join(f'<video controls playsinline preload="none" poster="../vid/{v}.jpg" src="../vid/{v}.mp4" style="width:100%;max-width:420px;border-radius:12px;margin-top:10px;background:#000"></video>' for v in p.get('vids', []))
-    h.append(f'<div class="prod"><div><img id="mainimg" src="../img/{pid}.jpg" alt="{e(nm)}" width="1080"><div class="gal">{gal}</div>{vids}</div><div><h1>{e(nm)}</h1>\n')
+    h.append(f'<div class="prod"{mp.static_attr(p)}><div><img id="mainimg" src="../img/{pid}.jpg" alt="{e(nm)}" width="1080"><div class="gal">{gal}</div>{vids}</div><div><h1>{e(nm)}</h1>\n')
     h.append(f'<div class="price" id="pr">{kes(p["price"])} <span class="unit">· {e(p["unit"])}</span></div><h2 style="margin-top:14px">Key features</h2><ul>')
     h.append(''.join(f'<li>{e(x.strip().rstrip("."))}</li>' for x in re.split(r'(?<=[a-z])\. ', d) if x.strip()))
     h.append(f'</ul><table><tr><th colspan="2">Specifications</th></tr><tr><td>Sold as</td><td>{e(p["unit"])}</td></tr><tr><td>Category</td><td>{e(cl)}</td></tr><tr><td>Type</td><td>{e(sub)}</td></tr><tr><td>Condition</td><td>Brand new</td></tr>')
@@ -119,7 +148,7 @@ for p in NEW:
 
 def card(p):
     nm = plain(p['name'])
-    return f'<a class="card" href="{B}p/{p["id"]}.html"><img loading="lazy" src="../img/t/{p["id"]}.jpg" alt="{e(nm)}"><div><b>{e(nm)}</b><span>{kes(p["price"])}</span></div></a>'
+    return f'<a class="card"{mp.static_attr(p)} href="{B}p/{p["id"]}.html"><img loading="lazy" src="../img/t/{p["id"]}.jpg" alt="{e(nm)}"><div><b>{e(nm)}</b><span>{kes(p["price"])}</span></div></a>'
 
 
 for cat in sorted({p['cat'] for p in NEW}):
@@ -167,15 +196,6 @@ open(f'{S}/sitemap.xml', 'w', encoding='utf-8').write(sm)
 
 
 # catalog feed
-def sp(x):
-    if x < 500: return x
-    t = x - 40 if x <= 1000 else int(x * (0.93 if x <= 3000 else 0.92))
-    t = max(t, x - 1000)
-    m = t // 10 * 10
-    while m % 100 not in (50, 90): m -= 10
-    return m
-
-
 def band(x):
     return 'Under 500' if x < 500 else '500 to 1000' if x <= 1000 else '1000 to 3000' if x <= 3000 else '3000 to 10000' if x <= 10000 else 'Over 10000'
 
@@ -187,7 +207,7 @@ for p in NEW:
     optxt = ''.join(f' Options: {o["n"]}: ' + ', '.join(v[0] for v in o['v']) for o in p.get('opts', []))
     descr = f"{p['detail']}{optxt} Sold as {p['unit']}. Delivery in Nairobi and worldwide at customer's cost."
     allimgs = [x for x in list((p.get('vi') or {}).values()) + p.get('imgs', []) if x != p['id']]
-    s_ = sp(p['price'])
+    s_ = mp.catalog_sale(p, p['price']) or p['price']
     new_rows.append([p['id'], plain(p['name']), descr, 'in stock', 'new', f"{p['price']} KES", f'{B}p/{p["id"]}.html', f'{B}img/{p["id"]}.jpg', '',
                      'Home & Garden > Decor' if p['cat'] == 'decor' else 'Home & Garden > Kitchen & Dining', f'{CATS[p["cat"]]} > {p["sub"]}',
                      ','.join(f'{B}img/v/{x}.jpg' for x in allimgs[:10]), DEPTOF[p['cat']], band(p['price']), 'New',
@@ -197,3 +217,10 @@ rows = rows[:1] + new_rows + rows[1:]
 o = io.StringIO(); csv.writer(o, lineterminator='\n').writerows(rows)
 open(f'{S}/catalog.csv', 'w', encoding='utf-8', newline='').write(o.getvalue())
 print('done', [p['id'] for p in NEW])
+for r in MP_ROWS:
+    if r['verdict'] in ('smaller', 'nosale'):
+        print('profit check: %s %s %s: normal sale %s leaves %s, needs %s -> %s' % (
+            r['verdict'].upper(), r['id'], r['option'], r['sale_price'], r['profit_at_sale'], r['floor'],
+            'full price' if r['verdict'] == 'nosale' else 'sale %s (profit %s)' % (r['new_sale_price'], r['profit_after'])))
+if MISSING:
+    print('profit check SKIPPED (no "cost" given):', ', '.join(MISSING))
