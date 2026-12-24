@@ -101,7 +101,8 @@
   "price": 18490,
   "unit": "1 pc",
   "detail": "Extra large 100 litre Roch countertop electric oven for big families, bakeries and catering: bake, toast and grill several trays at once. 4 control knobs with a 60-minute timer and auto switch-off, tempered glass door, black finish. 1 year warranty. This is an electric oven, not a microwave",
-  "added": "2026-12-23"
+  "added": "2026-12-23",
+  "sp": 17590
  },
  {
   "id": "fridge-roch-rfr120",
@@ -1908,7 +1909,11 @@
   "imgs": [
    "sinia-heavy-diamond-g1"
   ],
-  "added": "2026-12-22"
+  "added": "2026-12-22",
+  "spo": {
+   "30cm": 0
+  },
+  "sp": 590
  },
  {
   "id": "serviette-holder-ginkgo",
@@ -1984,7 +1989,11 @@
   "imgs": [
    "gl-acrylic-pilsner-12-g1"
   ],
-  "added": "2026-12-22"
+  "added": "2026-12-22",
+  "spo": {
+   "6 pcs": 1350
+  },
+  "sp": 1350
  },
  {
   "id": "gl-acrylic-highball-310",
@@ -2012,7 +2021,11 @@
   "imgs": [
    "gl-acrylic-highball-310-g1"
   ],
-  "added": "2026-12-22"
+  "added": "2026-12-22",
+  "spo": {
+   "6 pcs": 1350
+  },
+  "sp": 1350
  },
  {
   "id": "carpet-fluffy-5x8",
@@ -3429,7 +3442,8 @@
    "Blue": "net-round-school-blue",
    "White": "net-round-school-white"
   },
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "nosale": true
  },
  {
   "id": "bucket-uken-steel",
@@ -3517,7 +3531,8 @@
    "roller-jade-guasha-g4",
    "roller-jade-guasha-g5"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "nosale": true
  },
  {
   "id": "runner-rect-fabric",
@@ -3738,7 +3753,8 @@
    "strainer-3in1-g2",
    "strainer-3in1-g3"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "nosale": true
  },
  {
   "id": "dinner-32-blueflower",
@@ -3841,7 +3857,8 @@
   "price": 550,
   "unit": "1 pc",
   "detail": "Round 28cm stainless steel plate with 3 sections, one big for ugali or rice and two smaller for stew and greens. Rolled rim, rust-free and unbreakable. For homes, schools, hotels and canteens. Any 6 for KES 2,990",
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "nosale": true
  },
  {
   "id": "kettle-lion-alu",
@@ -4078,7 +4095,8 @@
     ]
    }
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "nosale": true
  },
  {
   "id": "mug-a003-plain",
@@ -7434,7 +7452,8 @@
   "price": 790,
   "unit": "1 pc",
   "detail": "Servewell matt melamine handi bowl (S-2630/T) with a clay-pot terracotta look, 5 inch, holds about 480ml. Unbreakable. For serving curry, stew, dengu, githeri, sides and snacks in style at home or in a restaurant. Any 4 handi bowls KES 2,690",
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "nosale": true
  },
  {
   "id": "mortar-wooden",
@@ -7448,7 +7467,8 @@
   "imgs": [
    "mortar-wooden-g1",
    "mortar-wooden-g2"
-  ]
+  ],
+  "nosale": true
  },
  {
   "id": "scale-hanging-50kg",
@@ -7490,7 +7510,8 @@
   "price": 690,
   "unit": "1 pc",
   "detail": "Clear glass mason jar mug (RYGS007) with handle, gingham screw lid with straw hole and a reusable straw. For juice, smoothies, milkshakes and parties. Lid colours vary. Any 4 mason jars KES 2,290",
-  "added": "2026-12-17"
+  "added": "2026-12-17",
+  "nosale": true
  },
  {
   "id": "nail-table-set-gold",
@@ -8347,7 +8368,10 @@
   "added": "2026-12-15",
   "imgs": [
    "jerrican-metal-g1"
-  ]
+  ],
+  "spo": {
+   "20 litres": 8090
+  }
  },
  {
   "id": "dish-rack-bamboo-fold",
@@ -8716,7 +8740,8 @@
   "price": 12990,
   "unit": "1 set",
   "detail": "Nobel+ NB-1211 5.1 home theatre speaker system: subwoofer plus 4 surround speakers and centre. 22000W PMPO, Bluetooth, USB, SD card, FM radio, MP3 and LED display, remote control. NB-1212 also available.",
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "sp": 12050
  },
  {
   "id": "sound-nobel-nb2070",
@@ -8736,7 +8761,8 @@
   "price": 14990,
   "unit": "1 set",
   "detail": "Nobel+ NB-2040 5.1 tall boy home theatre: big subwoofer with LED display, slim centre bar and 2 tall boy speakers. 55000W PMPO for deep bass, Bluetooth, USB, SD card, FM radio and remote control.",
-  "added": "2026-12-15"
+  "added": "2026-12-15",
+  "sp": 14250
  },
  {
   "id": "tape-nano-grip",
@@ -11202,7 +11228,8 @@
   "price": 550,
   "detail": "54cm double pole towel holder with stainless rods and hooks at the ends. Self-adhesive, no drilling. For the bathroom or kitchen. Colours: cream, pink, blue",
   "unit": "1 pc",
-  "added": "2026-12-12"
+  "added": "2026-12-12",
+  "nosale": true
  },
  {
   "id": "light-motion-50",
@@ -12439,7 +12466,8 @@
   "price": 79990,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Washing machines"
+  "sub": "Washing machines",
+  "sp": 79150
  },
  {
   "id": "microwave-lg-ms2032gas",
@@ -12453,7 +12481,8 @@
   "imgs": [
    "microwave-lg-ms2032gas-g2",
    "microwave-lg-ms2032gas-g1"
-  ]
+  ],
+  "sp": 16050
  },
  {
   "id": "bedside-joyside",
@@ -13066,7 +13095,13 @@
   "vi": {
    "Full set 24 to 30 · 7pcs (14L to 26L)": "uken-big-set7"
   },
-  "sub": "Big catering sufurias"
+  "sub": "Big catering sufurias",
+  "spo": {
+   "26 · 18L": 5150,
+   "27 · 20L": 5450,
+   "28 · 22L": 5790,
+   "29 · 24L": 6190
+  }
  },
  {
   "id": "srl-14",
@@ -13856,7 +13891,8 @@
   "price": 10490,
   "unit": "3pc set",
   "added": "2026-11-20",
-  "sub": "Stainless steel hotpots"
+  "sub": "Stainless steel hotpots",
+  "sp": 9690
  },
  {
   "id": "hp-santorini",
@@ -14105,7 +14141,8 @@
   "price": 10790,
   "unit": "3pc set",
   "added": "2026-11-20",
-  "sub": "Stainless steel hotpots"
+  "sub": "Stainless steel hotpots",
+  "sp": 9990
  },
  {
   "id": "hp-univia",
@@ -16648,7 +16685,8 @@
   "price": 10490,
   "unit": "set of 5",
   "added": "2026-11-20",
-  "sub": "Suitcase sets"
+  "sub": "Suitcase sets",
+  "sp": 9690
  },
  {
   "id": "lug-gp-single",
@@ -18798,7 +18836,8 @@
    }
   ],
   "added": "2026-11-01",
-  "sub": "Melamine & plastic trays"
+  "sub": "Melamine & plastic trays",
+  "nosale": true
  },
  {
   "id": "tray-mel-rect",
@@ -19059,7 +19098,8 @@
   "sub": "Acrylic trays",
   "imgs": [
    "tray-clear-round-g1"
-  ]
+  ],
+  "nosale": true
  },
  {
   "id": "tray-clear-rect",
@@ -19073,7 +19113,8 @@
   "imgs": [
    "tray-clear-rect-g1",
    "tray-clear-rect-g2"
-  ]
+  ],
+  "nosale": true
  },
  {
   "id": "tray-oval-heavy",
@@ -19746,7 +19787,8 @@
   "price": 590,
   "unit": "4 pcs",
   "added": "2026-11-01",
-  "sub": "Kitchen towels & holders"
+  "sub": "Kitchen towels & holders",
+  "nosale": true
  },
  {
   "id": "towel-combo",
@@ -21681,7 +21723,8 @@
    "Gold": "ornament-glitter-branch-1",
    "Red": "ornament-glitter-branch-2"
   },
-  "sub": "Bows, stockings & ornaments"
+  "sub": "Bows, stockings & ornaments",
+  "nosale": true
  },
  {
   "id": "stocking-plush-bow",
@@ -22924,7 +22967,8 @@
   "sub": "Water bottles",
   "imgs": [
    "bottle-milk-carton-g1"
-  ]
+  ],
+  "nosale": true
  },
  {
   "id": "jug-juice-ribbed-13",
@@ -23448,7 +23492,8 @@
   "detail": "White plastic mugs with a blue and gold flower print, 400ml each. Light and reusable for home, office and events. Boxed set of 6. Any 3 plastic mug sets KES 1,290",
   "cat": "mugs",
   "added": "2026-11-25",
-  "sub": "Plastic & melamine mugs"
+  "sub": "Plastic & melamine mugs",
+  "nosale": true
  },
  {
   "id": "mug-ck337",
@@ -25137,7 +25182,13 @@
    "096-16 1000ml Twist band": "bottle-sport-6",
    "096-15 1000ml Sport with shoulder strap": "bottle-sport-7"
   },
-  "sub": "Water bottles"
+  "sub": "Water bottles",
+  "spo": {
+   "096-10 800ml Work / Play hard": 0,
+   "096-4 800ml Go the extra mile": 0,
+   "096-2 800ml Happy sport": 0
+  },
+  "sp": 550
  },
  {
   "id": "bottle-plastic",
@@ -26085,7 +26136,8 @@
   "unit": "1 pc",
   "cat": "decor",
   "added": "2026-11-26",
-  "sub": "Bows, stockings & ornaments"
+  "sub": "Bows, stockings & ornaments",
+  "nosale": true
  },
  {
   "id": "lights-fireworks-led",
@@ -26239,7 +26291,8 @@
   "price": 650,
   "unit": "1 pc",
   "added": "2026-11-26",
-  "sub": "Cleaning supplies"
+  "sub": "Cleaning supplies",
+  "nosale": true
  },
  {
   "id": "hanger-8hook",
@@ -27122,7 +27175,8 @@
   "unit": "1 pc",
   "detail": "Long 91cm natural bamboo mwiko for stirring ugali, porridge, githeri and stews in big sufurias. Strong, light, heat resistant and safe on all pots. For homes, schools, hotels and catering",
   "added": "2026-12-04",
-  "sub": "Serving spoons & ladles"
+  "sub": "Serving spoons & ladles",
+  "nosale": true
  },
  {
   "id": "basket-star-orbit",
@@ -27156,7 +27210,8 @@
   "sub": "Baskets & storage boxes",
   "imgs": [
    "basket-star-orbit-g1"
-  ]
+  ],
+  "nosale": true
  },
  {
   "id": "kit-chapati-press",
@@ -27264,7 +27319,11 @@
     ]
    }
   ],
-  "sub": "Plastic & melamine mugs"
+  "sub": "Plastic & melamine mugs",
+  "spo": {
+   "6 mugs": 0
+  },
+  "sp": 590
  },
  {
   "id": "urn-niceone-idc1000",
@@ -27326,7 +27385,11 @@
     ]
    }
   ],
-  "sub": "Steel & enamel mugs"
+  "sub": "Steel & enamel mugs",
+  "spo": {
+   "6 mugs": 0
+  },
+  "sp": 750
  },
  {
   "id": "cooker-nunix-wld560go",
@@ -27487,7 +27550,11 @@
     ]
    }
   ],
-  "sub": "Drinking glasses"
+  "sub": "Drinking glasses",
+  "spo": {
+   "6 mugs": 0
+  },
+  "sp": 650
  },
  {
   "id": "gl-orbit-300",
@@ -27522,7 +27589,11 @@
     ]
    }
   ],
-  "sub": "Drinking glasses"
+  "sub": "Drinking glasses",
+  "spo": {
+   "6 glasses": 0
+  },
+  "sp": 650
  },
  {
   "id": "gl-pineapple-5229",
@@ -27637,7 +27708,11 @@
    "jug-df-18-g3",
    "jug-df-18-g4"
   ],
-  "sub": "Glass jugs"
+  "sub": "Glass jugs",
+  "spo": {
+   "Green tint": 0
+  },
+  "sp": 550
  },
  {
   "id": "garlic-tools-rocker",
@@ -27764,7 +27839,11 @@
   "imgs": [
    "storage-foodmate-1000-g1",
    "storage-foodmate-1000-g2"
-  ]
+  ],
+  "spo": {
+   "6 containers": 0
+  },
+  "sp": 550
  },
  {
   "id": "gl-kig-ln11w",
@@ -28106,7 +28185,11 @@
     ]
    }
   ],
-  "sub": "Bowls"
+  "sub": "Bowls",
+  "spo": {
+   "6 bowls": 0
+  },
+  "sp": 590
  },
  {
   "id": "plate-23222-white-side",
@@ -28728,7 +28811,8 @@
    "spare-safety-plug-g1"
   ],
   "added": "2026-11-28",
-  "sub": "Pressure cooker spare parts"
+  "sub": "Pressure cooker spare parts",
+  "nosale": true
  },
  {
   "id": "spare-valve-von",
@@ -31016,7 +31100,8 @@
   "price": 590,
   "unit": "1 pc",
   "added": "2026-12-02",
-  "sub": "Health & body care"
+  "sub": "Health & body care",
+  "nosale": true
  },
  {
   "id": "chapati-stone-24",
@@ -31649,7 +31734,8 @@
   "detail": "Kip 6.5 inch (401536) premium thick white melamine saucers, unbreakable and glossy. Set of 6",
   "added": "2026-12-04",
   "of": "mel-saucer-16",
-  "sub": "Melamine plates"
+  "sub": "Melamine plates",
+  "sp": 1350
  },
  {
   "id": "bowl-kaulo-b001",
@@ -31764,7 +31850,8 @@
   "detail": "Plain white ceramic saucers to complete your tea and coffee cups. Set of 6",
   "added": "2026-12-04",
   "of": "saucer-ceramic-6",
-  "sub": "Ceramic & opal plates"
+  "sub": "Ceramic & opal plates",
+  "sp": 1150
  },
  {
   "id": "saucer-ceramic-6-luminarc",
@@ -31796,7 +31883,8 @@
   "unit": "6pc set",
   "detail": "Classic hotel-style white ceramic side plates with a wide flat rim. For bread, cake, snacks, fruit and starters. Glossy and easy to clean. Set of 6",
   "added": "2026-12-04",
-  "sub": "Ceramic & opal plates"
+  "sub": "Ceramic & opal plates",
+  "sp": 1150
  },
  {
   "id": "arm-sleeves",
@@ -33795,7 +33883,11 @@
   "sub": "Kitchen tools & gadgets",
   "imgs": [
    "board-bamboo-g1"
-  ]
+  ],
+  "spo": {
+   "22cm": 0,
+   "24cm": 0
+  }
  },
  {
   "id": "fruit-rack-fr03",
@@ -36718,7 +36810,8 @@
     ]
    }
   ],
-  "sub": "Stainless steel plates"
+  "sub": "Stainless steel plates",
+  "nosale": true
  },
  {
   "id": "uken-pan-light",
@@ -36743,7 +36836,11 @@
     ]
    }
   ],
-  "sub": "Chapati pans, frying pans & sizzlers"
+  "sub": "Chapati pans, frying pans & sizzlers",
+  "spo": {
+   "25cm": 0
+  },
+  "sp": 650
  },
  {
   "id": "uken-wok",
@@ -37122,7 +37219,11 @@
     ]
    }
   ],
-  "sub": "Kitchen tools & gadgets"
+  "sub": "Kitchen tools & gadgets",
+  "spo": {
+   "20cm": 0
+  },
+  "sp": 550
  },
  {
   "id": "uken-fruit-basket",
@@ -37610,7 +37711,8 @@
   "vids": [
    "chopper-push-dice-1"
   ],
-  "sub": "Cutters & choppers"
+  "sub": "Cutters & choppers",
+  "nosale": true
  },
  {
   "id": "grinder-meat-3l",
@@ -37640,7 +37742,8 @@
   "vids": [
    "chopper-pull-mini-1"
   ],
-  "sub": "Cutters & choppers"
+  "sub": "Cutters & choppers",
+  "nosale": true
  },
  {
   "id": "toothpaste-2cup",
@@ -37653,7 +37756,8 @@
   "imgs": [
    "toothpaste-2cup-g1"
   ],
-  "sub": "Toothbrush & toothpaste holders"
+  "sub": "Toothbrush & toothpaste holders",
+  "nosale": true
  },
  {
   "id": "pardini-set4-705",
