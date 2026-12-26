@@ -358,5 +358,125 @@
   "date": "2026-12-20",
   "action": "skip",
   "source": "clean real photo (1080px); text is the box and the 767 model code"
+ },
+ {
+  "id": "jug-wj3",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the 3 jugs from the poster (no headline, icons, colour tags); poster kept in gallery"
+ },
+ {
+  "id": "ladle-wood-spoon",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the main spoon photo from the poster; poster kept in gallery"
+ },
+ {
+  "id": "mug-ck337",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the blue and red mug photos from the 2 posters and stacked them; posters kept in gallery"
+ },
+ {
+  "id": "ladle-bamboo-91",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the stick photo away from the text column; poster kept in gallery"
+ },
+ {
+  "id": "mug-ascot-as12",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the 8 mugs from the poster; small colour-name tags under the top row remain; poster kept in gallery"
+ },
+ {
+  "id": "jug-no930",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the 2 jugs and lid from the poster; poster kept in gallery"
+ },
+ {
+  "id": "jug-wj5",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the 3 jugs from the poster; poster kept in gallery"
+ },
+ {
+  "id": "jug-wj4",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the 3 jugs from the poster; poster kept in gallery"
+ },
+ {
+  "id": "gl-rok-ws2",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the glasses away from headline and UNBREAKABLE badge (6th glass mostly cut off by the badge); poster kept in gallery"
+ },
+ {
+  "id": "ladle-skimmer-3054",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the skimmer away from headline and inset photos; poster kept in gallery"
+ },
+ {
+  "id": "gl-rok-bg2",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the glasses from the poster; poster kept in gallery"
+ },
+ {
+  "id": "mason-jar-straw-square",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the 3 jars below the features panel (straw tops cut); poster kept in gallery"
+ },
+ {
+  "id": "gl-kig-ln11w",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped box and tumblers from the poster (box print kept); poster kept in gallery"
+ },
+ {
+  "id": "saucer-ceramic-6-bonna",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the saucers away from headline, Set of 6 badge and icon bar; poster kept in gallery"
+ },
+ {
+  "id": "uken-fishtray",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the 3 trays from the poster; poster kept in gallery"
+ },
+ {
+  "id": "jug-wj1",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the 6 jugs away from headline and icon row; poster kept in gallery"
+ },
+ {
+  "id": "mug-kenstar903",
+  "date": "2026-12-27",
+  "action": "crop",
+  "source": "cropped the mug stack and 2 mugs away from badges and colour chart; poster kept in gallery"
+ },
+ {
+  "id": "milkcan-lion-45",
+  "date": "2026-12-27",
+  "action": "hd",
+  "source": "https://kaluworks.com/shop/product/lion-brand-milkcan-with-lock/ (maker Kaluworks own photo, cropped to the 4.5L can with lock); poster kept in gallery"
+ },
+ {
+  "id": "mel-p2215",
+  "date": "2026-12-27",
+  "action": "skip",
+  "source": "no exact match online; P2215 tag, headline and icon column overlap the plates so no clean crop. Poster badge says SET OF 2 but listing says sold as 6"
+ },
+ {
+  "id": "mug-romelize",
+  "date": "2026-12-27",
+  "action": "skip",
+  "source": "online photos are the 475ml 1009P version, not this 400ml set; 6 PCS badge and icons overlap the mugs so no clean crop"
  }
 ]

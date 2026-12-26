@@ -7979,7 +7979,10 @@
    "Blue": "mug-ascot-as12-blue",
    "Ice blue": "mug-ascot-as12-ice-blue",
    "Aqua blue": "mug-ascot-as12-aqua-blue"
-  }
+  },
+  "imgs": [
+   "mug-ascot-as12-g1"
+  ]
  },
  {
   "id": "ladle-soup-hook-180",
@@ -8078,7 +8081,10 @@
   "unit": "1 pc",
   "detail": "Clear glass mason jar mug (RYGS007) with handle, gingham screw lid with straw hole and a reusable straw. For juice, smoothies, milkshakes and parties. Lid colours vary. Any 4 mason jars KES 2,290",
   "added": "2026-12-17",
-  "nosale": true
+  "nosale": true,
+  "imgs": [
+   "mason-jar-straw-square-g1"
+  ]
  },
  {
   "id": "nail-table-set-gold",
@@ -19851,7 +19857,10 @@
    "White": "jug-wj4-2",
    "Blue": "jug-wj4-3"
   },
-  "sub": "Plastic & acrylic jugs"
+  "sub": "Plastic & acrylic jugs",
+  "imgs": [
+   "jug-wj4-g1"
+  ]
  },
  {
   "id": "jug-wj5",
@@ -19882,7 +19891,10 @@
    "White": "jug-wj5-2",
    "Orange": "jug-wj5-3"
   },
-  "sub": "Plastic & acrylic jugs"
+  "sub": "Plastic & acrylic jugs",
+  "imgs": [
+   "jug-wj5-g1"
+  ]
  },
  {
   "id": "jug-wj3",
@@ -19913,7 +19925,10 @@
    "Pink": "jug-wj3-2",
    "Blue": "jug-wj3-3"
   },
-  "sub": "Plastic & acrylic jugs"
+  "sub": "Plastic & acrylic jugs",
+  "imgs": [
+   "jug-wj3-g1"
+  ]
  },
  {
   "id": "jug-wj1",
@@ -19952,7 +19967,10 @@
    "Green": "jug-wj1-green",
    "Pink": "jug-wj1-pink"
   },
-  "sub": "Plastic & acrylic jugs"
+  "sub": "Plastic & acrylic jugs",
+  "imgs": [
+   "jug-wj1-g1"
+  ]
  },
  {
   "id": "jug-no930",
@@ -19979,7 +19997,10 @@
    "Blue": "jug-no930-1",
    "Pink": "jug-no930-2"
   },
-  "sub": "Plastic & acrylic jugs"
+  "sub": "Plastic & acrylic jugs",
+  "imgs": [
+   "jug-no930-g1"
+  ]
  },
  {
   "id": "jug-glass-ribbed18",
@@ -23608,7 +23629,10 @@
   "price": 690,
   "unit": "6pc set",
   "added": "2026-11-23",
-  "sub": "Unbreakable acrylic glasses"
+  "sub": "Unbreakable acrylic glasses",
+  "imgs": [
+   "gl-rok-ws2-g1"
+  ]
  },
  {
   "id": "gl-kenstar-500",
@@ -24049,7 +24073,10 @@
    "Pink": "mug-kenstar903-3",
    "Green": "mug-kenstar903-4"
   },
-  "sub": "Plastic & melamine mugs"
+  "sub": "Plastic & melamine mugs",
+  "imgs": [
+   "mug-kenstar903-g1"
+  ]
  },
  {
   "id": "mug-romelize",
@@ -24087,7 +24114,10 @@
    "Blue": "mug-ck337-1",
    "Red": "mug-ck337-2"
   },
-  "sub": "Plastic & melamine mugs"
+  "sub": "Plastic & melamine mugs",
+  "imgs": [
+   "mug-ck337-g1"
+  ]
  },
  {
   "id": "mug-m8818",
@@ -27698,7 +27728,10 @@
    }
   ],
   "added": "2026-12-04",
-  "sub": "Serving spoons & ladles"
+  "sub": "Serving spoons & ladles",
+  "imgs": [
+   "ladle-skimmer-3054-g1"
+  ]
  },
  {
   "id": "ladle-wood-spoon",
@@ -27732,7 +27765,10 @@
    "33cm": "ladle-wood-spoon-33",
    "38cm": "ladle-wood-spoon-38"
   },
-  "sub": "Serving spoons & ladles"
+  "sub": "Serving spoons & ladles",
+  "imgs": [
+   "ladle-wood-spoon-g1"
+  ]
  },
  {
   "id": "ladle-bamboo-91",
@@ -27743,7 +27779,10 @@
   "detail": "Long 91cm natural bamboo mwiko for stirring ugali, porridge, githeri and stews in big sufurias. Strong, light, heat resistant and safe on all pots. For homes, schools, hotels and catering",
   "added": "2026-12-04",
   "sub": "Serving spoons & ladles",
-  "nosale": true
+  "nosale": true,
+  "imgs": [
+   "ladle-bamboo-91-g1"
+  ]
  },
  {
   "id": "basket-star-orbit",
@@ -28420,7 +28459,10 @@
   "price": 990,
   "unit": "6pc set",
   "added": "2026-11-27",
-  "sub": "Drinking glasses"
+  "sub": "Drinking glasses",
+  "imgs": [
+   "gl-kig-ln11w-g1"
+  ]
  },
  {
   "id": "garden-watering-can",
@@ -28475,7 +28517,8 @@
   "unit": "6pc set",
   "added": "2026-11-27",
   "imgs": [
-   "gl-rok-bg2-g1"
+   "gl-rok-bg2-g1",
+   "gl-rok-bg2-g2"
   ],
   "sub": "Unbreakable acrylic glasses"
  },
@@ -32440,7 +32483,10 @@
   "detail": "Bonna premium white porcelain coffee saucers 16cm, made in Turkey. Set of 6",
   "added": "2026-12-04",
   "of": "saucer-ceramic-6",
-  "sub": "Ceramic & opal plates"
+  "sub": "Ceramic & opal plates",
+  "imgs": [
+   "saucer-ceramic-6-bonna-g1"
+  ]
  },
  {
   "id": "side-plate-rim-white",
@@ -37349,7 +37395,10 @@
     ]
    }
   ],
-  "sub": "Steel trays & sinia plates"
+  "sub": "Steel trays & sinia plates",
+  "imgs": [
+   "uken-fishtray-g1"
+  ]
  },
  {
   "id": "uken-milkpan",
@@ -38355,7 +38404,10 @@
   "price": 1290,
   "unit": "1 pc",
   "added": "2026-12-10",
-  "sub": "Jars & canisters"
+  "sub": "Jars & canisters",
+  "imgs": [
+   "milkcan-lion-45-g1"
+  ]
  },
  {
   "id": "pardini-stockpot-31",
