@@ -363,19 +363,19 @@
   "id": "jug-wj3",
   "date": "2026-12-27",
   "action": "crop",
-  "source": "cropped the 3 jugs from the poster (no headline, icons, colour tags); poster kept in gallery"
+  "source": "cropped the 3 jugs from the poster (no headline, icons, colour tags); poster kept in gallery; still under 700px: Canva AI credits ran out before upscale"
  },
  {
   "id": "ladle-wood-spoon",
   "date": "2026-12-27",
   "action": "crop",
-  "source": "cropped the main spoon photo from the poster; poster kept in gallery"
+  "source": "cropped the main spoon photo from the poster; poster kept in gallery; still under 700px: Canva AI credits ran out before upscale"
  },
  {
   "id": "mug-ck337",
   "date": "2026-12-27",
   "action": "crop",
-  "source": "cropped the blue and red mug photos from the 2 posters and stacked them; posters kept in gallery"
+  "source": "cropped the blue and red mug photos from the 2 posters and stacked them; posters kept in gallery; still under 700px: Canva AI credits ran out before upscale"
  },
  {
   "id": "ladle-bamboo-91",
@@ -392,8 +392,8 @@
  {
   "id": "jug-no930",
   "date": "2026-12-27",
-  "action": "crop",
-  "source": "cropped the 2 jugs and lid from the poster; poster kept in gallery"
+  "action": "upscale",
+  "source": "cropped the 2 jugs and lid from the poster, then Canva AI upscale; poster kept in gallery"
  },
  {
   "id": "jug-wj5",
@@ -447,7 +447,7 @@
   "id": "uken-fishtray",
   "date": "2026-12-27",
   "action": "crop",
-  "source": "cropped the 3 trays from the poster; poster kept in gallery"
+  "source": "cropped the 3 trays from the poster; poster kept in gallery; still under 700px: Canva AI credits ran out before upscale"
  },
  {
   "id": "jug-wj1",
@@ -459,7 +459,7 @@
   "id": "mug-kenstar903",
   "date": "2026-12-27",
   "action": "crop",
-  "source": "cropped the mug stack and 2 mugs away from badges and colour chart; poster kept in gallery"
+  "source": "cropped the mug stack and 2 mugs away from badges and colour chart; poster kept in gallery; still under 700px: Canva AI credits ran out before upscale"
  },
  {
   "id": "milkcan-lion-45",
