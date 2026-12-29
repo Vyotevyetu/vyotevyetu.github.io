@@ -1,5 +1,159 @@
 [
  {
+  "id": "yoga-set-seamless",
+  "cat": "fitness",
+  "sub": "Gym wear & yoga sets",
+  "name": "🧘‍♀️ Seamless yoga set: sports bra + high-waist leggings, 7 colours",
+  "price": 1490,
+  "unit": "1 set (bra + leggings)",
+  "detail": "Two-piece seamless gym set: a racerback sports bra and matching high-waisted leggings in soft, very stretchy knit that moves with you. The wide waistband holds the tummy in, the fabric is breathable and squat-proof, and the ruched back seam gives a nice shape. For the gym, yoga, aerobics, Zumba, jogging and everyday wear. Sizes S/M (about 40 to 65kg) and L/XL (about 65 to 90kg), see the size chart. 7 colours: A black, B grey, C blue, D purple, E pink, F khaki, G teal green. Any 2 sets KES 2,690",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Black"
+     ],
+     [
+      "B Grey"
+     ],
+     [
+      "C Blue"
+     ],
+     [
+      "D Purple"
+     ],
+     [
+      "E Pink"
+     ],
+     [
+      "F Khaki"
+     ],
+     [
+      "G Teal green"
+     ]
+    ]
+   },
+   {
+    "n": "Size",
+    "v": [
+     [
+      "S/M (40-65kg)"
+     ],
+     [
+      "L/XL (65-90kg)"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Black": "yoga-set-seamless-a-black",
+   "B Grey": "yoga-set-seamless-b-grey",
+   "C Blue": "yoga-set-seamless-c-blue",
+   "D Purple": "yoga-set-seamless-d-purple",
+   "E Pink": "yoga-set-seamless-e-pink",
+   "F Khaki": "yoga-set-seamless-f-khaki",
+   "G Teal green": "yoga-set-seamless-g-teal"
+  },
+  "imgs": [
+   "yoga-set-seamless-g1",
+   "yoga-set-seamless-g2",
+   "yoga-set-seamless-g3",
+   "yoga-set-seamless-g4"
+  ],
+  "vids": [
+   "yoga-set-seamless-1",
+   "yoga-set-seamless-2"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "ladder-step-velton-red",
+  "cat": "home",
+  "sub": "Ladders & step stools",
+  "name": "🪜 Velton red folding steel step ladder, 2 to 6 steps",
+  "price": 3690,
+  "unit": "1 pc",
+  "detail": "Velton foldable steel step ladder in red, with wide black anti-slip treads, a padded curved handrail to hold on to and rubber feet that grip the floor. Opens in seconds and folds flat to store behind a door or in a store. For changing bulbs, hanging curtains, painting, cleaning, and reaching high shelves and cabinets at home, in the shop or office. 5 sizes: 2 steps KES 3,690, 3 steps KES 4,690, 4 steps KES 4,990, 5 steps KES 6,290, 6 steps KES 6,490. See also our aluminium telescopic ladders for roofs and ceilings. Delivery charged by distance.",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "2 steps",
+      3690
+     ],
+     [
+      "3 steps",
+      4690
+     ],
+     [
+      "4 steps",
+      4990
+     ],
+     [
+      "5 steps",
+      6290
+     ],
+     [
+      "6 steps",
+      6490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-29",
+  "spo": {
+   "3 steps": 4390,
+   "4 steps": 4750,
+   "6 steps": 5990
+  }
+ },
+ {
+  "id": "ladder-telescopic-single",
+  "cat": "home",
+  "sub": "Ladders & step stools",
+  "name": "🪜 Aluminium single telescopic ladder, 3.2m to 5.4m",
+  "price": 13990,
+  "unit": "1 pc",
+  "detail": "Light aluminium extension ladder that slides open one rung at a time and locks at the height you need, then closes down short to fit in a car boot or a cupboard. Wide rungs with black anti-slip end caps and rubber feet. For roofs and gutters, painting walls and ceilings, solar panels, CCTV and TV aerial installs, trees and warehouses. 5 lengths: 3.2m KES 13,990, 3.8m KES 15,990, 4.1m KES 17,990, 4.4m KES 18,990, 5.4m KES 21,490. For small jobs indoors see our Velton step ladders. Delivery charged by distance.",
+  "opts": [
+   {
+    "n": "Length",
+    "v": [
+     [
+      "3.2m",
+      13990
+     ],
+     [
+      "3.8m",
+      15990
+     ],
+     [
+      "4.1m",
+      17990
+     ],
+     [
+      "4.4m",
+      18990
+     ],
+     [
+      "5.4m",
+      21490
+     ]
+    ]
+   }
+  ],
+  "added": "2026-12-29",
+  "spo": {
+   "3.2m": 13850,
+   "3.8m": 15950,
+   "4.1m": 0,
+   "4.4m": 0
+  },
+  "sp": 13850
+ },
+ {
   "id": "cookset-vmigo-8010",
   "cat": "cookware",
   "sub": "Non-stick & granite sets",
