@@ -1,5 +1,196 @@
 [
  {
+  "id": "bag-box-kindergarten",
+  "cat": "bags",
+  "sub": "Kindergarten bags",
+  "name": "🎒 Box school bag with 3D cartoon front, playgroup to PP2, 5 designs",
+  "price": 1490,
+  "unit": "1 bag",
+  "detail": "Box-shaped kindergarten school bag with a big flip-top lid and a raised glossy 3D cartoon front. Stands up on its own, keeps books and snacks from getting squashed, padded shoulder straps. For playgroup, PP1 and PP2. 5 designs: A grey airplane, B dark grey football, C light blue fairy girl, D pink girl, E teal boy. Any 2 kindergarten bags KES 2,390",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Grey airplane"
+     ],
+     [
+      "B Dark grey football"
+     ],
+     [
+      "C Light blue fairy girl"
+     ],
+     [
+      "D Pink girl"
+     ],
+     [
+      "E Teal boy"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Grey airplane": "bag-box-kindergarten-a-grey-airplane",
+   "B Dark grey football": "bag-box-kindergarten-b-dark-grey-football",
+   "C Light blue fairy girl": "bag-box-kindergarten-c-light-blue-fairy",
+   "D Pink girl": "bag-box-kindergarten-d-pink-girl",
+   "E Teal boy": "bag-box-kindergarten-e-teal-boy"
+  },
+  "added": "2026-12-29"
+ },
+ {
+  "id": "bag-school-sunbag-star",
+  "cat": "bags",
+  "sub": "School & laptop backpacks",
+  "name": "🎒 Sun-Bag star print school backpack with coin purse, Grade 1-8",
+  "price": 2290,
+  "unit": "1 bag",
+  "detail": "Roomy Sun-Bag school backpack in a soft silver star print, with a matching mini coin purse clipped on the side. Big main compartment for books, front flap pocket, two buckle front pockets, side mesh bottle pockets, padded shoulder straps and a strong top handle. For Grade 1 to Grade 8. Colours: pink, brown, light blue",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "Pink"
+     ],
+     [
+      "Brown"
+     ],
+     [
+      "Light blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "Pink": "bag-school-sunbag-star-pink",
+   "Brown": "bag-school-sunbag-star-brown",
+   "Light blue": "bag-school-sunbag-star-light-blue"
+  },
+  "added": "2026-12-29"
+ },
+ {
+  "id": "tote-scarf-ladies",
+  "cat": "bags",
+  "sub": "Handbags & sling bags",
+  "name": "👜 Ladies leather-look tote bag with scarf ribbon, 5 colours",
+  "price": 1590,
+  "unit": "1 bag",
+  "detail": "Smart PU leather-look shoulder tote with long comfortable handles and a printed scarf ribbon tied on the handle. Roomy enough for your phone, wallet, makeup, a notebook and more. For work, church, outings, shopping and everyday use. 5 colours: A black, B beige with brown base, C tan with brown base, D cream with tan base, E dark brown. Any 2 totes KES 2,990",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Black"
+     ],
+     [
+      "B Beige & brown"
+     ],
+     [
+      "C Tan & brown"
+     ],
+     [
+      "D Cream & tan"
+     ],
+     [
+      "E Dark brown"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Black": "tote-scarf-ladies-a-black",
+   "B Beige & brown": "tote-scarf-ladies-b-beige-brown",
+   "C Tan & brown": "tote-scarf-ladies-c-tan-brown",
+   "D Cream & tan": "tote-scarf-ladies-d-cream-tan",
+   "E Dark brown": "tote-scarf-ladies-e-dark-brown"
+  },
+  "added": "2026-12-29"
+ },
+ {
+  "id": "bag-sling-men-pu",
+  "cat": "bags",
+  "sub": "Handbags & sling bags",
+  "name": "💼 Men's leather-look crossbody sling bag with handle, 26 x 22cm, black",
+  "price": 1490,
+  "unit": "1 bag",
+  "detail": "Compact PU leather-look shoulder bag for men, 26 x 22cm, with a top carry handle and an adjustable crossbody strap. Front flap pocket, front zip pocket and a big zip main compartment for your phone, wallet, keys, documents or a small tablet. Black",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "handbag-mini-quilted",
+  "cat": "bags",
+  "sub": "Handbags & sling bags",
+  "name": "👛 Quilted mini handbag with turn lock & long strap, mint",
+  "price": 1290,
+  "unit": "1 bag",
+  "detail": "Cute quilted mini flap handbag with a gold turn-lock clasp, short top handle and a long detachable strap so you can carry it by hand or crossbody. Holds your phone, cards, keys and lip gloss. Mint green. Any 2 mini handbags KES 2,290",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "handbag-mini-crown-clasp",
+  "cat": "bags",
+  "sub": "Handbags & sling bags",
+  "name": "👛 Mini flap handbag with crown clasp & long strap, 4 colours",
+  "price": 1290,
+  "unit": "1 bag",
+  "detail": "Classy mini flap handbag with a gold crown-badge clasp, stitched edges, a short top handle and a long crossbody strap. Holds your phone, cards, keys and makeup. 4 colours: A light blue, B pink, C cream, D green. Any 2 mini handbags KES 2,290",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Light blue"
+     ],
+     [
+      "B Pink"
+     ],
+     [
+      "C Cream"
+     ],
+     [
+      "D Green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Light blue": "handbag-mini-crown-clasp-a-light-blue",
+   "B Pink": "handbag-mini-crown-clasp-b-pink",
+   "C Cream": "handbag-mini-crown-clasp-c-cream",
+   "D Green": "handbag-mini-crown-clasp-d-green"
+  },
+  "added": "2026-12-29"
+ },
+ {
+  "id": "handbag-mini-moon-clasp",
+  "cat": "bags",
+  "sub": "Handbags & sling bags",
+  "name": "👛 Mini handbag with gold moon clasp & padded handle, 2 colours",
+  "price": 1290,
+  "unit": "1 bag",
+  "detail": "Stylish mini flap handbag with a gold crescent-moon clasp, a soft padded top handle and a long crossbody strap. Holds your phone, cards, keys and makeup. 2 colours: A maroon, B light blue. Any 2 mini handbags KES 2,290",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Maroon"
+     ],
+     [
+      "B Light blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Maroon": "handbag-mini-moon-clasp-a-maroon",
+   "B Light blue": "handbag-mini-moon-clasp-b-light-blue"
+  },
+  "added": "2026-12-29"
+ },
+ {
   "id": "yoga-set-seamless",
   "cat": "fitness",
   "sub": "Gym wear & yoga sets",
