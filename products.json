@@ -1,5 +1,56 @@
 [
  {
+  "id": "duffle-weekend-8908",
+  "cat": "luggage",
+  "sub": "Duffle bags",
+  "name": "👜 Weekend travel duffle bag with shoe compartment (8908), 3 colours",
+  "price": 1790,
+  "unit": "1 bag",
+  "detail": "Roomy weekend and gym duffle bag with a separate shoe compartment at the end, compartments inside, padded striped carry handles and a detachable shoulder strap. For weekend trips, the gym, sports and overnight travel. Code 8908. 3 colours: A navy blue, B olive green, C grey. Any 2 duffles KES 3,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Navy blue"
+     ],
+     [
+      "B Olive green"
+     ],
+     [
+      "C Grey"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Navy blue": "duffle-weekend-8908-a-navy",
+   "B Olive green": "duffle-weekend-8908-b-olive-green",
+   "C Grey": "duffle-weekend-8908-c-grey"
+  },
+  "added": "2026-12-29"
+ },
+ {
+  "id": "duffle-leather-embossed",
+  "cat": "luggage",
+  "sub": "Duffle bags",
+  "name": "👜 Leather-look embossed travel duffle bag, black",
+  "price": 1290,
+  "unit": "1 bag",
+  "detail": "Smart black PU leather-look travel duffle with an embossed pattern, two round carry handles and a detachable shoulder strap. Water-resistant, with room for clothes for up to a week. For travel, weekends away and the gym. Any 2 leather duffles KES 2,390",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "bag-school-star-maroon",
+  "cat": "bags",
+  "sub": "School & laptop backpacks",
+  "name": "🎒 Star print school backpack, maroon, Grade 1-8",
+  "price": 2190,
+  "unit": "1 bag",
+  "detail": "Maroon school backpack with a silver star print. Big main compartment, front flap pocket, two lower front pockets with a buckle strap, side bottle pockets, padded shoulder straps and a strong top handle. For Grade 1 to Grade 8. Any 2 star print school bags KES 4,290",
+  "added": "2026-12-29"
+ },
+ {
   "id": "bag-box-kindergarten",
   "cat": "bags",
   "sub": "Kindergarten bags",
@@ -45,7 +96,7 @@
   "name": "🎒 Sun-Bag star print school backpack with coin purse, Grade 1-8",
   "price": 2290,
   "unit": "1 bag",
-  "detail": "Roomy Sun-Bag school backpack in a soft silver star print, with a matching mini coin purse clipped on the side. Big main compartment for books, front flap pocket, two buckle front pockets, side mesh bottle pockets, padded shoulder straps and a strong top handle. For Grade 1 to Grade 8. Colours: pink, brown, light blue",
+  "detail": "Roomy Sun-Bag school backpack in a soft silver star print, with a matching mini coin purse clipped on the side. Big main compartment for books, front flap pocket, two buckle front pockets, side mesh bottle pockets, padded shoulder straps and a strong top handle. For Grade 1 to Grade 8. Colours: pink, brown, light blue. Any 2 star print school bags KES 4,290",
   "opts": [
    {
     "n": "Colour",
@@ -67,7 +118,10 @@
    "Brown": "bag-school-sunbag-star-brown",
    "Light blue": "bag-school-sunbag-star-light-blue"
   },
-  "added": "2026-12-29"
+  "added": "2026-12-29",
+  "imgs": [
+   "bag-school-sunbag-star-g1"
+  ]
  },
  {
   "id": "tote-scarf-ladies",
