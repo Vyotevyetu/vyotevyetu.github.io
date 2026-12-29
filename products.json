@@ -1,5 +1,100 @@
 [
  {
+  "id": "cookset-vmigo-8010",
+  "cat": "cookware",
+  "sub": "Non-stick & granite sets",
+  "name": "🍲 Vmigo 10pc granite non-stick sufuria set VM-8010, 3 colours",
+  "price": 14990,
+  "unit": "10pc set",
+  "detail": "Vmigo Exclusive die-cast aluminium sufuria set, model VM-8010, with a speckled granite non-stick coating inside, so food does not stick and needs little oil. 4 casseroles 20cm, 24cm, 28cm and 32cm plus a 28cm shallow casserole for frying, pilau and stews, each with a tempered glass lid with a steam vent (10 pieces). Holds about 2.5L, 4.5L, 7L and 10.5L, and the shallow one about 4L, so about 28 litres in all. Stay-cool handles and knobs, thick base for even heat, for gas, electric and induction cookers. 3 colours: A cream with dark brown handles, B olive green with grey handles, C grey with brown handles. Stand not included",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Cream & brown"
+     ],
+     [
+      "B Olive green & grey"
+     ],
+     [
+      "C Grey & brown"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Cream & brown": "cookset-vmigo-8010-a-cream",
+   "B Olive green & grey": "cookset-vmigo-8010-b-green",
+   "C Grey & brown": "cookset-vmigo-8010-c-grey"
+  },
+  "imgs": [
+   "cookset-vmigo-8010-g1",
+   "cookset-vmigo-8010-g2",
+   "cookset-vmigo-8010-g3",
+   "cookset-vmigo-8010-g4",
+   "cookset-vmigo-8010-g5"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "cookset-vmigo-1088",
+  "cat": "cookware",
+  "sub": "Non-stick & granite sets",
+  "name": "🤍 Vmigo heavy nano granite cookware 10pc VM-1088, cream with wood-look handles",
+  "price": 15490,
+  "unit": "10pc set",
+  "detail": "Vmigo Exclusive heavy nano granite cookware set, model VM-1088: 4 casseroles and 1 frying pan, each with a tempered glass lid with a steam vent (10 pieces). Cream speckled granite non-stick coating with a striped finish, wood-look handles and square knobs that stay cool. Extra thick base and side walls for even heat, about 9kg a set, die-cast aluminium. Food does not stick, needs little oil and washes clean easily. A showpiece set for a new home, wedding or Christmas gift. Stand not included",
+  "imgs": [
+   "cookset-vmigo-1088-g1",
+   "cookset-vmigo-1088-g2"
+  ],
+  "vids": [
+   "cookset-vmigo-1088-1"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "cookset-donnor-classic-15",
+  "cat": "cookware",
+  "sub": "Non-stick & granite sets",
+  "name": "🖤 Donnor Classic 15pc granite non-stick cookware set, black",
+  "price": 15990,
+  "unit": "15pc set",
+  "detail": "Donnor Classic cookware set in matt black with a ribbed outside and black angular handles: 4 casseroles and 1 sauce pan, each with a glass lid (10 pieces), plus 3 felt pot protectors to stack them without scratches and 2 silicone serving spoons with wood handles. Granite non-stick coating inside, so food does not stick and needs little oil. Heavy die-cast pots that heat evenly. Stand not included",
+  "vids": [
+   "cookset-donnor-classic-15-1"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "tablemat-gold-swirl-6",
+  "cat": "mats",
+  "sub": "Table mats & placemats",
+  "name": "🍽️ Gold swirl round PVC table mats, 6pcs, black or white",
+  "price": 1190,
+  "unit": "6pc set",
+  "detail": "Round PVC table mats (placemats) with a gold swirl design and a gold rim. Waterproof and heat resistant, so hot plates and spills will not mark the table, just wipe clean. 2 colours: A black with gold, B white with gold. Set of 6 mats in one colour. Any 2 sets KES 1,990",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Black & gold"
+     ],
+     [
+      "B White & gold"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Black & gold": "tablemat-gold-swirl-6-a-black",
+   "B White & gold": "tablemat-gold-swirl-6-b-white"
+  },
+  "added": "2026-12-29"
+ },
+ {
   "id": "bottle-teddy-pack",
   "cat": "flasks",
   "sub": "Water bottles",
