@@ -1,12 +1,93 @@
 [
  {
+  "id": "napkin-rings-greekkey-gold",
+  "cat": "plates",
+  "sub": "Napkin rings",
+  "name": "✨ Gold Greek key napkin rings, set of 6",
+  "price": 890,
+  "unit": "6 pcs",
+  "detail": "Shiny gold metal napkin rings with a cut-out Greek key pattern. Roll a cloth napkin through each ring for a neat, classy table at weddings, ruracio, birthdays, Christmas and New Year dinners, hotels and events. Sold in sets of 6. They match our gold Greek key and gold beaded charger plates: 6 charger plates and 1 set of rings dress a table of six. Any 2 sets of napkin rings KES 1,650",
+  "imgs": [
+   "napkin-rings-greekkey-gold-g1",
+   "napkin-rings-greekkey-gold-g2"
+  ],
+  "added": "2026-12-30"
+ },
+ {
+  "id": "serviette-holder-woodbase",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "🧻 Metal napkin & serviette holder with wooden base, 18 x 18cm, gold or black",
+  "price": 1190,
+  "unit": "1 pc",
+  "detail": "Flat square napkin holder: a metal wire frame with V-shaped sides on a natural wooden bamboo base, plus a swing-down arm with a ball tip that holds the serviettes flat so they don't blow away. Lift the arm and pull one at a time. 18 x 18cm and 7cm high, fits standard square serviettes. For the dining table, kitchen counter, outdoor tables, cafés and hotels. 2 colours: A gold, B black. Looks great beside our gold charger plates and napkin rings at events. Any 2 wooden base holders KES 2,190 (mix colours)",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Gold"
+     ],
+     [
+      "B Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Gold": "serviette-holder-woodbase-a-gold",
+   "B Black": "serviette-holder-woodbase-b-black"
+  },
+  "imgs": [
+   "serviette-holder-woodbase-g1",
+   "serviette-holder-woodbase-g2",
+   "serviette-holder-woodbase-g3",
+   "serviette-holder-woodbase-g4"
+  ],
+  "added": "2026-12-30"
+ },
+ {
+  "id": "serviette-holder-wire-gold",
+  "cat": "kitchen",
+  "sub": "Kitchen towels & holders",
+  "name": "✨ Gold wire flat napkin & serviette holder with weighted arm",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "All-metal gold napkin holder made of shiny gold wire rails on 4 ball feet, with a swing-down arm and ball tip that keeps the serviettes flat and in place. Pull out one at a time. Open wire base, no wood. Classy on dining tables, buffets, cafés, hotels and event tables, and goes well with our gold charger plates and napkin rings. Any 2 gold wire holders KES 1,450",
+  "imgs": [
+   "serviette-holder-wire-gold-g1",
+   "serviette-holder-wire-gold-g2"
+  ],
+  "added": "2026-12-30"
+ },
+ {
+  "id": "grater-4in1-steel",
+  "cat": "kitchen",
+  "sub": "Cutters & choppers",
+  "name": "🥕 4-in-1 stainless steel hand grater & slicer, 4 swap blades",
+  "price": 990,
+  "unit": "1 set",
+  "detail": "New generation stainless steel grater with a long handle and 4 interchangeable blades that slide into the frame: a shredder for cabbage, a slicer for potato crisps and cucumber, a fine zester for cheese, ginger and garlic, and a grater for carrots. About 34.6 x 9cm, each blade 8.6 x 9cm. Hang it by the loop and store the blades flat. Fast prep for coleslaw, kachumbari, salads, chips and stews. The demo video shows the same grater with a blue frame. Any 2 graters KES 1,850",
+  "imgs": [
+   "grater-4in1-steel-g1",
+   "grater-4in1-steel-g2",
+   "grater-4in1-steel-g3",
+   "grater-4in1-steel-g4"
+  ],
+  "vids": [
+   "grater-4in1-steel-2",
+   "grater-4in1-steel-1"
+  ],
+  "added": "2026-12-30"
+ },
+ {
   "id": "charger-clear-beaded-gold",
   "cat": "plates",
   "sub": "Charger plates",
   "name": "🍽️ Clear charger plate with gold beaded rim, 33cm",
   "price": 550,
   "unit": "1 pc",
-  "detail": "Round clear acrylic charger plate (under-plate) with a ring of shiny gold beads around the rim, 33cm across. Set it under your dinner plate for weddings, ruracio, birthdays, Christmas and New Year dinners, and table décor at home or in a restaurant. Light, hard to break and reusable: wipe clean with a soft cloth, not for the microwave. Also see the clear gold Greek key, gold or silver peacock, silver Greek key and red sunburst charger plates. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs)",
+  "detail": "Round clear acrylic charger plate (under-plate) with a ring of shiny gold beads around the rim, 33cm across. Set it under your dinner plate for weddings, ruracio, birthdays, Christmas and New Year dinners, and table décor at home or in a restaurant. Light, hard to break and reusable: wipe clean with a soft cloth, not for the microwave. Also see the clear gold Greek key, gold or silver peacock, silver Greek key and red sunburst charger plates. Finish the table with our gold Greek key napkin rings (set of 6) and gold napkin holders. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs)",
   "imgs": [
    "charger-clear-beaded-gold-g1"
   ],
@@ -20,7 +101,7 @@
   "name": "🍽️ Clear charger plate with gold Greek key rim, 33cm",
   "price": 550,
   "unit": "1 pc",
-  "detail": "Round clear charger plate (under-plate) with a wide gold Greek key border and a thin gold outer edge, 33cm across. A classy base under your dinner plate for weddings, ruracio, corporate dinners, Christmas and New Year tables. Light, hard to break and reusable: wipe clean with a soft cloth, not for the microwave. Also see the clear gold beaded, gold or silver peacock, silver Greek key and red sunburst charger plates. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs)",
+  "detail": "Round clear charger plate (under-plate) with a wide gold Greek key border and a thin gold outer edge, 33cm across. A classy base under your dinner plate for weddings, ruracio, corporate dinners, Christmas and New Year tables. Light, hard to break and reusable: wipe clean with a soft cloth, not for the microwave. Also see the clear gold beaded, gold or silver peacock, silver Greek key and red sunburst charger plates. Finish the table with our gold Greek key napkin rings (set of 6) and gold napkin holders. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs)",
   "added": "2026-12-30",
   "nosale": true
  },
@@ -31,7 +112,7 @@
   "name": "✨ Peacock pattern charger plate 32cm, gold or silver",
   "price": 550,
   "unit": "1 pc",
-  "detail": "Shiny embossed charger plate (under-plate) with a raised peacock feather pattern, a swirl in the centre and a wavy edge, 32cm (12.5 inches) across. Set it under your dinner plate for weddings, ruracio, birthdays, Christmas and New Year dinners. Light plastic, reusable, wipe clean, not for the microwave. 2 colours: A gold, B silver. Also see the clear gold beaded, clear gold Greek key, silver Greek key and red sunburst charger plates. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs and colours)",
+  "detail": "Shiny embossed charger plate (under-plate) with a raised peacock feather pattern, a swirl in the centre and a wavy edge, 32cm (12.5 inches) across. Set it under your dinner plate for weddings, ruracio, birthdays, Christmas and New Year dinners. Light plastic, reusable, wipe clean, not for the microwave. 2 colours: A gold, B silver. Also see the clear gold beaded, clear gold Greek key, silver Greek key and red sunburst charger plates. Finish the table with our gold Greek key napkin rings (set of 6) and gold napkin holders. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs and colours)",
   "opts": [
    {
     "n": "Colour",
@@ -62,7 +143,7 @@
   "name": "🍽️ Silver Greek key charger plate, 33cm",
   "price": 550,
   "unit": "1 pc",
-  "detail": "Brushed silver charger plate (under-plate) with a raised Greek key border, 33cm across. An elegant base under your dinner plate for weddings, corporate events, ruracio, Christmas and New Year dinners. Light plastic, reusable and durable: wipe clean, not for the microwave. Also see the clear gold beaded, clear gold Greek key, gold or silver peacock and red sunburst charger plates. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs)",
+  "detail": "Brushed silver charger plate (under-plate) with a raised Greek key border, 33cm across. An elegant base under your dinner plate for weddings, corporate events, ruracio, Christmas and New Year dinners. Light plastic, reusable and durable: wipe clean, not for the microwave. Also see the clear gold beaded, clear gold Greek key, gold or silver peacock and red sunburst charger plates. Finish the table with our gold Greek key napkin rings (set of 6) and gold napkin holders. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs)",
   "imgs": [
    "charger-greekkey-silver-g1"
   ],
@@ -76,7 +157,7 @@
   "name": "❤️ Red sunburst charger plate",
   "price": 550,
   "unit": "1 pc",
-  "detail": "Shiny red charger plate (under-plate) with a raised sunburst texture that spreads out from the centre. Brings colour to Christmas, Valentine's, wedding and birthday tables; set it under a white dinner plate. Light plastic, reusable and durable: wipe clean, not for the microwave. Also see the clear gold beaded, clear gold Greek key, gold or silver peacock and silver Greek key charger plates. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs)",
+  "detail": "Shiny red charger plate (under-plate) with a raised sunburst texture that spreads out from the centre. Brings colour to Christmas, Valentine's, wedding and birthday tables; set it under a white dinner plate. Light plastic, reusable and durable: wipe clean, not for the microwave. Also see the clear gold beaded, clear gold Greek key, gold or silver peacock and silver Greek key charger plates. Finish the table with our gold Greek key napkin rings (set of 6) and gold napkin holders. Any 6 charger plates KES 2,690, any 12 KES 4,990 (mix designs)",
   "imgs": [
    "charger-sunburst-red-g1",
    "charger-sunburst-red-g2"
