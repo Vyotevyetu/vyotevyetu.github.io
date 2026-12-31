@@ -1,5 +1,94 @@
 [
  {
+  "id": "bottle-sport-geo-800",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🥤 800ml frosted sport water bottle with pop-up straw, geometric print, 4 colours",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Frosted 800ml sport water bottle with a bold geometric print. Press the button and the flip-top lid pops open to a built-in straw, then click it shut so it doesn't leak in the school bag. Carry strap on the lid. For school, the gym, the office and hiking. 4 colours: A beige, B teal & grey, C pink, D purple. Any 2 sport bottles KES 1,450",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Beige"
+     ],
+     [
+      "B Teal & grey"
+     ],
+     [
+      "C Pink"
+     ],
+     [
+      "D Purple"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Beige": "bottle-sport-geo-800-a-beige",
+   "B Teal & grey": "bottle-sport-geo-800-b-teal",
+   "C Pink": "bottle-sport-geo-800-c-pink",
+   "D Purple": "bottle-sport-geo-800-d-purple"
+  },
+  "imgs": [
+   "bottle-sport-geo-800-g1"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "lunchbox-macaron-800",
+  "cat": "storage",
+  "sub": "Lunch boxes & picnic",
+  "name": "🍱 Macaron 800ml lunch box with steel insert & carry handle, 3 colours",
+  "price": 1490,
+  "unit": "1 pc",
+  "detail": "Round 800ml lunch box in soft macaron colours, about 12cm wide and 9.5cm tall. A stainless steel insert tray sits on top, so rice and stew, or salad and fruit, stay apart. Grey lid with a carry handle. For school, the office and picnics. 3 colours: A yellow, B mint, C pink. Any 2 macaron lunch boxes KES 2,790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Yellow"
+     ],
+     [
+      "B Mint"
+     ],
+     [
+      "C Pink"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Yellow": "lunchbox-macaron-800-a-yellow",
+   "B Mint": "lunchbox-macaron-800-b-mint",
+   "C Pink": "lunchbox-macaron-800-c-pink"
+  },
+  "imgs": [
+   "lunchbox-macaron-800-g1",
+   "lunchbox-macaron-800-g2",
+   "lunchbox-macaron-800-g3"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "lunchbox-steel-round-550",
+  "cat": "storage",
+  "sub": "Lunch boxes & picnic",
+  "name": "🍱 Round 550ml stainless steel lunch box with lid, cream",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Round lunch box with a food-grade 304 stainless steel inner bowl and a cream lid with a lift handle. Holds 550ml, about 11.5cm wide and 8.5cm tall. Sealed lid for soup, stew, rice, salad or fruit, for school and the office. Easy to wash. Cream. Any 2 round lunch boxes KES 1,650",
+  "imgs": [
+   "lunchbox-steel-round-550-g1",
+   "lunchbox-steel-round-550-g2",
+   "lunchbox-steel-round-550-g3"
+  ],
+  "added": "2026-12-31"
+ },
+ {
   "id": "bottle-hello-1l-frosted",
   "cat": "flasks",
   "sub": "Water bottles",
@@ -21550,12 +21639,39 @@
  {
   "id": "organizer",
   "cat": "storage",
-  "name": "Grey fabric clothes organiser boxes with handles",
-  "detail": "Foldable, 50 x 35 x 24 cm. 2 for KES 1,490",
-  "price": 790,
+  "name": "🧺 Grey fabric clothes organiser box with handles & steel frame, 2 sizes",
+  "detail": "Foldable grey fabric clothes organiser with a steel wire frame that keeps its shape, and 2 brown carry handles. Holds folded shirts, jeans, sweaters, towels, toys and books on wardrobe shelves or under the bed, and folds flat when empty. 2 sizes: A 47 x 28 x 20 cm (holds about 26L), B 50 x 35 x 24 cm (about 42L). 2 small for KES 1,150, 2 big for KES 1,490",
+  "price": 650,
   "unit": "1 pc",
   "added": "2026-11-01",
-  "sub": "Clothes & duvet storage bags"
+  "sub": "Clothes & duvet storage bags",
+  "opts": [
+   {
+    "n": "Size",
+    "v": [
+     [
+      "A 47 x 28 x 20 cm",
+      650
+     ],
+     [
+      "B 50 x 35 x 24 cm",
+      790
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A 47 x 28 x 20 cm": "organizer-a-47x28x20",
+   "B 50 x 35 x 24 cm": "organizer-b-50x35x24"
+  },
+  "imgs": [
+   "organizer-g1",
+   "organizer-g2"
+  ],
+  "spo": {
+   "A 47 x 28 x 20 cm": 0
+  },
+  "sp": 650
  },
  {
   "id": "duvet-bags",
