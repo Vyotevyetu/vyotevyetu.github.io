@@ -1,5 +1,107 @@
 [
  {
+  "id": "lunchbox-vacuum-304-17",
+  "cat": "flasks",
+  "sub": "Food flasks",
+  "name": "🍲 1.7L 304 stainless vacuum lunch box with handle & 2 inner bowls, 3 colours",
+  "price": 1890,
+  "unit": "1 pc",
+  "nosale": true,
+  "detail": "Big vacuum-insulated food flask with 304 food-grade stainless steel inside, keeps food hot for 8 to 12 hours. Layered design: a deep bowl and a shallow bowl stack inside the jar, so rice, stew and greens or soup stay separate. Holds about 1.6 to 1.7 litres in all, enough for a big lunch or to share. Screw-top lid, carry handle and a clear inner seal lid. About 12.5cm wide and 20.5cm tall. For office, school, site work and travel. 3 colours: A green, B grey, C rose gold. Any 2 lunch boxes KES 3,590",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Green"
+     ],
+     [
+      "B Grey"
+     ],
+     [
+      "C Rose gold"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Green": "lunchbox-vacuum-304-17-a-green",
+   "B Grey": "lunchbox-vacuum-304-17-b-grey",
+   "C Rose gold": "lunchbox-vacuum-304-17-c-rose-gold"
+  },
+  "imgs": [
+   "lunchbox-vacuum-304-17-g1",
+   "lunchbox-vacuum-304-17-g2",
+   "lunchbox-vacuum-304-17-g3"
+  ],
+  "vids": [
+   "lunchbox-vacuum-304-17-1"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "food-flask-yuegang-1200",
+  "cat": "flasks",
+  "sub": "Food flasks",
+  "name": "🍲 1.2L wide-mouth food flask with spoon & carry handle, orange & cream",
+  "price": 1890,
+  "unit": "1 pc",
+  "nosale": true,
+  "detail": "Leak-proof 1.2 litre vacuum food flask with a stainless steel insulated jar, for carrying hot githeri, stew, rice, soup or porridge to work or school. Wide mouth for easy filling and eating. Inside: a stainless steel bowl with a handle and a cream bowl, so you can pack two foods, plus a spoon that clips into the lid. Ribbed cream top with a fold-down orange carry handle. Yuegang, boxed. Any 2 flasks KES 3,590",
+  "imgs": [
+   "food-flask-yuegang-1200-g1"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "food-flask-steel-1000-orange",
+  "cat": "flasks",
+  "sub": "Food flasks",
+  "name": "🍲 1L stainless steel food flask with handle, leak-proof",
+  "price": 1390,
+  "unit": "1 pc",
+  "nosale": true,
+  "detail": "Double-wall vacuum stainless steel food flask, 1000ml, keeps lunch, soup or porridge warm for hours. Leak-proof screw lid with an orange seal band, inner steel bowl and a carry handle. Portable for office, school and travel. Boxed. Any 2 flasks KES 2,650",
+  "added": "2026-12-31"
+ },
+ {
+  "id": "umb-golf-goldhandle",
+  "cat": "umbrellas",
+  "sub": "Rain & sun umbrellas",
+  "name": "☂️ Big straight golf umbrella with gold handle, 3 colours",
+  "price": 990,
+  "unit": "1 pc",
+  "nosale": true,
+  "detail": "Classy long golf-size umbrella with a shiny gold handle top and a ribbed grip, a smart look for the office, church, weddings and events. Big canopy keeps you and your bag dry in heavy rain. Comes in a matching cover with a shoulder strap. 3 colours: A black, B navy blue, C maroon. Any 2 umbrellas KES 1,850",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Black"
+     ],
+     [
+      "B Navy blue"
+     ],
+     [
+      "C Maroon"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Black": "umb-golf-goldhandle-a-black",
+   "B Navy blue": "umb-golf-goldhandle-b-navy",
+   "C Maroon": "umb-golf-goldhandle-c-maroon"
+  },
+  "imgs": [
+   "umb-golf-goldhandle-g1",
+   "umb-golf-goldhandle-g2",
+   "umb-golf-goldhandle-g3"
+  ],
+  "added": "2026-12-31"
+ },
+ {
   "id": "bottle-sport-geo-800",
   "cat": "flasks",
   "sub": "Water bottles",
