@@ -1,5 +1,158 @@
 [
  {
+  "id": "bottle-kettle-580-kids",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🍶 Viassin kids water bottle 580ml with cup lid & strap, 3 colours",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Unbreakable kettle-style kids water bottle by Viassin, holds 580ml (20 fl oz). The top lid comes off as a drinking cup with a handle, and a screw cap under it seals the bottle. Textured grip body and an adjustable shoulder strap for school, PE, sports and outings. BPA-free plastic, for cold water and juice. 3 colours: A blue, B green, C purple. Any 2 kettle bottles KES 1,290",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Blue"
+     ],
+     [
+      "B Green"
+     ],
+     [
+      "C Purple"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Blue": "bottle-kettle-580-kids-a-blue",
+   "B Green": "bottle-kettle-580-kids-b-green",
+   "C Purple": "bottle-kettle-580-kids-c-purple"
+  },
+  "imgs": [
+   "bottle-kettle-580-kids-g1",
+   "bottle-kettle-580-kids-g2"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "bottle-motion-1l-straw",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🥤 Motion 1L water bottle with straw & time markers, 4 colours",
+  "price": 790,
+  "unit": "1 pc",
+  "detail": "Big 1 litre (1000ml) frosted gradient water bottle with a flip-up straw lid, lock clip and carry loop. Time markers down the side remind you to keep drinking through the day. Leakproof and BPA-free. For the gym, school, office, hiking and long days out. 4 colours: A pink & teal, B blue & pink, C purple, D black & orange. Any 2 Motion 1L bottles KES 1,450. Want a smaller one? See the Motion 800ml bottle with infuser",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Pink & teal"
+     ],
+     [
+      "B Blue & pink"
+     ],
+     [
+      "C Purple"
+     ],
+     [
+      "D Black & orange"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Pink & teal": "bottle-motion-1l-straw-a-pink-teal",
+   "B Blue & pink": "bottle-motion-1l-straw-b-blue-pink",
+   "C Purple": "bottle-motion-1l-straw-c-purple",
+   "D Black & orange": "bottle-motion-1l-straw-d-black-orange"
+  },
+  "imgs": [
+   "bottle-motion-1l-straw-g1",
+   "bottle-motion-1l-straw-g2"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "bottle-double-2in1-kids",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🧃 2-in-1 double kids water bottle 520ml, 2 drinks in 1, 4 designs",
+  "price": 990,
+  "unit": "1 pc",
+  "detail": "Partitioned kids water bottle with 2 separate sides, so your child can carry water and juice (or milk) in one bottle without mixing them. Each side has its own flip lid and spout, about 260ml each and 520ml in all. Carry handle on top and a shoulder strap. BPA-free. Cute cartoon prints: A blue with white puppy, B purple with black bunny, C pink with white bunny, D yellow-green with white puppy. Any 2 double bottles KES 1,850",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Blue, white puppy"
+     ],
+     [
+      "B Purple, black bunny"
+     ],
+     [
+      "C Pink, white bunny"
+     ],
+     [
+      "D Yellow-green, white puppy"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Blue, white puppy": "bottle-double-2in1-kids-a-blue",
+   "B Purple, black bunny": "bottle-double-2in1-kids-b-purple",
+   "C Pink, white bunny": "bottle-double-2in1-kids-c-pink",
+   "D Yellow-green, white puppy": "bottle-double-2in1-kids-d-yellow-green"
+  },
+  "imgs": [
+   "bottle-double-2in1-kids-g1"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "bottle-soda-can-400-strap",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🥫 Soda can kids water bottle 400ml with straw & strap, 4 designs",
+  "price": 1090,
+  "unit": "1 pc",
+  "detail": "Fun soda-can shaped water bottle that holds 400ml, about 15.5cm tall and 9cm wide. Pop-up straw lid, see-through body and a long printed shoulder strap, with cute cartoon charms on the can. For school, outings, picnics and hiking, a hit with kids and teens. 4 designs: A red, B blue, C orange, D green. Any 2 soda can bottles KES 1,990",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Red"
+     ],
+     [
+      "B Blue"
+     ],
+     [
+      "C Orange"
+     ],
+     [
+      "D Green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Red": "bottle-soda-can-400-strap-a-red",
+   "B Blue": "bottle-soda-can-400-strap-b-blue",
+   "C Orange": "bottle-soda-can-400-strap-c-orange",
+   "D Green": "bottle-soda-can-400-strap-d-green"
+  },
+  "imgs": [
+   "bottle-soda-can-400-strap-g1",
+   "bottle-soda-can-400-strap-g2",
+   "bottle-soda-can-400-strap-g3",
+   "bottle-soda-can-400-strap-g4"
+  ],
+  "added": "2026-12-31"
+ },
+ {
   "id": "napkin-rings-greekkey-gold",
   "cat": "plates",
   "sub": "Napkin rings",
