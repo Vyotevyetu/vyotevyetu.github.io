@@ -1,5 +1,195 @@
 [
  {
+  "id": "bottle-hello-1l-frosted",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "💗 Hello 1L frosted water bottle with straw & time markers, pink or green",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Big 1 litre (1000ml) frosted two-tone water bottle with a raised Hello band, a flip-up lock lid and a built-in straw. Time markers from 9AM to 7PM (Ready? Go!, Keep drinking, Don't give up, Refill & repeat) remind you to keep drinking through the day. Leakproof and BPA-free. For school, the gym, the office and long days out. 2 colours: A pink, B green. Any 2 Hello bottles KES 1,650. Want a smaller one? See our clear 900ml and two-tone 800ml straw bottles",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Pink"
+     ],
+     [
+      "B Green"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Pink": "bottle-hello-1l-frosted-a-pink",
+   "B Green": "bottle-hello-1l-frosted-b-green"
+  },
+  "added": "2026-12-31"
+ },
+ {
+  "id": "bottle-clear-900-timemarker",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "💧 Clear 900ml time-marker water bottle with straw & strap, 5 colours",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Large 900ml see-through sports bottle with hourly time markers from 8AM to 7PM (Get started, Keep chugging, Almost there, You did it) so you can track how much you drink. Flip lid with a safety lock and dust cover over a soft silicone straw, plus a carry strap. Leakproof and light. For school, the gym, the office and travel. 5 colours: A purple, B green, C pink, D blue, E black. Mix any 2 of our space, Spirit, clear 900ml and two-tone 800ml straw bottles for KES 1,250, or any 3 for KES 1,790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Purple"
+     ],
+     [
+      "B Green"
+     ],
+     [
+      "C Pink"
+     ],
+     [
+      "D Blue"
+     ],
+     [
+      "E Black"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Purple": "bottle-clear-900-timemarker-a-purple",
+   "B Green": "bottle-clear-900-timemarker-b-green",
+   "C Pink": "bottle-clear-900-timemarker-c-pink",
+   "D Blue": "bottle-clear-900-timemarker-d-blue",
+   "E Black": "bottle-clear-900-timemarker-e-black"
+  },
+  "imgs": [
+   "bottle-clear-900-timemarker-g1",
+   "bottle-clear-900-timemarker-g2",
+   "bottle-clear-900-timemarker-g3"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "bottle-gradient-800-sports",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🌈 Two-tone 750–800ml sports bottle with straw & lock lid, 5 colours",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Frosted black-to-colour sports bottle that holds about 750–800ml, with a flip-up straw lid, a lock clip and a clear dust cover. Prints differ by colour: blue and lime have motivational time markers, teal and red have a big Sports 800ML print, purple has an ounce and ml scale. Leakproof, light and easy to grip. A good back-to-school bottle for older kids and teens. 5 colours: A blue, B teal, C lime green, D red, E purple. Mix any 2 of our space, Spirit, clear 900ml and two-tone 800ml straw bottles for KES 1,250, or any 3 for KES 1,790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Blue"
+     ],
+     [
+      "B Teal"
+     ],
+     [
+      "C Lime green"
+     ],
+     [
+      "D Red"
+     ],
+     [
+      "E Purple"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Blue": "bottle-gradient-800-sports-a-blue",
+   "B Teal": "bottle-gradient-800-sports-b-teal",
+   "C Lime green": "bottle-gradient-800-sports-c-lime",
+   "D Red": "bottle-gradient-800-sports-d-red",
+   "E Purple": "bottle-gradient-800-sports-e-purple"
+  },
+  "added": "2026-12-31"
+ },
+ {
+  "id": "bottle-space-900-kids",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🚀 Space astronaut kids water bottle 900ml with straw & strap, 4 colours",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Fun see-through kids water bottle with a rainbow Space print, cartoon astronauts, rockets and flying saucers. Holds 900ml, enough for a full school day. Non-spill flip lid with a lock clip over a built-in straw, and a wrist strap for carrying. Light polycarbonate (PC), PVC-free. Hand wash only. 4 colours: A green, B blue, C orange, D purple. Mix any 2 of our space, Spirit, clear 900ml and two-tone 800ml straw bottles for KES 1,250, or any 3 for KES 1,790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Green"
+     ],
+     [
+      "B Blue"
+     ],
+     [
+      "C Orange"
+     ],
+     [
+      "D Purple"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Green": "bottle-space-900-kids-a-green",
+   "B Blue": "bottle-space-900-kids-b-blue",
+   "C Orange": "bottle-space-900-kids-c-orange",
+   "D Purple": "bottle-space-900-kids-d-purple"
+  },
+  "imgs": [
+   "bottle-space-900-kids-g1"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "bottle-spirit-800-sports",
+  "cat": "flasks",
+  "sub": "Water bottles",
+  "name": "🏃 Spirit 800ml frosted sports bottle with strap, 5 colours",
+  "price": 690,
+  "unit": "1 pc",
+  "detail": "Slim matte-frosted 800ml sports bottle with a Spirit print, a leakproof flip lid with dust cover and straw, and a lifting rope for easy carrying. About 25cm tall and 7cm wide, so it fits bag side pockets and bike holders. BPA-free. For the gym, school, running and the office. 5 colours: A black, B maroon, C teal, D navy, E pink. Mix any 2 of our space, Spirit, clear 900ml and two-tone 800ml straw bottles for KES 1,250, or any 3 for KES 1,790",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Black"
+     ],
+     [
+      "B Maroon"
+     ],
+     [
+      "C Teal"
+     ],
+     [
+      "D Navy"
+     ],
+     [
+      "E Pink"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Black": "bottle-spirit-800-sports-a-black",
+   "B Maroon": "bottle-spirit-800-sports-b-maroon",
+   "C Teal": "bottle-spirit-800-sports-c-teal",
+   "D Navy": "bottle-spirit-800-sports-d-navy",
+   "E Pink": "bottle-spirit-800-sports-e-pink"
+  },
+  "imgs": [
+   "bottle-spirit-800-sports-g1"
+  ],
+  "added": "2026-12-31"
+ },
+ {
   "id": "bottle-kettle-580-kids",
   "cat": "flasks",
   "sub": "Water bottles",
