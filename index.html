@@ -1690,7 +1690,7 @@ function rows(){
  R.push({c:"cream",t:"🔥 Most viewed",s:"What shoppers are looking at most",href:"#c=all",L:["utensils-silicone-12", "gl-hex-3613", "carpet-3d-5x8", "stainless-set", "cookset-rosegold-12", "tree-pe-pine", "garland-prelit", "kalu-1619", "uken-big", "suf-signature-belly5", "srl-14", "marwa-30", "milkshake", "mat-door-rubber-4060", "chafe-lamp-e5070"].map(i=>byId[i]).filter(p=>p&&live(p))});
  R.push({rv:1,t:"⭐ Happy customers",s:"Real photos from real orders",href:"https://wa.me/254114308114",L:REVIEWS});
  R.push({t:"🆕 New this week",s:"Fresh stock from our suppliers",href:"#c=new",L:pick(by(isNew).sort(fresh))});
- R.push({c:"cream",t:"🎄 Christmas gifts & décor",s:"Trees, skirts, lights and gifts",href:"#c=decor",L:pick(by(p=>p.cat==="decor").sort(fresh))});
+ R.push({c:"cream",t:"🎒 Back to school",s:"Bags, bottles, lunch boxes and suitcases for Mon 4 Jan",href:"#c=school-travel",L:pick(by(p=>p.cat==="bags"||p.cat==="luggage"||["Water bottles","Food flasks","Lunch boxes & picnic"].includes(p.sub)).sort(fresh))});
  R.push({t:"🍲 Cook like a pro",s:"Sufurias, hotpots and pressure cookers",href:"#c=cookware",L:pick(by(p=>["cookware","hotpots","pressure"].includes(p.cat)).sort(fresh))});
  R.push({c:"cream",t:"🏡 Make home feel special",s:"Carpets, bedding, mats and décor",href:"#c=mats",L:pick(by(p=>["mats","bedding","bathroom"].includes(p.cat)).sort(fresh))});
  R.push({t:"📺 Big home upgrades",s:"TV stands, fridges, washers and furniture",href:"#c=furniture",L:pick(by(p=>["furniture","microwaves"].includes(p.cat)).sort(fresh))});
@@ -1772,7 +1772,6 @@ const TABS=[["all","All"],["decor","Christmas"],["cookware","Cookware"],["sets",
 $("htabs").innerHTML=TABS.map(([k,t])=>`<a href="#c=${k}" class="${k==="all"?"on":""}">${t}</a>`).join("");
 const SL=[
  {bg:"linear-gradient(120deg,#b3261e,#e0532f)",c:"#fff",k:(typeof SALE_ON!=="undefined"&&SALE_ON?SALE.emoji+" "+SALE.name:"Deals"),h:(typeof SALE_ON!=="undefined"&&SALE_ON&&SALE.off||"Up to 20% off kitchen & home"),p:(typeof SALE_ON!=="undefined"&&SALE_ON?"Ends "+SALE.ends:"Fresh deals every week"),go:"Shop deals",href:"#c=deals",img:"img/cat/deals.png",img2:"img/cat/cook.png"},
- {bg:"linear-gradient(120deg,#0b5d43,#1c8a63)",c:"#fff",k:"🎄 Christmas shop",h:"Trees, skirts & festive décor",p:"Get the house ready for the holidays",go:"Decorate now",href:"#c=decor",img:"img/cat/xmas.png"},
  {bg:"linear-gradient(120deg,#f5a524,#ffcf6b)",c:"#14231c",k:"🆕 New this week",h:"Fresh stock just landed",p:"New items added every week",go:"See what's new",href:"#c=new",img:"img/cat/new.png"},
  {bg:"linear-gradient(120deg,#7a3e14,#b8692d)",c:"#fff",k:"🍿 Start a business",h:"Popcorn, fryers & milk ATMs",p:"Machines that pay for themselves",go:"Browse machines",href:"#c=business",img:"img/cat/biz.png"}];
 $("vhero").innerHTML=`<div class="tr">${SL.map(x=>`<a class="sl" href="${x.href}" style="background:${x.bg};color:${x.c}"><div class="tx"><small>${x.k}</small><h3>${x.h}</h3><p>${x.p}</p><span class="go">${x.go} →</span></div>${x.img2?`<img class="b" src="${x.img2}" alt="">`:""}<img src="${x.img}" alt=""></a>`).join("")}</div><div class="dots">${SL.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div>`;
@@ -1784,8 +1783,8 @@ $("vhero").addEventListener("touchend",e=>{if(sx==null)return;const dx=e.changed
 $("vhero").addEventListener("click",e=>{if(sx===null&&Math.abs(0)>0)e.preventDefault()});
 const live=p=>!p.soldout&&!p.of;
 const pick4=f=>{const L=PRODUCTS.filter(p=>live(p)&&f(p)).sort((a,b)=>(b.added||"").localeCompare(a.added||""));const out=[],seen=new Set();for(const p of L){if(seen.has(p.sub))continue;seen.add(p.sub);out.push(p);if(out.length===4)break;}for(const p of L){if(out.length===4)break;if(!out.includes(p))out.push(p);}return out;};
-const Q=[["Hosting essentials for the festive season","#c=sets",p=>["sets","plates","glass","trays"].includes(p.cat)],
- ["Christmas décor for every room","#c=decor",p=>p.cat==="decor"],
+const Q=[["School bags, bottles & lunch boxes","#c=school-travel",p=>p.cat==="bags"||["Water bottles","Food flasks","Lunch boxes & picnic"].includes(p.sub)],
+ ["Suitcases for boarding school & travel","#c=luggage",p=>p.cat==="luggage"],
  ["Upgrade your cookware","#c=cookware",p=>["cookware","pressure","hotpots"].includes(p.cat)],
  ["Refresh the bedroom","#c=bedding",p=>["bedding","mats"].includes(p.cat)],
  ["Appliances that save time","#c=microwaves",p=>["microwaves","blenders","kettles","dispensers"].includes(p.cat)],
@@ -1933,7 +1932,7 @@ const THEMES=[
  {k:SALE_ON?SALE.emoji+" "+SALE.name:"🔥 Hot deals",h:(SALE_ON&&SALE.off||"Up to 20% off this week"),href:"#c=deals",bg:"linear-gradient(120deg,#a8201a,#e0532f)",f:p=>pct(p.price,p.was)>=5,first:1},
  {k:"🆕 Just landed",h:"New arrivals this week",href:"#c=new",bg:"linear-gradient(120deg,#0b5d43,#1c8a63)",f:p=>isNew(p)},
  {k:"🔥 Cook with gas",h:"Cookers for every kitchen",href:"#c=cookers",bg:"linear-gradient(120deg,#1d3557,#3b6ea5)",f:p=>p.cat==="cookers"&&p.price>=2000},
- {k:"🎄 Christmas shop",h:"Trees, lights & festive décor",href:"#c=decor",bg:"linear-gradient(120deg,#0f5132,#2f8f5b)",f:p=>p.cat==="decor"},
+ {k:"🎒 Back to school",h:"Bags, bottles, lunch boxes & suitcases",href:"#c=school-travel",bg:"linear-gradient(120deg,#0f5132,#2f8f5b)",f:p=>p.cat==="bags"||p.cat==="luggage"||["Water bottles","Food flasks","Lunch boxes & picnic"].includes(p.sub)},
  {k:"🍲 Cook like a pro",h:"Sufurias, hotpots & more",href:"#c=cookware",bg:"linear-gradient(120deg,#7a3e14,#b8692d)",f:p=>["cookware","hotpots","pressure"].includes(p.cat)},
  {k:"🏡 Home upgrades",h:"Fridges, washers & furniture",href:"#c=furniture",bg:"linear-gradient(120deg,#3d2c5c,#6c4ea3)",f:p=>["furniture","microwaves"].includes(p.cat)&&p.price>=3000},
  {k:"💸 Under KES 500",h:"Small things, big smiles",href:"#c=all&b=u500",bg:"linear-gradient(120deg,#f5a524,#ffd27a)",dark:1,f:p=>p.price<500},
