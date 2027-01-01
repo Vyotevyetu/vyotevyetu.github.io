@@ -1,5 +1,200 @@
 [
  {
+  "id": "bag-school-happy-window",
+  "cat": "bags",
+  "sub": "School & laptop backpacks",
+  "name": "🎒 HAPPY school backpack with clear window pocket, 4 colours",
+  "price": 1790,
+  "unit": "1 bag",
+  "detail": "Big, roomy school backpack that fits books, a lunch box and a water bottle. Clear window pocket on the top flap, hard front pocket that keeps exercise books from bending, a big buckle-strap front pocket, strong material and zips, and padded shoulder straps and back for the child's comfort. 4 colours: A navy blue, B brown, C lilac, D pink. Any 2 HAPPY or HengWo school bags KES 3,390",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Navy blue"
+     ],
+     [
+      "B Brown"
+     ],
+     [
+      "C Lilac"
+     ],
+     [
+      "D Pink"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Navy blue": "bag-school-happy-window-a-navy",
+   "B Brown": "bag-school-happy-window-b-brown",
+   "C Lilac": "bag-school-happy-window-c-lilac",
+   "D Pink": "bag-school-happy-window-d-pink"
+  },
+  "added": "2027-01-01"
+ },
+ {
+  "id": "bag-school-xhd-pencil",
+  "cat": "bags",
+  "sub": "School & laptop backpacks",
+  "name": "🎒 XHD Fashion school backpack with matching pencil pouch, 6 designs",
+  "price": 1590,
+  "unit": "1 bag + pouch",
+  "detail": "Spacious, strong XHD Fashion school backpack in soft butterfly, galaxy and pastel rainbow prints, with a matching pencil pouch. Big main compartment, front zip pocket, side pockets, padded lilac top handle and padded shoulder straps. 6 designs: A mint butterfly, B galaxy, C pastel rainbow, D pink butterfly, E blue butterfly, F pink & cream butterfly. Any 2 galaxy, butterfly or astronaut school bags KES 2,990",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Mint butterfly"
+     ],
+     [
+      "B Galaxy"
+     ],
+     [
+      "C Pastel rainbow"
+     ],
+     [
+      "D Pink butterfly"
+     ],
+     [
+      "E Blue butterfly"
+     ],
+     [
+      "F Pink & cream butterfly"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Mint butterfly": "bag-school-xhd-pencil-a-mint-butterfly",
+   "B Galaxy": "bag-school-xhd-pencil-b-galaxy",
+   "C Pastel rainbow": "bag-school-xhd-pencil-c-pastel-rainbow",
+   "D Pink butterfly": "bag-school-xhd-pencil-d-pink-butterfly",
+   "E Blue butterfly": "bag-school-xhd-pencil-e-blue-butterfly",
+   "F Pink & cream butterfly": "bag-school-xhd-pencil-f-pink-cream-butterfly"
+  },
+  "imgs": [
+   "bag-school-xhd-pencil-g1",
+   "bag-school-xhd-pencil-g2",
+   "bag-school-xhd-pencil-g3",
+   "bag-school-xhd-pencil-g4",
+   "bag-school-xhd-pencil-g5",
+   "bag-school-xhd-pencil-g6",
+   "bag-school-xhd-pencil-g7"
+  ],
+  "added": "2027-01-01"
+ },
+ {
+  "id": "bag-school-galaxy-astronaut",
+  "cat": "bags",
+  "sub": "School & laptop backpacks",
+  "name": "🚀 Galaxy astronaut school backpack, 2 designs",
+  "price": 1590,
+  "unit": "1 bag",
+  "detail": "Bright galaxy print school backpack with a cartoon astronaut riding a space fish on the front. Big main compartment, front zip pocket, side bottle pockets, reflective strips on the sides, pink zip pullers and padded shoulder straps. 2 designs: A blue galaxy, B dark galaxy with rainbow comet and astronauts. Any 2 galaxy, butterfly or astronaut school bags KES 2,990",
+  "opts": [
+   {
+    "n": "Design",
+    "v": [
+     [
+      "A Blue galaxy"
+     ],
+     [
+      "B Dark galaxy & astronauts"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Blue galaxy": "bag-school-galaxy-astronaut-a-blue-galaxy",
+   "B Dark galaxy & astronauts": "bag-school-galaxy-astronaut-b-black-galaxy"
+  },
+  "imgs": [
+   "bag-school-galaxy-astronaut-g1",
+   "bag-school-galaxy-astronaut-g2"
+  ],
+  "added": "2027-01-01"
+ },
+ {
+  "id": "food-flask-cartoon-630",
+  "cat": "flasks",
+  "sub": "Food flasks",
+  "name": "🍲 630ml cartoon insulated food flask lunch box with steel inner, 2 colours",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Kids' insulated food flask that holds 630ml and keeps food hot until lunch time. Stainless steel inner pot inside a cartoon animal print body, with a clip-on lid and a carry handle. For rice, stew, githeri, uji and soup at school. 2 colours: A teal forest animals, B yellow animals. Any 2 cartoon food flasks KES 1,650",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Teal forest animals"
+     ],
+     [
+      "B Yellow animals"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Teal forest animals": "food-flask-cartoon-630-a-teal-forest",
+   "B Yellow animals": "food-flask-cartoon-630-b-yellow-animals"
+  },
+  "added": "2027-01-01"
+ },
+ {
+  "id": "umb-jumbo-2fold-120",
+  "cat": "umbrellas",
+  "sub": "Rain & sun umbrellas",
+  "name": "☂️ Jumbo 2-fold umbrella 120cm, automatic open, sponge handle, 7 colours",
+  "price": 890,
+  "unit": "1 pc",
+  "detail": "Big adult umbrella that opens to 120cm across, wide enough for two people or you and your bag. Press the button and it opens by itself, then close it by hand. Folds in two to carry, with a soft sponge grip, a carrying strap and a reflective trim on the edge. Plain colours: A royal blue, B black, C maroon, D purple, E brown, F green, G navy blue. Any 2 umbrellas KES 1,590",
+  "opts": [
+   {
+    "n": "Colour",
+    "v": [
+     [
+      "A Royal blue"
+     ],
+     [
+      "B Black"
+     ],
+     [
+      "C Maroon"
+     ],
+     [
+      "D Purple"
+     ],
+     [
+      "E Brown"
+     ],
+     [
+      "F Green"
+     ],
+     [
+      "G Navy blue"
+     ]
+    ]
+   }
+  ],
+  "vi": {
+   "A Royal blue": "umb-jumbo-2fold-120-a-royal-blue",
+   "B Black": "umb-jumbo-2fold-120-b-black",
+   "C Maroon": "umb-jumbo-2fold-120-c-maroon",
+   "D Purple": "umb-jumbo-2fold-120-d-purple",
+   "E Brown": "umb-jumbo-2fold-120-e-brown",
+   "F Green": "umb-jumbo-2fold-120-f-green",
+   "G Navy blue": "umb-jumbo-2fold-120-g-navy"
+  },
+  "imgs": [
+   "umb-jumbo-2fold-120-g1"
+  ],
+  "added": "2027-01-01"
+ },
+ {
   "id": "bundle-lunchbox-flask-school",
   "cat": "flasks",
   "sub": "Food flasks",
@@ -24190,8 +24385,8 @@
  {
   "id": "bag-hengwo",
   "cat": "bags",
-  "name": "🎒 HengWo heavy capacity school bag",
-  "detail": "Oxford fabric, grade 1-6. Colours: purple, navy and red, navy, light blue.",
+  "name": "🎒 HengWo heavy capacity school bag, Grade 1-6, 8 colours",
+  "detail": "HengWo heavy-capacity school bag in strong Oxford fabric, the right size for Grade 1 to Grade 6. Many pockets for books, lunch box, water bottle and stationery: a big mesh top pocket, two front pockets, one with a clear name window, and side bottle pockets. Padded straps that don't hurt the shoulders, and reflective strips. Colours: black, navy and red, khaki, pink, light blue, navy and teal, purple, navy. Any 2 HAPPY or HengWo school bags KES 3,390",
   "price": 1790,
   "unit": "1 pc",
   "added": "2026-11-18",
@@ -24200,27 +24395,48 @@
     "n": "Colour",
     "v": [
      [
-      "Purple"
+      "Black"
      ],
      [
       "Navy and red"
      ],
      [
-      "Navy"
+      "Khaki"
+     ],
+     [
+      "Pink"
      ],
      [
       "Light blue"
+     ],
+     [
+      "Navy and teal"
+     ],
+     [
+      "Purple"
+     ],
+     [
+      "Navy"
      ]
     ]
    }
   ],
   "vi": {
+   "Black": "bag-hengwo-black",
+   "Navy and red": "bag-hengwo-navy-red-2",
+   "Khaki": "bag-hengwo-khaki",
+   "Pink": "bag-hengwo-pink",
+   "Light blue": "bag-hengwo-sky-blue",
+   "Navy and teal": "bag-hengwo-navy-teal",
    "Purple": "bag-hengwo-1",
-   "Navy and red": "bag-hengwo-2",
-   "Navy": "bag-hengwo-3",
-   "Light blue": "bag-hengwo-4"
+   "Navy": "bag-hengwo-3"
   },
-  "sub": "School & laptop backpacks"
+  "sub": "School & laptop backpacks",
+  "imgs": [
+   "bag-hengwo-g1",
+   "bag-hengwo-2",
+   "bag-hengwo-4"
+  ]
  },
  {
   "id": "bag-bw1910d",
